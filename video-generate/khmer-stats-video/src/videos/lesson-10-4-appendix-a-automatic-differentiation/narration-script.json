@@ -1,0 +1,47 @@
+{
+  "id": "lesson-10-4-appendix-a-automatic-differentiation",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន A ចុចបួន៖ Automatic Differentiation Made Easy។ ដើម្បី Train Model យើងត្រូវដឹងថា Loss ប្ដូរយ៉ាងណា ពេលយើងប្ដូរ Weight។ PyTorch គណនាវាឱ្យយើង។"
+    },
+    {
+      "id": "l02",
+      "scene": "gradient",
+      "text": "Gradient គឺ Partial Derivative ដែលប្រាប់ថា Loss ប្ដូរទៅទិសណា និងប៉ុនណា ធៀបនឹង Parameter នីមួយៗ។ Chain Rule អនុញ្ញាតឱ្យយើងគណនាវា ពី Output ថយក្រោយទៅ Input។"
+    },
+    {
+      "id": "l03",
+      "scene": "track",
+      "text": "ក្នុង PyTorch យើងកំណត់ requires_grad ស្មើ True លើ w មួយ និង b។ ពេលនោះ PyTorch តាមដានប្រតិបត្តិការទាំងអស់ ហើយសាងសង់ Computation Graph ដោយស្វ័យប្រវត្តិ។"
+    },
+    {
+      "id": "l04",
+      "scene": "backward",
+      "text": "យើងអាចហៅ Function grad ពី torch.autograd ដោយផ្ទាល់ ប៉ុន្តែងាយជាងនេះ គឺហៅ loss ចុច backward។ PyTorch គណនា Gradient ទាំងអស់ ហើយរក្សាទុកក្នុង Attribute grad។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ Gradient របស់ Loss ធៀបនឹង w មួយ ជាលេខវិជ្ជមាន ឬអវិជ្ជមាន?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ អវិជ្ជមាន។ Notebook បង្ហាញ Gradient សម្រាប់ w មួយ ប្រហែលដកសូន្យចុចសូន្យកៅសិប ហើយសម្រាប់ b ប្រហែលដកសូន្យចុចសូន្យប៉ែតសិបពីរ។ មានន័យថា បង្កើន w បន្តិច នឹងបន្ថយ Loss។"
+    },
+    {
+      "id": "l07",
+      "scene": "chain",
+      "text": "ហេតុអ្វី? Chain Rule ផ្ដល់ Derivative ធៀបនឹង z ស្មើ a ដក y ដែលប្រហែលដកសូន្យចុចសូន្យប៉ែតសិបពីរ។ សម្រាប់ b វាគឺតម្លៃនេះតែម្ដង ហើយសម្រាប់ w មួយ យើងគុណវានឹង x មួយ ដែលស្មើមួយចុចមួយ។"
+    },
+    {
+      "id": "l08",
+      "scene": "recap",
+      "text": "សូមចាំ៖ requires_grad តាមដានប្រតិបត្តិការ, backward គណនា Gradient ហើយ grad រក្សាទុកលទ្ធផល។ យើងមិនចាំបាច់គណនា Derivative ដោយដៃទេ។ មេរៀនបន្ទាប់៖ Multilayer Neural Networks។"
+    }
+  ]
+}

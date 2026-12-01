@@ -1,0 +1,50 @@
+{
+  "example": "ILLUSTRATIVE synthetic crossover drug example, not a real study",
+  "method": "exact two-sided binomial (sign) test, n=20, H0 p=0.5, alpha=0.05 set before seeing data",
+  "tail_terms_k15": {
+    "15": 15504,
+    "16": 4845,
+    "17": 1140,
+    "18": 190,
+    "19": 20,
+    "20": 1
+  },
+  "sum_k15": 21700,
+  "total_outcomes": 1048576,
+  "results": [
+    {
+      "observed": "15 of 20 patients better on drug",
+      "null": "p=0.5 (no effect: each patient equally likely to do better on drug or placebo)",
+      "one_sided_upper_exact": "5425/262144",
+      "one_sided_upper": 0.020694732666015625,
+      "two_sided_exact": "5425/131072",
+      "two_sided": 0.04138946533203125,
+      "two_sided_rounded_3dp": 0.041,
+      "decision_alpha_0.05": "reject H0",
+      "two_sided_as_per_100": 4.1,
+      "scipy_binomtest_two_sided": 0.04138946533203125
+    },
+    {
+      "observed": "13 of 20 patients better on drug",
+      "null": "p=0.5 (no effect: each patient equally likely to do better on drug or placebo)",
+      "one_sided_upper_exact": "34495/262144",
+      "one_sided_upper": 0.13158798217773438,
+      "two_sided_exact": "34495/131072",
+      "two_sided": 0.26317596435546875,
+      "two_sided_rounded_3dp": 0.263,
+      "decision_alpha_0.05": "do not reject H0",
+      "two_sided_as_per_100": 26.3,
+      "scipy_binomtest_two_sided": 0.26317596435546875
+    }
+  ],
+  "localIndependentCheck": {
+    "p_values": {
+      "13": 0.26317596435546875,
+      "15": 0.04138946533203125
+    },
+    "exact_rejection_region": "X <= 5 or X >= 15",
+    "nominal_alpha": 0.05,
+    "actual_type_I_rate": 0.04138946533203125,
+    "assumptions": "Independent signs, no ties, p=.5 under null; unbiased hypothetical paired comparison."
+  }
+}

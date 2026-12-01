@@ -1,0 +1,187 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "កម្មវិធី chat បង្ហាញរូបភាពបាន ប៉ុន្តែមិនអាចបង្ហាញ file PowerPoint ដោយផ្ទាល់ទេ។ ថ្ងៃនេះ យើងរៀនបម្លែងស្លាយនីមួយៗ ទៅជារូបភាព។",
+    "heading": "Chat Apps Show Pictures, Not PowerPoint Files",
+    "points": [
+      "Document → image"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន យើងប្រើ LibreOffice ដោយគ្មានអេក្រង់ ដើម្បីបម្លែង PowerPoint ទៅជា PDF។ ថ្ងៃនេះ យើងបន្តពី PDF ទៅជារូបភាព។",
+    "heading": "Last Lesson: LibreOffice Headless",
+    "points": [
+      "soffice --headless --convert-to pdf",
+      "Today: PDF → images"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "path",
+    "text": "ផ្លូវដែលទុកចិត្តបាន មានពីរជំហាន។ ទីមួយ បម្លែង file Office ទៅជា PDF ដោយ LibreOffice។ ទីពីរ បម្លែង PDF ទៅជារូបភាព មួយទំព័រ មួយរូប។",
+    "heading": "Step 1 · The Reliable Path",
+    "points": [
+      "Office file → PDF (LibreOffice)",
+      "PDF → one image per page (pdftoppm)"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "pdftoppm",
+    "text": "pdftoppm ជាកម្មវិធីក្នុង poppler-utils។ វាបម្លែងទំព័រ PDF ទៅជារូបភាព។ Command គឺ pdftoppm dash png dash r មួយរយហាសិប បន្ទាប់មកឈ្មោះ PDF និងឈ្មោះខាងមុខ file។",
+    "heading": "Step 2 · pdftoppm",
+    "points": [
+      "pdftoppm -png -r 150 deck.pdf slide",
+      "→ slide-1.png, slide-2.png …"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "dpi",
+    "text": "ជម្រើស dash r កំណត់ resolution ជា DPI។ ឯកសារ pdftoppm និយាយថា លំនាំដើមគឺ មួយរយហាសិប DPI។ ស្លាយធំ ដប់បីអ៊ីញ គុណមួយរយហាសិប បានទទឹងពីរពាន់ pixel គ្រប់គ្រាន់សម្រាប់អេក្រង់។",
+    "heading": "Step 3 · Resolution: -r in DPI",
+    "points": [
+      "Default: 150 DPI",
+      "13.33 in × 150 = 2000 px wide"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "direct",
+    "text": "LibreOffice ក៏អាច convert-to png ដោយផ្ទាល់ដែរ។ ប៉ុន្តែក្នុងការសាកល្បងរបស់យើង ជាមួយស្លាយប្រាំបីទំព័រ វាបង្កើតតែ file មួយប៉ុណ្ណោះ។ ដូច្នេះ កុំពឹងលើវាសម្រាប់ស្លាយច្រើន។",
+    "heading": "Step 4 · Direct PNG from LibreOffice? Test It",
+    "points": [
+      "--convert-to png on an 8-slide deck",
+      "Our test: 1 file only"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "onlyoffice",
+    "text": "ជម្រើសមួយទៀតគឺ ONLYOFFICE Conversion API។ Option thumbnail first មានលំនាំដើម true គឺតែទំព័រដំបូង។ បើដាក់ false វាផ្ញើ zip ដែលមានរូបភាពគ្រប់ទំព័រ។",
+    "heading": "Step 5 · ONLYOFFICE Conversion API",
+    "points": [
+      "thumbnail.first: default true",
+      "false → ZIP of all pages"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "graph",
+    "text": "Microsoft Graph ក៏អាចបម្លែង file ដែលនៅក្នុង OneDrive ឬ SharePoint បានដែរ។ ដាក់ format ស្មើ pdf ហើយវាគាំទ្រ pptx, docx និង xlsx។",
+    "heading": "Step 6 · Microsoft Graph: format=pdf",
+    "points": [
+      "pptx → pdf",
+      "File stored in OneDrive or SharePoint"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "graph",
+    "text": "Graph មាន format jpg ផងដែរ ប៉ុន្តែត្រូវដាក់ width និង height។ ហើយឯកសាររបស់វាបញ្ជាក់ថា file ធំបំផុតសម្រាប់ការបម្លែងគឺ ពីរ MB។ គ្មានជម្រើស png ទេ។",
+    "heading": "Graph: jpg Needs Width + Height · 2 MB Limit",
+    "points": [
+      "format=jpg: width + height required",
+      "Max file size for conversion: 2 MB",
+      "No png option"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "design",
+    "text": "ការរចនារបស់យើង៖ បង្ហាញរូបតូចៗក្នុង chat ចុចដើម្បីមើលធំ ឬបើក PDF។ រក្សាទុករូបភាពតាម hash របស់ file កុំបម្លែងម្តងទៀត ហើយផ្តល់ file ដើមជានិច្ច។",
+    "heading": "Step 7 · Showing Slides in a Chat App",
+    "points": [
+      "Thumbnails in the chat",
+      "Click → large viewer or PDF",
+      "Cache by file hash",
+      "Always offer the original file"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "example",
+    "text": "ឧទាហរណ៍ពីការសាកល្បងរបស់យើង៖ ស្លាយប្រាំបីទំព័រ បម្លែងទៅ PDF ហើយ pdftoppm មួយរយហាសិប DPI។ លទ្ធផល file PNG ប្រាំបី ទំហំពីរពាន់ គុណ មួយពាន់មួយរយម្ភៃប្រាំ។",
+    "heading": "Worked Example: Our 8-Slide Test Deck",
+    "points": [
+      "PPTX → PDF → pdftoppm -r 150",
+      "8 slides → 8 PNG files, 2000×1125"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ PNG ផ្ទាល់ពី LibreOffice ឱ្យតែ file មួយ ក្នុងការសាកល្បងរបស់យើង។ Graph កំណត់ត្រឹមពីរ MB ហើយ file ត្រូវនៅក្នុង OneDrive ឬ SharePoint។ ONLYOFFICE ត្រូវពិនិត្យ licence មុនប្រើ។",
+    "heading": "Limitation · Each Path Has a Catch",
+    "points": [
+      "Direct PNG: one file in our test",
+      "Graph: 2 MB, file must be in OneDrive or SharePoint",
+      "ONLYOFFICE: check its licence"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ រូបភាពមិនមានចលនា ឬ transition ទេ។ ហើយស្លាយច្រើនទំព័រ បង្កើត file ច្រើន ដូច្នេះត្រូវមាន cache។",
+    "heading": "Limitation · Images Are Static",
+    "points": [
+      "No animations or transitions",
+      "Big decks = many files → cache them"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅពីរ។ មួយ ជឿលើ PNG ផ្ទាល់ ដោយមិនបានសាកល្បង។ ពីរ បម្លែង file ដដែលម្តងហើយម្តងទៀត ជំនួសឱ្យការប្រើ cache។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "Trusting direct PNG export without a test",
+      "Re-rendering the same file every time"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ PDF មុន បន្ទាប់មក pdftoppm។ មួយរយហាសិប DPI សម្រាប់អេក្រង់។ មានជម្រើសផ្សេងដូចជា ONLYOFFICE និង Graph។ ប្រើ cache ហើយរក្សា file ដើម។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "PDF first, then pdftoppm",
+      "-r 150 for screens",
+      "Alternatives: ONLYOFFICE, Graph",
+      "Cache, and keep the original"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "quiz",
+    "text": "សំណួរ៖ វិធីណាទុកចិត្តបំផុត ដើម្បីបានស្លាយគ្រប់ទំព័រជា PNG? A convert-to png ផ្ទាល់។ B PDF សិន បន្ទាប់មក pdftoppm។ C Graph format png។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Every Slide as PNG: Most Reliable Way?",
+    "points": [
+      "A · --convert-to png",
+      "B · PDF, then pdftoppm",
+      "C · Graph format=png"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B។ PDF សិន បន្ទាប់មក pdftoppm ឱ្យ PNG មួយក្នុងមួយទំព័រ។ PNG ផ្ទាល់ឱ្យតែ file មួយក្នុងការសាកល្បងរបស់យើង ហើយ Graph គ្មាន png ទេ។",
+    "heading": "B · PDF, Then pdftoppm",
+    "points": [
+      "One PNG per page",
+      "Direct PNG gave 1 file · Graph has no png"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងប្រៀបធៀប PowerPoint និង LibreOffice ដើម្បីមើលថា អ្វីខ្លះបង្ហាញខុសគ្នា។",
+    "heading": "Next: What Breaks When LibreOffice Renders",
+    "points": [
+      "Lesson 3.4"
+    ]
+  }
+]

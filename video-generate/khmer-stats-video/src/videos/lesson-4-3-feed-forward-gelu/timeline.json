@@ -1,0 +1,225 @@
+{
+ "id": "lesson-4-3-feed-forward-gelu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3579,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 4.3៖ Implementing a Feed Forward Network with GELU Activations។ ស្រទាប់តូចមួយក្នុង Transformer Block ដែលធ្វើការងារធំ។",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal curve lab",
+   "startFrame": 0,
+   "speechFrames": 274,
+   "durationFrames": 280
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "Activation Functions ជួយឲ្យ Neural Network រៀនទំនាក់ទំនងដែលមិនមែនជាបន្ទាត់ត្រង់។ ReLU គឺជាជម្រើសសាមញ្ញ និងពេញនិយម។",
+   "scene": "why",
+   "pose": 2,
+   "effect": "#11 paper-cutout relu card",
+   "startFrame": 280,
+   "speechFrames": 230,
+   "durationFrames": 236
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ប៉ុន្តែក្នុង LLMs ដូចជា GPT-2 គេប្រើ GELU ឬ Gaussian Error Linear Unit វិញ។",
+   "scene": "why",
+   "pose": 2,
+   "effect": "#13 magazine-cover GELU",
+   "startFrame": 516,
+   "speechFrames": 170,
+   "durationFrames": 176
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "GELU ពិតប្រាកដគឺ x គុណនឹង Φ(x) ដែល Φ ជា Cumulative Distribution Function នៃ Standard Gaussian។ GPT-2 ប្រើរូបមន្ត tanh ប្រហាក់ប្រហែល ដែលគណនាលឿនជាង។",
+   "scene": "formula",
+   "pose": 3,
+   "effect": "#18 digital-zoom formula",
+   "startFrame": 692,
+   "speechFrames": 311,
+   "durationFrames": 317
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "មើលក្រាហ្វ៖ ReLU ស្មើ 0 ពេល x អវិជ្ជមាន ហើយបត់កែងនៅ 0។ GELU រលូនគ្រប់ទីកន្លែង ហើយមានតម្លៃអវិជ្ជមានតូចៗ។",
+   "scene": "curve",
+   "pose": 2,
+   "effect": "#8 growth-curve draw",
+   "startFrame": 1009,
+   "speechFrames": 198,
+   "durationFrames": 204
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ដោយសារ GELU មិនស្មើ 0 សម្រាប់ x អវិជ្ជមាន Neurons ដែលទទួល Input អវិជ្ជមាន នៅតែអាចចូលរួមក្នុង Training បាន។",
+   "scene": "curve",
+   "pose": 3,
+   "effect": "negative dip glow",
+   "startFrame": 1213,
+   "speechFrames": 214,
+   "durationFrames": 220
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "curve",
+   "pose": 4,
+   "effect": "reading: GELU minimum",
+   "startFrame": 1433,
+   "durationFrames": 120,
+   "text": ""
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "សាកទាយ៖ បើ x ស្មើ −1 តើ GELU ផ្ដល់តម្លៃប៉ុន្មាន?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1553,
+   "speechFrames": 103,
+   "durationFrames": 109
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think",
+   "startFrame": 1662,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 1764,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ចម្លើយ៖ ប្រហែល −0.159។ ReLU នៃ −1 ស្មើ 0 ប៉ុន្តែ GELU រក្សាតម្លៃអវិជ្ជមានតូចមួយ។",
+   "scene": "predict",
+   "pose": 1,
+   "effect": "point on curve",
+   "startFrame": 1806,
+   "speechFrames": 163,
+   "durationFrames": 169
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ឥឡូវយើងដាក់ GELU ក្នុង FeedForward Module។ វាមាន Linear Layers ពីរ ហើយ GELU នៅចន្លោះកណ្ដាល។",
+   "scene": "ffn",
+   "pose": 2,
+   "effect": "#11 paper-cutout module",
+   "startFrame": 1975,
+   "speechFrames": 198,
+   "durationFrames": 204
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "Linear ទីមួយពង្រីក emb_dim ពី 768 ទៅ 3,072 គឺបួនដង។ Linear ទីពីរបង្រួមវាត្រឡប់មក 768 វិញ។",
+   "scene": "ffn",
+   "pose": 3,
+   "effect": "expand-contract funnel",
+   "startFrame": 2179,
+   "speechFrames": 193,
+   "durationFrames": 199
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ឧទាហរណ៍៖ Input មាន shape (2, 3, 768) គឺ Batch 2 និង 3 Tokens។ Output ក៏មាន shape (2, 3, 768) ដូចគ្នា។",
+   "scene": "shape",
+   "pose": 2,
+   "effect": "#7 zoom-portal shapes",
+   "startFrame": 2378,
+   "speechFrames": 234,
+   "durationFrames": 240
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ការពង្រីកទៅ Space ធំជាងមុន ជួយឲ្យ Model ស្វែងរក Representations ដែលសម្បូរបែបជាង។",
+   "scene": "shape",
+   "pose": 3,
+   "effect": "hidden 3072 glow",
+   "startFrame": 2618,
+   "speechFrames": 172,
+   "durationFrames": 178
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ហើយដោយសារ Input និង Output មានទំហំដូចគ្នា យើងអាច Stack Layers ជាច្រើនបន្តគ្នាបានយ៉ាងងាយ។",
+   "scene": "shape",
+   "pose": 3,
+   "effect": "stacked blocks",
+   "startFrame": 2796,
+   "speechFrames": 177,
+   "durationFrames": 183
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "FeedForward មួយនេះមាន Parameters ចំនួន 4,722,432 ឬប្រហែល 4.7 លាន។",
+   "scene": "params",
+   "pose": 2,
+   "effect": "#18 digital-zoom count",
+   "startFrame": 2979,
+   "speechFrames": 154,
+   "durationFrames": 160
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "params",
+   "pose": 4,
+   "effect": "reading: parameter breakdown",
+   "startFrame": 3139,
+   "durationFrames": 132,
+   "text": ""
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 3271,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 4.4 Adding Shortcut Connections។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 3409,
+   "speechFrames": 119,
+   "durationFrames": 125
+  }
+ ]
+}

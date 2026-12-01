@@ -1,0 +1,134 @@
+{
+  "id": "lesson-1-4-moshi-inner-monologue",
+  "title": "Inner Monologue and 160 ms Latency",
+  "source": "AI Voice and Smart Slides",
+  "status": "standing-approval-unattended-series (user 2026-11-24); pronunciation review pending",
+  "voice": "authorized VoxCPM2 only via harness narration worker",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "ក្នុងការសន្ទនា មនុស្សឆ្លើយតបគ្នាយ៉ាងលឿន។ តើ model មួយអាចឆ្លើយបានលឿនប៉ុណ្ណា? ថ្ងៃនេះ យើងមើល Inner Monologue និង latency មួយរយហុកសិប ms របស់ Moshi។"
+    },
+    {
+      "id": "l02",
+      "scene": "recap",
+      "text": "មេរៀនមុន Moshi រៀនតាមដំណាក់កាលបង្ហាត់បួន។ ថ្ងៃនេះ យើងមើលខាងក្នុង model ថាវាទស្សន៍ទាយ tokens ទាំងប្រាំបី ក្នុង frame នីមួយៗ ដោយរបៀបណា។"
+    },
+    {
+      "id": "l03",
+      "scene": "problem",
+      "text": "បញ្ហា៖ frame មួយមាន tokens ប្រាំបី ហើយមួយវិនាទីមាន frames ដប់ពីរក្បៀសប្រាំ។ បើតម្រៀបជាជួរតែមួយ ត្រូវការមួយរយជំហាន ក្នុងសំឡេងមួយវិនាទី ដែលធ្ងន់ពេកសម្រាប់ streaming។"
+    },
+    {
+      "id": "l04",
+      "scene": "twotf",
+      "text": "ដំណោះស្រាយគឺ transformer ពីរ។ Temporal Transformer ធំ ដើរតាមពេលវេលា មួយជំហាន ក្នុងមួយ frame ប៉ែតសិប ms។ វាចាប់ផ្តើមពី Helium។"
+    },
+    {
+      "id": "l05",
+      "scene": "twotf",
+      "text": "Depth Transformer តូច មានតែប្រាំមួយ layers។ នៅក្នុង frame នីមួយៗ វាទស្សន៍ទាយ tokens ទាំងប្រាំបី ម្តងមួយ ដោយប្រើ context ពី Temporal Transformer។"
+    },
+    {
+      "id": "l06",
+      "scene": "twotf",
+      "text": "រូបនេះមកពី paper Moshi ហៅថា RQ-Transformer។ Temporal Transformer ធ្វើការតាម time steps ហើយ Depth Transformer ធ្វើការតាមជម្រៅ គឺ codebooks ក្នុង frame តែមួយ។"
+    },
+    {
+      "id": "l07",
+      "scene": "perplexity",
+      "text": "ហេតុអ្វីមិនទស្សន៍ទាយ codebooks ទាំងប្រាំបីដាច់ពីគ្នា? ក្នុង paper perplexity ជាមួយ RQ-Transformer គឺ សាមសិបប្រាំមួយក្បៀសប្រាំបី ធៀបនឹង មួយរយសាមសិបប្រាំក្បៀសបួន ជាមួយ heads ដាច់ៗ។ ទាបជាងគឺល្អជាង។"
+    },
+    {
+      "id": "l08",
+      "scene": "monologue",
+      "text": "គំនិតទីពីរ គឺ Inner Monologue។ Moshi សរសេរអត្ថបទនៃពាក្យរបស់ខ្លួន តម្រង់តាមពេលជាមួយសំឡេងរបស់ខ្លួន។ ដូចជាគិតជាពាក្យ ហើយនិយាយចេញភ្លាម។"
+    },
+    {
+      "id": "l09",
+      "scene": "monologue",
+      "text": "ព្រោះអត្ថបទខ្លីជាងសំឡេង tokens អត្ថបទជាច្រើន គ្រាន់តែជា padding គឺចន្លោះទទេ។ Paper រកឃើញថា ក្នុងការសន្ទនាភាសាអង់គ្លេស padding មានប្រហែល ហុកសិបប្រាំភាគរយ។"
+    },
+    {
+      "id": "l10",
+      "scene": "monologue",
+      "text": "Inner Monologue មានប្រយោជន៍ខ្លាំង។ Paper សន្និដ្ឋានថា ការបង្កើត text tokens រួមជាមួយ audio tokens ជួយបានច្រើន ទោះបីជាការងារសំឡេងទៅសំឡេង ក៏ដោយ។"
+    },
+    {
+      "id": "l11",
+      "scene": "delay",
+      "text": "គំនិតទីបី គឺ acoustic delay។ Tokens សំឡេងលម្អិត មកយឺតជាង semantic token មួយ ឬពីរ frames។ Moshi បង្ហាត់ជាមួយ delay ពីរ ហើយ fine-tune ជាមួយ delay មួយ។"
+    },
+    {
+      "id": "l12",
+      "scene": "delay",
+      "text": "ការរៀបចំនេះ ធ្វើឱ្យ model តែមួយ ធ្វើការងារបានច្រើន។ Model card របស់ Kyutai និយាយថា Inner Monologue ក៏ផ្តល់ streaming speech recognition និង text-to-speech ផងដែរ។"
+    },
+    {
+      "id": "l13",
+      "scene": "latency",
+      "text": "ឥឡូវ latency។ Paper ប្រាប់ថា latency អប្បបរមា គឺ ប៉ែតសិប ms ព្រោះ frame មួយវែង ប៉ែតសិប ms។ ការបន្ថែម delay មួយជំហាន ទៀតប៉ែតសិប ms ធ្វើឱ្យគុណភាពសំឡេងប្រសើរខ្លាំង។"
+    },
+    {
+      "id": "l14",
+      "scene": "latency",
+      "text": "ប៉ែតសិប បូក ប៉ែតសិប ស្មើ មួយរយហុកសិប ms។ នេះជា latency តាមទ្រឹស្តី។ Abstract និង model card និយាយថា ក្នុងការប្រើជាក់ស្តែង គឺពីររយ ms ដោយមិនប្រាប់ពីរបៀបវាស់។"
+    },
+    {
+      "id": "l15",
+      "scene": "example",
+      "text": "តោះមើល timeline មួយ ជាឧទាហរណ៍របស់យើង។ ពេលសូន្យ អ្នកប្រើចាប់ផ្តើមនិយាយ។ នៅ ប៉ែតសិប ms frame ដំបូងរួចរាល់។ នៅ មួយរយហុកសិប ms Moshi មានសំឡេងឆ្លើយដំបូង។"
+    },
+    {
+      "id": "l16",
+      "scene": "example",
+      "text": "ព្រោះមានពីរ stream Moshi ស្តាប់ និងនិយាយក្នុងពេលតែមួយ។ វាមិនប្រើវេននិយាយច្បាស់លាស់ ដូច្នេះមិនចាំបាច់រង់ចាំអ្នកប្រើនិយាយចប់ទេ។"
+    },
+    {
+      "id": "l17",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីមួយ៖ ការបង្រួម model។ ពេលបង្រួម weights ទៅ បួន bits MMLU របស់ Moshi ធ្លាក់ពី សែសិបប្រាំបួនក្បៀសប្រាំពីរ មក សាមសិបប្រាំបួនក្បៀសប្រាំបី។ ដូច្នេះ demo រក្សា weights ប្រាំបី bits។"
+    },
+    {
+      "id": "l18",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីពីរ៖ Moshi ចេះតិចជាង text model ដើមរបស់វា។ MMLU របស់ Helium គឺ ហាសិបបួនក្បៀសបី ប៉ុន្តែ Moshi បាន សែសិបប្រាំបួនក្បៀសប្រាំពីរ។"
+    },
+    {
+      "id": "l19",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីបី៖ watermark។ Audioseal លាក់សញ្ញាក្នុងសំឡេង។ ប៉ុន្តែពេលសំឡេងឆ្លងកាត់ Mimi ពិន្ទុរកឃើញធ្លាក់ពីជិតមួយ មកជិតសូន្យ ដូចសំឡេងដែលគ្មាន watermark។"
+    },
+    {
+      "id": "l20",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីបួន៖ សុវត្ថិភាព។ លើ benchmark ALERT ដែលវាស់តែអត្ថបទ Moshi បាន ប៉ែតសិបបីក្បៀសសូន្យប្រាំ ធៀបនឹង GPT-4 កៅសិបប្រាំបួនក្បៀសមួយប្រាំបី។"
+    },
+    {
+      "id": "l21",
+      "scene": "mistakes",
+      "text": "កំហុសទូទៅពីរ។ មួយ ច្រឡំ latency តាមទ្រឹស្តី មួយរយហុកសិប ms ជាមួយ latency ជាក់ស្តែង។ ពីរ គិតថា ការបង្រួម model មិនខាតអ្វីសោះ។"
+    },
+    {
+      "id": "l22",
+      "scene": "recap2",
+      "text": "ចងចាំ៖ Temporal និង Depth Transformer។ អត្ថបទមុន សំឡេងតាមក្រោយ។ Delay ធ្វើឱ្យគុណភាពប្រសើរ។ មួយរយហុកសិប ms តាមទ្រឹស្តី។ ហើយ Moshi មានដែនកំណត់ពិតៗ។"
+    },
+    {
+      "id": "l23",
+      "scene": "quiz",
+      "text": "សំណួរ៖ មួយរយហុកសិប ms មកពីណា? A ប៉ែតសិប បូក ប៉ែតសិប។ B ដប់ពីរក្បៀសប្រាំ គុណប្រាំបី។ C ពីរ គុណ មួយរយ ms។ សូមគិតមុនជ្រើសរើស។"
+    },
+    {
+      "id": "l24",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ A។ frame មួយ ប៉ែតសិប ms បូក delay មួយជំហាន ប៉ែតសិប ms ស្មើ មួយរយហុកសិប ms។ ដប់ពីរក្បៀសប្រាំ គុណប្រាំបី ស្មើ tokens មួយរយ ហើយ ពីររយ ms ជាតួលេខជាក់ស្តែង។"
+    },
+    {
+      "id": "l25",
+      "scene": "next",
+      "text": "មេរៀនបន្ទាប់ យើងចូលជំពូកទីពីរ៖ LFM2-Audio របស់ Liquid AI ជា model តូចជាង Moshi ច្រើន។"
+    }
+  ]
+}

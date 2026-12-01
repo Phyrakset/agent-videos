@@ -1,0 +1,101 @@
+{
+ "lesson": "Lesson 4.5",
+ "title": "Connecting Attention and Linear Layers in a Transformer Block",
+ "comp": "Lesson45TransformerBlockVoiced",
+ "section": "§4.5 Connecting attention and linear layers in a transformer block",
+ "pages": "print pp. 113–116, PDF pp. 135–138",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-4-5-transformer-block/calc-l45.py",
+ "calcOut": "in (2, 4, 768) out (2, 4, 768)\natt 2360064 ff 4722432 norms 3072 block 7085568 x12 85026816\nff share 0.666",
+ "identity": "“Assembly Line”: a warm graphite factory floor with a hex motif. Module cards (LN, MHA, FF, +) slide together in the title. The block diagram lights up stage by stage, with orange shortcut rails drawing around each half.",
+ "interaction": "Predict the block output shape for x of shape (2, 4, 768). Options are (2, 4, 768), (2, 4, 3072) and (2, 768). (3.4 s think ring, cursor press with snap zoom, then the answer: (2, 4, 768).) The tokens then glow as context vectors.",
+ "effects": [
+  "#9 Studio Reveal (modules assemble)",
+  "#11 Paper Cutout (12 block cards)",
+  "#8 Growth Curve (block path lights up; rails draw)",
+  "#13 Magazine Cover (Pre-LN badge)",
+  "#7 Zoom Portal (two roles)",
+  "#4 Snap Zoom (selection)",
+  "#18 Digital Zoom (parameter count)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lessons 4.2–4.4 each built one component. This lesson is an assembly line that joins them all and shows the full data path, the two shortcut rails and the parameter budget.",
+ "improved": [
+  "Covers all of §4.5: the transformer block as GPT's core unit, repeated 12 times in GPT-2 124M; its components; the two sub-paths (LN → MHA → Dropout → + shortcut and LN → FF → Dropout → + shortcut); Pre-LayerNorm vs Post-LayerNorm; attention across tokens vs feed-forward per position; input/output shape (2, 4, 768); outputs as context vectors; and parameters per block (own arithmetic).",
+  "Shapes and counts were recomputed with notebook-equivalent classes."
+ ],
+ "factRows": [
+  [
+   "The transformer block is the core building block, repeated 12× in GPT-2 124M",
+   "l02",
+   "§4.5 text; GPT_CONFIG_124M n_layers 12",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Components: MHA, LayerNorm, dropout, feed forward with GELU, shortcuts",
+   "l03",
+   "ch04.ipynb TransformerBlock",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Order: LN1 → att → drop_shortcut → + shortcut; LN2 → ff → drop_shortcut → + shortcut",
+   "l04–l05",
+   "ch04.ipynb forward",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Pre-LayerNorm; the original transformer used Post-LayerNorm, often with worse training dynamics",
+   "l06",
+   "§4.5 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Attention relates tokens; feed forward modifies each position individually",
+   "l07",
+   "§4.5 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Input (2, 4, 768) gives output (2, 4, 768)",
+   "l08–l09",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Each output vector is a context vector with information from the whole input sequence",
+   "l10",
+   "§4.5 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "One block has 7,085,568 parameters; FF 4,722,432 (66.6%); attention 2,360,064; norms 3,072",
+   "l11, h04",
+   "—",
+   "Own computation (calc-l45.py)",
+   "Supported (own arithmetic)"
+  ],
+  [
+   "12 blocks = 85,026,816 parameters",
+   "h04",
+   "—",
+   "Own arithmetic",
+   "Supported (own arithmetic)"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 113–116 is from LESSON-ORDER.md (PDF unavailable).",
+  "Three recollection-based statements marked re-check."
+ ],
+ "fixes": [
+  "none: same visuals as the reviewed draft; encoded effects sheet re-checked after re-timing"
+ ],
+ "jobId": "f915465839cf2f91957e6f92bc943dd3c12511a2806b2981ef82bb328c877d6f",
+ "silentDraft": "lesson-4-5-transformer-block"
+}

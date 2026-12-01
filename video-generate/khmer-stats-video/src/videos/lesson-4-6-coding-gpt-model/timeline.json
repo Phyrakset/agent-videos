@@ -1,0 +1,203 @@
+{
+ "id": "lesson-4-6-coding-gpt-model",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3056,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 4.6៖ Coding the GPT Model។ ឥឡូវយើងដាក់ Transformer Blocks ចូលទៅក្នុង GPT Model ពេញលេញមួយ។",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal tower",
+   "startFrame": 0,
+   "speechFrames": 214,
+   "durationFrames": 220
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "GPTModel ចាប់ផ្ដើមដោយ Token Embedding និង Positional Embedding ដែលបូកបញ្ចូលគ្នា រួចឆ្លងកាត់ Dropout។",
+   "scene": "arch",
+   "pose": 2,
+   "effect": "#8 growth-curve tower build",
+   "startFrame": 220,
+   "speechFrames": 218,
+   "durationFrames": 224
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "បន្ទាប់មក Transformer Blocks ចំនួន 12 តម្រៀបតាមលំដាប់ ហើយបន្ទាប់ពីនោះមាន Final LayerNorm។",
+   "scene": "arch",
+   "pose": 3,
+   "effect": "12 blocks stack",
+   "startFrame": 444,
+   "speechFrames": 186,
+   "durationFrames": 192
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ចុងក្រោយ Linear Output Head បំប្លែង Vector 768 នីមួយៗ ទៅជា Logits 50,257 គឺមួយសម្រាប់ Token នីមួយៗក្នុង Vocabulary។",
+   "scene": "arch",
+   "pose": 2,
+   "effect": "#13 magazine-cover out_head",
+   "startFrame": 636,
+   "speechFrames": 246,
+   "durationFrames": 252
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "យើងសាកជាមួយ Batch ដែលមានអត្ថបទពីរ៖ Every effort moves you និង Every day holds a ដែលនីមួយៗមាន 4 Tokens។",
+   "scene": "demo",
+   "pose": 2,
+   "effect": "#11 paper-cutout token chips",
+   "startFrame": 888,
+   "speechFrames": 230,
+   "durationFrames": 236
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "Input មាន shape (2, 4) ហើយ Output Logits មាន shape (2, 4, 50257)។",
+   "scene": "demo",
+   "pose": 3,
+   "effect": "logits shape",
+   "startFrame": 1124,
+   "speechFrames": 168,
+   "durationFrames": 174
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "demo",
+   "pose": 4,
+   "effect": "reading: token IDs",
+   "startFrame": 1298,
+   "durationFrames": 108,
+   "text": ""
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "សាកទាយ៖ តើ GPTModel នេះមាន Parameters សរុបប៉ុន្មាន?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1406,
+   "speechFrames": 117,
+   "durationFrames": 123
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think",
+   "startFrame": 1529,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 1631,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ចម្លើយ៖ 163,009,536 គឺប្រហែល 163 លាន មិនមែន 124 លានទេ!",
+   "scene": "tying",
+   "pose": 1,
+   "effect": "#18 digital-zoom count",
+   "startFrame": 1673,
+   "speechFrames": 126,
+   "durationFrames": 132
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "មូលហេតុគឺ Weight Tying។ GPT-2 ដើមប្រើ Weights របស់ Token Embedding ម្ដងទៀតសម្រាប់ Output Layer។",
+   "scene": "tying",
+   "pose": 2,
+   "effect": "tie link",
+   "startFrame": 1805,
+   "speechFrames": 214,
+   "durationFrames": 220
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "Layers ទាំងពីរមាន shape (50257, 768) ពោលគឺ 38,597,376 Parameters។ បើដកមួយចេញ នៅសល់ 124,412,160។",
+   "scene": "tying",
+   "pose": 3,
+   "effect": "subtract",
+   "startFrame": 2025,
+   "speechFrames": 218,
+   "durationFrames": 224
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ប៉ុន្តែក្នុងសៀវភៅនេះ យើងរក្សា Layers ទាំងពីរដាច់ដោយឡែក ព្រោះវាជួយឲ្យ Training និង Model Performance ល្អជាង។",
+   "scene": "tying",
+   "pose": 2,
+   "effect": "separate layers",
+   "startFrame": 2249,
+   "speechFrames": 204,
+   "durationFrames": 210
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "Model នេះត្រូវការ Memory ប្រហែល 621.83 MB បើ Parameter នីមួយៗជា float32 ទំហំ 4 bytes។",
+   "scene": "memory",
+   "pose": 3,
+   "effect": "#7 zoom-portal memory",
+   "startFrame": 2459,
+   "speechFrames": 191,
+   "durationFrames": 197
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "memory",
+   "pose": 4,
+   "effect": "reading: memory arithmetic",
+   "startFrame": 2656,
+   "durationFrames": 120,
+   "text": ""
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 2776,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 4.7 Generating Text។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 2914,
+   "speechFrames": 91,
+   "durationFrames": 97
+  }
+ ]
+}

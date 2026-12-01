@@ -1,0 +1,188 @@
+{
+  "videoTitle": "Implementing Multilayer Neural Networks",
+  "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Implementing Multilayer Neural Networks",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Build a network with two hidden layers using torch.nn.Module",
+      "narration": "មេរៀន A ចុចប្រាំ៖ Implementing Multilayer Neural Networks។ ឥឡូវយើងសង់ Neural Network ពិតប្រាកដ ដែលមាន Hidden Layer ពីរ ដោយប្រើ torch.nn.Module។",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "Subclass torch.nn.Module",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "__init__ defines layers, forward defines the data flow",
+      "narration": "យើងបង្កើត Class ដែល Inherit ពី torch.nn.Module។ ក្នុង init យើងកំណត់ Layer ហើយក្នុង forward យើងប្រាប់ថាទិន្នន័យហូរកាត់ Layer ទាំងនោះយ៉ាងដូចម្ដេច។",
+      "visual": "code",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-5-appendix-a-multilayer-neural-networks/docs-module-base-class.png",
+          "kind": "screenshot",
+          "purpose": "Docs: nn.Module is the base class; your models subclass it",
+          "credit": "docs.pytorch.org · torch.nn.Module",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "NeuralNetwork(50, 3): 50 → 30 → 20 → 3",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "50 inputs, hidden 30 and 20 with ReLU, 3 outputs",
+      "narration": "Network នេះទទួល Input ហាសិប Feature។ Hidden Layer ទីមួយមានសាមសិប Unit, ទីពីរមានម្ភៃ ហើយ Output Layer មានបី។ រវាង Layer យើងប្រើ ReLU ជា Activation។",
+      "visual": "layers",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-5-appendix-a-multilayer-neural-networks/fig-a-9-mlp.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.9: a multilayer perceptron with two hidden layers (smaller illustration)",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.9, p. 265",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 6.433333333333334,
+          "showFrom": "l03+235"
+        }
+      ]
+    },
+    {
+      "part": "l04",
+      "partTitle": "How Many Trainable Parameters?",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ Linear Layer នីមួយៗមាន Weight និង Bias។ តើ Network នេះមាន Parameter ដែល Train បានសរុបប៉ុន្មាន?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l05",
+      "partTitle": "1,530 + 620 + 63 = 2,213",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Weights + biases per layer sum to 2,213",
+      "narration": "ចម្លើយគឺ ពីរពាន់ពីររយដប់បី។ Layer ទីមួយ មួយពាន់ប្រាំរយសាមសិប, Layer ទីពីរ ប្រាំមួយរយម្ភៃ ហើយ Output Layer ហុកសិបបី។",
+      "visual": "layers",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l06",
+      "partTitle": "Small Random Weights · Reproducible With a Seed",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "First weight matrix 30 × 50; manual_seed makes runs repeatable",
+      "narration": "Weight ត្រូវបានចាប់ផ្ដើមដោយលេខចៃដន្យតូចៗ។ Weight របស់ Layer ទីមួយមាន Shape សាមសិបគុណហាសិប។ ប្រើ torch.manual_seed ដើម្បីឱ្យលទ្ធផលដដែលរាល់ពេល Run។",
+      "visual": "code",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-5-appendix-a-multilayer-neural-networks/docs-linear-weight.png",
+          "kind": "screenshot",
+          "purpose": "Docs: Linear weight has shape (out_features, in_features)",
+          "credit": "docs.pytorch.org · torch.nn.Linear",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l07",
+      "partTitle": "Logits → Softmax → Probabilities",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "no_grad for prediction; softmax turns 3 logits into probabilities summing to 1",
+      "narration": "ពេលយើងផ្ដល់ Input មួយ Model ត្រឡប់ Logits បី។ សម្រាប់ Prediction យើងប្រើ torch.no_grad ដើម្បីកុំឱ្យសាងសង់ Graph ហើយ Softmax បំប្លែង Logits ជា Probability ដែលបូកគ្នាស្មើមួយ។",
+      "visual": "bar-chart",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l08",
+      "partTitle": "Why Return Logits?",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "PyTorch losses like cross entropy include softmax internally: faster and more stable",
+      "narration": "ហេតុអ្វី Model ត្រឡប់ Logits មិនមែន Probability? ព្រោះ Loss Function របស់ PyTorch ដូចជា Cross Entropy រួមបញ្ចូល Softmax ក្នុងខ្លួន ដែលលឿន និងមានស្ថិរភាពជាងលេខ។",
+      "visual": "compare",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-5-appendix-a-multilayer-neural-networks/docs-cross-entropy-logits.png",
+          "kind": "screenshot",
+          "purpose": "Docs: CrossEntropyLoss expects unnormalized logits",
+          "credit": "docs.pytorch.org · CrossEntropyLoss",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l09",
+      "partTitle": "Your First Multilayer Network",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Recap; next lesson: data loaders",
+      "narration": "សូមចាំ៖ nn.Module មាន init និង forward, Network នេះមានពីរពាន់ពីររយដប់បី Parameter ហើយ Model ត្រឡប់ Logits។ មេរៀនបន្ទាប់៖ Data Loader។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

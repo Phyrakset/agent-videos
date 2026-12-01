@@ -1,0 +1,22 @@
+{
+  "W": [
+    768,
+    768
+  ],
+  "A": [
+    768,
+    16
+  ],
+  "B": [
+    16,
+    768
+  ],
+  "fullParameters": 589824,
+  "aParameters": 12288,
+  "bParameters": 12288,
+  "adapterParameters": 24576,
+  "reductionRatio": 24.0,
+  "fraction": 0.041666666666666664,
+  "rankUpperBound": 16,
+  "scope": "Calculated matrix parameter example only, excludes bias; not an observed whole-model resource benchmark"
+}

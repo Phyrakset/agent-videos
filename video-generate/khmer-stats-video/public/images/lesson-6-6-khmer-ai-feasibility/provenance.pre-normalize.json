@@ -1,0 +1,62 @@
+[
+ {
+  "file": "images/lesson-6-6-khmer-ai-feasibility/lfm2-lang.png",
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "phrase": "Supported languages: English",
+  "captured": "2026-11-25T00:59:35",
+  "tool": "capture-text.py",
+  "copiedFrom": "images/lesson-6-1-why-ai-english-better-than-khmer/lfm2-lang.png",
+  "added": "2026-11-25T07:29:51"
+ },
+ {
+  "file": "images/lesson-6-6-khmer-ai-feasibility/token-split.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/tokenizer-test/README.md",
+  "pageTitle": "[AI Voice and Smart Slides] Tokenizer test (own test, 2026-11-25)",
+  "note": "token_split_image.py: real tokenizer output (tokenizers 0.23.3) for ព្រះរាជាណាចក្រកម្ពុជា, rendered in Chromium",
+  "licence": "own work",
+  "captured": "2026-11-25T01:00:12",
+  "copiedFrom": "images/lesson-6-1-why-ai-english-better-than-khmer/token-split.png",
+  "added": "2026-11-25T07:29:51"
+ },
+ {
+  "file": "images/lesson-6-6-khmer-ai-feasibility/jmoshi-69k.png",
+  "url": "https://arxiv.org/html/2506.02979",
+  "phrase": "which contains 69,000 hours of Japanese spoken dialogue",
+  "captured": "2026-11-25T00:59:53",
+  "tool": "capture-text.py",
+  "copiedFrom": "images/lesson-6-1-why-ai-english-better-than-khmer/jmoshi-69k.png",
+  "added": "2026-11-25T07:29:51"
+ },
+ {
+  "file": "images/lesson-6-6-khmer-ai-feasibility/se-table7.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "66.7%",
+  "captured": "2026-11-25T00:32:39",
+  "tool": "capture-text.py",
+  "copiedFrom": "images/lesson-4-3-eight-defences/se-table7.png",
+  "added": "2026-11-25T07:29:51"
+ },
+ {
+  "file": "images/lesson-6-6-khmer-ai-feasibility/poc-order.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] Khmer order test (own test)",
+  "note": "khmer-order/order-test.pptx rendered by PowerPoint 16.0 and LibreOffice 26.8.3 headless, PDF -> pdftoppm 100 dpi",
+  "licence": "own work",
+  "captured": "2026-11-25T07:12:15",
+  "copiedFrom": "images/lesson-6-5-khmer-slides-render/poc-order.png",
+  "added": "2026-11-25T07:29:51"
+ },
+ {
+  "file": "images/lesson-6-6-khmer-ai-feasibility/poc-khmer-variants.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+  "note": "poc-deck slides 5-7, LibreOffice 26.8.3 headless on Windows 11 with Khmer fonts installed",
+  "licence": "own work",
+  "captured": "2026-11-25T07:12:15",
+  "copiedFrom": "images/lesson-6-5-khmer-slides-render/poc-khmer-variants.png",
+  "added": "2026-11-25T07:29:51"
+ }
+]

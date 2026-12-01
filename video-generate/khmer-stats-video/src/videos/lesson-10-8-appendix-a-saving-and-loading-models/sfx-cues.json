@@ -1,0 +1,108 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 352,
+      "sfx": "shutter",
+      "note": "Docs: torch.save",
+      "gainDb": -10
+    },
+    {
+      "frame": 490,
+      "sfx": "shutter",
+      "note": "Tutorial: state_dict",
+      "gainDb": -10
+    },
+    {
+      "frame": 644,
+      "sfx": "typing",
+      "note": "state_dict listing",
+      "gainDb": -10
+    },
+    {
+      "frame": 1086,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1120,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1154,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1210,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1238,
+      "sfx": "chime-reveal",
+      "note": "Same architecture",
+      "gainDb": -13
+    },
+    {
+      "frame": 1403,
+      "sfx": "typing",
+      "note": "load_state_dict code",
+      "gainDb": -11
+    },
+    {
+      "frame": 1582,
+      "sfx": "shutter",
+      "note": "Docs: torch.load weights_only",
+      "gainDb": -10
+    },
+    {
+      "frame": 1746,
+      "sfx": "pop",
+      "note": "Pattern step 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1795,
+      "sfx": "pop",
+      "note": "Pattern step 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1844,
+      "sfx": "pop",
+      "note": "Pattern step 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 1932,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1950,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1968,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

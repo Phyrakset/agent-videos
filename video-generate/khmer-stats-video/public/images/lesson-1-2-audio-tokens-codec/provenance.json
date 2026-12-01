@@ -1,0 +1,127 @@
+[
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/sampling.png",
+  "part": "l03-waveform",
+  "purpose": "Sound is sampled into a long list of numbers",
+  "width": 500,
+  "height": 375,
+  "type": "photo-or-illustration",
+  "source": "Wikimedia Commons",
+  "title": "File:Pcm.svg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Pcm.svg",
+  "author": "",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "attributionRequired": true,
+  "description": "",
+  "attribution": "Unknown author, CC BY-SA 3.0, via Wikimedia Commons",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pcm.svg/500px-Pcm.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "sha256": "ec732f1a8ece7171aff97238c6c536c2543aa84d53c81977610014cdcfe680e6",
+  "retrieved": "2026-11-24"
+ },
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/mimi-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/kyutai/mimi",
+  "pageTitle": "kyutai/mimi · Hugging Face",
+  "viewport": [
+   1100,
+   900
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T00:31:29"
+ },
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/moshi-paper.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/abs/2410.00037",
+  "pageTitle": "[2410.00037] Moshi: a speech-text foundation model for real-time dialogue",
+  "viewport": [
+   1100,
+   900
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T00:31:42"
+ },
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/moshi-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/kyutai-labs/moshi",
+  "pageTitle": "GitHub - kyutai-labs/moshi: Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio codec. · GitHub",
+  "viewport": [
+   1100,
+   900
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T00:31:52"
+ },
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/mimi-diagram.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/kyutai/mimi",
+  "pageTitle": "kyutai/mimi · Hugging Face",
+  "viewport": [
+   1100,
+   900
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T00:31:29",
+  "croppedFrom": "mimi-card.png",
+  "cropBox": [
+   99,
+   616,
+   1045,
+   1282
+  ],
+  "part": "l12-semantic",
+  "purpose": "Official Mimi card: WavLM distillation + split RVQ diagram, 12.5 Hz, 1.1 kbps"
+ },
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/moshi-abstract.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/abs/2410.00037",
+  "pageTitle": "[2410.00037] Moshi: a speech-text foundation model for real-time dialogue",
+  "viewport": [
+   1100,
+   900
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T00:31:42",
+  "croppedFrom": "moshi-paper.png",
+  "cropBox": [
+   33,
+   110,
+   1650,
+   1012
+  ],
+  "part": "l07-codec",
+  "purpose": "Moshi paper page: speech as tokens from the residual quantizer of a neural audio codec"
+ },
+ {
+  "file": "images/lesson-1-2-audio-tokens-codec/moshi-repo-top.png",
+  "type": "screenshot",
+  "url": "https://github.com/kyutai-labs/moshi",
+  "pageTitle": "GitHub - kyutai-labs/moshi: Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio codec. · GitHub",
+  "viewport": [
+   1100,
+   900
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T00:31:52",
+  "croppedFrom": "moshi-repo.png",
+  "cropBox": [
+   44,
+   176,
+   2145,
+   1100
+  ],
+  "part": "l14-streaming",
+  "purpose": "Official Moshi repo: Mimi, a streaming neural audio codec"
+ }
+]

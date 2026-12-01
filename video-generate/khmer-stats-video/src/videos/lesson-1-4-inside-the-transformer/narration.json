@@ -1,0 +1,188 @@
+{
+  "id": "lesson-1-4-inside-the-transformer",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើ Transformer បម្លែងប្រយោគពីភាសាមួយទៅភាសាមួយទៀតដោយរបៀបណា? សូមតាមមើលសារនេះឆ្លងកាត់ផ្នែកទាំងពីរ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.68,
+          "text": "តើ Transformer បម្លែងប្រយោគពីភាសាមួយទៅភាសាមួយទៀតដោយរបៀបណា?"
+        },
+        {
+          "start": 3.84,
+          "end": 6.4,
+          "text": "សូមតាមមើលសារនេះឆ្លងកាត់ផ្នែកទាំងពីរ។"
+        }
+      ],
+      "audio": "audio/lesson-1-4-inside-the-transformer/s01.wav",
+      "audioHash": "857d070f28b6728207ea8a1d3529c7208c780e49fe45bd4523637d96d72d5f0c",
+      "durationSeconds": 6.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "Transformer ដើមត្រូវបានណែនាំនៅឆ្នាំ 2017 សម្រាប់ Machine Translation។ Encoder អានអត្ថបទបញ្ចូល ហើយបម្លែងវាទៅជា Vectors។ នេះជាក្រុមលេខដែលតំណាងឱ្យពាក្យតាមបរិបទ។ Decoder ប្រើ Vectors ទាំងនោះ និងអត្ថបទដែលវាបានបង្កើតរួច ដើម្បីបង្កើតការបកប្រែមួយជំហានម្ដងៗ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "text": "Transformer ដើមត្រូវបានណែនាំនៅឆ្នាំ 2017 សម្រាប់ Machine Translation។"
+        },
+        {
+          "start": 4.64,
+          "end": 8.48,
+          "text": "Encoder អានអត្ថបទបញ្ចូល ហើយបម្លែងវាទៅជា Vectors។"
+        },
+        {
+          "start": 8.64,
+          "end": 11.36,
+          "text": "នេះជាក្រុមលេខដែលតំណាងឱ្យពាក្យតាមបរិបទ។"
+        },
+        {
+          "start": 11.52,
+          "end": 14.72,
+          "text": "Decoder ប្រើ Vectors ទាំងនោះ និងអត្ថបទដែលវាបានបង្កើតរួច"
+        },
+        {
+          "start": 14.88,
+          "end": 17.44,
+          "text": "ដើម្បីបង្កើតការបកប្រែមួយជំហានម្ដងៗ។"
+        }
+      ],
+      "audio": "audio/lesson-1-4-inside-the-transformer/s02.wav",
+      "audioHash": "e51830efeaccbfd97e3e1ce42963c3dc60da573844b77f59068378ab6e9182b8",
+      "durationSeconds": 17.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "Self-Attention ជួយឱ្យផ្នែកនីមួយៗនៃប្រយោគប្រើព័ត៌មានពីផ្នែកផ្សេងទៀតដែលពាក់ព័ន្ធ។ ក្នុងប្រយោគ «She deposited cash at the bank» ពាក្យ «deposited» និង «cash» ជួយបញ្ជាក់អត្ថន័យនៃពាក្យ «bank» ទោះពាក្យទាំងនោះនៅឆ្ងាយពីគ្នាក៏ដោយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.28,
+          "text": "Self-Attention ជួយឱ្យផ្នែកនីមួយៗនៃប្រយោគប្រើព័ត៌មានពីផ្នែកផ្សេងទៀតដែលពាក់ព័ន្ធ។"
+        },
+        {
+          "start": 5.44,
+          "end": 10.72,
+          "text": "ក្នុងប្រយោគ «She deposited cash at the bank» ពាក្យ «deposited» និង «cash»"
+        },
+        {
+          "start": 10.88,
+          "end": 15.68,
+          "text": "ជួយបញ្ជាក់អត្ថន័យនៃពាក្យ «bank» ទោះពាក្យទាំងនោះនៅឆ្ងាយពីគ្នាក៏ដោយ។"
+        }
+      ],
+      "audio": "audio/lesson-1-4-inside-the-transformer/s03.wav",
+      "audioHash": "6be0b35739de9456c14e9b207f8f4faa0e4037425176724e43d6e76498125942",
+      "durationSeconds": 15.84,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "BERT ប្រើ Encoder។ ពេលបង្វឹក វាទាយពាក្យដែលត្រូវបានលាក់។ វាជួយឱ្យ BERT រៀនតំណាងអត្ថបទដែលមានប្រយោជន៍សម្រាប់ការងារដូចជា Text Classification។ GPT ប្រើ Decoder។ វាទាយ Token បន្ទាប់ ហើយអាចទាយបន្តដើម្បីបង្កើតអត្ថបទ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.4,
+          "text": "BERT ប្រើ Encoder។"
+        },
+        {
+          "start": 2.56,
+          "end": 4.96,
+          "text": "ពេលបង្វឹក វាទាយពាក្យដែលត្រូវបានលាក់។"
+        },
+        {
+          "start": 5.12,
+          "end": 12.32,
+          "text": "វាជួយឱ្យ BERT រៀនតំណាងអត្ថបទដែលមានប្រយោជន៍សម្រាប់ការងារដូចជា Text Classification។ GPT ប្រើ Decoder។"
+        },
+        {
+          "start": 12.48,
+          "end": 15.68,
+          "text": "វាទាយ Token បន្ទាប់ ហើយអាចទាយបន្តដើម្បីបង្កើតអត្ថបទ។"
+        }
+      ],
+      "audio": "audio/lesson-1-4-inside-the-transformer/s04.wav",
+      "audioHash": "33ad9c4d0f8e5227873f3920ad20f6abb3615bfaa4401faba427f2819c496b90",
+      "durationSeconds": 15.84,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "គំរូប្រភេទ GPT ក៏អាចធ្វើការងារតាមឧទាហរណ៍ក្នុង Prompt។ បើសុំឱ្យបកប្រែដោយគ្មានឧទាហរណ៍ នោះជា Zero-Shot។ បើផ្ដល់គូបកប្រែប៉ុន្មានមុនសំណើ នោះជា Few-Shot។ ឧទាហរណ៍ទាំងនេះស្ថិតក្នុង Prompt។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.52,
+          "text": "គំរូប្រភេទ GPT ក៏អាចធ្វើការងារតាមឧទាហរណ៍ក្នុង Prompt។"
+        },
+        {
+          "start": 3.68,
+          "end": 7.36,
+          "text": "បើសុំឱ្យបកប្រែដោយគ្មានឧទាហរណ៍ នោះជា Zero-Shot។"
+        },
+        {
+          "start": 7.52,
+          "end": 10.72,
+          "text": "បើផ្ដល់គូបកប្រែប៉ុន្មានមុនសំណើ នោះជា Few-Shot។"
+        },
+        {
+          "start": 10.88,
+          "end": 12.64,
+          "text": "ឧទាហរណ៍ទាំងនេះស្ថិតក្នុង Prompt។"
+        }
+      ],
+      "audio": "audio/lesson-1-4-inside-the-transformer/s05.wav",
+      "audioHash": "9b7bf9115a88c383ad8ff9b1229682ea6bfae1b0d493bb942343a10cd61394d4",
+      "durationSeconds": 12.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "Transformer និង LLM សំដៅលើរឿងខុសគ្នា។ Transformer ជាស្ថាបត្យកម្មដែលអាចប្រើក្នុង Computer Vision ផងដែរ។ LLM ខ្លះប្រើស្ថាបត្យកម្មផ្សេង ដូចជា Recurrent Neural Network ឬ Convolutional Neural Network។ សាកឆ្លើយមើល៖ ក្នុង Transformer ដើមសម្រាប់បកប្រែ តើផ្នែកណាបង្កើតអត្ថបទចេញ?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.52,
+          "text": "Transformer និង LLM សំដៅលើរឿងខុសគ្នា។"
+        },
+        {
+          "start": 3.68,
+          "end": 7.84,
+          "text": "Transformer ជាស្ថាបត្យកម្មដែលអាចប្រើក្នុង Computer Vision ផងដែរ។"
+        },
+        {
+          "start": 8.0,
+          "end": 14.72,
+          "text": "LLM ខ្លះប្រើស្ថាបត្យកម្មផ្សេង ដូចជា Recurrent Neural Network ឬ Convolutional Neural Network។"
+        },
+        {
+          "start": 14.88,
+          "end": 21.28,
+          "text": "សាកឆ្លើយមើល៖ ក្នុង Transformer ដើមសម្រាប់បកប្រែ តើផ្នែកណាបង្កើតអត្ថបទចេញ?"
+        }
+      ],
+      "audio": "audio/lesson-1-4-inside-the-transformer/s06.wav",
+      "audioHash": "22a0395857830c4e1e4392c228949bf8e8b11eb5ad9faedcd56a685e3bb9aaff",
+      "durationSeconds": 21.44,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2825,
+  "audio": "audio/lesson-1-4-inside-the-transformer/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 1.5654953528957498,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

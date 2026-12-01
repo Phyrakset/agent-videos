@@ -1,0 +1,141 @@
+{
+  "videoTitle": "Introduction to Instruction Fine-Tuning",
+  "slug": "lesson-7-1-introduction-to-instruction-fine-tuning",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "title",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "headline",
+      "narration": "មេរៀនប្រាំពីរចុចមួយ៖ Introduction to Instruction Fine-Tuning។ យើងបានបង្រៀន Model ឱ្យទាយ Token បន្ទាប់រួចហើយ។ ប៉ុន្តែតើវាអាចធ្វើតាមការណែនាំរបស់យើងបានទេ?",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l02",
+      "partTitle": "pretrain",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "autocomplete typing",
+      "narration": "ពេល Pretraining, Model រៀនបង្កើតអត្ថបទម្ដងមួយពាក្យ។ ដូច្នេះ Pretrained LLM ពូកែបន្តអត្ថបទ ដែលហៅថា Text Completion ប៉ុន្តែមិនទាន់ពូកែធ្វើតាម Instruction ទេ។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l03",
+      "partTitle": "example",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "chat bubble typing",
+      "narration": "សូមមើល Instruction មួយ៖ Convert the active sentence to passive។ ប្រយោគគឺ The chef cooks the meal every day។ មនុស្សយើងដឹងភ្លាមថា ត្រូវសរសេរវាជា Passive Voice។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l04",
+      "partTitle": "quiz",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "prediction",
+      "narration": "សាកទាយ។ បើយើងផ្ដល់ Instruction នេះទៅ GPT-2 Medium ដែលទើប Pretrain រួច តើវាបំប្លែងប្រយោគបានត្រឹមត្រូវ ឬធ្វើអ្វីផ្សេង?",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l05",
+      "partTitle": "answer",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "echo highlight",
+      "narration": "ក្នុង Notebook, Model បង្កើតផ្នែក Response មែន ប៉ុន្តែវាគ្រាន់តែនិយាយប្រយោគដើមឡើងវិញ ហើយចម្លង Instruction ម្ដងទៀត។ វាមិនទាន់ធ្វើតាមការណែនាំទេ។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l06",
+      "partTitle": "pairs",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "pair cards deal",
+      "narration": "Instruction Fine-Tuning ដោះស្រាយបញ្ហានេះ។ យើងបន្ត Training លើគូ Instruction និង Response ដែលមានចម្លើយត្រឹមត្រូវស្រាប់។ ដោយសារមានចម្លើយគំរូ គេហៅវាថា Supervised Instruction Fine-Tuning។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l07",
+      "partTitle": "after",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "before-after swipe",
+      "narration": "ក្រោយ Fine-Tune, Model ដដែលឆ្លើយថា The meal is cooked every day by the chef។ វាលែងចម្លងសំណួរ ហើយឆ្លើយតាមការណែនាំ ដូចដែល Chatbot ត្រូវធ្វើ។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l08",
+      "partTitle": "roadmap",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "stage reveal",
+      "narration": "ជំពូកនេះមានបីដំណាក់កាល។ ទីមួយ រៀបចំ Dataset, Batch និង Data Loader។ ទីពីរ Load Pretrained LLM, Fine-Tune ហើយពិនិត្យ Loss។ ទីបី ទាញយក Response ពិនិត្យមើល និងដាក់ពិន្ទុ។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "l09",
+      "partTitle": "recap",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "checklist",
+      "narration": "សូមចាំ៖ Pretraining ផ្ដល់ចំណេះដឹងភាសា ហើយ Instruction Fine-Tuning បង្រៀន Model ឱ្យឆ្លើយតាមការណែនាំ។ មេរៀនបន្ទាប់ យើងនឹងរៀបចំ Instruction Dataset។",
+      "needsImage": false,
+      "whyNoImage": "The on-screen example, comparison, quiz or roadmap directly explains this concept.",
+      "status": "verified"
+    },
+    {
+      "part": "source",
+      "partTitle": "Follow Along With the Author's Code",
+      "items": [
+        "h03"
+      ],
+      "teachingPoint": "Locate the chapter 7 implementation in the author repository.",
+      "needsImage": true,
+      "image": "images/lesson-7-1-introduction-to-instruction-fine-tuning/author-chapter7-source.png",
+      "kind": "screenshot",
+      "purpose": "Identifies the actual source notebook location, supported by a large on-screen repository label.",
+      "showFrom": "h03+0",
+      "seconds": 5,
+      "credit": "Sebastian Raschka · GitHub screenshot · 2026-11-22",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      },
+      "status": "verified"
+    }
+  ]
+}

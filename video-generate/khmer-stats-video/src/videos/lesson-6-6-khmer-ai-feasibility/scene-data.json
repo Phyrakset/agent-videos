@@ -1,0 +1,192 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "សំណួរចុងក្រោយ៖ តើយើងអាចសាងសង់ AI សំឡេងខ្មែរ និងស្លាយឆ្លាតវៃជាភាសាខ្មែរបានដែរឬទេ? ចម្លើយមានទាំងបាទ និងមិនទាន់។",
+    "heading": "Khmer Voice AI and Khmer Smart Slides — Yes or No?",
+    "points": [
+      "The Khmer verdict"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "ជំពូកនេះ យើងរៀនពីទិន្នន័យ និង token ត្រចៀក សំឡេង ជំនួយការ និងស្លាយខ្មែរ។ ថ្ងៃនេះ យើងដាក់វាទាំងអស់ចូលគ្នា។",
+    "heading": "Chapter 6 in One Breath",
+    "points": [
+      "Data and tokens · ears · voice",
+      "Assistant · slides"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "matrix",
+    "text": "ជំហានទីមួយ តារាងសេចក្តីសន្និដ្ឋាន៖ បាទ គឺជំនួយការ cascade សំឡេងខ្មែរ ស្លាយខ្មែរ និងសុវត្ថិភាព។ បាទ តែបង់ប្រាក់ គឺ cloud។ មិនទាន់ គឺ end-to-end និង LFM2 សម្រាប់ខ្មែរ។",
+    "heading": "Step 1 · The Verdict Matrix",
+    "points": [
+      "Yes: cascade assistant, Khmer TTS, slides, SSRF-safe pipeline",
+      "Yes, paid: real-time Khmer in the cloud",
+      "No: end-to-end Khmer S2S, Khmer on LFM2"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "nos2s",
+    "text": "ជំហានទីពីរ ហេតុអ្វីមិនទាន់ end-to-end? ព្រោះមិនទាន់មាន model មូលដ្ឋាន speech-to-speech ខ្មែរ។ ឧទាហរណ៍ LFM2-Audio គាំទ្រតែភាសាអង់គ្លេស។",
+    "heading": "Step 2 · Why Not End-to-End Yet",
+    "points": [
+      "No Khmer speech-to-speech base model",
+      "LFM2-Audio: \"Supported languages: English\""
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "nos2s",
+    "text": "ហើយទិន្នន័យខុសគ្នាខ្លាំង៖ ភាសាជប៉ុនប្រើ ហុកសិបប្រាំបួនពាន់ម៉ោង ឯសំឡេងខ្មែរបើកចំហ មានត្រឹមប្រហែលមួយរយ ទៅប្រាំពីររយម៉ោងប៉ុណ្ណោះ។",
+    "heading": "The Data Gap",
+    "points": [
+      "Japanese precedent: 69,000 h",
+      "Open Khmer speech: about 100–750 h"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "nolfm",
+    "text": "ជំហានទីបី ហេតុអ្វីមិនប្រើ LFM2 សម្រាប់ខ្មែរ? វាគាំទ្រតែអង់គ្លេស ក្នុងការសាកល្បងរបស់យើង ខ្មែរចំណាយ token ច្រើនជាងដប់ពីរដង ហើយគ្មានរូបមន្តសម្រាប់ភាសាថ្មីទេ។",
+    "heading": "Step 3 · Why Not LFM2 for Khmer",
+    "points": [
+      "English only",
+      "Our test: 12.7× more tokens for Khmer",
+      "No published recipe for a new language"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "works",
+    "text": "ជំហានទីបួន អ្វីដែលដំណើរការថ្ងៃនេះ៖ cascade ខ្មែរ ASR, LLM និង VoxCPM2។ សេវា cloud ក៏មានដែរ។ ហើយស្លាយខ្មែរ ដំណើរការជាមួយ font, a:cs និង ZWSP។",
+    "heading": "Step 4 · What Works Today",
+    "points": [
+      "Khmer ASR → Khmer-listing LLM → VoxCPM2",
+      "Cloud: Gemini Live, Azure km-KH",
+      "Khmer slides: fonts + <a:cs> + ZWSP"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "slides",
+    "text": "ការសាកល្បងរបស់យើង បង្ហាញស្លាយខ្មែរត្រឹមត្រូវ នៅពេលមាន font ខ្មែរ។ គ្រាន់តែត្រូវពិនិត្យលំដាប់តួអក្សរ ដើម្បីកុំឱ្យមានរង្វង់ចុច។",
+    "heading": "Khmer Slides: Our Tests Rendered Them Correctly",
+    "points": [
+      "With Khmer fonts installed",
+      "Validate the character order"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "ssrf",
+    "text": "ជំហានទីប្រាំ SSRF ក្នុងភាសាខ្មែរ ដូចគ្នាទាំងស្រុង។ អក្សរលាក់អាចសរសេរជាខ្មែរ ដែលតម្រងពាក្យគន្លឹះអង់គ្លេសមិនស្គាល់។ ដូច្នេះ ប្រើការការពារកម្រិតបណ្តាញ និង tool។",
+    "heading": "Step 5 · SSRF Is the Same in Khmer",
+    "points": [
+      "Injected text can be written in Khmer",
+      "English keyword filters do not read Khmer",
+      "Use network and tool controls (Table 7: 100 % blocked)"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "needs",
+    "text": "ជំហានទីប្រាំមួយ កម្ពុជានៅត្រូវការ៖ សំឡេងសន្ទនាខ្មែរបើកចំហ ពីអ្នកនិយាយច្រើន។ Benchmark ខ្មែរសម្រាប់ LLM។ និងការតេស្ត codec លើសំឡេងខ្មែរ។ នេះជាអនុសាសន៍របស់យើង។",
+    "heading": "Step 6 · What Cambodia Still Needs",
+    "points": [
+      "Open conversational Khmer speech, many speakers",
+      "Khmer benchmarks for LLMs",
+      "Codecs tested on Khmer audio"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "help",
+    "text": "ជំហានទីប្រាំពីរ អ្នកណាក៏អាចជួយបាន៖ ថតសំឡេង និងពិនិត្យសំឡេងខ្មែរ នៅ Mozilla Common Voice។ បច្ចុប្បន្ន មានត្រឹមសូន្យក្បៀសម្ភៃប្រាំបីម៉ោង ដែលបានផ្ទៀងផ្ទាត់។",
+    "heading": "Step 7 · How Anyone Can Help",
+    "points": [
+      "Mozilla Common Voice: record and validate Khmer",
+      "Only 0.28 h validated so far (CV 27.0)"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "change",
+    "text": "ជំហានទីប្រាំបី អ្វីដែលអាចផ្លាស់ប្តូរសេចក្តីសន្និដ្ឋាន៖ model speech-to-speech ដែលស្គាល់ខ្មែរ សំណុំសន្ទនាខ្មែរធំបើកចំហ ឬ codec ដែលបានតេស្តលើខ្មែរ។",
+    "heading": "Step 8 · What Would Change the Verdict",
+    "points": [
+      "A Khmer-capable speech-to-speech release",
+      "A large open Khmer dialogue corpus",
+      "A codec tested on Khmer"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "example",
+    "text": "ភស្តុតាងផ្ទាល់របស់យើង ក្នុងស៊េរីនេះ៖ តេស្ត tokenizer ពីបី ទៅដប់ពីរដង និងតេស្ត render ដែលបង្ហាញខ្មែរត្រឹមត្រូវ និងរង្វង់ចុចពេលលំដាប់ខុស។ PoC ពេញលេញ នៅមិនទាន់ធ្វើ។",
+    "heading": "Our Own Evidence in This Series",
+    "points": [
+      "Tokenizer test: 3.0× to 12.7×",
+      "Render tests: Khmer shaping OK, dotted circle on bad order",
+      "Not yet: our full PoC"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ សេចក្តីសន្និដ្ឋាននេះ ផ្អែកលើប្រភព និងតេស្តតូចៗ មិនមែន PoC ពេញលេញទេ។ វាមានកាលបរិច្ឆេទ ខែវិច្ឆិកា ឆ្នាំពីរពាន់ម្ភៃប្រាំមួយ ហើយយើងនឹងធ្វើបច្ចុប្បន្នភាព។",
+    "heading": "Limitation · A Dated Verdict",
+    "points": [
+      "Based on sources and small tests, not a full PoC",
+      "Dated November 2026: the field moves fast",
+      "We will update it after the PoC"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ cascade ឥឡូវ end-to-end ពេលក្រោយ។ ទិន្នន័យ ជាឧបសគ្គធំបំផុត។ ស្លាយត្រូវការ font, a:cs និង ZWSP។ សុវត្ថិភាពមិនអាស្រ័យលើភាសា។ ហើយវាស់មុនសម្រេចចិត្ត។",
+    "heading": "Five Ideas to Remember",
+    "points": [
+      "Cascade now, end-to-end later",
+      "Data is the bottleneck",
+      "Slides: fonts + <a:cs> + ZWSP",
+      "Security does not depend on language",
+      "Measure, then decide"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "quiz",
+    "text": "សំណួរចុងក្រោយ៖ ចន្លោះខ្វះខាតធំបំផុត សម្រាប់ speech-to-speech ខ្មែរ ជាអ្វី? A ទិន្នន័យសំឡេងសន្ទនាខ្មែរ។ B font ខ្មែរ។ C LibreOffice។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "The Biggest Gap for Khmer Speech-to-Speech?",
+    "points": [
+      "A · Conversational Khmer speech data",
+      "B · Khmer fonts",
+      "C · LibreOffice"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ A ទិន្នន័យសំឡេងសន្ទនាខ្មែរ។ Font និង LibreOffice ដំណើរការរួចហើយ ប៉ុន្តែទិន្នន័យនៅខ្វះច្រើនណាស់។",
+    "heading": "A · Conversational Khmer Speech Data",
+    "points": [
+      "69,000 h precedent vs about 100–750 h",
+      "Fonts and LibreOffice already work"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "next",
+    "text": "នេះជាមេរៀនចុងក្រោយនៃស៊េរី AI Voice and Smart Slides។ អរគុណដែលបានរៀនជាមួយយើង។ វីដេអូបន្ទាប់ យើងនឹងបង្ហាញលទ្ធផល PoC ពិត។",
+    "heading": "End of the Series — Next: Our PoC Results",
+    "points": [
+      "Thank you for learning with us"
+    ]
+  }
+]

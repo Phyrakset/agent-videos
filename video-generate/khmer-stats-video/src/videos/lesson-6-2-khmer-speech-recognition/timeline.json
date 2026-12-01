@@ -1,0 +1,230 @@
+{
+ "id": "lesson-6-2-khmer-speech-recognition",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6613,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "Whisper ស្គាល់ភាសាជិតមួយរយ។ ប៉ុន្តែហេតុអ្វីវាស្តាប់ភាសាខ្មែរមិនបាន? ថ្ងៃនេះ យើងរៀនបង្រៀន AI ឱ្យស្តាប់ខ្មែរ និងរបៀបវាស់ថាវាល្អប៉ុណ្ណា។",
+   "startFrame": 0,
+   "durationFrames": 363,
+   "speechFrames": 357,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "មេរៀនមុន យើងឃើញថា សំឡេងខ្មែរមានតិច ហើយចំណាយ token ច្រើន។ ថ្ងៃនេះ យើងបម្លែងសំឡេងខ្មែរ ទៅជាអក្សរខ្មែរ។",
+   "startFrame": 363,
+   "durationFrames": 273,
+   "speechFrames": 267,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ជំហានទីមួយ៖ Whisper មាន token សម្រាប់ខ្មែរ ប៉ុន្តែកំហុសពាក្យលើ FLEURS ខ្មែរ ខ្ពស់ដល់កៅសិបប្រាំបួនភាគរយ។ វាអាចច្រឡំជាភាសាថៃ ឬឡាវ ដូច្នេះត្រូវកំណត់ភាសាខ្មែរ។",
+   "startFrame": 636,
+   "durationFrames": 423,
+   "speechFrames": 417,
+   "scene": "whisper",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ៖ ហេតុអ្វីប្រើ CER មិនមែន WER? ព្រោះភាសាខ្មែរគ្មានដកឃ្លារវាងពាក្យ។ យើងរាប់អក្សរខុស មិនមែនពាក្យខុសទេ។",
+   "startFrame": 1059,
+   "durationFrames": 300,
+   "speechFrames": 294,
+   "scene": "cer",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ឧទាហរណ៍របស់យើង៖ ប្រយោគមានអក្សរសាមសិប ខុសបួន។ CER ស្មើបួនចែកសាមសិប គឺដប់បីភាគរយ។ ប៉ុន្តែគ្មានដកឃ្លា វារាប់ជាពាក្យតែមួយ ដូច្នេះ WER ស្មើមួយរយភាគរយ។",
+   "startFrame": 1359,
+   "durationFrames": 396,
+   "speechFrames": 390,
+   "scene": "cer",
+   "pose": 4,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ជំហានទីបី ប្រៀបធៀបដោយយុត្តិធម៌ ប្រើ CER លើ FLEURS ដូចគ្នា៖ Whisper មួយរយម្ភៃប្រាំបី។ MMS ជាមួយ language model ដប់ប្រាំបួន។ MMS ដែល fine-tune រួច ដប់។",
+   "startFrame": 1755,
+   "durationFrames": 407,
+   "speechFrames": 401,
+   "scene": "fair",
+   "pose": 2,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ជំហានទីបួន៖ សហគមន៍បាន fine-tune model ខ្លះ។ Tha-ASR ប្រើ whisper-small និងសំឡេងខ្មែរ សាមសិបប្រាំមួយម៉ោងកន្លះ ហើយរាយការណ៍ CER ប្រហែលដប់ពីរភាគរយកន្លះ។",
+   "startFrame": 2162,
+   "durationFrames": 404,
+   "speechFrames": 398,
+   "scene": "community",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "Model Qwen3-ASR ខ្មែរ ប្រើសំឡេងប្រហែលប្រាំពីររយម៉ោង។ Card របស់វារាយការណ៍ CER មួយក្បៀសប្រាំបួនភាគរយ ក្នុង domain និងប្រាំពីរក្បៀសប្រាំបួនភាគរយ ក្រៅ domain។",
+   "startFrame": 2566,
+   "durationFrames": 420,
+   "speechFrames": 414,
+   "scene": "community",
+   "pose": 4,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំ ទិន្នន័យនៅពីក្រោយ model ទាំងនេះ គឺ FLEURS, SLR42, km-speech-corpus និង dataset DDD ដែលធំបំផុត។",
+   "startFrame": 2986,
+   "durationFrames": 292,
+   "speechFrames": 286,
+   "scene": "data",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំមួយ៖ រូបមន្ត Hugging Face សម្រាប់ fine-tune Whisper ប្រើ learning rate មួយ គុណដប់ស្វ័យគុណដកប្រាំ batch ដប់ប្រាំមួយ និងរហូតដល់ប្រាំពាន់ជំហាន។",
+   "startFrame": 3278,
+   "durationFrames": 415,
+   "speechFrames": 409,
+   "scene": "finetune",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំពីរ៖ សម្អាតអក្សរជាមុន។ បម្លែងលេខ និងកាលបរិច្ឆេទ ទៅជាពាក្យ ហើយកាត់ពាក្យខ្មែរ ដោយ khmer-nltk ឬ ICU ពេលត្រូវការវាស់ជាពាក្យ។",
+   "startFrame": 3693,
+   "durationFrames": 360,
+   "speechFrames": 354,
+   "scene": "text",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំបី៖ ក៏មានសេវា cloud ផងដែរ។ Google Speech-to-Text គាំទ្រ km-KH ជាមួយ model chirp ហើយ Azure Speech ក៏គាំទ្រ km-KH ដែរ។",
+   "startFrame": 4053,
+   "durationFrames": 350,
+   "speechFrames": 344,
+   "scene": "cloud",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ ពិន្ទុសហគមន៍ ជាការរាយការណ៍ខ្លួនឯង។ ប្រយោគតេស្ត ប្រាំរយសាមសិបប្រាំពីរ ក្នុងប្រាំពីររយហុកសិបប្រាំ ជាន់គ្នាជាមួយ FLEURS។ ហើយការនិយាយពិត នឹងពិបាកជាងការអាន។",
+   "startFrame": 4403,
+   "durationFrames": 440,
+   "speechFrames": 434,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "កំហុសទូទៅបី។ មួយ ប្រើ WER សម្រាប់ខ្មែរ។ ពីរ ឱ្យ Whisper ទាយភាសាខ្លួនឯង។ បី ប្រៀបធៀប CER ពីសំណុំតេស្តផ្សេងគ្នា ដូចជាវាដូចគ្នា។",
+   "startFrame": 4843,
+   "durationFrames": 341,
+   "speechFrames": 335,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ចងចាំ៖ Whisper តែឯងមិនបានល្អលើខ្មែរ។ វាស់ដោយ CER។ Model ដែល fine-tune បាន CER ប្រហែលពីរ ទៅដប់បីភាគរយ។ កំណត់ភាសាខ្មែរ ហើយសម្អាតអក្សរ។",
+   "startFrame": 5184,
+   "durationFrames": 360,
+   "speechFrames": 354,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "សំណួរ៖ ហេតុអ្វីវាស់ Khmer ASR ដោយ CER ជំនួស WER? A ខ្មែរគ្មានដកឃ្លារវាងពាក្យ។ B CER ជាវិធីថ្មីជាង។ C CER គណនាលឿនជាង។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5544,
+   "durationFrames": 369,
+   "speechFrames": 363,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5913,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 6015,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ចម្លើយគឺ A។ ខ្មែរគ្មានដកឃ្លារវាងពាក្យ ដូច្នេះ WER នៅជិតមួយរយភាគរយ ទោះបីអក្សរភាគច្រើនត្រឹមត្រូវក៏ដោយ។",
+   "startFrame": 6057,
+   "durationFrames": 273,
+   "speechFrames": 267,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "ការស្តាប់ គឺពាក់កណ្តាលប៉ុណ្ណោះ។ មេរៀនបន្ទាប់ AI ត្រូវនិយាយភាសាខ្មែរ ដោយ text-to-speech។",
+   "startFrame": 6330,
+   "durationFrames": 238,
+   "speechFrames": 232,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

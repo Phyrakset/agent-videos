@@ -1,0 +1,233 @@
+{
+  "id": "lesson-1-3-pretraining-and-fine-tuning",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើគំរូចាប់ផ្ដើមតែមួយ អាចក្លាយជាគំរូបកប្រែ ឬ Spam Filter ដោយរបៀបណា? មកមើលការបង្វឹកទាំងពីរដំណាក់កាល។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "តើគំរូចាប់ផ្ដើមតែមួយ អាចក្លាយជាគំរូបកប្រែ ឬ Spam Filter ដោយរបៀបណា?"
+        },
+        {
+          "start": 5.28,
+          "end": 7.52,
+          "text": "មកមើលការបង្វឹកទាំងពីរដំណាក់កាល។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s01.wav",
+      "audioHash": "163c18a8b8c4306c1e08b079390027dc7f7f5c10b01a94f164f234bea20c08e1",
+      "durationSeconds": 7.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ការបង្កើត LLM ពីដំបូង ជួយឱ្យយើងយល់ពីរបៀបដែលវាដំណើរការ និងដែនកំណត់របស់វា។ Custom LLM អាចធ្វើការងារជាក់លាក់មួយបានល្អជាង។ សៀវភៅលើក BloombergGPT សម្រាប់ហិរញ្ញវត្ថុ និងគំរូឯកទេសសម្រាប់ឆ្លើយសំណួរផ្នែកវេជ្ជសាស្ត្រ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.08,
+          "text": "ការបង្កើត LLM ពីដំបូង ជួយឱ្យយើងយល់ពីរបៀបដែលវាដំណើរការ និងដែនកំណត់របស់វា។"
+        },
+        {
+          "start": 6.24,
+          "end": 9.92,
+          "text": "Custom LLM អាចធ្វើការងារជាក់លាក់មួយបានល្អជាង។"
+        },
+        {
+          "start": 10.08,
+          "end": 16.0,
+          "text": "សៀវភៅលើក BloombergGPT សម្រាប់ហិរញ្ញវត្ថុ និងគំរូឯកទេសសម្រាប់ឆ្លើយសំណួរផ្នែកវេជ្ជសាស្ត្រ។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s02.wav",
+      "audioHash": "63c1ed2509f3c92e92c287fa6265526478a954fcfeb50dbaeefa877ee842048a",
+      "durationSeconds": 16.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ក្រុមការងារអាចយក Open-Source LLM ដែលមានស្រាប់ មកកែសម្រួលសម្រាប់ទិន្នន័យរបស់ខ្លួន។ បើគំរូអាចដំណើរការលើឧបករណ៍ផ្ទាល់ ក្រុមអាចរក្សាទិន្នន័យនៅទីនោះ និងកំណត់ពេលធ្វើបច្ចុប្បន្នភាពគំរូ។ វាក៏អាចកាត់បន្ថយពេលរង់ចាំតាមបណ្ដាញ និងការពឹងផ្អែកលើសេវាខាងក្រៅ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.96,
+          "text": "ក្រុមការងារអាចយក Open-Source LLM ដែលមានស្រាប់ មកកែសម្រួលសម្រាប់ទិន្នន័យរបស់ខ្លួន។"
+        },
+        {
+          "start": 5.12,
+          "end": 9.6,
+          "text": "បើគំរូអាចដំណើរការលើឧបករណ៍ផ្ទាល់ ក្រុមអាចរក្សាទិន្នន័យនៅទីនោះ"
+        },
+        {
+          "start": 9.76,
+          "end": 12.32,
+          "text": "និងកំណត់ពេលធ្វើបច្ចុប្បន្នភាពគំរូ។"
+        },
+        {
+          "start": 12.48,
+          "end": 16.64,
+          "text": "វាក៏អាចកាត់បន្ថយពេលរង់ចាំតាមបណ្ដាញ និងការពឹងផ្អែកលើសេវាខាងក្រៅ។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s03.wav",
+      "audioHash": "fdacb56c0b39719814d43f7d15304d4932d6c2d966fc8934a0e2f6fc7d59e3d5",
+      "durationSeconds": 16.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ក្នុង Pretraining គំរូរៀនពី Raw Text ច្រើន និងចម្រុះ។ ពាក្យដែលត្រូវទាយ មានស្រាប់ក្នុងអត្ថបទ។ ក្នុងប្រយោគ «The sky is blue» យើងឱ្យគំរូមើល «The sky is» ហើយប្រើ «blue» ជាពាក្យគោលដៅ។ យើងអាចយកចម្លើយពីអត្ថបទផ្ទាល់។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "text": "ក្នុង Pretraining គំរូរៀនពី Raw Text ច្រើន និងចម្រុះ។"
+        },
+        {
+          "start": 3.36,
+          "end": 6.72,
+          "text": "ពាក្យដែលត្រូវទាយ មានស្រាប់ក្នុងអត្ថបទ។"
+        },
+        {
+          "start": 6.88,
+          "end": 13.76,
+          "text": "ក្នុងប្រយោគ «The sky is blue» យើងឱ្យគំរូមើល «The sky is» ហើយប្រើ «blue» ជាពាក្យគោលដៅ។"
+        },
+        {
+          "start": 13.92,
+          "end": 16.16,
+          "text": "យើងអាចយកចម្លើយពីអត្ថបទផ្ទាល់។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s04.wav",
+      "audioHash": "708092e16b92e1ea66640df808e6eff96bcdfb1ca88b66acf73300682b1355e8",
+      "durationSeconds": 16.32,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "លទ្ធផលគឺ Foundation Model ដែលគេហៅថា Base Model ផងដែរ។ គំរូដូចជា GPT-3 អាចបំពេញប្រយោគឱ្យចប់។ វាក៏អាចធ្វើការងារខ្លះ បន្ទាប់ពីឃើញឧទាហរណ៍ប៉ុន្មានក្នុងអត្ថបទបញ្ចូល។ នេះហៅថា Few-Shot Learning។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "លទ្ធផលគឺ Foundation Model ដែលគេហៅថា Base Model ផងដែរ។"
+        },
+        {
+          "start": 4.0,
+          "end": 7.2,
+          "text": "គំរូដូចជា GPT-3 អាចបំពេញប្រយោគឱ្យចប់។"
+        },
+        {
+          "start": 7.36,
+          "end": 11.84,
+          "text": "វាក៏អាចធ្វើការងារខ្លះ បន្ទាប់ពីឃើញឧទាហរណ៍ប៉ុន្មានក្នុងអត្ថបទបញ្ចូល។"
+        },
+        {
+          "start": 12.0,
+          "end": 15.2,
+          "text": "នេះហៅថា Few-Shot Learning។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s05.wav",
+      "audioHash": "fd4e2b7e48f4097b99b89a319bfc9b6ee55903bd44dec5cf50da5aabedf1faca",
+      "durationSeconds": 15.36,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "Fine-Tuning ចាប់ផ្ដើមពីគំរូដែលបានឆ្លងកាត់ Pretraining។ គេបង្វឹកវាបន្តដោយប្រើ Labeled Dataset ដែលតូចជាង សម្រាប់ការងារជាក់លាក់។ សូមមើលថា ទិន្នន័យប្ដូរបែបណា ពេលការងារប្ដូរ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "Fine-Tuning ចាប់ផ្ដើមពីគំរូដែលបានឆ្លងកាត់ Pretraining។"
+        },
+        {
+          "start": 3.2,
+          "end": 8.64,
+          "text": "គេបង្វឹកវាបន្តដោយប្រើ Labeled Dataset ដែលតូចជាង សម្រាប់ការងារជាក់លាក់។"
+        },
+        {
+          "start": 8.8,
+          "end": 12.0,
+          "text": "សូមមើលថា ទិន្នន័យប្ដូរបែបណា ពេលការងារប្ដូរ។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s06.wav",
+      "audioHash": "774b9ce0325bf1133380cf2f7c783818189205b4c4a75c44e15aa996dae421b0",
+      "durationSeconds": 12.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "Instruction Fine-Tuning ប្រើសេចក្ដីណែនាំភ្ជាប់ជាមួយចម្លើយដែលចង់បាន។ ឧទាហរណ៍ សំណើឱ្យបកប្រែ «Good morning» ជាភាសាខ្មែរ ភ្ជាប់ជាមួយចម្លើយ «អរុណសួស្ដី»។ Classification Fine-Tuning ប្រើអត្ថបទភ្ជាប់ជាមួយ Class Label។ អ៊ីមែលមួយអាចមានស្លាក Spam ឬ Not Spam។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "Instruction Fine-Tuning ប្រើសេចក្ដីណែនាំភ្ជាប់ជាមួយចម្លើយដែលចង់បាន។"
+        },
+        {
+          "start": 4.48,
+          "end": 8.96,
+          "text": "ឧទាហរណ៍ សំណើឱ្យបកប្រែ «Good morning» ជាភាសាខ្មែរ ភ្ជាប់ជាមួយចម្លើយ «អរុណសួស្ដី»។"
+        },
+        {
+          "start": 9.12,
+          "end": 13.12,
+          "text": "Classification Fine-Tuning ប្រើអត្ថបទភ្ជាប់ជាមួយ Class Label។"
+        },
+        {
+          "start": 13.28,
+          "end": 17.92,
+          "text": "អ៊ីមែលមួយអាចមានស្លាក Spam ឬ Not Spam។"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s07.wav",
+      "audioHash": "49d97e174f2748170293bd12c61180df7cc8e31898e177386dc90fd632ac5053",
+      "durationSeconds": 18.08,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s08",
+      "text": "សាកឆ្លើយមើល។ សម្រាប់ Spam Filter តើអ្នកនឹងប្រើសេចក្ដីណែនាំភ្ជាប់នឹងចម្លើយ ឬអ៊ីមែលភ្ជាប់នឹងស្លាករបស់វា?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 6.72,
+          "text": "សម្រាប់ Spam Filter តើអ្នកនឹងប្រើសេចក្ដីណែនាំភ្ជាប់នឹងចម្លើយ"
+        },
+        {
+          "start": 6.88,
+          "end": 9.12,
+          "text": "ឬអ៊ីមែលភ្ជាប់នឹងស្លាករបស់វា?"
+        }
+      ],
+      "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/s08.wav",
+      "audioHash": "e8307a4f3072d9514a624ca077fb4e3c4e64c1aa1655afea63da3ba99c901c1b",
+      "durationSeconds": 9.28,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 3478,
+  "audio": "audio/lesson-1-3-pretraining-and-fine-tuning/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.6127247107993075,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

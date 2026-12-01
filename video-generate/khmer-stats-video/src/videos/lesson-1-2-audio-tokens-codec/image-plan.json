@@ -1,0 +1,369 @@
+{
+  "slug": "lesson-1-2-audio-tokens-codec",
+  "videoTitle": "How Audio Becomes Tokens",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "How Can a Model Read a Voice?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "LLM reads tokens; Voice is not text",
+      "narration": "Model ភាសាធំ ឬ LLM អានអត្ថបទជា tokens។ ប៉ុន្តែសំឡេងមិនមែនជាអក្សរទេ។ ដូច្នេះ តើ model អាចអានសំឡេងរបស់យើងដោយរបៀបណា?",
+      "needsImage": false,
+      "visual": "title",
+      "whyNoImage": "Explained with the visual-kit 'title' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: Audio Tokens In and Out",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "End-to-end S2S: audio tokens in → audio tokens out; Today: where do audio tokens come from?",
+      "narration": "មេរៀនមុន យើងឃើញថា end-to-end model អាន audio tokens ហើយសរសេរ audio tokens។ ថ្ងៃនេះ យើងមើលថា tokens ទាំងនោះមកពីណា។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-waveform",
+      "partTitle": "Step 1 · Sound Is a List of Numbers",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Each dot = one sample (one number)",
+      "narration": "ជាដំបូង សំឡេងនៅក្នុងកុំព្យូទ័រ គឺជាបញ្ជីលេខវែងមួយ។ Microphone វាស់រលកសំឡេងច្រើនដងក្នុងមួយវិនាទី ហើយចំណុចនីមួយៗក្នុងរូបនេះ គឺជាលេខមួយ ហៅថា sample។",
+      "needsImage": true,
+      "visual": "own-diagram",
+      "image": "images/lesson-1-2-audio-tokens-codec/sampling.png",
+      "kind": "photo",
+      "purpose": "Each dot = one sample (one number)",
+      "showFrom": "l03+6",
+      "seconds": 6,
+      "credit": "Wikimedia Commons (File:Pcm.svg) · CC BY-SA 3.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l04-samplerate",
+      "partTitle": "24 kHz = 24,000 Numbers per Second",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Mimi input: 24 kHz audio; 1 s = 24,000 samples; Too many to read one by one",
+      "narration": "Codec ឈ្មោះ Mimi ក្នុង paper Moshi ទទួលសំឡេង ម្ភៃបួន kHz។ មានន័យថា ក្នុងមួយវិនាទី មានលេខពីរម៉ឺនបួនពាន់។ ច្រើនពេកសម្រាប់ឱ្យ model អានម្តងមួយៗ។",
+      "needsImage": false,
+      "visual": "animation",
+      "whyNoImage": "Explained with the visual-kit 'animation' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l05-frames",
+      "partTitle": "Step 2 · Cut the Sound into 80 ms Frames",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "1 frame = 80 ms; 1000 ms ÷ 80 ms = 12.5 frames per second",
+      "narration": "ដូច្នេះ Mimi កាត់សំឡេងជាចំណែកតូចៗ ហៅថា frame។ Frame មួយវែង ប៉ែតសិប ms។ មួយពាន់ ms ចែកនឹងប៉ែតសិប ស្មើ ដប់ពីរក្បៀសប្រាំ frames ក្នុងមួយវិនាទី។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l06-frames",
+      "partTitle": "One Frame Holds 1,920 Samples",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "24,000 × 0.08 s = 1,920 samples; Mimi turns them into a few codes",
+      "narration": "យើងគណនាបន្ថែម៖ ពីរម៉ឺនបួនពាន់ គុណសូន្យក្បៀសសូន្យប្រាំបី ស្មើ មួយពាន់ប្រាំបួនរយម្ភៃ samples ក្នុង frame មួយ។ Mimi ត្រូវប្តូរលេខទាំងនោះ ទៅជាលេខកូដតែប៉ុន្មានប៉ុណ្ណោះ។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-codec",
+      "partTitle": "Step 3 · A Codec: Encoder → Codes → Decoder",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Encoder: sound → codes; Codes = audio tokens; Decoder: codes → sound",
+      "narration": "ឧបករណ៍ដែលធ្វើការនេះ ហៅថា audio codec។ Encoder បង្រួមសំឡេងទៅជាលេខកូដ ហើយ decoder បង្កើតសំឡេងវិញពីលេខកូដ។ លេខកូដទាំងនេះហើយ គឺ audio tokens។",
+      "needsImage": true,
+      "visual": "flow",
+      "image": "images/lesson-1-2-audio-tokens-codec/moshi-abstract.png",
+      "kind": "screenshot",
+      "purpose": "Encoder: sound → codes; Codes = audio tokens; Decoder: codes → sound",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "arXiv 2410.00037 · Défossez et al. (Kyutai), Moshi paper",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-rvq",
+      "partTitle": "Step 4 · RVQ: Codebook 1 Draws a Rough Sketch",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Codebook = a dictionary of sound patterns; Pick the closest entry → its number is the token",
+      "narration": "Mimi ប្រើវិធីមួយហៅថា RVQ។ Codebook គឺដូចវចនានុក្រមនៃលំនាំសំឡេង។ Codebook ទីមួយ រើសលំនាំដែលជិតបំផុត ហើយផ្តល់រូបព្រាងគ្រើមៗរបស់ frame។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l09-rvq",
+      "partTitle": "Each Next Codebook Fixes What Is Missing",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Residual = what is still missing; Sketch first, then detail, layer by layer",
+      "narration": "បន្ទាប់មក codebook ទីពីរ មើលផ្នែកដែលនៅខ្វះ ហៅថា residual ហើយបំពេញវា។ Codebook បន្តបន្ទាប់ធ្វើដូចគ្នា ដូចគូររូបព្រាងសិន រួចបន្ថែមព័ត៌មានលម្អិតម្តងមួយស្រទាប់។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l10-mimi",
+      "partTitle": "Step 5 · Mimi: 8 Codebooks × 2048 Entries",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "8 codebooks per frame; 2048 entries each; 1 frame → 8 tokens",
+      "narration": "Mimi មាន codebook ប្រាំបី ហើយ codebook នីមួយៗមាន entries ពីរពាន់សែសិបប្រាំបី។ ដូច្នេះ frame នីមួយៗ ក្លាយជា tokens ប្រាំបី។",
+      "needsImage": false,
+      "visual": "matrix",
+      "whyNoImage": "Explained with the visual-kit 'matrix' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-bitrate",
+      "partTitle": "Check: 11 bits × 8 × 12.5 = 1.1 kbps",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "2048 = 2¹¹ → 11 bits per token; 11 × 8 × 12.5 = 1,100 bit/s; = 1.1 kbps",
+      "narration": "ពីរពាន់សែសិបប្រាំបី ស្មើ ពីរស្វ័យគុណដប់មួយ ដូច្នេះ token មួយត្រូវការ ដប់មួយ bits។ ដប់មួយ គុណប្រាំបី គុណដប់ពីរក្បៀសប្រាំ ស្មើ មួយពាន់មួយរយ bits ក្នុងមួយវិនាទី គឺ មួយក្បៀសមួយ kbps។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-semantic",
+      "partTitle": "Step 6 · Token 1 Carries Meaning (WavLM)",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Token 1: distilled from WavLM; Cosine distance during training",
+      "narration": "Token ទីមួយពិសេស។ ពេលបង្ហាត់ វាត្រូវបានរៀនឱ្យស្រដៀងនឹង WavLM ដែលជា model យល់ខ្លឹមសារនៃការនិយាយ ដោយប្រើ cosine distance។ ដូច្នេះ token ទីមួយផ្ទុក meaning។",
+      "needsImage": true,
+      "visual": "own-diagram",
+      "image": "images/lesson-1-2-audio-tokens-codec/mimi-diagram.png",
+      "kind": "screenshot",
+      "purpose": "Token 1: distilled from WavLM; Cosine distance during training",
+      "showFrom": "l12+6",
+      "seconds": 6,
+      "credit": "huggingface.co/kyutai/mimi · Kyutai · CC BY 4.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l13-semantic",
+      "partTitle": "Split RVQ: 1 Semantic + 7 Acoustic",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "1 semantic VQ ‖ 7-level acoustic RVQ; Outputs are summed",
+      "narration": "Tokens ប្រាំពីរទៀត ផ្ទុកព័ត៌មានលម្អិតនៃសំឡេង។ Paper ហៅវាថា split RVQ៖ semantic token នៅផ្លូវមួយ RVQ ប្រាំពីរស្រទាប់នៅផ្លូវមួយទៀត ដើម្បីកុំឱ្យការរៀន meaning ធ្វើឱ្យគុណភាពសំឡេងធ្លាក់។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-streaming",
+      "partTitle": "Step 7 · Causal, So It Can Stream Live",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "Causal: looks only at the past; First 80 ms frame in → first tokens out",
+      "narration": "Mimi ជា causal codec គឺមើលតែសំឡេងដែលកន្លងមក មិនរង់ចាំអនាគតទេ។ ពេលទទួល frame ប៉ែតសិប ms ដំបូង វាអាចបញ្ចេញ tokens ភ្លាម។ ដូច្នេះវាអាចដំណើរការជា streaming បាន។",
+      "needsImage": true,
+      "visual": "animation",
+      "image": "images/lesson-1-2-audio-tokens-codec/moshi-repo-top.png",
+      "kind": "screenshot",
+      "purpose": "Causal: looks only at the past; First 80 ms frame in → first tokens out",
+      "showFrom": "l14+6",
+      "seconds": 6,
+      "credit": "github.com/kyutai-labs/moshi",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l15-training",
+      "partTitle": "Step 8 · Trained with Adversarial Losses Only",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Discriminator: real or generated?; No mel reconstruction loss",
+      "narration": "ចំណុចចុងក្រោយ គឺរបៀបបង្ហាត់។ Mimi ប្រើតែ adversarial losses គឺមាន model មួយទៀតហៅថា discriminator ព្យាយាមចាប់ថា សំឡេងណាពិត សំឡេងណាបង្កើតឡើង។ វាមិនប្រើ mel reconstruction loss ទេ។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-mushra",
+      "partTitle": "Listening Test: MUSHRA 81.0 vs 58.8",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "Ground truth 90.6; Mimi, adversarial only 81.0; Mimi, + reconstruction loss 58.8",
+      "narration": "ក្នុងតេស្តស្តាប់ MUSHRA អ្នកស្តាប់ឱ្យពិន្ទុ Mimi ដែលប្រើតែ adversarial losses ប៉ែតសិបមួយ ធៀបនឹង ហាសិបប្រាំបីក្បៀសប្រាំបី សម្រាប់ Mimi ដែលប្រើ reconstruction loss ផង។ សំឡេងដើមបាន កៅសិបក្បៀសប្រាំមួយ។",
+      "needsImage": false,
+      "visual": "bar-chart",
+      "whyNoImage": "Explained with the visual-kit 'bar-chart' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-example",
+      "partTitle": "Worked Example: 2 Seconds of Speech",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "2 s ÷ 0.08 s = 25 frames",
+      "narration": "តោះគណនាឧទាហរណ៍មួយ។ សំឡេងនិយាយពីរវិនាទី ចែកនឹង ប៉ែតសិប ms ស្មើ frames ម្ភៃប្រាំ។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-example",
+      "partTitle": "25 Frames × 8 = 200 Audio Tokens",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "25 × 8 = 200 tokens; vs 2 × 24,000 = 48,000 samples",
+      "narration": "Frames ម្ភៃប្រាំ គុណនឹង tokens ប្រាំបី ស្មើ audio tokens ពីររយ។ ធៀបនឹង samples បួនម៉ឺនប្រាំបីពាន់ក្នុងរលកសំឡេងដើម គឺតិចជាងច្រើន។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-limits",
+      "partTitle": "Limitation · Compression Loses Detail",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "1.1 kbps is tiny; Mimi 81.0 < ground truth 90.6",
+      "narration": "ប៉ុន្តែការបង្រួមមានតម្លៃរបស់វា។ មួយក្បៀសមួយ kbps តូចណាស់ ដូច្នេះព័ត៌មានលម្អិតខ្លះបាត់។ ក្នុងតេស្តស្តាប់ Mimi នៅតែទាបជាងសំឡេងដើម។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-limits",
+      "partTitle": "Limitation · Training Data Not Stated",
+      "items": [
+        "l20"
+      ],
+      "teachingPoint": "Hours and languages of Mimi data: not in the paper; Other languages (e.g. Khmer): open question, test it",
+      "narration": "Paper Moshi មិនបានប្រាប់ថា Mimi បង្ហាត់ដោយទិន្នន័យប៉ុន្មានម៉ោង ឬភាសាអ្វីខ្លះទេ។ ដូច្នេះ វាធ្វើការល្អសម្រាប់ភាសាផ្សេង ដូចជាខ្មែរ ឬអត់ នៅជាសំណួរដែលយើងត្រូវសាកល្បងខ្លួនឯង។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l21-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l21"
+      ],
+      "teachingPoint": "Sample rate 24 kHz ≠ frame rate 12.5 Hz; 7M hours = Moshi pre-training, not Mimi",
+      "narration": "កំហុសទូទៅពីរ។ មួយ ច្រឡំ sample rate ម្ភៃបួន kHz ជាមួយ frame rate ដប់ពីរក្បៀសប្រាំ Hz។ ពីរ និយាយថា Mimi រៀនពីប្រាំពីរលានម៉ោង។ តាមពិត ប្រាំពីរលានម៉ោង ជាទិន្នន័យ pre-training របស់ Moshi។",
+      "needsImage": false,
+      "visual": "compare",
+      "whyNoImage": "Explained with the visual-kit 'compare' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l22-recap2",
+      "partTitle": "Five Ideas to Remember",
+      "items": [
+        "l22"
+      ],
+      "teachingPoint": "Frame = 80 ms; 8 codebooks; RVQ: rough → detail; Token 1 = meaning; 1.1 kbps",
+      "narration": "ចងចាំ៖ frame មួយ ប៉ែតសិប ms។ Mimi មាន codebook ប្រាំបី។ RVQ ចាប់ពីគ្រើម ទៅលម្អិត។ Token ទីមួយផ្ទុក meaning។ ហើយ bitrate ត្រឹមតែ មួយក្បៀសមួយ kbps។",
+      "needsImage": false,
+      "visual": "checklist",
+      "whyNoImage": "Explained with the visual-kit 'checklist' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l23-quiz",
+      "partTitle": "How Many Audio Tokens in 1 Second?",
+      "items": [
+        "l23",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · 12.5; B · 100; C · 24,000",
+      "narration": "សំណួរ៖ សំឡេងមួយវិនាទី ជាមួយ Mimi ក្លាយជា audio tokens ប៉ុន្មាន? A ដប់ពីរក្បៀសប្រាំ។ B មួយរយ។ C ពីរម៉ឺនបួនពាន់។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "quiz",
+      "whyNoImage": "Explained with the visual-kit 'quiz' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l24-answer",
+      "partTitle": "B · 100 Tokens (12.5 × 8)",
+      "items": [
+        "l24"
+      ],
+      "teachingPoint": "12.5 frames × 8 tokens = 100; 12.5 = frames · 24,000 = samples",
+      "narration": "ចម្លើយគឺ B មួយរយ។ មួយវិនាទីមាន frames ដប់ពីរក្បៀសប្រាំ ហើយ frame នីមួយៗមាន tokens ប្រាំបី។ ដប់ពីរក្បៀសប្រាំ ជាចំនួន frames ឯពីរម៉ឺនបួនពាន់ ជាចំនួន samples។",
+      "needsImage": false,
+      "visual": "keypoint",
+      "whyNoImage": "Explained with the visual-kit 'keypoint' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l25-next",
+      "partTitle": "Next: How Moshi Learned to Talk",
+      "items": [
+        "l25"
+      ],
+      "teachingPoint": "Lesson 1.3 · training stages",
+      "narration": "មេរៀនបន្ទាប់ យើងមើលថា Moshi រៀននិយាយដោយរបៀបណា តាមដំណាក់កាលបង្ហាត់នីមួយៗ។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    }
+  ]
+}

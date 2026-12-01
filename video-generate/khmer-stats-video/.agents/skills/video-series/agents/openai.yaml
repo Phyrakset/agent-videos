@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Series From Any Source"
+  short_description: "New book, topic or problem to a Khmer video series"
+  default_prompt: "Use $video-series: new book <Title> | <pdf path>   (or: new topic ..., new problem ..., next video <Title>, status <Title>)"

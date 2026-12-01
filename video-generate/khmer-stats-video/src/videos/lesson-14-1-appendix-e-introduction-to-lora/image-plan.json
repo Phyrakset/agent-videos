@@ -1,0 +1,243 @@
+{
+  "slug": "lesson-14-1-appendix-e-introduction-to-lora",
+  "videoTitle": "Introduction to LoRA",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "title",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "title",
+      "narration": "មេរៀន E ចុចមួយ៖ Introduction to LoRA។ ការ Fine-Tune Model ធំទាំងមូល ត្រូវការ Memory និងពេលច្រើន។ LoRA ផ្ដល់វិធីមួយដែលស្រាលជាងនេះ។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "what",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "what",
+      "narration": "LoRA មកពី Low-Rank Adaptation។ វាកែសម្រួល Pretrained Model ឱ្យសមនឹង Dataset ជាក់លាក់ ដោយ Train តែផ្នែកតូចមួយ ដែលមាន Rank ទាប ជំនួសឱ្យ Parameter ទាំងអស់។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r01",
+      "partTitle": "microsoft",
+      "items": [
+        "r01"
+      ],
+      "teachingPoint": "microsoft",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-14-1-appendix-e-introduction-to-lora/microsoft-lora.png",
+          "kind": "screenshot",
+          "purpose": "microsoft",
+          "showFrom": "r01+0",
+          "seconds": 8,
+          "credit": "Microsoft · LoRA · official repository",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "r02",
+      "partTitle": "rankDocs",
+      "items": [
+        "r02"
+      ],
+      "teachingPoint": "rankDocs",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-14-1-appendix-e-introduction-to-lora/peft-rank.png",
+          "kind": "screenshot",
+          "purpose": "rankDocs",
+          "showFrom": "r02+0",
+          "seconds": 7,
+          "credit": "Hugging Face · PEFT · LoRA rank parameter",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "full",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "full",
+      "narration": "ក្នុង Fine-Tuning ធម្មតា យើងរៀន Delta W ដែលមានទំហំស្មើ Weight Matrix W ទាំងមូល ហើយ Weight ថ្មីស្មើ W បូក Delta W។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "matrix"
+    },
+    {
+      "part": "l04",
+      "partTitle": "lora",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "lora",
+      "narration": "LoRA ដែលស្នើដោយ Hu និងសហការី ប្រហាក់ប្រហែល Delta W ដោយផលគុណនៃ Matrix តូចពីរ គឺ A និង B។ ដូច្នេះ Weight ថ្មីស្មើ W បូក A គុណ B។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "matrix"
+    },
+    {
+      "part": "r03",
+      "partTitle": "shapes",
+      "items": [
+        "r03"
+      ],
+      "teachingPoint": "shapes",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l05",
+      "partTitle": "quiz",
+      "items": [
+        "l05",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "quiz",
+      "narration": "សាកទាយ។ Matrix W មានទំហំ ប្រាំពីររយហុកសិបប្រាំបី គុណ ប្រាំពីររយហុកសិបប្រាំបី។ បើ Rank ស្មើដប់ប្រាំមួយ តើ A និង B មាន Parameter សរុបប៉ុន្មាន?",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "quiz"
+    },
+    {
+      "part": "l06",
+      "partTitle": "answer",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "answer",
+      "narration": "ចម្លើយគឺ ពីរម៉ឺនបួនពាន់ប្រាំរយចិតសិបប្រាំមួយ។ Delta W ពេញមាន ប្រាំសែនប្រាំបីម៉ឺនប្រាំបួនពាន់ប្រាំបីរយម្ភៃបួន ដូច្នេះ A និង B តិចជាងម្ភៃបួនដង។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "bar-chart"
+    },
+    {
+      "part": "r04",
+      "partTitle": "countDetails",
+      "items": [
+        "r04"
+      ],
+      "teachingPoint": "countDetails",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l07",
+      "partTitle": "split",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "split",
+      "narration": "ដោយសារច្បាប់បំបែកនៃការគុណ Matrix, x គុណ W បូក AB ស្មើ xW បូក xAB។ ដូច្នេះយើងរក្សា A និង B ដាច់ដោយឡែក ហើយមិនចាំបាច់កែ Weight ដើមរបស់ Pretrained Model ទេ។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "compare"
+    },
+    {
+      "part": "r05",
+      "partTitle": "storage",
+      "items": [
+        "r05"
+      ],
+      "teachingPoint": "storage",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r06",
+      "partTitle": "storageDocs",
+      "items": [
+        "r06"
+      ],
+      "teachingPoint": "storageDocs",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-14-1-appendix-e-introduction-to-lora/adapter-storage.png",
+          "kind": "screenshot",
+          "purpose": "storageDocs",
+          "showFrom": "r06+0",
+          "seconds": 7,
+          "credit": "Hugging Face · PEFT · checkpoint format",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "r07",
+      "partTitle": "scope",
+      "items": [
+        "r07"
+      ],
+      "teachingPoint": "scope",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l08",
+      "partTitle": "recap",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "recap",
+      "narration": "សូមចាំ៖ LoRA រៀន A និង B តូចៗ ជំនួស Delta W ធំ ហើយទុក W ដើមដដែល។ មេរៀនបន្ទាប់ យើងរៀបចំ Dataset សម្រាប់សាកល្បង LoRA។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "checklist"
+    }
+  ],
+  "minRealImages": 3
+}

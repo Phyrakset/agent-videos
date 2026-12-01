@@ -1,0 +1,150 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 400,
+      "sfx": "swipe",
+      "note": "Figure A.6",
+      "gainDb": -12
+    },
+    {
+      "frame": 539,
+      "sfx": "pop",
+      "note": "Rank card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 573,
+      "sfx": "pop",
+      "note": "Rank card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 607,
+      "sfx": "pop",
+      "note": "Rank card 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 640,
+      "sfx": "pop",
+      "note": "Rank card 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 842,
+      "sfx": "whoosh-short",
+      "note": "Copy vs share panels",
+      "gainDb": -15
+    },
+    {
+      "frame": 1409,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1443,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1477,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1533,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1569,
+      "sfx": "chime-reveal",
+      "note": "999 appears in the shared tensor",
+      "gainDb": -13
+    },
+    {
+      "frame": 1726,
+      "sfx": "shutter",
+      "note": "Docs: from_numpy shares memory",
+      "gainDb": -10
+    },
+    {
+      "frame": 1746,
+      "sfx": "shutter",
+      "note": "Docs: torch.tensor always copies",
+      "gainDb": -10
+    },
+    {
+      "frame": 2175,
+      "sfx": "chime-reveal",
+      "note": "float32 chosen",
+      "gainDb": -14
+    },
+    {
+      "frame": 2425,
+      "sfx": "typing",
+      "note": "Tensor operations code",
+      "gainDb": -10
+    },
+    {
+      "frame": 2819,
+      "sfx": "pop",
+      "note": "Matmul result 1",
+      "gainDb": -14
+    },
+    {
+      "frame": 2862,
+      "sfx": "pop",
+      "note": "Matmul result 2",
+      "gainDb": -14
+    },
+    {
+      "frame": 2904,
+      "sfx": "pop",
+      "note": "Matmul result 3",
+      "gainDb": -14
+    },
+    {
+      "frame": 2947,
+      "sfx": "pop",
+      "note": "Matmul result 4",
+      "gainDb": -14
+    },
+    {
+      "frame": 3028,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3046,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3064,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3082,
+      "sfx": "pop",
+      "note": "Recap 4",
+      "gainDb": -15
+    }
+  ]
+}

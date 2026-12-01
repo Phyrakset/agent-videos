@@ -1,0 +1,14 @@
+{
+ "title": "Build a Large Language Model (From Scratch)",
+ "type": "book",
+ "author": "Sebastian Raschka",
+ "files": [
+  "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf"
+ ],
+ "urls": [
+  "https://github.com/rasbt/LLMs-from-scratch"
+ ],
+ "audience": "Cambodian learners (Khmer narration, English technical terms)",
+ "added": "2026-11-22",
+ "pageOffset": 22
+}

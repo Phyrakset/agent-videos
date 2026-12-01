@@ -1,0 +1,258 @@
+{
+ "id": "lesson-3-1-modeling-long-sequences",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3821,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 3.1៖ The Problem with Modeling Long Sequences។ មុនពេលមាន Attention តើ Model ដោះស្រាយប្រយោគវែងៗយ៉ាងដូចម្ដេច?",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal relay",
+   "startFrame": 0,
+   "speechFrames": 244,
+   "durationFrames": 250
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "Chapter 3 ផ្ដោតលើ Attention Mechanism ដែលជាបេះដូងរបស់ LLM។ ប៉ុន្តែដំបូង យើងមើលបញ្ហាដែលវាដោះស្រាយ។",
+   "scene": "title",
+   "pose": 1,
+   "effect": "#13 magazine-cover term",
+   "startFrame": 250,
+   "speechFrames": 191,
+   "durationFrames": 197
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ឧបមាថា យើងចង់បកប្រែប្រយោគភាសាអាល្លឺម៉ង់មួយ ទៅជាភាសាអង់គ្លេស។",
+   "scene": "translate",
+   "pose": 2,
+   "effect": "#11 paper-cutout German words",
+   "startFrame": 447,
+   "speechFrames": 110,
+   "durationFrames": 116
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "សាកទាយមើល៖ បើបកប្រែពាក្យម្ដងមួយៗ តាមលំដាប់ដើម តើបានប្រយោគអង់គ្លេសត្រឹមត្រូវទេ?",
+   "scene": "translate",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 563,
+   "speechFrames": 142,
+   "durationFrames": 148
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "translate",
+   "pose": 4,
+   "effect": "think: word by word?",
+   "startFrame": 711,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "translate",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 813,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ចម្លើយ៖ ទេ។ ពាក្យម្ដងមួយៗផ្ដល់ “Can you me help this sentence to translate” ដែលខុសវេយ្យាករណ៍អង់គ្លេស។",
+   "scene": "translate",
+   "pose": 1,
+   "effect": "answer: word-by-word line",
+   "startFrame": 855,
+   "speechFrames": 216,
+   "durationFrames": 222
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ភាសានីមួយៗមានរចនាសម្ព័ន្ធវេយ្យាករណ៍ខុសគ្នា។ ដូច្នេះ Model ត្រូវយល់បរិបទទាំងមូល ហើយតម្រៀបពាក្យឡើងវិញ។",
+   "scene": "translate",
+   "pose": 2,
+   "effect": "#3 frame-escape reorder",
+   "startFrame": 1077,
+   "speechFrames": 177,
+   "durationFrames": 183
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ដើម្បីដោះស្រាយ គេប្រើ Neural Network ពីរផ្នែក៖ Encoder និង Decoder។",
+   "scene": "encdec",
+   "pose": 1,
+   "effect": "two modules slide in",
+   "startFrame": 1260,
+   "speechFrames": 147,
+   "durationFrames": 153
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "Encoder អាន និងដំណើរការអត្ថបទទាំងមូលជាមុនសិន បន្ទាប់មក Decoder បង្កើតអត្ថបទបកប្រែ។",
+   "scene": "encdec",
+   "pose": 2,
+   "effect": "flow arrow",
+   "startFrame": 1413,
+   "speechFrames": 168,
+   "durationFrames": 174
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "មុនពេលមាន Transformer ការរៀបចំ Encoder-Decoder ដែលពេញនិយមបំផុត គឺ Recurrent Neural Networks ឬ RNN។",
+   "scene": "rnn",
+   "pose": 2,
+   "effect": "#13 term badge RNN",
+   "startFrame": 1587,
+   "speechFrames": 223,
+   "durationFrames": 229
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ក្នុង RNN លទ្ធផលពីជំហានមុន ត្រូវបញ្ចូលជា Input នៃជំហានបច្ចុប្បន្ន ដូច្នេះវាសមនឹងទិន្នន័យជាលំដាប់ ដូចជាអត្ថបទ។",
+   "scene": "rnn",
+   "pose": 2,
+   "effect": "loop arrow",
+   "startFrame": 1816,
+   "speechFrames": 195,
+   "durationFrames": 201
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "Encoder អាន Token ម្ដងមួយៗ ហើយធ្វើបច្ចុប្បន្នភាព Hidden State របស់វានៅជំហាននីមួយៗ។",
+   "scene": "rnn",
+   "pose": 3,
+   "effect": "#1 orbit relay: state passes along",
+   "startFrame": 2017,
+   "speechFrames": 172,
+   "durationFrames": 178
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "Hidden State គឺជាស្រទាប់កណ្ដាលមួយក្នុង Neural Network ដែលព្យាយាមចាប់យកអត្ថន័យនៃ Input ទាំងមូល។",
+   "scene": "rnn",
+   "pose": 3,
+   "effect": "state jar fills",
+   "startFrame": 2195,
+   "speechFrames": 191,
+   "durationFrames": 197
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "បន្ទាប់មក Decoder យក Hidden State ចុងក្រោយ ដើម្បីចាប់ផ្ដើមបង្កើតពាក្យបកប្រែ ម្ដងមួយពាក្យ។",
+   "scene": "rnn",
+   "pose": 2,
+   "effect": "final state hands to decoder",
+   "startFrame": 2392,
+   "speechFrames": 177,
+   "durationFrames": 183
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "rnn",
+   "pose": 4,
+   "effect": "reading: no need to know RNN internals",
+   "startFrame": 2575,
+   "durationFrames": 126,
+   "text": ""
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "បញ្ហាធំ៖ ពេល Decode RNN មិនអាចចូលមើល Hidden States មុនៗរបស់ Encoder ដោយផ្ទាល់បានទេ។",
+   "scene": "limit",
+   "pose": 2,
+   "effect": "#7 zoom-portal locked doors",
+   "startFrame": 2701,
+   "speechFrames": 179,
+   "durationFrames": 185
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "វាពឹងតែលើ Hidden State បច្ចុប្បន្នមួយ ដែលត្រូវផ្ទុកព័ត៌មានសំខាន់ៗទាំងអស់។",
+   "scene": "limit",
+   "pose": 2,
+   "effect": "single bottleneck",
+   "startFrame": 2886,
+   "speechFrames": 140,
+   "durationFrames": 146
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "សម្រាប់ប្រយោគវែង និងស្មុគស្មាញ ដែល Dependencies លាតសន្ធឹងឆ្ងាយ បរិបទអាចបាត់បង់។",
+   "scene": "limit",
+   "pose": 3,
+   "effect": "#8 growth-curve: info lost vs length",
+   "startFrame": 3032,
+   "speechFrames": 156,
+   "durationFrames": 162
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "limit",
+   "pose": 4,
+   "effect": "reading: illustrative curve",
+   "startFrame": 3194,
+   "durationFrames": 132,
+   "text": ""
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ដែនកំណត់នេះហើយ ដែលជំរុញឲ្យគេបង្កើត Attention Mechanism។",
+   "scene": "limit",
+   "pose": 1,
+   "effect": "spotlight into attention",
+   "startFrame": 3326,
+   "speechFrames": 121,
+   "durationFrames": 127
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 3453,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 3.2 Capturing Data Dependencies with Attention Mechanisms។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 3591,
+   "speechFrames": 179,
+   "durationFrames": 185
+  }
+ ]
+}

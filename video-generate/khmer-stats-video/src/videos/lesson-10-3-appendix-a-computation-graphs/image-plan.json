@@ -1,0 +1,159 @@
+{
+  "videoTitle": "Seeing Models as Computation Graphs",
+  "slug": "lesson-10-3-appendix-a-computation-graphs",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Seeing Models as Computation Graphs",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "PyTorch builds a graph of operations behind every computation",
+      "narration": "មេរៀន A ចុចបី៖ Seeing Models as Computation Graphs។ ពេល PyTorch គណនា វាសាងសង់ក្រាហ្វនៃប្រតិបត្តិការនៅខាងក្រោយ។ តោះមើលក្រាហ្វតូចមួយ។",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "A Directed Graph of Operations",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "A directed graph from inputs to output; needed for gradients in backpropagation",
+      "narration": "Computation Graph ជាក្រាហ្វដែលមានទិសដៅ បង្ហាញលំដាប់គណនា ពី Input ទៅ Output។ PyTorch ត្រូវការក្រាហ្វនេះ ដើម្បីគណនា Gradient សម្រាប់ Backpropagation។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-3-appendix-a-computation-graphs/docs-autograd-dag.png",
+          "kind": "screenshot",
+          "purpose": "Official docs: autograd records a directed acyclic graph and applies the chain rule",
+          "credit": "docs.pytorch.org · Autograd mechanics",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "One Neuron: Logistic Regression",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "x1 = 1.1, w1 = 2.2, b = 0, y = 1",
+      "narration": "ឧទាហរណ៍ Logistic Regression មួយ Neuron៖ Input x មួយ ស្មើមួយចុចមួយ, Weight w មួយ ស្មើពីរចុចពីរ និង Bias b ស្មើសូន្យ។ Label ពិត y ស្មើមួយ។",
+      "visual": "keypoint",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l04",
+      "partTitle": "Forward Pass: z = x1·w1 + b, a = σ(z)",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "z = 2.42, sigmoid gives a ≈ 0.918",
+      "narration": "Forward Pass៖ z ស្មើ x មួយ គុណ w មួយ បូក b ដែលស្មើពីរចុចសែសិបពីរ។ បន្ទាប់មក Sigmoid បំប្លែង z ទៅជា a ប្រហែលសូន្យចុចកៅសិបពីរ។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-3-appendix-a-computation-graphs/sigmoid-curve.png",
+          "kind": "photo",
+          "purpose": "The real sigmoid (logistic) curve that maps z to a probability",
+          "credit": "σ(z) · Qef, public domain",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l05",
+      "partTitle": "a ≈ 0.918, y = 1: Is the Loss Big or Small?",
+      "items": [
+        "l05",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ Prediction a ជិតនឹង Label មួយណាស់។ តើ Binary Cross Entropy Loss នឹងធំ ឬតូច?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l06",
+      "partTitle": "Loss = 0.0852 · Small",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Prediction close to label → small BCE loss 0.0852",
+      "narration": "ចម្លើយ៖ តូច។ Notebook បង្ហាញ Loss ប្រហែលសូន្យចុចសូន្យប៉ែតសិបប្រាំ។ Prediction កាន់តែជិត Label, Loss កាន់តែតូច។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "The loss node on the graph carries this point; the BCE docs capture did not fit without covering the graph."
+    },
+    {
+      "part": "l07",
+      "partTitle": "Every Operation Is a Node",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Multiply, add, sigmoid and loss are nodes; next lesson walks backward for gradients",
+      "narration": "ជំហាននីមួយៗ គឺគុណ បូក Sigmoid និង Loss ក្លាយជា Node មួយក្នុងក្រាហ្វ។ មេរៀនបន្ទាប់ យើងនឹងដើរថយក្រោយលើក្រាហ្វនេះ ដើម្បីរក Gradient។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-3-appendix-a-computation-graphs/fig-a-7-computation-graph.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.7: the forward pass as a computation graph",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.7, p. 262",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 3.533333333333333,
+          "showFrom": "l07+6"
+        }
+      ]
+    },
+    {
+      "part": "l08",
+      "partTitle": "Graphs Make Gradients Possible",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Recap; next lesson: automatic differentiation",
+      "narration": "សូមចាំ៖ Forward Pass សាងសង់ Computation Graph ហើយ PyTorch ប្រើវាដើម្បីគណនា Gradient។ មេរៀនបន្ទាប់៖ Automatic Differentiation។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

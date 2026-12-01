@@ -1,0 +1,31 @@
+{
+  "our_example": {
+    "letters": 30,
+    "wrong": 4,
+    "cer_pct": 13.3,
+    "wer_pct": 100
+  },
+  "fleurs_khmer_cer": {
+    "Whisper large-v2": 128.9,
+    "MMS with LM": 19.7,
+    "MMS fine-tuned on FLEURS": 10.3
+  },
+  "whisper_fleurs_khmer_wer_large_v2": 99.7,
+  "tha_asr": {
+    "hours": 36.5,
+    "fleurs_cer_v2": 12.57,
+    "fleurs_cer_v1": 12.74,
+    "overlap": "537 of 765"
+  },
+  "qwen3_asr_khmer": {
+    "hours": 700,
+    "cer_in_domain": 1.96,
+    "cer_out_of_domain": 7.91
+  },
+  "hf_whisper_recipe": {
+    "lr": 1e-05,
+    "batch": 16,
+    "warmup": 500,
+    "max_steps": 5000
+  }
+}

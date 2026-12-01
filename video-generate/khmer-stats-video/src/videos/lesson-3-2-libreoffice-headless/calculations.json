@@ -1,0 +1,18 @@
+{
+  "unoserver_cpu_reduction_pct": [
+    50,
+    75
+  ],
+  "unoserver_throughput_x": [
+    2,
+    4
+  ],
+  "check": "1/(1-0.5)=2, 1/(1-0.75)=4",
+  "unoserver_ports": {
+    "xmlrpc": 2003,
+    "libreoffice": 2002,
+    "interface": "127.0.0.1"
+  },
+  "gotenberg_libreoffice_restart_after_default": 10,
+  "gotenberg_min_version": "8.34.0"
+}

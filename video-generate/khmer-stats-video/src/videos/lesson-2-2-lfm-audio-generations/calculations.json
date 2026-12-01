@@ -1,0 +1,39 @@
+{
+  "source": "LFM2.5-Audio-1.5B + LFM3-Audio-2B cards (2026-11-24); LFM2 + LFM2.5 raw cards (2026-11-23)",
+  "lfm2_voicebench": {
+    "own_card": 56.78,
+    "lfm25_card": 52.77,
+    "diff": 4.01
+  },
+  "lfm25_voicebench": {
+    "own_card": 54.92,
+    "lfm3_card": 55.17
+  },
+  "lfm3_card_voicebench": {
+    "lfm3": 73.13,
+    "lfm25": 55.17,
+    "gemma4_e4b": 72.9,
+    "qwen25_omni_3b": 66.37
+  },
+  "lfm25_card_wer_avg": {
+    "lfm25": 7.53,
+    "lfm2": 9.38,
+    "whisper_large_v3": 7.44
+  },
+  "lfm3_card_english_asr_wer": {
+    "lfm3": 6.23,
+    "lfm25": 6.13
+  },
+  "lfm3_multilingual_asr": 6.03,
+  "english_tts_utmos": {
+    "lfm3": 3.83,
+    "lfm25": 3.22
+  },
+  "tokens_per_80ms": {
+    "mimi": 8,
+    "liquidcodec": 12
+  },
+  "first_token_ms": 50,
+  "liquidcodec_x_realtime": 87,
+  "speech_locales": 18
+}

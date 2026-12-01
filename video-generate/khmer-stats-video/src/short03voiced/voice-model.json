@@ -1,0 +1,42 @@
+{
+  "model": "VoxCPM2",
+  "khmerSupportVerifiedFromModelCard": true,
+  "languageEvidence": "https://huggingface.co/openbmb/VoxCPM2#highlights",
+  "weightsSource": "https://huggingface.co/DennisHuang648/VoxCPM2-GGUF",
+  "weights": {
+    "VoxCPM2-Acoustic-F16.gguf": "5bde898488ad635ff55d24da53543768fa33d5e5cdc538ce190e5ef831038e85",
+    "VoxCPM2-BaseLM-Q8_0.gguf": "0113177abd11303503bf0b705e1613ec5f0a8508cc74a7dfd0f99312b962a962"
+  },
+  "weightsChecksumsVerified": true,
+  "runtimeSource": "https://github.com/tc-mb/llama.cpp-omni",
+  "runtimeCommit": "d30f00feadb7ebce95bacd55b0d104e3ef501481",
+  "runtimeSHA256": "23782174ddacdf5a59e5e18d9e5216e35058cb200a8669c2bb2b88ad524bfcc7",
+  "backend": "CPU",
+  "reference": "D:\\My Agent\\video-generate\\my-voice\\my-voice-reference-16k-normalized.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "sampleRate": 48000,
+  "settings": {
+    "seed": 42,
+    "cfg_value": 2.0,
+    "inference_timesteps": 10,
+    "max_steps": 160,
+    "temperature": 1.0
+  },
+  "referenceCacheVerifiedBitIdentical": true,
+  "pronunciationReview": "Representative Khmer/English voice sample approved by user; full narration uses the same profile.",
+  "sampleReview": {
+    "approved": true,
+    "feedback": "Voice and pronunciation sound good",
+    "scope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed.",
+    "sampleSHA256": "462e2a6f42c4ca4d342bc729d3ccdf5f2f8e002124125250e0780ae46eb52893",
+    "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+    "voiceModel": "VoxCPM2-Q8_0+Acoustic-F16",
+    "settings": {
+      "seed": 42,
+      "cfg_value": 2.0,
+      "inference_timesteps": 10,
+      "max_steps": 160,
+      "temperature": 1.0
+    }
+  }
+}

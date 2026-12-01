@@ -1,0 +1,98 @@
+{
+ "id": "lesson-3-5-causal-attention",
+ "status": "needs-authorized-voice-synthesis",
+ "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+ "note": "Synthesize each line as one phrase WAV (48 kHz mono) into public/audio/<slug>/chunks/<id>.wav, then switch plan kinds to say and re-run assemble_generic.py. Numbers may need spelling out in Khmer for synthesis.",
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "title",
+   "text": "មេរៀន 3.5៖ Hiding Future Words with Causal Attention។ ពេលទាយពាក្យបន្ទាប់ Model មិនត្រូវមើលពាក្យអនាគតឡើយ។"
+  },
+  {
+   "id": "l02",
+   "scene": "title",
+   "text": "Causal Attention ឬ Masked Attention ជា Self-Attention ពិសេស ដែលអនុញ្ញាតឲ្យមើលតែ Tokens មុន និង Token បច្ចុប្បន្ន។"
+  },
+  {
+   "id": "l03",
+   "scene": "mask",
+   "text": "ព្រោះ GPT បង្កើតអត្ថបទម្ដងមួយពាក្យ ការទាយនៅទីតាំងនីមួយៗ ត្រូវពឹងតែលើពាក្យមុនៗប៉ុណ្ណោះ។"
+  },
+  {
+   "id": "l04",
+   "scene": "mask",
+   "text": "ផ្នែក 3.5.1៖ យក Attention Weights ពី SelfAttention_v2 ហើយលុប Weights ខាងលើ Diagonal។"
+  },
+  {
+   "id": "l05",
+   "scene": "mask",
+   "text": "torch.tril បង្កើត Mask ដែលមានលេខ 1 នៅលើ និងក្រោម Diagonal ហើយ 0 នៅខាងលើ។"
+  },
+  {
+   "id": "l06",
+   "scene": "trace",
+   "text": "សាកតាមដាន៖ សម្រាប់ជួរដេក starts តើ Attention Weights របស់ពាក្យណាខ្លះត្រូវរក្សាទុក?"
+  },
+  {
+   "id": "l07",
+   "scene": "trace",
+   "text": "ចម្លើយ៖ Your, journey និង starts។ ពាក្យ with, one, step នៅអនាគត ដូច្នេះត្រូវ Mask។"
+  },
+  {
+   "id": "l08",
+   "scene": "renorm",
+   "text": "គុណ Weights នឹង Mask ធ្វើឲ្យខាងលើ Diagonal ក្លាយជា 0 ប៉ុន្តែជួរដេកលែងបូកស្មើ 1 ទៀតហើយ។"
+  },
+  {
+   "id": "l09",
+   "scene": "renorm",
+   "text": "យើងចែកជួរដេកនីមួយៗនឹងផលបូករបស់វា។ ជួរដេក journey ក្លាយជា 0.5517 និង 0.4483។"
+  },
+  {
+   "id": "l10",
+   "scene": "inf",
+   "text": "វិធីល្អជាង៖ ដាក់ −∞ លើ Scores ខាងលើ Diagonal មុន Softmax ដោយប្រើ torch.triu និង masked_fill។"
+  },
+  {
+   "id": "l11",
+   "scene": "inf",
+   "text": "Softmax ប្រែ −∞ ទៅជា 0 ព្រោះ e^−∞ = 0។ ជួរដេកនីមួយៗបូកស្មើ 1 ដោយស្វ័យប្រវត្តិ ហើយលទ្ធផលដូចមុនទាំងស្រុង។"
+  },
+  {
+   "id": "l12",
+   "scene": "dropout",
+   "text": "ផ្នែក 3.5.2៖ Dropout កាត់បន្ថយ Overfitting ដោយលុប Units ចៃដន្យ ហើយប្រើតែពេល Training ប៉ុណ្ណោះ។"
+  },
+  {
+   "id": "l13",
+   "scene": "dropout",
+   "text": "នៅទីនេះ យើងដាក់ Dropout លើ Attention Weights ក្រោយគណនារួច ដែលជាវិធីទូទៅជាងគេ។"
+  },
+  {
+   "id": "l14",
+   "scene": "dropout",
+   "text": "ជាមួយ Dropout Rate 50% ពាក់កណ្ដាលត្រូវលុប ហើយតម្លៃដែលនៅសល់ត្រូវគុណនឹង 1 ÷ (1 − 0.5) = 2។"
+  },
+  {
+   "id": "l15",
+   "scene": "code",
+   "text": "ផ្នែក 3.5.3៖ Class CausalAttention បន្ថែម Dropout និង Mask ដែលចុះឈ្មោះជា Buffer។"
+  },
+  {
+   "id": "l16",
+   "scene": "code",
+   "text": "វាគាំទ្រ Batch៖ Input 2 × 6 × 3 ផ្ដល់ Context Vectors 2 × 6 × 2។"
+  },
+  {
+   "id": "l17",
+   "scene": "code",
+   "text": "register_buffer ធ្វើឲ្យ Mask ផ្លាស់ទៅ CPU ឬ GPU ជាមួយ Model ដោយស្វ័យប្រវត្តិ។"
+  },
+  {
+   "id": "l18",
+   "scene": "recap",
+   "text": "មេរៀនបន្ទាប់៖ 3.6 Extending Single-Head Attention to Multi-Head Attention។"
+  }
+ ]
+}

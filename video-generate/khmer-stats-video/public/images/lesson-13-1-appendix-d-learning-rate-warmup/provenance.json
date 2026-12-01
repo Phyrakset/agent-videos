@@ -1,0 +1,100 @@
+[
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/linear-lr-docs-full.png",
+    "type": "screenshot",
+    "url": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.lr_scheduler.LinearLR.html",
+    "pageTitle": "LinearLR \u2014 PyTorch 2.15 documentation",
+    "viewport": [
+      1100,
+      900
+    ],
+    "scale": 2,
+    "selector": "article",
+    "captured": "2026-11-23T23:01:32"
+  },
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/notebook-web-full.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/appendix-D/01_main-chapter-code/appendix-D.ipynb",
+    "pageTitle": "Unicorn! \u00b7 GitHub",
+    "viewport": [
+      1100,
+      900
+    ],
+    "scale": 2,
+    "selector": null,
+    "captured": "2026-11-23T23:01:38"
+  },
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/hf-warmup-full.png",
+    "type": "screenshot",
+    "url": "https://huggingface.co/docs/transformers/main_classes/optimizer_schedules#get_constant_schedule_with_warmup",
+    "pageTitle": "Optimization \u00b7 Hugging Face",
+    "viewport": [
+      1100,
+      900
+    ],
+    "scale": 2,
+    "selector": "main",
+    "captured": "2026-11-23T23:02:26"
+  },
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/fig-d-1.png",
+    "part": "r04",
+    "purpose": "Source figure: ramp then plateau; caption has the documented leftover 20-step wording",
+    "type": "book-excerpt",
+    "source": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+    "pdfPage": 338,
+    "bookPage": 316,
+    "figure": "Figure D.1",
+    "box": "0.17,0.14,0.90,0.34",
+    "width": 1077,
+    "height": 370,
+    "licence": "Copyrighted book: short cited excerpt",
+    "attributionRequired": true,
+    "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure D.1, p. 316",
+    "sha256": "b075f4653ba683e55cfe1bbf66c7e3fd4a4d62b7299d9fe8a45a8942bceecca1",
+    "retrieved": "2026-11-23"
+  },
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/hf-warmup-definition.png",
+    "type": "screenshot",
+    "url": "https://huggingface.co/docs/transformers/main_classes/optimizer_schedules#get_constant_schedule_with_warmup",
+    "pageTitle": "Hugging Face \u00b7 constant schedule with warmup",
+    "part": "r01",
+    "captured": "2026-11-23T23:02:56.646793",
+    "purpose": "Shows official ramp then constant schedule definition; zero-start API distinguished from book"
+  },
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/linear-lr-definition.png",
+    "type": "screenshot",
+    "url": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.lr_scheduler.LinearLR.html",
+    "pageTitle": "PyTorch \u00b7 LinearLR",
+    "part": "r03",
+    "derivedFrom": "linear-lr-docs-full.png",
+    "crop": [
+      0,
+      235,
+      1672,
+      565
+    ],
+    "purpose": "Official linear scheduling definition, not the book custom implementation"
+  },
+  {
+    "file": "images/lesson-13-1-appendix-d-learning-rate-warmup/linear-lr-summary.png",
+    "type": "screenshot",
+    "url": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.lr_scheduler.LinearLR.html",
+    "pageTitle": "PyTorch \u00b7 LinearLR",
+    "part": "r03",
+    "derivedFrom": "linear-lr-definition.png",
+    "crop": [
+      0,
+      50,
+      1672,
+      330
+    ],
+    "purpose": "Official linear scheduling definition, not the book custom implementation"
+  }
+]

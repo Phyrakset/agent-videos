@@ -1,0 +1,100 @@
+[
+ {
+  "file": "images/lesson-7-9-conclusions/dpo-folder.png",
+  "type": "screenshot",
+  "url": "https://github.com/rasbt/LLMs-from-scratch/tree/main/ch07/04_preference-tuning-with-dpo",
+  "pageTitle": "LLMs-from-scratch/ch07/04_preference-tuning-with-dpo at main · rasbt/LLMs-from-scratch · GitHub",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:36:34",
+  "part": null,
+  "purpose": "full capture; the video uses the dpo-folder-files.png crop"
+ },
+ {
+  "file": "images/lesson-7-9-conclusions/arxiv-cs-lg-recent.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/list/cs.LG/recent",
+  "pageTitle": "Machine Learning",
+  "viewport": [
+   760,
+   540
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T02:36:42",
+  "part": "l06",
+  "purpose": "arXiv cs.LG recent submissions: where to read new research"
+ },
+ {
+  "file": "images/lesson-7-9-conclusions/litgpt-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/Lightning-AI/litgpt",
+  "pageTitle": "GitHub - Lightning-AI/litgpt: 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. · GitHub",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:36:52",
+  "part": "l07",
+  "purpose": "LitGPT repository: pretrain, fine-tune and deploy LLMs at scale"
+ },
+ {
+  "file": "images/lesson-7-9-conclusions/axolotl-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/axolotl-ai-cloud/axolotl",
+  "pageTitle": "GitHub - axolotl-ai-cloud/axolotl: Go ahead and axolotl questions · GitHub",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:37:04",
+  "part": "l07",
+  "purpose": "Axolotl repository: a real-world fine-tuning tool the author recommends"
+ },
+ {
+  "file": "images/lesson-7-9-conclusions/fig-7-21-three-stages.png",
+  "part": "l02",
+  "purpose": "The whole journey: stage 1 build, stage 2 pretrain, stage 3 fine-tune (classifier and personal assistant)",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 270,
+  "bookPage": 248,
+  "figure": "Figure 7.21",
+  "box": "0.09,0.07,0.90,0.445",
+  "width": 1195,
+  "height": 693,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure 7.21, p. 248",
+  "sha256": "8c8f2d8503ee20e20a25a80961c4bdc25229a296295ba4347917b960d6a2a1e3",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-7-9-conclusions/dpo-folder-files.png",
+  "type": "screenshot",
+  "url": "https://github.com/rasbt/LLMs-from-scratch/tree/main/ch07/04_preference-tuning-with-dpo",
+  "pageTitle": "LLMs-from-scratch/ch07/04_preference-tuning-with-dpo at main · rasbt/LLMs-from-scratch · GitHub",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:36:34",
+  "part": "l05",
+  "purpose": "Crop of the DPO folder capture: folder path and its notebooks (dpo-from-scratch.ipynb)",
+  "derivedFrom": "images/lesson-7-9-conclusions/dpo-folder.png",
+  "crop": "rows 690-790 (folder path) + 960-1640 (file list) of dpo-folder.png, white margin for the credit",
+  "sha256": "936f51630298b52fbc8e561d0b8523237e1afd61060be11654c229d663316143"
+ }
+]

@@ -1,0 +1,138 @@
+{
+  "id": "lesson-2-5-byte-pair-encoding",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើ Tokenizer របស់ GPT-2 ធ្វើដូចម្តេចពេលជួបពាក្យមិនស្គាល់? Byte Pair Encoding អាចតំណាងពាក្យនោះដោយប្រើបំណែកតូចៗ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "តើ Tokenizer របស់ GPT-2 ធ្វើដូចម្តេចពេលជួបពាក្យមិនស្គាល់?"
+        },
+        {
+          "start": 4.48,
+          "end": 8.0,
+          "text": "Byte Pair Encoding អាចតំណាងពាក្យនោះដោយប្រើបំណែកតូចៗ។"
+        }
+      ],
+      "audio": "audio/lesson-2-5-byte-pair-encoding/s01.wav",
+      "audioHash": "c047e0ceb4935cb4ec1a1694401e881f6278a99f37e4c71b46c780096a75dcb9",
+      "durationSeconds": 8.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ក្នុងឧទាហរណ៍សាមញ្ញនេះ យើងចាប់ផ្ដើមពីបំណែកនៃ low, low និង lot។ គូ l និង o លេចឡើងបីដង។ យើងផ្សំវាជា lo។ បន្ទាប់មក គូ lo និង w លេចឡើងពីរដង ហើយអាចផ្សំជា low។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "ក្នុងឧទាហរណ៍សាមញ្ញនេះ យើងចាប់ផ្ដើមពីបំណែកនៃ low, low និង lot។"
+        },
+        {
+          "start": 4.48,
+          "end": 9.6,
+          "text": "គូ l និង o លេចឡើងបីដង។ យើងផ្សំវាជា lo។"
+        },
+        {
+          "start": 9.76,
+          "end": 14.4,
+          "text": "បន្ទាប់មក គូ lo និង w លេចឡើងពីរដង ហើយអាចផ្សំជា low។"
+        }
+      ],
+      "audio": "audio/lesson-2-5-byte-pair-encoding/s02.wav",
+      "audioHash": "67990a0d40f738f99de1dd4be90b47933957578e4bcba4ddf25130c8791bacff",
+      "durationSeconds": 14.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "សៀវភៅប្រើ tiktoken ជាមួយ GPT-2 encoding។ Encode ផ្ដល់ Token IDs ហើយ Decode បង្កើតអត្ថបទមកវិញ។ ក្នុង encoding នេះ End of Text មាន ID 50256 ហើយ Vocabulary មាន 50257 entries។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "សៀវភៅប្រើ tiktoken ជាមួយ GPT-2 encoding។"
+        },
+        {
+          "start": 4.48,
+          "end": 8.32,
+          "text": "Encode ផ្ដល់ Token IDs ហើយ Decode បង្កើតអត្ថបទមកវិញ។"
+        },
+        {
+          "start": 8.48,
+          "end": 17.76,
+          "text": "ក្នុង encoding នេះ End of Text មាន ID 50256 ហើយ Vocabulary មាន 50257 entries។"
+        }
+      ],
+      "audio": "audio/lesson-2-5-byte-pair-encoding/s03.wav",
+      "audioHash": "7166d7229663ca44de477c1e5c5205bc684dcc3d1ae9a59336c1a759c94fb596",
+      "durationSeconds": 17.92,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "សម្រាប់អត្ថបទមិនស្គាល់ Akwirw ier ក្នុងសៀវភៅ Tokenizer ប្រើ Ak, w, ir, w, ចន្លោះទទេ និង ier។ Decode ភ្ជាប់បំណែកទាំងនេះមកវិញ។ គំរូអាចទទួលអត្ថបទនេះ ទោះពាក្យទាំងមូលគ្មាន Token តែមួយក៏ដោយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 7.36,
+          "text": "សម្រាប់អត្ថបទមិនស្គាល់ Akwirw ier ក្នុងសៀវភៅ Tokenizer ប្រើ Ak, w, ir, w,"
+        },
+        {
+          "start": 7.52,
+          "end": 10.08,
+          "text": "ចន្លោះទទេ និង ier។"
+        },
+        {
+          "start": 10.24,
+          "end": 12.32,
+          "text": "Decode ភ្ជាប់បំណែកទាំងនេះមកវិញ។"
+        },
+        {
+          "start": 12.48,
+          "end": 16.96,
+          "text": "គំរូអាចទទួលអត្ថបទនេះ ទោះពាក្យទាំងមូលគ្មាន Token តែមួយក៏ដោយ។"
+        }
+      ],
+      "audio": "audio/lesson-2-5-byte-pair-encoding/s04.wav",
+      "audioHash": "0a93227fd311c017f707853365fb21ed1d6377806e8e24236c6c0b04f6f609e5",
+      "durationSeconds": 17.12,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "សាកឆ្លើយមើល។ សម្រាប់ GPT-2 ពេលជួបពាក្យមិនស្គាល់ តើយើងជំនួសដោយ Unknown Token ឬប្រើបំណែកដែល Tokenizer អាចតំណាងបាន?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 9.76,
+          "text": "សម្រាប់ GPT-2 ពេលជួបពាក្យមិនស្គាល់ តើយើងជំនួសដោយ Unknown Token ឬប្រើបំណែកដែល Tokenizer អាចតំណាងបាន?"
+        }
+      ],
+      "audio": "audio/lesson-2-5-byte-pair-encoding/s05.wav",
+      "audioHash": "287ed8d27afadd85ada05d78471d3b5d112c8ef27e0b4944685ea106e5bcb295",
+      "durationSeconds": 9.92,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2152,
+  "audio": "audio/lesson-2-5-byte-pair-encoding/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.1603684287842815,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

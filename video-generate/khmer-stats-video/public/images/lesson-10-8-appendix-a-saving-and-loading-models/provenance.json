@@ -1,0 +1,137 @@
+[
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-torch-save.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.save.html",
+  "pageTitle": "torch.save — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1300
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:12",
+  "part": null,
+  "purpose": "full capture; the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-torch-load.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.load.html",
+  "pageTitle": "torch.load — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1300
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:27",
+  "part": null,
+  "purpose": "full capture; the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-module.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html",
+  "pageTitle": "Module — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1300
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:44",
+  "part": null,
+  "purpose": "not used"
+ },
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/tutorial-saving.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
+  "pageTitle": "Saving and Loading Models — PyTorch Tutorials 2.15.0+cu132 documentation",
+  "viewport": [
+   760,
+   1500
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:59",
+  "part": null,
+  "purpose": "full capture; the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-save-summary.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.save.html",
+  "pageTitle": "torch.save — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1300
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:12",
+  "part": "l02",
+  "purpose": "Docs: torch.save saves an object to a disk file",
+  "derivedFrom": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-torch-save.png",
+  "crop": [
+   [
+    0,
+    270,
+    1520,
+    580
+   ]
+  ],
+  "sha256": "6e634f79ff7827fe89377624c7b922677b22077e927042adc192d17405ceb552"
+ },
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/tutorial-what-is-state-dict.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
+  "pageTitle": "Saving and Loading Models — PyTorch Tutorials 2.15.0+cu132 documentation",
+  "viewport": [
+   760,
+   1500
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:59",
+  "part": "l02",
+  "purpose": "Official tutorial: a state_dict maps each layer to its parameter tensor",
+  "derivedFrom": "images/lesson-10-8-appendix-a-saving-and-loading-models/tutorial-saving.png",
+  "crop": [
+   [
+    0,
+    1935,
+    1520,
+    2420
+   ]
+  ],
+  "sha256": "a2c2df5c321df44869be9ceb0b3fe6405add35a0c149dc85ff119e1a3b99d91a"
+ },
+ {
+  "file": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-load-weights-only.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.load.html",
+  "pageTitle": "torch.load — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1300
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:59:27",
+  "part": "l05",
+  "purpose": "Docs: torch.load(..., weights_only=True); never load data from an untrusted source",
+  "derivedFrom": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-torch-load.png",
+  "crop": [
+   [
+    0,
+    270,
+    1520,
+    930
+   ]
+  ],
+  "sha256": "9ab9aaf71b70f02ff5d6fbfe384d32f200edca52c70622304f05e773b216e0c2"
+ }
+]

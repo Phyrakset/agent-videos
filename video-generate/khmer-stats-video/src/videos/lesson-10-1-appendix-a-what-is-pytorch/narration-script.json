@@ -1,0 +1,52 @@
+{
+  "id": "lesson-10-1-appendix-a-what-is-pytorch",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន A ចុចមួយ៖ What is PyTorch? Appendix A ណែនាំ PyTorch ដែលជា Library ដែលយើងប្រើពេញសៀវភៅនេះ។ តើ PyTorch ជាអ្វី ហើយហេតុអ្វីបានជាវាពេញនិយម?"
+    },
+    {
+      "id": "l02",
+      "scene": "intro",
+      "text": "PyTorch ជា Open-Source Deep Learning Library ដែលពេញនិយមខ្លាំង ជាពិសេសក្នុងការស្រាវជ្រាវ។ វាងាយប្រើសម្រាប់អ្នកចាប់ផ្ដើម តែនៅតែបត់បែនបានសម្រាប់អ្នកជំនាញ។"
+    },
+    {
+      "id": "l03",
+      "scene": "core",
+      "text": "PyTorch មានផ្នែកសំខាន់បី។ ទីមួយ Tensor Library ដែលស្រដៀង NumPy ប៉ុន្តែអាចគណនាលើ GPU ឱ្យលឿនជាងមុន។"
+    },
+    {
+      "id": "l04",
+      "scene": "core",
+      "text": "ទីពីរ Automatic Differentiation Engine ឬ Autograd ដែលគណនា Gradient ដោយស្វ័យប្រវត្តិ។ ទីបី Deep Learning Library ដែលមាន Module, Loss Function និង Optimizer រួចជាស្រេច។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ផ្នែកមួយណារបស់ PyTorch ដែលគណនា Gradient ពេល Training ដោយយើងមិនចាំបាច់គណនាដោយដៃ?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ Autograd។ វាធ្វើឱ្យ Backpropagation ងាយស្រួល ហើយយើងនឹងឃើញវាធ្វើការ នៅមេរៀន A ចុចបួន។"
+    },
+    {
+      "id": "l07",
+      "scene": "dl",
+      "text": "តើ Deep Learning ជាអ្វី? AI ជាវិស័យធំ។ Machine Learning ជាផ្នែកមួយនៃ AI ដែលរៀនពីទិន្នន័យ។ ហើយ Deep Learning ជាផ្នែកមួយនៃ Machine Learning ដែលប្រើ Neural Network មានស្រទាប់ច្រើន។ LLM ក៏ជា Deep Learning ដែរ។"
+    },
+    {
+      "id": "l08",
+      "scene": "install",
+      "text": "ដើម្បីដំឡើង យើងប្រើ pip install torch។ បន្ទាប់មក បោះពុម្ព torch ចុច version ដើម្បីពិនិត្យ ហើយ torch ចុច cuda ចុច is_available ប្រាប់ថាមាន NVIDIA GPU ឬអត់។ នៅលើ Mac ដែលប្រើ Apple Silicon អាចប្រើ MPS។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "សូមចាំ៖ PyTorch មាន Tensor Library, Autograd និង Deep Learning Library។ មេរៀនបន្ទាប់ យើងនឹងស្វែងយល់ពី Tensor។"
+    }
+  ]
+}

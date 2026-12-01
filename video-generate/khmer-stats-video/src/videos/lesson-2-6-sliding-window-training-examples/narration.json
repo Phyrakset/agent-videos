@@ -1,0 +1,168 @@
+{
+  "id": "lesson-2-6-sliding-window-training-examples",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើយើងយកលំដាប់ Token វែងមួយ មកបង្កើតឧទាហរណ៍សម្រាប់ទាយ Token បន្ទាប់ដោយរបៀបណា? យើងប្រើ Sliding Window ដែលមានទំហំកំណត់ ហើយរំកិលវាតាមលំដាប់ Token។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.96,
+          "text": "តើយើងយកលំដាប់ Token វែងមួយ មកបង្កើតឧទាហរណ៍សម្រាប់ទាយ Token បន្ទាប់ដោយរបៀបណា?"
+        },
+        {
+          "start": 5.12,
+          "end": 9.76,
+          "text": "យើងប្រើ Sliding Window ដែលមានទំហំកំណត់ ហើយរំកិលវាតាមលំដាប់ Token។"
+        }
+      ],
+      "audio": "audio/lesson-2-6-sliding-window-training-examples/s01.wav",
+      "audioHash": "395279dbb733ba55023e308b97c808b2816240557ad67ba44f492e98b1f64e78",
+      "durationSeconds": 9.92,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "បើ Context Length ស្មើបួន Input ដំបូងគឺ ដប់មួយ ដប់ពីរ ដប់បី ដប់បួន។ Target គឺ ដប់ពីរ ដប់បី ដប់បួន ដប់ប្រាំ។ នៅទីតាំងនីមួយៗ Target ជា Token បន្ទាប់របស់ Input។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.76,
+          "text": "បើ Context Length ស្មើបួន Input ដំបូងគឺ ដប់មួយ ដប់ពីរ ដប់បី ដប់បួន។"
+        },
+        {
+          "start": 5.92,
+          "end": 9.6,
+          "text": "Target គឺ ដប់ពីរ ដប់បី ដប់បួន ដប់ប្រាំ។"
+        },
+        {
+          "start": 9.76,
+          "end": 13.6,
+          "text": "នៅទីតាំងនីមួយៗ Target ជា Token បន្ទាប់របស់ Input។"
+        }
+      ],
+      "audio": "audio/lesson-2-6-sliding-window-training-examples/s02.wav",
+      "audioHash": "73ea1dd41294edb8bb9b4574b000eef3713044b03181ac288fb8881027afbb81",
+      "durationSeconds": 13.76,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "Stride ប្រាប់ថា ត្រូវរំកិលប៉ុន្មានទីតាំង មុនបង្កើតឧទាហរណ៍បន្ទាប់។ បើ Stride ស្មើពីរ Input បន្ទាប់គឺ ដប់បី ដប់បួន ដប់ប្រាំ ដប់ប្រាំមួយ។ វាមាន ID ពីររួមជាមួយ Input ដំបូង។ បើ Stride ស្មើបួន Input Windows មិនត្រួតគ្នាទេ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.68,
+          "text": "Stride ប្រាប់ថា ត្រូវរំកិលប៉ុន្មានទីតាំង មុនបង្កើតឧទាហរណ៍បន្ទាប់។"
+        },
+        {
+          "start": 3.84,
+          "end": 10.72,
+          "text": "បើ Stride ស្មើពីរ Input បន្ទាប់គឺ ដប់បី ដប់បួន ដប់ប្រាំ ដប់ប្រាំមួយ។"
+        },
+        {
+          "start": 10.88,
+          "end": 13.44,
+          "text": "វាមាន ID ពីររួមជាមួយ Input ដំបូង។"
+        },
+        {
+          "start": 13.6,
+          "end": 17.44,
+          "text": "បើ Stride ស្មើបួន Input Windows មិនត្រួតគ្នាទេ។"
+        }
+      ],
+      "audio": "audio/lesson-2-6-sliding-window-training-examples/s03.wav",
+      "audioHash": "2f1de236c6142659ee433b6f002a6085a38db2220d498c5df5935da18dbd7a30",
+      "durationSeconds": 17.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "Dataset ផ្ទុកគូ Input និង Target។ Data Loader ប្រមូលគូទាំងនេះជា Batch។ បើប្រមូលពីរគូ ដែលមួយគូមានប្រវែងបួន នោះ Input Tensor និង Target Tensor មាន Shape ពីរគុណបួនដូចគ្នា។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "Dataset ផ្ទុកគូ Input និង Target។"
+        },
+        {
+          "start": 3.2,
+          "end": 5.6,
+          "text": "Data Loader ប្រមូលគូទាំងនេះជា Batch។"
+        },
+        {
+          "start": 5.76,
+          "end": 13.12,
+          "text": "បើប្រមូលពីរគូ ដែលមួយគូមានប្រវែងបួន នោះ Input Tensor និង Target Tensor មាន Shape ពីរគុណបួនដូចគ្នា។"
+        }
+      ],
+      "audio": "audio/lesson-2-6-sliding-window-training-examples/s04.wav",
+      "audioHash": "5c29b28559b3936d98ee4c05dd8f72a936e2d6496dfe0870edb211a5fa856310",
+      "durationSeconds": 13.28,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "Batch Size ប៉ះពាល់ដល់ Memory និងភាពប្រែប្រួលនៃការកែសម្រួលគំរូ។ Batch តូចអាចប្រើ Memory តិច ប៉ុន្តែការប៉ាន់ស្មានអាចប្រែប្រួលច្រើន។ Shuffle ប្ដូរលំដាប់ឧទាហរណ៍។ បើយើងត្រូវការ Batch មានទំហំស្មើគ្នា យើងអាចរំលង Batch ចុងក្រោយដែលមិនពេញ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.96,
+          "text": "Batch Size ប៉ះពាល់ដល់ Memory និងភាពប្រែប្រួលនៃការកែសម្រួលគំរូ។"
+        },
+        {
+          "start": 5.12,
+          "end": 9.76,
+          "text": "Batch តូចអាចប្រើ Memory តិច ប៉ុន្តែការប៉ាន់ស្មានអាចប្រែប្រួលច្រើន។"
+        },
+        {
+          "start": 9.92,
+          "end": 12.0,
+          "text": "Shuffle ប្ដូរលំដាប់ឧទាហរណ៍។"
+        },
+        {
+          "start": 12.16,
+          "end": 16.0,
+          "text": "បើយើងត្រូវការ Batch មានទំហំស្មើគ្នា យើងអាចរំលង Batch ចុងក្រោយដែលមិនពេញ។"
+        }
+      ],
+      "audio": "audio/lesson-2-6-sliding-window-training-examples/s05.wav",
+      "audioHash": "8e9bcf439f438fd021f2ca75f85fd5409952845c22f62cb61a3e8c336512a3f8",
+      "durationSeconds": 16.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "សាកឆ្លើយមើល។ បើ Input ចាប់ពីដប់មួយ ដល់ដប់បួន តើ Target ចុងក្រោយជាលេខប៉ុន្មាន?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 7.04,
+          "text": "បើ Input ចាប់ពីដប់មួយ ដល់ដប់បួន តើ Target ចុងក្រោយជាលេខប៉ុន្មាន?"
+        }
+      ],
+      "audio": "audio/lesson-2-6-sliding-window-training-examples/s06.wav",
+      "audioHash": "70900fe9a3c9cc5ebdc843338eca4d2a3c442700aa97fbcf497503e3448b21db",
+      "durationSeconds": 7.2,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2459,
+  "audio": "audio/lesson-2-6-sliding-window-training-examples/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 1.2360523458419324,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

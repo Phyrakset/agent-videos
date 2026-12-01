@@ -1,0 +1,47 @@
+{
+  "id": "lesson-6-8-using-the-spam-classifier",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចប្រាំបី៖ Using the Spam Classifier។ ឥឡូវយើងមាន Model ដែលបាន Fine-Tune រួច។ តើសារថ្មីមួយឆ្លងកាត់ជំហានអ្វីខ្លះ មុនទទួល Label?"
+    },
+    {
+      "id": "l02",
+      "scene": "prep",
+      "text": "ដំបូង Tokenize សារ ដោយប្រើ GPT-2 Tokenizer ដដែល។ កំណត់ប្រវែងដូចពេល Training។ សារវែងត្រូវ Truncate ហើយសារខ្លីបន្ថែម Padding នៅខាងស្ដាំ។"
+    },
+    {
+      "id": "l03",
+      "scene": "infer",
+      "text": "បង្កើត Batch ដែលមានសារមួយ ហើយដាក់វាលើ Device ដូច Model។ ប្រើ Evaluation Mode និងបិទ Gradient Tracking។ យើងយក Logits ពីទីតាំងចុងក្រោយ។"
+    },
+    {
+      "id": "l04",
+      "scene": "label",
+      "text": "Argmax ជ្រើស Class ដែលមាន Logit ធំជាង។ បើបាន Class មួយ យើងត្រឡប់ Spam។ បើបាន Class សូន្យ យើងត្រឡប់ Not Spam។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ បើសារសន្យាថាអ្នកឈ្នះរង្វាន់ប្រាក់ តើ Classifier ក្នុង Notebook ផ្ដល់ Label Spam ឬ Not Spam?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ក្នុងលទ្ធផល Notebook សាររង្វាន់ទទួល Label Spam។ ចំណែកសារសួរមិត្តអំពីអាហារពេលល្ងាច ទទួល Not Spam។ នេះជាលទ្ធផលលើសារពីរគំរូប៉ុណ្ណោះ។"
+    },
+    {
+      "id": "l07",
+      "scene": "save",
+      "text": "ដើម្បីប្រើម្ដងទៀត យើង Save State Dict របស់ Classifier។ ពេល Load យើងត្រូវបង្កើត Model ដែលមាន Configuration និង Classification Head ដូចគ្នា ហើយប្រើ Tokenizer និងប្រវែងដដែល។"
+    },
+    {
+      "id": "l08",
+      "scene": "recap",
+      "text": "សូមចាំលំដាប់៖ រៀបចំសារ យក Logits ពីទីតាំងចុងក្រោយ ហើយបម្លែង Class ទៅជា Label។ ជំពូកបន្ទាប់នឹងបង្ហាញ Instruction Fine-Tuning។"
+    }
+  ]
+}

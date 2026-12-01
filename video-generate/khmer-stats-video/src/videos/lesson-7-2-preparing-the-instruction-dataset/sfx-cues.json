@@ -1,0 +1,163 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title enters",
+      "gainDb": -16
+    },
+    {
+      "frame": 563,
+      "sfx": "pop",
+      "note": "Key chip 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 575,
+      "sfx": "pop",
+      "note": "Key chip 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 587,
+      "sfx": "pop",
+      "note": "Key chip 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 697,
+      "sfx": "shutter",
+      "note": "Dataset source screenshot",
+      "gainDb": -14
+    },
+    {
+      "frame": 885,
+      "sfx": "pop",
+      "note": "First JSON example",
+      "gainDb": -15
+    },
+    {
+      "frame": 1117,
+      "sfx": "pop",
+      "note": "Empty input example",
+      "gainDb": -15
+    },
+    {
+      "frame": 1300,
+      "sfx": "pop",
+      "note": "Alpaca card",
+      "gainDb": -15
+    },
+    {
+      "frame": 1316,
+      "sfx": "pop",
+      "note": "Phi-3 card",
+      "gainDb": -15
+    },
+    {
+      "frame": 1519,
+      "sfx": "notification",
+      "note": "Chosen chapter template",
+      "gainDb": -12
+    },
+    {
+      "frame": 1670,
+      "sfx": "pop",
+      "note": "Prompt block 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1713,
+      "sfx": "pop",
+      "note": "Prompt block 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1756,
+      "sfx": "pop",
+      "note": "Prompt block 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 1799,
+      "sfx": "pop",
+      "note": "Prompt block 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 2323,
+      "sfx": "tick",
+      "note": "Think countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 2357,
+      "sfx": "tick",
+      "note": "Think countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 2391,
+      "sfx": "tick",
+      "note": "Think countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 2447,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -6
+    },
+    {
+      "frame": 2507,
+      "sfx": "swipe",
+      "note": "Empty input block collapses",
+      "gainDb": -14
+    },
+    {
+      "frame": 2758,
+      "sfx": "pop",
+      "note": "Split segment 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2835,
+      "sfx": "pop",
+      "note": "Split segment 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2912,
+      "sfx": "pop",
+      "note": "Split segment 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3130,
+      "sfx": "pop",
+      "note": "Recap item 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3148,
+      "sfx": "pop",
+      "note": "Recap item 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3166,
+      "sfx": "pop",
+      "note": "Recap item 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3184,
+      "sfx": "pop",
+      "note": "Recap item 4",
+      "gainDb": -15
+    }
+  ],
+  "verification": "26/26 encoded cues detected; action frames reviewed"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "lesson-7-3-organizing-data-into-training-batches",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំពីរចុចបី៖ Organizing Data into Training Batches។ ឧទាហរណ៍នីមួយៗមានប្រវែងខុសគ្នា។ តើយើងដាក់វាចូលក្នុង Batch តែមួយដោយរបៀបណា?"
+    },
+    {
+      "id": "l02",
+      "scene": "dataset",
+      "text": "ដំបូង Class InstructionDataset បំប្លែងធាតុនីមួយៗជា Alpaca Prompt រួមទាំង Response ហើយ Tokenize ទុកជាមុន។ លទ្ធផលគឺបញ្ជី Token ID ដែលវែងខ្លីខុសៗគ្នា។"
+    },
+    {
+      "id": "l03",
+      "scene": "dataset",
+      "text": "ដើម្បីដាក់ជា Tensor យើងត្រូវ Pad ឱ្យប្រវែងស្មើគ្នា ដោយប្រើ Token endoftext ដែលមាន ID ហាសិបពាន់ពីររយហាសិបប្រាំមួយ។"
+    },
+    {
+      "id": "l04",
+      "scene": "collate",
+      "text": "ជំពូកមុន យើង Pad គ្រប់ឧទាហរណ៍ឱ្យប្រវែងដូចគ្នាទាំងអស់។ លើកនេះ Custom Collate Function Pad តែក្នុង Batch នីមួយៗ តាមឧទាហរណ៍វែងជាងគេ។ ដូច្នេះ Batch ផ្សេងគ្នាអាចមានប្រវែងខុសគ្នា។"
+    },
+    {
+      "id": "l05",
+      "scene": "toy",
+      "text": "សាកមើលឧទាហរណ៍តូច៖ Input បីគឺ សូន្យដល់បួន ប្រាំនិងប្រាំមួយ ហើយប្រាំពីរដល់ប្រាំបួន។ ជួរវែងបំផុតមានប្រាំ Token ដូច្នេះជួរខ្លីត្រូវបន្ថែម Token ហាសិបពាន់ពីររយហាសិបប្រាំមួយ។"
+    },
+    {
+      "id": "l06",
+      "scene": "targets",
+      "text": "Model ត្រូវរៀនទាយ Token បន្ទាប់។ ដូច្នេះ Target នៅទីតាំងនីមួយៗ គឺជា Token បន្ទាប់របស់ Input។ ឧទាហរណ៍ Input សូន្យ មួយ ពីរ បី បួន មាន Target មួយ ពីរ បី បួន ហើយបន្ទាប់មក endoftext។"
+    },
+    {
+      "id": "l07",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ក្នុង Target ជួរទីពីរ មាន endoftext បួន។ តើយើងប្ដូរវាទាំងអស់ទៅជា ដកមួយរយ ឬទុកមួយដំបូងទុក?"
+    },
+    {
+      "id": "l08",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ ទុក endoftext ទីមួយ ហើយប្ដូរតែអ្វីដែលនៅសល់ទៅជា ដកមួយរយ។ Token ទីមួយនោះ ជួយឱ្យ Model ដឹងថា ចម្លើយត្រូវបញ្ចប់នៅទីនេះ។"
+    },
+    {
+      "id": "l09",
+      "scene": "ignore",
+      "text": "ហេតុអ្វីដកមួយរយ? Cross Entropy របស់ PyTorch មាន ignore_index ស្មើដកមួយរយ។ ក្នុង Notebook Loss នៃឧទាហរណ៍ពីរ គឺប្រហែលមួយចុចដប់បី។ បន្ថែមឧទាហរណ៍ទីបី Loss ប្ដូរ ប៉ុន្តែបើ Label របស់វាជាដកមួយរយ Loss ត្រលប់មកមួយចុចដប់បីដដែលវិញ។"
+    },
+    {
+      "id": "l10",
+      "scene": "extras",
+      "text": "Function នេះក៏មាន allowed_max_length សម្រាប់កាត់ឧទាហរណ៍ដែលវែងពេក ដូចជាលើស Context មួយពាន់ម្ភៃបួន Token របស់ GPT-2។ ក្នុងការអនុវត្ត គេក៏ច្រើន Mask Token របស់ Instruction ផងដែរ ដែលជាលំហាត់បន្ថែម។"
+    },
+    {
+      "id": "l11",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Pad ក្នុង Batch នីមួយៗ, Target រំកិលមួយទីតាំង ហើយប្ដូរ Padding បន្ថែមទៅជាដកមួយរយ។ មេរៀនបន្ទាប់ យើងនឹងបង្កើត Data Loader។"
+    }
+  ]
+}

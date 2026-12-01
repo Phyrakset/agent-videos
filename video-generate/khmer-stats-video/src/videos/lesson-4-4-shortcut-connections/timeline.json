@@ -1,0 +1,203 @@
+{
+ "id": "lesson-4-4-shortcut-connections",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3450,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 4.4៖ Adding Shortcut Connections។ ផ្លូវកាត់តូចមួយ ដែលជួយឲ្យ Deep Networks អាចរៀនបាន។",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal bypass pipe",
+   "startFrame": 0,
+   "speechFrames": 200,
+   "durationFrames": 206
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "ពេល Network កាន់តែជ្រៅ Gradients ដែលហូរថយក្រោយកំឡុង Training អាចកាន់តែតូច រហូតស្ទើរតែបាត់។ នេះហៅថា Vanishing Gradient Problem។",
+   "scene": "why",
+   "pose": 2,
+   "effect": "#8 growth-curve fading flow",
+   "startFrame": 206,
+   "speechFrames": 253,
+   "durationFrames": 259
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "Shortcut Connection ឬ Skip Connection ឬ Residual Connection បូក Input នៃស្រទាប់មួយ ទៅនឹង Output របស់វា។",
+   "scene": "short",
+   "pose": 2,
+   "effect": "#13 magazine-cover plus node",
+   "startFrame": 465,
+   "speechFrames": 239,
+   "durationFrames": 245
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "វាបង្កើតផ្លូវជំនួសមួយ ឲ្យ Gradient ហូរកាត់ស្រទាប់បាន។ គំនិតនេះមកពី Residual Networks ក្នុង Computer Vision។",
+   "scene": "short",
+   "pose": 3,
+   "effect": "bypass flow",
+   "startFrame": 710,
+   "speechFrames": 218,
+   "durationFrames": 224
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ឧទាហរណ៍៖ Network មួយមាន 5 Layers។ Layer នីមួយៗមាន Linear Layer និង GELU ដោយមាន Sizes 3, 3, 3, 3, 3 និង 1។",
+   "scene": "demo",
+   "pose": 2,
+   "effect": "#11 paper-cutout layers",
+   "startFrame": 934,
+   "speechFrames": 241,
+   "durationFrames": 247
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "Input គឺ [1, 0, −1] ហើយ Target គឺ 0។ យើងគណនា Loss រួចហៅ backward ដើម្បីរក Gradients។",
+   "scene": "demo",
+   "pose": 3,
+   "effect": "backward arrow",
+   "startFrame": 1181,
+   "speechFrames": 195,
+   "durationFrames": 201
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "បន្ទាប់មក យើងមើល Mean នៃតម្លៃដាច់ខាតរបស់ Gradients នៃ Weights ក្នុង Layer នីមួយៗ។",
+   "scene": "demo",
+   "pose": 2,
+   "effect": "abs-mean chip",
+   "startFrame": 1382,
+   "speechFrames": 172,
+   "durationFrames": 178
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "demo",
+   "pose": 4,
+   "effect": "reading: MSELoss target 0",
+   "startFrame": 1560,
+   "durationFrames": 108,
+   "text": ""
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "គ្មាន Shortcut៖ Layer ចុងក្រោយមាន 0.0050 ប៉ុន្តែ Layer ទីមួយមានតែ 0.0002 ប៉ុណ្ណោះ។ Gradient កាន់តែតូច ពេលហូរទៅ Layer ដំបូងៗ។",
+   "scene": "nosc",
+   "pose": 3,
+   "effect": "#18 digital-zoom tiny bars",
+   "startFrame": 1668,
+   "speechFrames": 246,
+   "durationFrames": 252
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "សាកទាយ៖ បើបន្ថែម Shortcut Connections តើ Gradient នៃ Layer ទីមួយនឹងទៅជាយ៉ាងណា?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1920,
+   "speechFrames": 170,
+   "durationFrames": 176
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think",
+   "startFrame": 2096,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 2198,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ចម្លើយ៖ ធំជាងមុនច្រើន គឺប្រហែល 0.2217។ Gradients មិនបាត់ទៀតទេ ហើយ Layer ចុងក្រោយមាន 1.3259។",
+   "scene": "sc",
+   "pose": 1,
+   "effect": "#7 zoom-portal bars rise",
+   "startFrame": 2240,
+   "speechFrames": 188,
+   "durationFrames": 194
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "sc",
+   "pose": 4,
+   "effect": "reading: about 1,100 times larger",
+   "startFrame": 2434,
+   "durationFrames": 120,
+   "text": ""
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ក្នុងកូដ យើងគ្រាន់តែសរសេរ x = x + layer_output ពេល Shapes ត្រូវគ្នា។ Layer ចុងក្រោយ 3 ទៅ 1 មាន Shape ខុសគ្នា ដូច្នេះគ្មាន Shortcut ទេ។",
+   "scene": "code",
+   "pose": 2,
+   "effect": "#18 digital-zoom code line",
+   "startFrame": 2554,
+   "speechFrames": 267,
+   "durationFrames": 273
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "Shortcut Connections នឹងត្រូវដាក់ក្នុង Transformer Block នៃ GPT ដើម្បីឲ្យការ Training Model ធំៗមានស្ថេរភាព។",
+   "scene": "code",
+   "pose": 3,
+   "effect": "block preview",
+   "startFrame": 2827,
+   "speechFrames": 230,
+   "durationFrames": 236
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 3063,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 4.5 Connecting Attention and Linear Layers in a Transformer Block។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 3201,
+   "speechFrames": 198,
+   "durationFrames": 204
+  }
+ ]
+}

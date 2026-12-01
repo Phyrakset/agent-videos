@@ -1,0 +1,111 @@
+{
+ "lesson": "Lesson 4.4",
+ "title": "Adding Shortcut Connections",
+ "comp": "Lesson44ShortcutConnections",
+ "section": "§4.4 Adding shortcut connections",
+ "pages": "print pp. 109–112, PDF pp. 131–134",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-4-4-shortcut-connections/calc-l44.py",
+ "calcOut": "no shortcut [('layers.0.0.weight', 0.000202), ('layers.1.0.weight', 0.00012), ('layers.2.0.weight', 0.000715), ('layers.3.0.weight', 0.001399), ('layers.4.0.weight', 0.00505)]\nshortcut    [('layers.0.0.weight', 0.221698), ('layers.1.0.weight', 0.206941), ('layers.2.0.weight', 0.32897), ('layers.3.0.weight', 0.266573), ('layers.4.0.weight', 1.325854)]",
+ "identity": "“Bypass Plumbing”: slate pipework with a rails motif. Amber dashes show the gradient flowing through a layer box, and a lime bypass pipe arcs over the layer into a “+” junction. Gradient bars use a log scale with dashed ghosts of the no-shortcut values.",
+ "interaction": "Predict layer 1 mean |grad| with shortcuts. Options are 0.00002 (smaller), 0.0002 (same) and 0.22 (much larger). (3.4 s think ring, cursor press with snap zoom, then the answer: about 0.2217.) The real bars then rise over the dashed no-shortcut ghosts.",
+ "effects": [
+  "#9 Studio Reveal (bypass pipe draws in the title)",
+  "#8 Growth Curve (gradient flow fades layer by layer)",
+  "#13 Magazine Cover (+ junction)",
+  "#11 Paper Cutout (five layer cards)",
+  "#18 Digital Zoom (tiny gradient bars; code line)",
+  "#4 Snap Zoom (selection)",
+  "#7 Zoom Portal (bars with shortcuts)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 4.3 plotted function curves. This lesson turns gradient flow into plumbing, with a bypass pipe, and compares real gradient magnitudes on a log scale.",
+ "improved": [
+  "Covers all of §4.4: the vanishing-gradient problem; shortcut/skip/residual connections adding a layer's input to its output; the origin in residual networks (computer vision); ExampleDeepNeuralNetwork with five Linear+GELU layers sized [3, 3, 3, 3, 3, 1]; input [1, 0, −1], target 0, MSELoss and backward; mean absolute weight gradients with and without shortcuts; the shape check (the last 3→1 layer gets no shortcut); and the preview of use in the transformer block.",
+  "All gradient values were recomputed and match the notebook."
+ ],
+ "factRows": [
+  [
+   "Vanishing gradients: gradients shrink as they flow back through deep layers",
+   "l02",
+   "§4.4 text",
+   "Recollection + recomputed values",
+   "Supported"
+  ],
+  [
+   "Shortcut/skip/residual connection adds a layer's input to its output",
+   "l03",
+   "ch04.ipynb forward (x = x + layer_output)",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Alternative gradient path; originally from residual networks in computer vision",
+   "l04",
+   "§4.4 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Five layers, sizes [3, 3, 3, 3, 3, 1], each Linear + GELU",
+   "l05",
+   "ch04.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Input [1, 0, −1], target 0, MSELoss, backward()",
+   "l06, h01",
+   "ch04.ipynb print_gradients",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Metric = mean of absolute weight gradients per layer",
+   "l07",
+   "ch04.ipynb print_gradients",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Without shortcuts: 0.0002 (layer 1) … 0.0050 (layer 5)",
+   "l08",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "With shortcuts: layer 1 0.2217, layer 5 1.3259",
+   "l10",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "≈ 1,100× larger at layer 1",
+   "h04",
+   "—",
+   "Own arithmetic 0.221698/0.000202 ≈ 1,097",
+   "Supported (own arithmetic)"
+  ],
+  [
+   "Shortcut only when shapes match; 3→1 layer gets none",
+   "l11",
+   "ch04.ipynb condition x.shape == layer_output.shape",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Shortcuts are used in the GPT transformer block",
+   "l12",
+   "§4.5 preview",
+   "Author's notebook (TransformerBlock)",
+   "Supported"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 109–112 is from LESSON-ORDER.md (PDF unavailable).",
+  "One recollection-based statement marked re-check."
+ ],
+ "fixes": []
+}

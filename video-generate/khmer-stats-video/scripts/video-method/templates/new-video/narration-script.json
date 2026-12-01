@@ -1,0 +1,16 @@
+{
+  "id": "__SLUG__",
+  "title": "__TITLE__",
+  "source": "__SOURCE__",
+  "status": "draft-script",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json), synthesized by the multi-ai-harness narration worker",
+  "rules": "Natural Khmer; technical terms stay in English; one idea per line; each line must speak in under ~20 s (worker limit 25.7 s); numbers checked in FACT-CHECK; remove every TODO before vp.py voice.",
+  "lines": [
+    {"id": "l01", "scene": "title", "text": "TODO: hook question + the exact video title (__TITLE__)."},
+    {"id": "l02", "scene": "explain", "text": "TODO: explain the core idea step by step in simple Khmer."},
+    {"id": "l03", "scene": "evidence", "text": "TODO: show the real example / image / source that proves the idea."},
+    {"id": "l04", "scene": "quiz", "text": "TODO: ask the learner a prediction question."},
+    {"id": "l05", "scene": "answer", "text": "TODO: reveal the answer and explain why."},
+    {"id": "l06", "scene": "recap", "text": "TODO: recap the key points and bridge to the next lesson."}
+  ]
+}

@@ -1,0 +1,186 @@
+[
+ {
+  "file": "images/lesson-2-3-audio-model-fine-tuning/train-py.png",
+  "type": "screenshot",
+  "url": "https://github.com/Liquid4All/liquid-audio/blob/main/examples/train.py",
+  "pageTitle": "liquid-audio/examples/train.py at main · Liquid4All/liquid-audio · GitHub",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:11:34"
+ },
+ {
+  "file": "images/lesson-2-3-audio-model-fine-tuning/trainer-py.png",
+  "type": "screenshot",
+  "url": "https://github.com/Liquid4All/liquid-audio/blob/main/src/liquid_audio/trainer.py",
+  "pageTitle": "liquid-audio/src/liquid_audio/trainer.py at main · Liquid4All/liquid-audio · GitHub",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:12:04"
+ },
+ {
+  "file": "images/lesson-2-3-audio-model-fine-tuning/matbee-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/matbee/lfm2.5-audio-tool-aware-v2",
+  "pageTitle": "matbee/lfm2.5-audio-tool-aware-v2 · Hugging Face",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:12:24"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio/blob/main/examples/train.py",
+  "pageTitle": "liquid-audio/examples/train.py at main · Liquid4All/liquid-audio · GitHub",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/train-args.png",
+  "derivedFrom": "train-py.png",
+  "box": [
+   560,
+   1060,
+   2120,
+   1530
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T17:11:34",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio/blob/main/examples/train.py",
+  "pageTitle": "liquid-audio/examples/train.py at main · Liquid4All/liquid-audio · GitHub",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/train-call.png",
+  "derivedFrom": "train-py.png",
+  "box": [
+   560,
+   1940,
+   2120,
+   2490
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T17:11:34",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/matbee/lfm2.5-audio-tool-aware-v2",
+  "pageTitle": "matbee/lfm2.5-audio-tool-aware-v2 · Hugging Face",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/matbee-training.png",
+  "derivedFrom": "matbee-card.png",
+  "box": [
+   86,
+   8847,
+   1300,
+   9776
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T17:12:24",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/matbee/lfm2.5-audio-tool-aware-v2",
+  "pageTitle": "matbee/lfm2.5-audio-tool-aware-v2 · Hugging Face",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/matbee-eval.png",
+  "derivedFrom": "matbee-card.png",
+  "box": [
+   86,
+   4363,
+   1330,
+   5530
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T17:12:24",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/matbee/lfm2.5-audio-tool-aware-v2",
+  "pageTitle": "matbee/lfm2.5-audio-tool-aware-v2 · Hugging Face",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/matbee-limits.png",
+  "derivedFrom": "matbee-card.png",
+  "box": [
+   86,
+   11007,
+   1300,
+   11504
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T17:12:24",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "file": "images/lesson-2-3-audio-model-fine-tuning/liquid-audio-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T14:48:20",
+  "copiedFrom": "images/lesson-2-1-lfm2-audio-parts/liquid-audio-repo.png"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/repo-finetune.png",
+  "derivedFrom": "liquid-audio-repo.png",
+  "box": [
+   54,
+   12245,
+   1458,
+   12650
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T14:48:20",
+  "added": "2026-11-24T23:35:30",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "file": "images/lesson-2-3-audio-model-fine-tuning/repo-commands.png",
+  "derivedFrom": "liquid-audio-repo.png",
+  "box": [
+   54,
+   13417,
+   1458,
+   14119
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T14:48:20",
+  "added": "2026-11-24T23:35:30",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "file": "images/lesson-2-3-audio-model-fine-tuning/matbee-training-lines.png",
+  "url": "https://huggingface.co/matbee/lfm2.5-audio-tool-aware-v2",
+  "pageTitle": "matbee/lfm2.5-audio-tool-aware-v2 · Hugging Face",
+  "derivedFrom": "matbee-card.png",
+  "note": "Data, Hardware, Hyperparams + wall-clock lines, stitched",
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T17:12:24",
+  "added": "2026-11-24T23:35:39",
+  "crop": "crop-stitch",
+  "type": "screenshot"
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "file": "tha-drift.png",
+  "url": "https://huggingface.co/Thareah/Tha-ASR",
+  "phrase": "can drift to Thai or Lao on Khmer speech",
+  "captured": "2026-11-25T01:16:03",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "tha-overlap.png",
+  "url": "https://huggingface.co/Thareah/Tha-ASR",
+  "phrase": "537 of the 765 khm-asr-open test sentences",
+  "captured": "2026-11-25T01:16:20",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "tha-fleurs.png",
+  "url": "https://huggingface.co/Thareah/Tha-ASR",
+  "phrase": "FLEURS Khmer (km_kh, test)",
+  "captured": "2026-11-25T01:16:37",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "q3-cer-note.png",
+  "url": "https://huggingface.co/seanghay/Qwen3-ASR-0.6B-Khmer",
+  "phrase": "Out-of-domain",
+  "captured": "2026-11-25T01:16:56",
+  "tool": "capture-text.py",
+  "note": "phrase \"Out-of-domain\" matched the CER explanation paragraph"
+ },
+ {
+  "file": "hf-whisper-args.png",
+  "url": "https://huggingface.co/blog/fine-tune-whisper",
+  "phrase": "learning_rate=1e-5",
+  "captured": "2026-11-25T01:17:18",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "gcp-km.png",
+  "url": "https://cloud.google.com/speech-to-text/v2/docs/speech-to-text-supported-languages",
+  "phrase": "Khmer (Cambodia)",
+  "captured": "2026-11-25T01:18:10",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "q3-cer.png",
+  "url": "https://huggingface.co/seanghay/Qwen3-ASR-0.6B-Khmer",
+  "phrase": "In-domain dev",
+  "captured": "2026-11-25T01:18:58",
+  "tool": "capture-text.py"
+ },
+ {
+  "url": "https://huggingface.co/blog/fine-tune-whisper",
+  "phrase": "learning_rate=1e-5",
+  "file": "images/lesson-6-2-khmer-speech-recognition/hf-whisper-args-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "hf-whisper-args.png",
+  "box": [
+   0,
+   170,
+   1600,
+   690
+  ],
+  "cropScript": "scripts/prepare-avss-l18-crops.py",
+  "captured": "2026-11-25T01:17:18",
+  "added": "2026-11-25T01:19:02"
+ },
+ {
+  "url": "https://huggingface.co/Thareah/Tha-ASR",
+  "phrase": "FLEURS Khmer (km_kh, test)",
+  "file": "images/lesson-6-2-khmer-speech-recognition/tha-fleurs-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "tha-fleurs.png",
+  "box": [
+   0,
+   0,
+   1163,
+   545
+  ],
+  "cropScript": "scripts/prepare-avss-l18-crops.py",
+  "captured": "2026-11-25T01:16:37",
+  "added": "2026-11-25T01:19:02"
+ },
+ {
+  "url": "https://cloud.google.com/speech-to-text/v2/docs/speech-to-text-supported-languages",
+  "phrase": "Khmer (Cambodia)",
+  "file": "images/lesson-6-2-khmer-speech-recognition/gcp-km-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "gcp-km.png",
+  "box": [
+   0,
+   0,
+   1450,
+   171
+  ],
+  "cropScript": "scripts/prepare-avss-l18-crops.py",
+  "captured": "2026-11-25T01:18:10",
+  "added": "2026-11-25T01:19:02"
+ }
+]

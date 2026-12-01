@@ -1,0 +1,252 @@
+{
+ "id": "lesson-6-5-khmer-slides-render",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 7621,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "ស្លាយខ្មែរបង្ហាញប្រអប់ និងអក្សរខូច។ LibreOffice គាំទ្រខ្មែរ ដូច្នេះតើមានបញ្ហាអ្វី? ថ្ងៃនេះ យើងរៀនធ្វើឱ្យស្លាយខ្មែរបង្ហាញត្រឹមត្រូវ ដោយភស្តុតាងពីការសាកល្បងរបស់យើង។",
+   "startFrame": 0,
+   "durationFrames": 442,
+   "speechFrames": 436,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "រំលឹក៖ មេរៀន 3.4 យើងឃើញថា font ដែលបាត់ ធ្វើឱ្យបន្ទាត់ផ្លាស់ទី។ ថ្ងៃនេះ យើងផ្តោតលើអក្សរខ្មែរ ដែលជាអក្សរស្មុគស្មាញ។",
+   "startFrame": 442,
+   "durationFrames": 309,
+   "speechFrames": 303,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ជំហានទីមួយ៖ ជើងអក្សរ ត្រូវបានរក្សាទុកជា COENG បូកព្យញ្ជនៈ។ ស្រៈខ្លះគូរនៅខាងឆ្វេង តែរក្សាទុកនៅខាងក្រោយ។ ដូច្នេះត្រូវការ shaping engine ដើម្បីតម្រៀបឡើងវិញ។",
+   "startFrame": 751,
+   "durationFrames": 418,
+   "speechFrames": 412,
+   "scene": "script",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ៖ LibreOffice ប្រើ HarfBuzz តាំងពីកំណែ 5.3 ដើម្បីតម្រៀបអក្សរ។ វាចាត់ទុកខ្មែរជាអក្សរស្មុគស្មាញ ហើយប្រើ font ក្នុងរន្ធ CTL។",
+   "startFrame": 1169,
+   "durationFrames": 358,
+   "speechFrames": 352,
+   "scene": "engine",
+   "pose": 2,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ជំហានទីបី បញ្ហាទីមួយ៖ LibreOffice មិនភ្ជាប់ font ខ្មែរមកជាមួយទេ។ បើ server គ្មាន font ខ្មែរ វានឹងជំនួស ហើយបន្ទាត់ផ្លាស់ទី។ ត្រូវដំឡើង font ហើយពិនិត្យដោយ fc-list។",
+   "startFrame": 1527,
+   "durationFrames": 440,
+   "speechFrames": 434,
+   "scene": "font",
+   "pose": 1,
+   "effect": "snap-zoom"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ក្នុងការសាកល្បងរបស់យើង ស្លាយខ្មែរទាំងបី បង្ហាញត្រឹមត្រូវ ព្រោះ Windows មាន font ខ្មែរស្រាប់។ ហានិភ័យពិត គឺ server ដែលគ្មាន font ដែលយើងមិនទាន់បានសាក។",
+   "startFrame": 1967,
+   "durationFrames": 404,
+   "speechFrames": 398,
+   "scene": "font",
+   "pose": 4,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ជំហានទីបួន បញ្ហាទីពីរ៖ python-pptx ពេលកំណត់ font.name វាសរសេរតែ font ឡាតាំង។ សម្រាប់ខ្មែរ ត្រូវបន្ថែម a:cs ជាមួយឈ្មោះ font ខ្មែរ លើគ្រប់ run។",
+   "startFrame": 2371,
+   "durationFrames": 385,
+   "speechFrames": 379,
+   "scene": "cs",
+   "pose": 2,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំ បញ្ហាទីបី៖ ការកាត់បន្ទាត់។ ខ្មែរគ្មានដកឃ្លា។ ក្នុងការសាកល្បងរបស់យើង PowerPoint កាត់ពាក្យ អាគ្នេយ៍ ជាពីរ ទោះមាន ZWSP ក៏ដោយ ឯ LibreOffice កាត់នៅចន្លោះពាក្យ។",
+   "startFrame": 2756,
+   "durationFrames": 456,
+   "speechFrames": 450,
+   "scene": "breaks",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "Microsoft ណែនាំ ZWSP គឺដកឃ្លាមើលមិនឃើញ ដើម្បីសម្គាល់ព្រំដែនពាក្យ។ បញ្ចូលវារវាងពាក្យ ដោយ khmer-nltk ឬ ICU ហើយពិនិត្យលទ្ធផលដោយភ្នែក។",
+   "startFrame": 3212,
+   "durationFrames": 355,
+   "speechFrames": 349,
+   "scene": "breaks",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំមួយ បញ្ហាទីបួន៖ រង្វង់ចុច។ ក្នុងការសាកល្បងរបស់យើង ពេលស្រៈ ឬ COENG នៅមុនព្យញ្ជនៈ ទាំង PowerPoint និង LibreOffice គូររង្វង់ចុច។ នេះមិនមែនបញ្ហា font ទេ។",
+   "startFrame": 3567,
+   "durationFrames": 440,
+   "speechFrames": 434,
+   "scene": "dotted",
+   "pose": 1,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ឯកសារ Microsoft ពន្យល់ថា បើលំដាប់មិនត្រឹមត្រូវ វាបង្កើត cluster ថ្មីដែលមានរង្វង់ចុចជាមូលដ្ឋាន។ ដូច្នេះ ត្រូវពិនិត្យអក្សរខ្មែរដែល LLM សរសេរ មុនពេល render។",
+   "startFrame": 4007,
+   "durationFrames": 418,
+   "speechFrames": 412,
+   "scene": "dotted",
+   "pose": 4,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំពីរ៖ វណ្ណយុត្តិនៅជាប់អក្សរខ្មែរ អាចប្រើ font ឡាតាំង។ ដូច្នេះ កំណត់ font.name ជា font ខ្មែរផងដែរ។",
+   "startFrame": 4425,
+   "durationFrames": 295,
+   "speechFrames": 289,
+   "scene": "punct",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំបី៖ ពិនិត្យ PDF ដោយ pdffonts ថា font ទាំងអស់ត្រូវបានបង្កប់។ ក្នុងការសាកល្បងរបស់យើង Khmer UI ត្រូវបានបង្កប់។ បន្ទាប់មក ប្រើ pdftoppm បង្កើតរូបភាព។",
+   "startFrame": 4720,
+   "durationFrames": 429,
+   "speechFrames": 423,
+   "scene": "pdf",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំបួន font និង licence៖ Noto Sans Khmer, Kantumruy Pro, Battambang និង Hanuman ប្រើ licence OFL។ Khmer OS ប្រើ LGPL។",
+   "startFrame": 5149,
+   "durationFrames": 344,
+   "speechFrames": 338,
+   "scene": "licence",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ យើងសាកលើ Windows ដែលមាន font ខ្មែរ មិនទាន់សាកលើ Linux គ្មាន font ទេ។ ត្រូវកំណត់កំណែ LibreOffice ហើយចំណាំថា ZWSP បន្ថែម token។",
+   "startFrame": 5493,
+   "durationFrames": 369,
+   "speechFrames": 363,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "កំហុសទូទៅបី។ មួយ កំណត់តែ font.name។ ពីរ ជឿអក្សរខ្មែររបស់ LLM ដោយមិនពិនិត្យ។ បី គិតថា server មាន font ដូចកុំព្យូទ័ររបស់យើង។",
+   "startFrame": 5862,
+   "durationFrames": 333,
+   "speechFrames": 327,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ចងចាំ៖ ដំឡើង font ខ្មែរ។ កំណត់ a:cs។ បញ្ចូល ZWSP។ រង្វង់ចុចមានន័យថាលំដាប់ខុស។ ហើយពិនិត្យការបង្កប់ font ដោយ pdffonts។",
+   "startFrame": 6195,
+   "durationFrames": 317,
+   "speechFrames": 311,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "សំណួរ៖ រង្វង់ចុចលេចឡើងក្នុងពាក្យខ្មែរនៅលើស្លាយ។ មូលហេតុទំនងបំផុតជាអ្វី? A លំដាប់តួអក្សរខុស។ B server យឺត។ C កំណែ PDF។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 6512,
+   "durationFrames": 371,
+   "speechFrames": 365,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 6883,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 6985,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l19",
+   "kind": "line",
+   "text": "ចម្លើយគឺ A លំដាប់តួអក្សរខុស។ ក្នុងការសាកល្បងរបស់យើង កម្មវិធីទាំងពីរគូររង្វង់ចុច។ ត្រូវជួសជុលអក្សរ មិនមែនប្តូរ font ទេ។",
+   "startFrame": 7027,
+   "durationFrames": 322,
+   "speechFrames": 316,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l20",
+   "kind": "line",
+   "text": "មេរៀនចុងក្រោយ យើងសង្ខេបថា AI ខ្មែរ អ្វីអាចធ្វើបានឥឡូវ ហើយកម្ពុជានៅត្រូវការអ្វីខ្លះ។",
+   "startFrame": 7349,
+   "durationFrames": 227,
+   "speechFrames": 221,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

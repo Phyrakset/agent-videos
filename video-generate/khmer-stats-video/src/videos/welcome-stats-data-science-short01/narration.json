@@ -1,0 +1,133 @@
+{
+  "id": "welcome-stats-data-science-short01",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 1.5,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "វគ្គសិក្សាពេញមួយនេះ នឹងពន្យល់គ្រប់ចំណុចទាំងអស់៖",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "វគ្គសិក្សាពេញមួយនេះ នឹងពន្យល់គ្រប់ចំណុចទាំងអស់៖"
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s01.wav",
+      "audioHash": "334b6c495c3d9f9db85f542ec3f6c423c20e6d0c2658eceb19f8b246ae0b88e3",
+      "durationSeconds": 3.04,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ចាប់តាំងពីស្ថិតិពិពណ៌នា (Descriptive Stats) និង ស្ថិតិអនុមាណ (Inferential Statistics)",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "ចាប់តាំងពីស្ថិតិពិពណ៌នា (Descriptive Stats) និង ស្ថិតិអនុមាណ (Inferential Statistics)"
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s02.wav",
+      "audioHash": "616a0d952592a92561f04c170522605eaf0dd36f7edc871f9add36caecf1c71b",
+      "durationSeconds": 5.28,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "រហូតដល់កម្រិតខ្ពស់ដូចជា Regression និង Clustering។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "រហូតដល់កម្រិតខ្ពស់ដូចជា Regression និង Clustering។"
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s03.wav",
+      "audioHash": "62627467bc67104047226df8617894310e4aa8902fed825284b56a909e4fe925",
+      "durationSeconds": 4.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "មិនថាអ្នកជាសិស្ស និស្សិត អ្នកស្រាវជ្រាវ ឬអ្នកដែលចង់ប្តូរជំនាញមកធ្វើការលើផ្នែក វិទ្យាសាស្ត្រទិន្នន័យ (Data Science) នោះទេ...",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.08,
+          "text": "មិនថាអ្នកជាសិស្ស និស្សិត អ្នកស្រាវជ្រាវ ឬអ្នកដែលចង់ប្តូរជំនាញមកធ្វើការលើផ្នែក"
+        },
+        {
+          "start": 6.24,
+          "end": 8.64,
+          "text": "វិទ្យាសាស្ត្រទិន្នន័យ (Data Science) នោះទេ..."
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s04.wav",
+      "audioHash": "af577ad066128c530e33976ccea548c0188b77751f4f69e0442a5ca86c676a1d",
+      "durationSeconds": 8.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "វីដេអូភាគបន្តបន្ទាប់ទាំងនេះ នឹងពន្យល់រាល់មេរៀន និងទ្រឹស្តីពិបាកៗ",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "វីដេអូភាគបន្តបន្ទាប់ទាំងនេះ នឹងពន្យល់រាល់មេរៀន និងទ្រឹស្តីពិបាកៗ"
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s05.wav",
+      "audioHash": "c11c6734ad4a0bc287b38aadb367d017448c9bca81a18a13ec000bd98bf4b767",
+      "durationSeconds": 4.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "ឱ្យទៅជាចំណេះដឹងងាយៗ ខ្លីខ្លឹម ហើយងាយយល់បំផុត។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "ឱ្យទៅជាចំណេះដឹងងាយៗ ខ្លីខ្លឹម ហើយងាយយល់បំផុត។"
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s06.wav",
+      "audioHash": "6382aeb1ffd78eb8353e0666e66541ff96c3b341d2d59a67df3a1bf336910406",
+      "durationSeconds": 3.04,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "តោះ! ចាប់ផ្តើមស្វែងយល់ទាំងអស់គ្នា!",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 0.8,
+          "text": "តោះ!"
+        },
+        {
+          "start": 0.96,
+          "end": 2.72,
+          "text": "ចាប់ផ្តើមស្វែងយល់ទាំងអស់គ្នា!"
+        }
+      ],
+      "audio": "audio/welcome-stats-data-science-short01/s07.wav",
+      "audioHash": "b6102899c6f217cdff3bd0440fa9c0a931ce9c6e2521217cc338550b8d70479f",
+      "durationSeconds": 2.88,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 1008,
+  "audio": "audio/welcome-stats-data-science-short01/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.8486610308688967,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lesson-6-7-supervised-classification-fine-tuning",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចប្រាំពីរ៖ Supervised Classification Fine-Tuning។ ឥឡូវយើងបង្វឹក GPT ឲ្យស្គាល់ Spam ដោយប្រើសារដែលមាន Label។"
+    },
+    {
+      "id": "l02",
+      "scene": "loss",
+      "text": "ក្នុង Batch មួយ Model បញ្ចេញ Logits។ យើងយកទីតាំងចុងក្រោយនៃសារនីមួយៗ ហើយប្រៀបធៀបជាមួយ Label ពិត ដើម្បីគណនា Cross-Entropy Loss។"
+    },
+    {
+      "id": "l03",
+      "scene": "update",
+      "text": "Backpropagation គណនា Gradients ពី Loss។ បន្ទាប់មក AdamW កែតែ Parameters ដែលអនុញ្ញាតឲ្យបង្វឹកបាន។ Parameters ដែល Freeze នៅដដែល។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ មុនគណនា Loss សម្រាប់ Batch ថ្មី តើយើងគួរសម្អាត Gradients ចាស់ ឬវាស់ Validation Accuracy មុន?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ចម្លើយគឺសម្អាត Gradients ចាស់។ បន្ទាប់មកគណនា Loss ធ្វើ Backpropagation ហើយកែ Weights។ យើងធ្វើលំដាប់នេះម្ដងទៀតរាល់ Batch។"
+    },
+    {
+      "id": "l06",
+      "scene": "count",
+      "text": "ពេលបង្វឹក Classifier យើងរាប់សារ មិនរាប់ Token ទេ។ ក្នុង Notebook មួយ Epoch មានមួយពាន់សែសិបសារ។ ប្រាំ Epoch រាប់បានប្រាំពាន់ពីររយ ដោយរាប់សារដែលឃើញម្ដងទៀតផង។"
+    },
+    {
+      "id": "l07",
+      "scene": "eval",
+      "text": "សៀវភៅវាស់ Training Loss និង Validation Loss រៀងរាល់ហាសិបជំហាន។ វាវាស់ Accuracy នៅចុង Epoch នីមួយៗ។ ការវាស់តាមដំណាក់កាលប្រើយ៉ាងច្រើនប្រាំ Batch ក្នុងមួយផ្នែក។"
+    },
+    {
+      "id": "l08",
+      "scene": "trend",
+      "text": "ក្នុងលទ្ធផល Notebook Training Loss និង Validation Loss ធ្លាក់ចុះ។ Validation Accuracy ដែលវាស់លើ Batch មួយចំនួនក៏កើនឡើង។ បន្ទាប់មកយើងវាស់លើ Loader ទាំងមូល។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "លទ្ធផល Test Accuracy ក្នុង Notebook ប្រហែលកៅសិបប្រាំចុចហុកសិបប្រាំពីរភាគរយ។ គម្លាតពី Training និង Validation គួរឲ្យយើងពិនិត្យបន្ថែម។ មេរៀនបន្ទាប់នឹងសាកប្រើ Classifier លើសារថ្មី។"
+    }
+  ]
+}

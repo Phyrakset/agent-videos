@@ -1,0 +1,98 @@
+{
+ "id": "lesson-3-1-modeling-long-sequences",
+ "status": "needs-authorized-voice-synthesis",
+ "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+ "note": "Synthesize each line as one phrase WAV (48 kHz mono) into public/audio/<slug>/chunks/<id>.wav, then switch plan kinds to say and re-run assemble_generic.py. Numbers may need spelling out in Khmer for synthesis.",
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "title",
+   "text": "មេរៀន 3.1៖ The Problem with Modeling Long Sequences។ មុនពេលមាន Attention តើ Model ដោះស្រាយប្រយោគវែងៗយ៉ាងដូចម្ដេច?"
+  },
+  {
+   "id": "l02",
+   "scene": "title",
+   "text": "Chapter 3 ផ្ដោតលើ Attention Mechanism ដែលជាបេះដូងរបស់ LLM។ ប៉ុន្តែដំបូង យើងមើលបញ្ហាដែលវាដោះស្រាយ។"
+  },
+  {
+   "id": "l03",
+   "scene": "translate",
+   "text": "ឧបមាថា យើងចង់បកប្រែប្រយោគភាសាអាល្លឺម៉ង់មួយ ទៅជាភាសាអង់គ្លេស។"
+  },
+  {
+   "id": "l04",
+   "scene": "translate",
+   "text": "សាកទាយមើល៖ បើបកប្រែពាក្យម្ដងមួយៗ តាមលំដាប់ដើម តើបានប្រយោគអង់គ្លេសត្រឹមត្រូវទេ?"
+  },
+  {
+   "id": "l05",
+   "scene": "translate",
+   "text": "ចម្លើយ៖ ទេ។ ពាក្យម្ដងមួយៗផ្ដល់ “Can you me help this sentence to translate” ដែលខុសវេយ្យាករណ៍អង់គ្លេស។"
+  },
+  {
+   "id": "l06",
+   "scene": "translate",
+   "text": "ភាសានីមួយៗមានរចនាសម្ព័ន្ធវេយ្យាករណ៍ខុសគ្នា។ ដូច្នេះ Model ត្រូវយល់បរិបទទាំងមូល ហើយតម្រៀបពាក្យឡើងវិញ។"
+  },
+  {
+   "id": "l07",
+   "scene": "encdec",
+   "text": "ដើម្បីដោះស្រាយ គេប្រើ Neural Network ពីរផ្នែក៖ Encoder និង Decoder។"
+  },
+  {
+   "id": "l08",
+   "scene": "encdec",
+   "text": "Encoder អាន និងដំណើរការអត្ថបទទាំងមូលជាមុនសិន បន្ទាប់មក Decoder បង្កើតអត្ថបទបកប្រែ។"
+  },
+  {
+   "id": "l09",
+   "scene": "rnn",
+   "text": "មុនពេលមាន Transformer ការរៀបចំ Encoder-Decoder ដែលពេញនិយមបំផុត គឺ Recurrent Neural Networks ឬ RNN។"
+  },
+  {
+   "id": "l10",
+   "scene": "rnn",
+   "text": "ក្នុង RNN លទ្ធផលពីជំហានមុន ត្រូវបញ្ចូលជា Input នៃជំហានបច្ចុប្បន្ន ដូច្នេះវាសមនឹងទិន្នន័យជាលំដាប់ ដូចជាអត្ថបទ។"
+  },
+  {
+   "id": "l11",
+   "scene": "rnn",
+   "text": "Encoder អាន Token ម្ដងមួយៗ ហើយធ្វើបច្ចុប្បន្នភាព Hidden State របស់វានៅជំហាននីមួយៗ។"
+  },
+  {
+   "id": "l12",
+   "scene": "rnn",
+   "text": "Hidden State គឺជាស្រទាប់កណ្ដាលមួយក្នុង Neural Network ដែលព្យាយាមចាប់យកអត្ថន័យនៃ Input ទាំងមូល។"
+  },
+  {
+   "id": "l13",
+   "scene": "rnn",
+   "text": "បន្ទាប់មក Decoder យក Hidden State ចុងក្រោយ ដើម្បីចាប់ផ្ដើមបង្កើតពាក្យបកប្រែ ម្ដងមួយពាក្យ។"
+  },
+  {
+   "id": "l14",
+   "scene": "limit",
+   "text": "បញ្ហាធំ៖ ពេល Decode RNN មិនអាចចូលមើល Hidden States មុនៗរបស់ Encoder ដោយផ្ទាល់បានទេ។"
+  },
+  {
+   "id": "l15",
+   "scene": "limit",
+   "text": "វាពឹងតែលើ Hidden State បច្ចុប្បន្នមួយ ដែលត្រូវផ្ទុកព័ត៌មានសំខាន់ៗទាំងអស់។"
+  },
+  {
+   "id": "l16",
+   "scene": "limit",
+   "text": "សម្រាប់ប្រយោគវែង និងស្មុគស្មាញ ដែល Dependencies លាតសន្ធឹងឆ្ងាយ បរិបទអាចបាត់បង់។"
+  },
+  {
+   "id": "l17",
+   "scene": "limit",
+   "text": "ដែនកំណត់នេះហើយ ដែលជំរុញឲ្យគេបង្កើត Attention Mechanism។"
+  },
+  {
+   "id": "l18",
+   "scene": "recap",
+   "text": "មេរៀនបន្ទាប់៖ 3.2 Capturing Data Dependencies with Attention Mechanisms។"
+  }
+ ]
+}

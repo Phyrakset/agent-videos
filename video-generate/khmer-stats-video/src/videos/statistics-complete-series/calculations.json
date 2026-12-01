@@ -1,0 +1,98 @@
+{
+  "readingTimesMinutes": [
+    2,
+    3,
+    3,
+    4,
+    8
+  ],
+  "sum": 20,
+  "count": 5,
+  "mean": 4,
+  "median": 3,
+  "mode": 3,
+  "evenMedian": 3.5,
+  "extremeValueExample": {
+    "data": [
+      2,
+      3,
+      3,
+      4,
+      28
+    ],
+    "mean": 8,
+    "median": 3
+  },
+  "deviations": [
+    -2,
+    -1,
+    -1,
+    0,
+    4
+  ],
+  "squaredDeviations": [
+    4,
+    1,
+    1,
+    0,
+    16
+  ],
+  "squaredSum": 22,
+  "sampleVariance": 5.5,
+  "sampleSD": 2.345207879911715,
+  "populationSD": 2.0976176963403033,
+  "frequency": {
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "8": 1
+  },
+  "equalMeanGroups": {
+    "A": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "B": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "meanA": 4,
+    "meanB": 4
+  },
+  "survey": {
+    "counts": [
+      45,
+      30,
+      25
+    ],
+    "total": 100,
+    "percentages": [
+      45.0,
+      30.0,
+      25.0
+    ]
+  },
+  "wilson95": [
+    0.3561453797951198,
+    0.5475539700255787
+  ],
+  "binomialTest": {
+    "nullP": 0.5,
+    "x": 45,
+    "n": 100,
+    "alternative": "two-sided",
+    "tails": "X <=45 or X >=55",
+    "pvalue": 0.36820161732669626,
+    "displayed": 0.3682,
+    "spokenRoundedPercent": 37,
+    "alpha": 0.05,
+    "decision": "do not reject; does not prove equality"
+  },
+  "coverageDiagram": "Schematic 19 covering and 1 missing intervals; not a simulation or empirical coverage claim."
+}

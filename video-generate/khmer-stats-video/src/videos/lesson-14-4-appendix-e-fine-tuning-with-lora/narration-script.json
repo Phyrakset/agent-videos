@@ -1,0 +1,57 @@
+{
+  "id": "lesson-14-4-appendix-e-fine-tuning-with-lora",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន E ចុចបួន៖ Parameter-Efficient Fine-Tuning with LoRA។ ឥឡូវយើងសរសេរ LoRA ដោយខ្លួនឯង ហើយ Fine-Tune Spam Classifier។"
+    },
+    {
+      "id": "l02",
+      "scene": "layer",
+      "text": "LoRALayer បង្កើត Matrix A ទំហំ in_dim គុណ rank និង B ទំហំ rank គុណ out_dim។ A ចាប់ផ្ដើមដោយលេខចៃដន្យ ប៉ុន្តែ B ចាប់ផ្ដើមដោយសូន្យ។ Output គឺ x គុណ A គុណ B គុណនឹង alpha ចែកនឹង rank។"
+    },
+    {
+      "id": "l03",
+      "scene": "hyper",
+      "text": "rank កំណត់វិមាត្រខាងក្នុងនៃ A និង B ដូច្នេះកំណត់ចំនួន Parameter បន្ថែម។ alpha ជា Scaling ដែលកំណត់ថា Output របស់ LoRA មានឥទ្ធិពលប៉ុណ្ណា លើ Output ដើម។"
+    },
+    {
+      "id": "l04",
+      "scene": "wrap",
+      "text": "LinearWithLoRA រុំ Linear Layer ដើម ហើយបូក Output របស់ LoRA ទៅលើ Output ដើម។ ដោយសារ B ស្មើសូន្យ នៅដើមដំបូង Model ដំណើរការដូចមុនបេះបិទ។ Function replace_linear_with_lora ជំនួស Linear Layer ទាំងអស់ក្នុង GPT។"
+    },
+    {
+      "id": "l05",
+      "scene": "freeze",
+      "text": "យើង Freeze Parameter ដើមទាំងអស់ ប្រហែលមួយរយម្ភៃបួនលាន ដូច្នេះ Parameter ដែល Train បានក្លាយជាសូន្យ។ បន្ទាប់មកបន្ថែម LoRA ដែលមាន rank និង alpha ស្មើដប់ប្រាំមួយ។"
+    },
+    {
+      "id": "l06",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ក្រោយបន្ថែម LoRA តើ Parameter ដែល Train បាន មានប្រហែលប៉ុន្មាន?"
+    },
+    {
+      "id": "l07",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ ប្រហែលពីរលានប្រាំមួយសែនប្រាំមួយម៉ឺន ពោលគឺតិចជាងមុនជិតហាសិបដង។ ហើយដោយសារ B ស្មើសូន្យ Accuracy មុន Train នៅដដែល ប្រហែលហាសិបភាគរយ។"
+    },
+    {
+      "id": "l08",
+      "scene": "train",
+      "text": "យើង Train ប្រាំ Epoch ដោយ AdamW និង Learning Rate តូចមួយ ដោយប្រើ train_classifier_simple ពីជំពូកប្រាំមួយ។ Loss ធ្លាក់ពីប្រហែលបីចុចប៉ែតសិបពីរ មកជិតសូន្យយ៉ាងលឿន។"
+    },
+    {
+      "id": "l09",
+      "scene": "result",
+      "text": "លើ Dataset ពេញ Accuracy ចុងក្រោយគឺ ប្រហែលកៅសិបប្រាំបួនចុចប៉ែតសិបមួយភាគរយលើ Training កៅសិបប្រាំបីលើ Validation និងកៅសិបប្រាំមួយចុចហុកសិបប្រាំពីរលើ Test។ LoRA Fine-Tuning ទទួលបានជោគជ័យ ដោយ Train តែ Parameter មួយភាគតូច។"
+    },
+    {
+      "id": "l10",
+      "scene": "recap",
+      "text": "សូមចាំ៖ LoRA Freeze Weight ដើម ហើយ Train តែ A និង B។ នេះជាមេរៀនចុងក្រោយនៃសៀវភៅ Build a Large Language Model From Scratch។ អរគុណដែលបានរៀនជាមួយគ្នា!"
+    }
+  ]
+}

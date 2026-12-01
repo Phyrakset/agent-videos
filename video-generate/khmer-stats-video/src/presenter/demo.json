@@ -1,0 +1,100 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 269,
+  "script": "តើស្ថិតិជាអ្វី? ស្ថិតិគឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល ការវិភាគ និងការបង្ហាញទិន្នន័យ។",
+  "audio": "audio/presenter/narration.wav",
+  "segments": [
+    {
+      "id": "demo-01",
+      "text": "តើស្ថិតិជាអ្វី?",
+      "audio": "audio/presenter/demo-01.wav",
+      "startFrame": 0,
+      "speechDurationSeconds": 1.76,
+      "durationInFrames": 59,
+      "audioHash": "8e0ee2d13ab987df5fa530a81dc53e09f6db2ebbc65b24632dd86c504b1238e5"
+    },
+    {
+      "id": "demo-02",
+      "text": "ស្ថិតិគឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល",
+      "audio": "audio/presenter/demo-02.wav",
+      "startFrame": 59,
+      "speechDurationSeconds": 2.88,
+      "durationInFrames": 92,
+      "audioHash": "7c5e747f6d830c559aa4710ddec6085136b24250bae5b07d3edf4a6722970262"
+    },
+    {
+      "id": "demo-03",
+      "text": "ការវិភាគ និងការបង្ហាញទិន្នន័យ។",
+      "audio": "audio/presenter/demo-03.wav",
+      "startFrame": 151,
+      "speechDurationSeconds": 2.24,
+      "durationInFrames": 73,
+      "audioHash": "697b0aa40adab32fcdfa749998d5aef9856d25c33ba836a63a3fb7546cc99ac4"
+    }
+  ],
+  "events": [
+    {
+      "id": "question",
+      "startFrame": 0,
+      "endFrame": 59,
+      "behavior": "asking_question",
+      "expression": "curious",
+      "headMotion": "slight_tilt",
+      "layout": "full",
+      "overlay": "question_mark"
+    },
+    {
+      "id": "idea",
+      "startFrame": 59,
+      "endFrame": 112,
+      "behavior": "explaining",
+      "expression": "confident",
+      "headMotion": "subtle",
+      "layout": "lower_third",
+      "overlay": "lightbulb"
+    },
+    {
+      "id": "collect",
+      "startFrame": 112,
+      "endFrame": 151,
+      "behavior": "pointing_right",
+      "expression": "confident",
+      "headMotion": "subtle",
+      "layout": "split_left",
+      "overlay": "target"
+    },
+    {
+      "id": "analyze",
+      "startFrame": 151,
+      "endFrame": 224,
+      "behavior": "emphasizing",
+      "expression": "thoughtful",
+      "headMotion": "subtle",
+      "layout": "split_left",
+      "overlay": "target"
+    },
+    {
+      "id": "rest",
+      "startFrame": 224,
+      "endFrame": 269,
+      "behavior": "explaining",
+      "expression": "neutral",
+      "headMotion": "subtle",
+      "layout": "full",
+      "overlay": null
+    }
+  ],
+  "avatar": {
+    "mode": "generated-key-poses",
+    "identity": "images/my-profile.jpg",
+    "clips": [],
+    "poseSheet": "presenter/presenter-poses-v2.png",
+    "poseSheetHash": "87ef9f2ddb732ca32cc1819e57d9cb1677902d639d8cd0a8d5b520a0780853b2",
+    "lipSyncRequired": false
+  },
+  "voiceProfile": "src/short03voiced/voice-model.json",
+  "voiceSampleApproved": true,
+  "fullDemoPronunciationReviewed": false
+}

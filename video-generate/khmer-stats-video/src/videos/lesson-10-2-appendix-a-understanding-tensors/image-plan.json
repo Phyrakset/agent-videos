@@ -1,0 +1,170 @@
+{
+  "videoTitle": "Understanding Tensors",
+  "slug": "lesson-10-2-appendix-a-understanding-tensors",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Understanding Tensors",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Tensors are the core data structure in PyTorch",
+      "narration": "មេរៀន A ចុចពីរ៖ Understanding Tensors។ Tensor ជាទម្រង់ទិន្នន័យសំខាន់បំផុតក្នុង PyTorch។ តើវាទាក់ទងនឹង Scalar, Vector និង Matrix យ៉ាងណា?",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "Scalars, Vectors, Matrices, Tensors",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Scalar 0D, vector 1D, matrix 2D, then 3D and higher tensors",
+      "narration": "Tensor ជា Array ច្រើនវិមាត្រ។ Scalar ជា Tensor សូន្យវិមាត្រ, Vector ជាមួយវិមាត្រ, Matrix ជាពីរវិមាត្រ ហើយលើសពីនេះ យើងហៅជា Tensor បីវិមាត្រ ឬច្រើនជាងនេះ។",
+      "visual": "matrix",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-2-appendix-a-understanding-tensors/fig-a-6-tensor-ranks.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.6: tensors of rank 0, 1 and 2",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.6, p. 258",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 4.433333333333334,
+          "showFrom": "l02+6"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "Copy or Share? Creating Tensors From NumPy",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "torch.tensor copies; torch.from_numpy shares memory",
+      "narration": "យើងបង្កើត Tensor ដោយ torch.tensor ពី Python List ឬពី NumPy Array។ ប៉ុន្តែប្រយ័ត្ន៖ torch.tensor ចម្លងទិន្នន័យ ចំណែក torch.from_numpy ចែករំលែក Memory ជាមួយ NumPy Array។",
+      "visual": "compare",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l04",
+      "partTitle": "ary3d[0, 0, 0] = 999 → Which Tensor Changes?",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ បើយើងប្ដូរតម្លៃដំបូងក្នុង NumPy Array ទៅជា ប្រាំបួនរយកៅសិបប្រាំបួន តើ Tensor មួយណាប្ដូរតាម?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l05",
+      "partTitle": "from_numpy Sees the 999 · the Copy Does Not",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Shared memory changes with the array; the copy does not",
+      "narration": "ចម្លើយ៖ Tensor ពី from_numpy ប្ដូរទៅជា ប្រាំបួនរយកៅសិបប្រាំបួន ព្រោះវាប្រើ Memory ដដែល។ Tensor ពី torch.tensor នៅដដែល ព្រោះវាជាច្បាប់ចម្លង។",
+      "visual": "compare",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-2-appendix-a-understanding-tensors/docs-from-numpy-shares-memory.png",
+          "kind": "screenshot",
+          "purpose": "Official docs: from_numpy tensor and ndarray share the same memory",
+          "credit": "docs.pytorch.org · torch.from_numpy",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-10-2-appendix-a-understanding-tensors/docs-tensor-always-copies.png",
+          "kind": "screenshot",
+          "purpose": "Official docs: torch.tensor() always copies data",
+          "credit": "docs.pytorch.org · torch.Tensor",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l06",
+      "partTitle": "Tensor Data Types",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Python ints → int64, floats → float32 (enough precision, less memory); .to() converts",
+      "narration": "អំពី Data Type៖ ចំនួនគត់ពី Python ក្លាយជា int ហុកសិបបួន ហើយចំនួនទសភាគក្លាយជា float សាមសិបពីរ។ float សាមសិបពីរ មានភាពជាក់លាក់គ្រប់គ្រាន់សម្រាប់ Deep Learning និងសន្សំ Memory។ យើងប្ដូរ dtype ដោយ Method to។",
+      "visual": "compare",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l07",
+      "partTitle": "Common Tensor Operations",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "shape, reshape/view, T, matmul/@",
+      "narration": "ប្រតិបត្តិការញឹកញាប់៖ shape ប្រាប់ទំហំ, reshape ឬ view ប្ដូររាង, T បង្វិល Matrix ហើយ matmul ឬសញ្ញា at គុណ Matrix។",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l08",
+      "partTitle": "tensor2d @ tensor2d.T",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "(2×3)·(3×2) = (2×2): 14, 32, 32, 77",
+      "narration": "ឧទាហរណ៍ Matrix ពីរគុណបី មានជួរ មួយពីរបី និង បួនប្រាំប្រាំមួយ។ ពេលគុណជាមួយ Transpose របស់វា យើងបាន Matrix ពីរគុណពីរ៖ ដប់បួន សាមសិបពីរ សាមសិបពីរ និងចិតសិបប្រាំពីរ។",
+      "visual": "matrix",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l09",
+      "partTitle": "Tensors in a Nutshell",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Recap; next lesson: computation graphs",
+      "narration": "សូមចាំ៖ Tensor មានវិមាត្រ និង dtype, from_numpy ចែក Memory ហើយ matmul គុណ Matrix។ មេរៀនបន្ទាប់ យើងមើល Model ជា Computation Graph។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

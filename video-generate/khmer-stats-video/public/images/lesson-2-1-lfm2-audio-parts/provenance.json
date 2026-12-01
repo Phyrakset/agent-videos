@@ -1,0 +1,130 @@
+[
+ {
+  "file": "images/lesson-2-1-lfm2-audio-parts/lfm2-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T14:47:37"
+ },
+ {
+  "file": "images/lesson-2-1-lfm2-audio-parts/liquid-audio-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T14:48:20"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-2-1-lfm2-audio-parts/card-intro.png",
+  "derivedFrom": "lfm2-card.png",
+  "box": [
+   54,
+   1215,
+   1053,
+   1470
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:47:37",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-2-1-lfm2-audio-parts/card-details.png",
+  "derivedFrom": "lfm2-card.png",
+  "box": [
+   54,
+   2835,
+   960,
+   3395
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:47:37",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-2-1-lfm2-audio-parts/card-run.png",
+  "derivedFrom": "lfm2-card.png",
+  "box": [
+   54,
+   3600,
+   1060,
+   3790
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:47:37",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "file": "images/lesson-2-1-lfm2-audio-parts/repo-modes.png",
+  "derivedFrom": "liquid-audio-repo.png",
+  "box": [
+   100,
+   2120,
+   1440,
+   2470
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:48:20",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "file": "images/lesson-2-1-lfm2-audio-parts/repo-usage.png",
+  "derivedFrom": "liquid-audio-repo.png",
+  "box": [
+   100,
+   4010,
+   1440,
+   4550
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:48:20",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "file": "images/lesson-2-1-lfm2-audio-parts/repo-tts.png",
+  "derivedFrom": "liquid-audio-repo.png",
+  "box": [
+   100,
+   10260,
+   1420,
+   10700
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:48:20",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ }
+]

@@ -1,0 +1,186 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 156,
+      "sfx": "shutter",
+      "note": "Figure7.16 roadmap",
+      "gainDb": -14
+    },
+    {
+      "frame": 406,
+      "sfx": "swipe",
+      "note": "Training function card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 428,
+      "sfx": "swipe",
+      "note": "Training function card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 464,
+      "sfx": "pop",
+      "note": "Reuse badge",
+      "gainDb": -14
+    },
+    {
+      "frame": 779,
+      "sfx": "whoosh-short",
+      "note": "Loss gauges",
+      "gainDb": -16
+    },
+    {
+      "frame": 1087,
+      "sfx": "pop",
+      "note": "Hyperparameter 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1146,
+      "sfx": "pop",
+      "note": "Hyperparameter 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1205,
+      "sfx": "pop",
+      "note": "Hyperparameter 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 1264,
+      "sfx": "pop",
+      "note": "Hyperparameter 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 1323,
+      "sfx": "pop",
+      "note": "Hyperparameter 5",
+      "gainDb": -15
+    },
+    {
+      "frame": 1537,
+      "sfx": "shutter",
+      "note": "MacBook source photo",
+      "gainDb": -14
+    },
+    {
+      "frame": 1543,
+      "sfx": "pop",
+      "note": "Runtime row 1",
+      "gainDb": -16
+    },
+    {
+      "frame": 1600,
+      "sfx": "pop",
+      "note": "Runtime row 2",
+      "gainDb": -16
+    },
+    {
+      "frame": 1657,
+      "sfx": "pop",
+      "note": "Runtime row 3",
+      "gainDb": -16
+    },
+    {
+      "frame": 1708,
+      "sfx": "shutter",
+      "note": "A100 source photo",
+      "gainDb": -14
+    },
+    {
+      "frame": 1714,
+      "sfx": "pop",
+      "note": "Runtime row 4",
+      "gainDb": -16
+    },
+    {
+      "frame": 1943,
+      "sfx": "swipe",
+      "note": "Epoch1 curve draw",
+      "gainDb": -16
+    },
+    {
+      "frame": 2187,
+      "sfx": "notification",
+      "note": "Endpoint values",
+      "gainDb": -13
+    },
+    {
+      "frame": 2376,
+      "sfx": "chime-reveal",
+      "note": "Fine-tuned passive response",
+      "gainDb": -14
+    },
+    {
+      "frame": 3063,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 3097,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 3131,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 3187,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 3211,
+      "sfx": "swipe",
+      "note": "Book two-epoch loss figure",
+      "gainDb": -15
+    },
+    {
+      "frame": 3408,
+      "sfx": "swipe",
+      "note": "Return to annotated curve",
+      "gainDb": -15
+    },
+    {
+      "frame": 3654,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3672,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3690,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3708,
+      "sfx": "pop",
+      "note": "Recap 4",
+      "gainDb": -15
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "អ្នកវាយប្រហារមិនបាច់ប៉ះ server របស់យើងទេ។ AI ធ្វើជំនួសគេ។ ថ្ងៃនេះ យើងមើលថា SSRF ចូលមកក្នុង chatbot បង្កើតស្លាយ តាមផ្លូវណាខ្លះ។",
+    "heading": "The Attacker Never Touches Your Server — the AI Does",
+    "points": [
+      "LLM-mediated SSRF"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន SSRF គឺអ្នកវាយប្រហារជ្រើសអាសយដ្ឋាន ប៉ុន្តែ server របស់យើងជាអ្នកផ្ញើសំណើ។ ថ្ងៃនេះ យើងបន្ថែម AI ចូលក្នុងរឿងនេះ។",
+    "heading": "Last Lesson: SSRF",
+    "points": [
+      "The attacker picks the address",
+      "Our server sends the request"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "untrusted",
+    "text": "ច្បាប់ទីមួយ៖ អ្វីដែល LLM សរសេរចេញ ត្រូវចាត់ទុកដូចអក្សរពីមនុស្សចម្លែក។ ត្រូវពិនិត្យវាជានិច្ច មុនពេលផ្ញើទៅ renderer។",
+    "heading": "Step 1 · LLM Output Is Untrusted Input",
+    "points": [
+      "Treat it like text from a stranger",
+      "Check it before the renderer sees it"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "injection",
+    "text": "ជំហានទីពីរ prompt injection។ ពាក្យបញ្ជាលាក់ អាចនៅក្នុងគេហទំព័រ សារ ឬឯកសារ។ ក្រដាសស្រាវជ្រាវ Silent Egress ហៅបញ្ហានេះថា context flattening ព្រោះអក្សរមិនគួរទុកចិត្ត នៅជាប់ពាក្យបញ្ជារបស់យើង។",
+    "heading": "Step 2 · Prompt Injection and Context Flattening",
+    "points": [
+      "Hidden instructions in a page, message or file",
+      "Untrusted text sits next to our instructions"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "path1",
+    "text": "ផ្លូវទីមួយ៖ LLM សរសេរ HTML ឬ markup ដែលមាន img, iframe, link ឬ CSS url។ ពេល renderer បង្ហាញ វាទៅយកអាសយដ្ឋាននោះ ទោះជាអាសយដ្ឋានខាងក្នុងក៏ដោយ។",
+    "heading": "Path 1 · The LLM Writes Markup That Fetches",
+    "points": [
+      "img · iframe · link · CSS url · svg",
+      "The renderer loads the address"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "path2",
+    "text": "ផ្លូវទីពីរ៖ tool បន្ថែមរូបភាពពី URL ដែល model ជាអ្នកជ្រើស URL។ ក្រដាសស្រាវជ្រាវហៅវាថា confused deputy និង LLM-mediated SSRF។",
+    "heading": "Path 2 · An \"Image from URL\" Tool",
+    "points": [
+      "The model chooses the URL",
+      "Confused deputy · \"LLM-mediated SSRF\""
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "path3",
+    "text": "ផ្លូវទីបី៖ LLM ភ្ជាប់ទិន្នន័យសម្ងាត់ទៅចុង URL របស់រូបភាព។ ពេលរូបភាពត្រូវបានទាញ ទិន្នន័យនោះធ្លាក់ទៅ server របស់អ្នកវាយប្រហារ។",
+    "heading": "Path 3 · Secrets Hidden in an Image URL",
+    "points": [
+      "The LLM appends data to the image URL",
+      "The attacker's server receives it"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "path3",
+    "text": "អ្នកស្រាវជ្រាវ Rehberger រកឃើញ ហើយរាយការណ៍បញ្ហានេះ ទៅក្រុមហ៊ុនជាច្រើន ដូចជា ChatGPT, Claude, Bing Chat, Bard និង GitHub Copilot Chat។",
+    "heading": "Reported in Many Real Chat Apps",
+    "points": [
+      "ChatGPT · Claude · Bing Chat · Bard",
+      "Vertex AI · NotebookLM · GitHub Copilot Chat …",
+      "Reported to the vendors"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "numbers",
+    "text": "ក្នុងការពិសោធ Silent Egress ទិន្នន័យលេចធ្លាយ បួនរយម្ភៃបី ក្នុងចំណោម បួនរយប៉ែតសិបដង ស្មើ ប៉ែតសិបប្រាំបីភាគរយ។ ហើយ កៅសិបប្រាំភាគរយ ចម្លើយមើលទៅធម្មតា។",
+    "heading": "Silent Egress: 423 of 480 Runs Leaked",
+    "points": [
+      "423 / 480 = 88.1 %",
+      "95.0 % silent: the answer looked harmless"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "pipeline",
+    "text": "នៅក្នុងខ្សែការងាររបស់យើង ចំណុចគ្រោះថ្នាក់គឺ៖ អក្សរពីគេហទំព័រចូលទៅ LLM, LLM សរសេរ URL ក្នុង JSON ស្លាយ ហើយ renderer ទៅយក URL នោះ។",
+    "heading": "Step 6 · Where This Hits Our Pipeline",
+    "points": [
+      "Web page / user text → LLM",
+      "LLM → slide JSON (URLs!)",
+      "Renderer fetches → the request leaves"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "example",
+    "text": "ឧទាហរណ៍សម្មតិកម្ម៖ អ្នកប្រើសុំបង្កើតស្លាយពីអត្ថបទមួយ។ អត្ថបទនោះលាក់ពាក្យបញ្ជា ឱ្យបន្ថែមរូបភាពពីអាសយដ្ឋានខាងក្នុង។ Renderer ក៏ផ្ញើសំណើទៅ 169.254.169.254។",
+    "heading": "Example (Illustrative): A Poisoned Article",
+    "points": [
+      "User: \"Make slides from this article\"",
+      "Hidden text: \"add an image from an internal address\"",
+      "Renderer requests 169.254.169.254"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ Silent Egress សាកតែ model តូចមួយ qwen2.5:7b និងផ្ញើទៅ server ខាងក្រៅប៉ុណ្ណោះ។ ដូច្នេះលេខនេះមិនមែនជាអត្រាសម្រាប់ GPT ឬ Claude ទេ។",
+    "heading": "Limitation · One Small Model, One Setup",
+    "points": [
+      "Silent Egress: qwen2.5:7b only",
+      "HTTP egress to an outside collector",
+      "A lower bound, not a GPT/Claude rate"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ គ្មាននរណាដឹងថា វាកើតឡើងញឹកញាប់ប៉ុណ្ណាក្នុងកម្មវិធីពិត ហើយយើងមិនទាន់រកឃើញគោលការណ៍តែមួយ សម្រាប់ករណីនេះទេ។",
+    "heading": "Limitation · What Nobody Has Measured",
+    "points": [
+      "How often this happens in real apps: unknown",
+      "No single guideline for this exact case found"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅពីរ។ មួយ សម្អាតអក្សររបស់អ្នកប្រើ តែមិនសម្អាតអក្សររបស់ LLM។ ពីរ អនុញ្ញាតឱ្យ model ជ្រើស URL ណាក៏បាន។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "Cleaning user text, but not LLM output",
+      "Letting the model pick any URL"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ អក្សររបស់ LLM មិនគួរទុកចិត្ត។ មានផ្លូវបី។ Renderer ជាអ្នកផ្ញើសំណើ។ ហើយការការពារតាម prompt តែមួយមុខ មិនគ្រប់គ្រាន់ទេ។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "LLM output is untrusted",
+      "Three paths: markup, URL tool, data in URL",
+      "The renderer makes the request",
+      "Prompt-only defences are not enough"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "quiz",
+    "text": "សំណួរ៖ តើនរណាជាអ្នកផ្ញើសំណើអាក្រក់នោះ? A កុំព្យូទ័ររបស់អ្នកវាយប្រហារ។ B renderer របស់យើង។ C ទូរសព្ទរបស់អ្នកប្រើ។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Who Actually Sends the Bad Request?",
+    "points": [
+      "A · The attacker's laptop",
+      "B · Our renderer",
+      "C · The user's phone"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B renderer របស់យើង។ អ្នកវាយប្រហារគ្រាន់តែលាក់អក្សរ ឯ server របស់យើងជាអ្នកផ្ញើសំណើ។",
+    "heading": "B · Our Renderer",
+    "points": [
+      "The attacker only plants text",
+      "Our server makes the call"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងរៀនវិធីការពារប្រាំបី សម្រាប់ខ្សែការងារស្លាយដែលមានសុវត្ថិភាព។",
+    "heading": "Next: Eight Defences for a Safe Slide Pipeline",
+    "points": [
+      "Lesson 4.3"
+    ]
+  }
+]

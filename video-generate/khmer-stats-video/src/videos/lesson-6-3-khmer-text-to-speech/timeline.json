@@ -1,0 +1,230 @@
+{
+ "id": "lesson-6-3-khmer-text-to-speech",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6404,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "សំឡេងដែលអ្នកកំពុងស្តាប់ឥឡូវនេះ ជាសំឡេងខ្មែរដែល AI បង្កើត ពីសំឡេងដែលបានអនុញ្ញាត។ តើវាធ្វើយ៉ាងដូចម្តេច? ថ្ងៃនេះ យើងរៀនពី Khmer text-to-speech។",
+   "startFrame": 0,
+   "durationFrames": 382,
+   "speechFrames": 376,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "មេរៀនមុន AI ស្តាប់ខ្មែរ ហើយសរសេរជាអក្សរ។ ថ្ងៃនេះ យើងធ្វើផ្ទុយវិញ៖ ពីអក្សរខ្មែរ ទៅជាសំឡេងខ្មែរ។",
+   "startFrame": 382,
+   "durationFrames": 257,
+   "speechFrames": 251,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ជំហានទីមួយ ជម្រើសសំឡេងខ្មែរ៖ VoxCPM2 មានខ្មែរក្នុងចំណោមសាមសិបភាសា។ MMS-TTS តូច តែមិនអាចប្រើពាណិជ្ជកម្ម។ Azure មានសំឡេងខ្មែរពីរ ឯ Google Cloud TTS មិនទាន់មានទេ។",
+   "startFrame": 639,
+   "durationFrames": 434,
+   "speechFrames": 428,
+   "scene": "options",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ៖ VoxCPM2 មានប៉ារ៉ាម៉ែត្រពីរពាន់លាន ហើយរៀនពីសំឡេងពហុភាសា ច្រើនជាងពីរលានម៉ោង។ វាបង្កើតសំឡេងគុណភាព សែសិបប្រាំបីគីឡូហឺត។",
+   "startFrame": 1073,
+   "durationFrames": 347,
+   "speechFrames": 341,
+   "scene": "vox",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ក្នុងការតេស្តផ្ទៃក្នុងរបស់ពួកគេ VoxCPM2 មាន CER ខ្មែរ ពីរក្បៀសសូន្យប្រាំភាគរយ ធៀបនឹង model ផ្សេង ចិតសិបប្រាំភាគរយ។ នេះជាការរាយការណ៍ខ្លួនឯង។",
+   "startFrame": 1420,
+   "durationFrames": 380,
+   "speechFrames": 374,
+   "scene": "vox",
+   "pose": 4,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ជំហានទីបី៖ zero-shot គឺប្រើ model ដើមដោយផ្ទាល់។ LoRA គឺហ្វឹកហាត់ផ្នែកបន្ថែមតូចមួយ។ README និយាយថា អាចប្រើសំឡេងត្រឹមតែប្រាំ ទៅដប់នាទី។",
+   "startFrame": 1800,
+   "durationFrames": 363,
+   "speechFrames": 357,
+   "scene": "lora",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ជំហានទីបួន៖ ក្រដាសស្រាវជ្រាវមួយ បាន fine-tune VoxCPM2 ជាភាសាខ្មែរ ដោយ LoRA។ ក្រោយសម្អាត ពួកគេមានប្រយោគខ្មែរ បីពាន់ប្រាំពីររយដប់ប្រាំពីរ ស្មើបីក្បៀសបីម៉ោង។",
+   "startFrame": 2163,
+   "durationFrames": 420,
+   "speechFrames": 414,
+   "scene": "paper",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "លទ្ធផល៖ ពិន្ទុស្តាប់ MOS ឡើងពីបីក្បៀសប៉ែតសិបប្រាំ ទៅបួនក្បៀសម្ភៃបី។ ការបញ្ចេញសំឡេងក៏ប្រសើរឡើងដែរ។ ការហ្វឹកហាត់ចំណាយប្រហែលពីរម៉ោងកន្លះ លើ GPU មួយ។",
+   "startFrame": 2583,
+   "durationFrames": 396,
+   "speechFrames": 390,
+   "scene": "paper",
+   "pose": 4,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំ ការថតសំឡេង៖ Microsoft ណែនាំសំឡេងច្រើនជាងសាមសិបនាទី ឬប្រយោគបីរយ។ ប្រយោគនីមួយៗពីរ ទៅដប់ប្រាំវិនាទី ក្នុងបន្ទប់ស្ងាត់។",
+   "startFrame": 2979,
+   "durationFrames": 350,
+   "speechFrames": 344,
+   "scene": "record",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំមួយ ច្បាប់សរសេរអត្ថបទ៖ សរសេរលេខជាពាក្យ ហើយសម្អាតអក្សរខ្មែរជាមុន ឧទាហរណ៍ដោយឧបករណ៍ tha។",
+   "startFrame": 3329,
+   "durationFrames": 265,
+   "speechFrames": 259,
+   "scene": "script",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំពីរ សីលធម៌៖ ចម្លងសំឡេងបាន លុះត្រាតែម្ចាស់សំឡេងអនុញ្ញាត។ ឆានែលនេះប្រើសំឡេងដែលបានអនុញ្ញាតតែប៉ុណ្ណោះ។",
+   "startFrame": 3594,
+   "durationFrames": 300,
+   "speechFrames": 294,
+   "scene": "ethics",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "តោះគណនា៖ បីក្បៀសបីម៉ោង ស្មើមួយម៉ឺនមួយពាន់ប្រាំបីរយប៉ែតសិបវិនាទី ចែកនឹងប្រយោគ បានប្រហែលបីវិនាទីក្នុងមួយប្រយោគ។ ហើយប្រយោគបីរយ គុណប្រាំវិនាទី ប្រហែលម្ភៃប្រាំនាទី។",
+   "startFrame": 3894,
+   "durationFrames": 434,
+   "speechFrames": 428,
+   "scene": "example",
+   "pose": 2,
+   "effect": "paper-cutout"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ ទិន្នន័យខ្មែររបស់ក្រដាសនោះ ជាទិន្នន័យឯកជន។ MOS ជាពិន្ទុស្តាប់ មិនមែនតេស្តពាក្យទេ។ ហើយសំឡេងខ្មែររបស់យើង នៅតែត្រូវការការពិនិត្យដោយមនុស្ស។",
+   "startFrame": 4328,
+   "durationFrames": 396,
+   "speechFrames": 390,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "កំហុសទូទៅបី។ មួយ ថតក្នុងបន្ទប់មានសំឡេងរំខាន។ ពីរ ដាក់លេខជំនួសពាក្យ។ បី ចម្លងសំឡេងដោយគ្មានការអនុញ្ញាត។",
+   "startFrame": 4724,
+   "durationFrames": 276,
+   "speechFrames": 270,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ចងចាំ៖ VoxCPM2 គាំទ្រខ្មែរ។ LoRA ជាមួយសំឡេងប្រហែលបីម៉ោង ជួយបាន។ ត្រូវការប្រយោគស្អាតបីរយឡើង។ សម្អាតអក្សរ ហើយសុំការអនុញ្ញាត។",
+   "startFrame": 5000,
+   "durationFrames": 333,
+   "speechFrames": 327,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "សំណួរ៖ ក្រដាសស្រាវជ្រាវ LoRA ប្រើសំឡេងខ្មែរប៉ុន្មាន? A ប្រហែលបីក្បៀសបីម៉ោង។ B ប្រហែលបីរយម៉ោង។ C ប្រហែលបីពាន់ម៉ោង។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5333,
+   "durationFrames": 360,
+   "speechFrames": 354,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5693,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5795,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ចម្លើយគឺ A ប្រហែលបីក្បៀសបីម៉ោង ពីប្រយោគបីពាន់ប្រាំពីររយដប់ប្រាំពីរ។ ទិន្នន័យតិច តែលទ្ធផលល្អប្រសើរច្បាស់។",
+   "startFrame": 5837,
+   "durationFrames": 284,
+   "speechFrames": 278,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "AI មានត្រចៀក និងសំឡេងហើយ។ មេរៀនបន្ទាប់ យើងភ្ជាប់វាទាំងអស់ ទៅជាជំនួយការសំឡេងខ្មែរពេញលេញ។",
+   "startFrame": 6121,
+   "durationFrames": 238,
+   "speechFrames": 232,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "lesson-4-2-layer-normalization",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3958,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 4.2៖ Normalizing Activations with Layer Normalization។ ធ្វើយ៉ាងណាឲ្យ Training មានស្ថេរភាព និងលឿនជាងមុន?",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal spirit level",
+   "startFrame": 0,
+   "speechFrames": 239,
+   "durationFrames": 245
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "Deep Neural Networks ច្រើនស្រទាប់ អាចជួបបញ្ហា Vanishing ឬ Exploding Gradients ដែលធ្វើឲ្យ Training មិនស្ថេរ។",
+   "scene": "why",
+   "pose": 2,
+   "effect": "gradient bars wobble",
+   "startFrame": 245,
+   "speechFrames": 234,
+   "durationFrames": 240
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "Layer Normalization ឬ LayerNorm កែ Outputs នៃស្រទាប់មួយ ឲ្យមាន Mean ស្មើ 0 និង Variance ស្មើ 1។",
+   "scene": "why",
+   "pose": 2,
+   "effect": "#13 magazine-cover LayerNorm",
+   "startFrame": 485,
+   "speechFrames": 214,
+   "durationFrames": 220
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ក្នុង GPT វាត្រូវដាក់មុន និងក្រោយ Multi-Head Attention ក្នុង Transformer Block ហើយមុន Output Layer ចុងក្រោយ។",
+   "scene": "why",
+   "pose": 3,
+   "effect": "placement map",
+   "startFrame": 705,
+   "speechFrames": 232,
+   "durationFrames": 238
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ឧទាហរណ៍៖ Batch មាន 2 Inputs ដែលមាន 5 Features ឆ្លងកាត់ Linear Layer និង ReLU ទៅជា 6 Outputs។",
+   "scene": "demo",
+   "pose": 2,
+   "effect": "#11 paper-cutout layer",
+   "startFrame": 943,
+   "speechFrames": 211,
+   "durationFrames": 217
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ReLU ប្ដូរតម្លៃអវិជ្ជមានទៅជា 0។ ជួរដេកទីមួយមាន 0 ចំនួនបី។",
+   "scene": "demo",
+   "pose": 2,
+   "effect": "zeros pop",
+   "startFrame": 1160,
+   "speechFrames": 117,
+   "durationFrames": 123
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "Mean របស់ជួរដេកទីមួយគឺ 0.1324 និង Variance គឺ 0.0231។ ជួរដេកទីពីរមាន Mean 0.2170 និង Variance 0.0398។",
+   "scene": "demo",
+   "pose": 3,
+   "effect": "#8 growth-curve mean line",
+   "startFrame": 1283,
+   "speechFrames": 225,
+   "durationFrames": 231
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "demo",
+   "pose": 4,
+   "effect": "reading: dim=-1 per row",
+   "startFrame": 1514,
+   "durationFrames": 120,
+   "text": ""
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "សាកទាយ៖ ក្រោយដក Mean ហើយចែកនឹង Standard Deviation តើជួរដេកនីមួយៗមាន Mean និង Variance ប៉ុន្មាន?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1634,
+   "speechFrames": 202,
+   "durationFrames": 208
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think",
+   "startFrame": 1842,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 1944,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ចម្លើយ៖ Mean 0 និង Variance 1។ ឧទាហរណ៍ 0.2260 ក្លាយជា 0.6159 ហើយ 0 ក្លាយជា −0.8719។",
+   "scene": "predict",
+   "pose": 1,
+   "effect": "bars recenter",
+   "startFrame": 1986,
+   "speechFrames": 188,
+   "durationFrames": 194
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "យើងដាក់គំនិតនេះក្នុង Class LayerNorm។ eps តូចមួយ 1e-5 ត្រូវបូកនឹង Variance ដើម្បីជៀសវាងការចែកនឹងសូន្យ។",
+   "scene": "cls",
+   "pose": 2,
+   "effect": "#18 digital-zoom eps",
+   "startFrame": 2180,
+   "speechFrames": 202,
+   "durationFrames": 208
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "LayerNorm មាន Trainable Parameters ពីរ៖ scale និង shift។ ដំបូង scale = 1 និង shift = 0 ដូច្នេះគ្មានឥទ្ធិពលទេ។",
+   "scene": "cls",
+   "pose": 2,
+   "effect": "dials",
+   "startFrame": 2388,
+   "speechFrames": 241,
+   "durationFrames": 247
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ពេល Training Model អាចកែ scale និង shift បើវាជួយឲ្យ Model ធ្វើការល្អជាងលើ Data របស់វា។",
+   "scene": "cls",
+   "pose": 3,
+   "effect": "dials turn",
+   "startFrame": 2635,
+   "speechFrames": 186,
+   "durationFrames": 192
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "យើងប្រើ unbiased=False ពោលគឺចែកនឹង n មិនមែន n − 1 ដើម្បីត្រូវគ្នានឹង GPT-2 ដើម។ ពេល n = 768 ភាពខុសគ្នាតិចតួចណាស់។",
+   "scene": "cls",
+   "pose": 3,
+   "effect": "n vs n-1",
+   "startFrame": 2827,
+   "speechFrames": 223,
+   "durationFrames": 229
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "cls",
+   "pose": 4,
+   "effect": "reading: variance 0.9995 due to eps",
+   "startFrame": 3056,
+   "durationFrames": 120,
+   "text": ""
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "LayerNorm ខុសពី Batch Normalization៖ វា Normalize តាម Features នៃ Input នីមួយៗ ដូច្នេះមិនពឹងលើទំហំ Batch ឡើយ។",
+   "scene": "compare",
+   "pose": 1,
+   "effect": "#7 zoom-portal row vs column",
+   "startFrame": 3176,
+   "speechFrames": 237,
+   "durationFrames": 243
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "compare",
+   "pose": 4,
+   "effect": "reading: LayerNorm vs BatchNorm contrast",
+   "startFrame": 3419,
+   "durationFrames": 162,
+   "text": ""
+  },
+  {
+   "id": "h06",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 3581,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 4.3 Implementing a Feed Forward Network with GELU Activations។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 3719,
+   "speechFrames": 188,
+   "durationFrames": 194
+  }
+ ]
+}

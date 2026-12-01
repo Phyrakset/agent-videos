@@ -1,0 +1,119 @@
+{
+  "id": "lesson-2-3-audio-model-fine-tuning",
+  "title": "Fine-Tuning a Small Audio Model",
+  "source": "AI Voice and Smart Slides",
+  "status": "standing-approval-unattended-series (user 2026-11-24); pronunciation review pending",
+  "voice": "authorized VoxCPM2 only via harness narration worker",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "Model និយាយបានហើយ ប៉ុន្តែវាមិនស្គាល់ផលិតផលរបស់យើងទេ។ តើយើងបង្រៀនវាដោយរបៀបណា? ថ្ងៃនេះ យើងរៀនពី fine-tuning audio model តូចមួយ។"
+    },
+    {
+      "id": "l02",
+      "scene": "recap",
+      "text": "មេរៀនមុន យើងប្រៀបធៀប LFM2, LFM2.5 និង LFM3 ហើយរៀនអានលេខ benchmark ដោយស្មោះត្រង់។ ថ្ងៃនេះ យើងកែ model ឱ្យសមនឹងការងាររបស់យើង។"
+    },
+    {
+      "id": "l03",
+      "scene": "what",
+      "text": "Fine-tuning គឺបន្តបង្ហាត់ model ដែលមានស្រាប់ លើទិន្នន័យតូច និងជាក់លាក់។ Full fine-tune កែ weights ទាំងអស់ ឯ LoRA បង្ហាត់តែផ្នែកបន្ថែមតូចមួយ។"
+    },
+    {
+      "id": "l04",
+      "scene": "prompt",
+      "text": "មុននឹង fine-tune សូមសាក system prompt សិន។ ការជ្រើសសំឡេង ឬការងារ តាម prompt មិនចំណាយអ្វីទេ។ Fine-tune តែពេល prompt មិនគ្រប់គ្រាន់។"
+    },
+    {
+      "id": "l05",
+      "scene": "data",
+      "text": "ទិន្នន័យត្រូវរៀបជា ChatMessage។ សារនីមួយៗមាន segment អត្ថបទ segment សំឡេង ឬ segment លាយទាំងពីរ។ README ពន្យល់ជំហានបី៖ map ទៅ ChatMessage, ប្រើ ChatMapper និងបង្ហាត់។"
+    },
+    {
+      "id": "l06",
+      "scene": "jenny",
+      "text": "ឧទាហរណ៍ក្នុង repo ប្រើ Jenny TTS dataset៖ system prompt សុំសំឡេងស្ត្រីអៀរឡង់ user ផ្តល់អត្ថបទ ហើយ assistant ជាសំឡេង។ ជួរដែលវែងជាង ពីររយហាសិបប្រាំមួយ tokens ត្រូវរំលង មួយរយហុកសិបបីជួរ។"
+    },
+    {
+      "id": "l07",
+      "scene": "commands",
+      "text": "ដំណើរការមានតែពីរ command៖ ទីមួយ preprocess_jenny_tts ដើម្បីរៀបចំទិន្នន័យ ទីពីរ train ដើម្បីបង្ហាត់។"
+    },
+    {
+      "id": "l08",
+      "scene": "settings",
+      "text": "នេះជា settings លំនាំដើមក្នុង train.py៖ context ពីររយហាសិបប្រាំមួយ, batch ហុកសិបបួន, ប្រាំពាន់ steps, warmup ពីររយហាសិប និង learning rate មួយ គុណដប់ស្វ័យគុណដកបួន។"
+    },
+    {
+      "id": "l09",
+      "scene": "settings",
+      "text": "នៅក្នុង trainer ប្រើ optimizer AdamW, learning rate ឡើងបន្តិចម្តងៗ ហើយធ្លាក់តាម cosine, គណនាជា bf16 និងអាចប្រើ GPU ច្រើនជាមួយ DDP។"
+    },
+    {
+      "id": "l10",
+      "scene": "full",
+      "text": "ចំណុចសំខាន់៖ trainer ផ្លូវការនេះ ជា full fine-tune គឺកែ weights ទាំងអស់។ វាមិនមាន LoRA ទេ។"
+    },
+    {
+      "id": "l11",
+      "scene": "community",
+      "text": "ឧទាហរណ៍ពិតមួយពីសហគមន៍ មិនមែនពី Liquid AI ទេ៖ គេប្រើឧទាហរណ៍ បីពាន់សម្រាប់បង្ហាត់ និងបួនរយសម្រាប់វាយតម្លៃ លើ GPU RTX 4090 ពីរ ប្រហែលម្ភៃមួយនាទី ជាមួយ trainer ផ្លូវការ។"
+    },
+    {
+      "id": "l12",
+      "scene": "community",
+      "text": "លទ្ធផល៖ ប្រហែលកៅសិបប្រាំពីរភាគរយ លើថ្នាក់ទាំងប្រាំ ក្នុង eval set របស់អ្នកនិពន្ធផ្ទាល់។ នេះបង្ហាញថា fine-tune តូចមួយ អាចធ្វើបាន ក្នុងពេលខ្លី។"
+    },
+    {
+      "id": "l13",
+      "scene": "khmer",
+      "text": "ប៉ុន្តែការបង្រៀនភាសាថ្មី ដូចជាខ្មែរ ជាគម្រោងធំ។ វាត្រូវការទិន្នន័យច្រើនជាងនេះឆ្ងាយ ហើយត្រូវពិនិត្យ tokenizer, encoder និង codec ជាមុនសិន។ យើងនឹងរៀនរឿងនេះក្នុងជំពូកទីប្រាំមួយ។"
+    },
+    {
+      "id": "l14",
+      "scene": "example",
+      "text": "តោះគណនាពិនិត្យ card។ ប្រាំពីររយ steps គុណ batch ប្រាំបី ស្មើ ប្រាំពាន់ប្រាំមួយរយ ឧទាហរណ៍។ ចែកនឹងបីពាន់ ប្រហែល មួយក្បៀសប្រាំបួនជុំ ប៉ុន្តែ card សរសេរថា ប្រហែលបីក្បៀសប្រាំ epochs។ លេខនេះមិនស៊ីគ្នាទេ។"
+    },
+    {
+      "id": "l15",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីមួយ៖ ឯកសារមិនបានប្រាប់ថា ត្រូវការ GPU memory ប៉ុន្មានទេ។ ហើយ full fine-tune ត្រូវការ memory ច្រើនជាង LoRA។"
+    },
+    {
+      "id": "l16",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីពីរ៖ ក្នុងឧទាហរណ៍សហគមន៍ សំឡេងបង្ហាត់ទាំងអស់ ជាសំឡេងសំយោគ ហើយមិនទាន់សាកលើសំឡេងមនុស្សពិត។ វាជាភាសាអង់គ្លេសតែប៉ុណ្ណោះ។"
+    },
+    {
+      "id": "l17",
+      "scene": "limits",
+      "text": "ដែនកំណត់ទីបី៖ settings អាចត្រូវកែសម្រាប់ទិន្នន័យរបស់យើង ហើយ model ដែល fine-tune ទទួលអាជ្ញាប័ណ្ណ LFM Open License ពី model ដើម។"
+    },
+    {
+      "id": "l18",
+      "scene": "mistakes",
+      "text": "កំហុសទូទៅបី។ មួយ fine-tune មុនសាក prompt។ ពីរ ដាក់ឧទាហរណ៍វែងពេក ដែលត្រូវរំលង។ បី ជឿលើលេខវាយតម្លៃតែមួយ ដោយមិនពិនិត្យ។"
+    },
+    {
+      "id": "l19",
+      "scene": "recap2",
+      "text": "ចងចាំ៖ សាក prompt មុន។ ទិន្នន័យជា ChatMessage។ Command ពីរ។ Full fine-tune។ ឧទាហរណ៍ម្ភៃមួយនាទី។ ហើយភាសាខ្មែរជាគម្រោងធំ។"
+    },
+    {
+      "id": "l20",
+      "scene": "quiz",
+      "text": "សំណួរ៖ តើ trainer ផ្លូវការរបស់ liquid-audio ប្រើ LoRA ឬទេ? A ប្រើ។ B មិនប្រើទេ វាជា full fine-tune។ សូមគិតមុនជ្រើសរើស។"
+    },
+    {
+      "id": "l21",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ B។ Trainer ផ្លូវការ បង្ហាត់ weights ទាំងអស់ ដូច្នេះវាត្រូវការ memory ច្រើនជាង LoRA។"
+    },
+    {
+      "id": "l22",
+      "scene": "next",
+      "text": "មេរៀនបន្ទាប់ យើងចូលជំពូកទីបី៖ chatbot AI បង្កើតស្លាយ PowerPoint ដោយរបៀបណា។"
+    }
+  ]
+}

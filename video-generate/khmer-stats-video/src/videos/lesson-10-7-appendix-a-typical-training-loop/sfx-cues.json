@@ -1,0 +1,186 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 390,
+      "sfx": "pop",
+      "note": "Setup step 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 424,
+      "sfx": "pop",
+      "note": "Setup step 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 458,
+      "sfx": "pop",
+      "note": "Setup step 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 517,
+      "sfx": "shutter",
+      "note": "Docs: SGD",
+      "gainDb": -10
+    },
+    {
+      "frame": 664,
+      "sfx": "pop",
+      "note": "Loop step 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 703,
+      "sfx": "pop",
+      "note": "Loop step 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 742,
+      "sfx": "pop",
+      "note": "Loop step 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 780,
+      "sfx": "pop",
+      "note": "Loop step 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 819,
+      "sfx": "pop",
+      "note": "Loop step 5",
+      "gainDb": -15
+    },
+    {
+      "frame": 882,
+      "sfx": "shutter",
+      "note": "Docs: zero_grad",
+      "gainDb": -10
+    },
+    {
+      "frame": 1187,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1221,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1255,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1311,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1395,
+      "sfx": "pop",
+      "note": "Gradients add up",
+      "gainDb": -14
+    },
+    {
+      "frame": 1428,
+      "sfx": "swipe",
+      "note": "Gradient reset starts",
+      "gainDb": -14
+    },
+    {
+      "frame": 1524,
+      "sfx": "shutter",
+      "note": "Docs: grad accumulates",
+      "gainDb": -10
+    },
+    {
+      "frame": 1663,
+      "sfx": "whoosh-short",
+      "note": "train vs eval cards",
+      "gainDb": -15
+    },
+    {
+      "frame": 1901,
+      "sfx": "shutter",
+      "note": "Docs: Module.training",
+      "gainDb": -10
+    },
+    {
+      "frame": 2076,
+      "sfx": "tick",
+      "note": "Loss bar 1",
+      "gainDb": -14
+    },
+    {
+      "frame": 2109,
+      "sfx": "tick",
+      "note": "Loss bar 2",
+      "gainDb": -14
+    },
+    {
+      "frame": 2142,
+      "sfx": "tick",
+      "note": "Loss bar 3",
+      "gainDb": -14
+    },
+    {
+      "frame": 2176,
+      "sfx": "tick",
+      "note": "Loss bar 4",
+      "gainDb": -14
+    },
+    {
+      "frame": 2209,
+      "sfx": "tick",
+      "note": "Loss bar 5",
+      "gainDb": -14
+    },
+    {
+      "frame": 2242,
+      "sfx": "tick",
+      "note": "Loss bar 6",
+      "gainDb": -14
+    },
+    {
+      "frame": 2408,
+      "sfx": "chime-reveal",
+      "note": "100% accuracy",
+      "gainDb": -13
+    },
+    {
+      "frame": 2816,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2834,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2852,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

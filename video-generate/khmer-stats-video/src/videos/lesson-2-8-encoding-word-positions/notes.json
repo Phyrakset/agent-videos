@@ -1,0 +1,153 @@
+{
+ "lesson": "Lesson 2.8",
+ "title": "Encoding Word Positions",
+ "comp": "Lesson28EncodingWordPositions",
+ "section": "§2.8 Encoding word positions",
+ "pages": "print pp. 43–49, PDF pp. 65–71",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-2-8-encoding-word-positions/calc-l28.py",
+ "calcOut": "vocab 50257\n[[40, 367, 2885, 1464], [1807, 3619, 402, 271], [10899, 2138, 257, 7026], [15632, 438, 2016, 257], [922, 5891, 1576, 438], [568, 340, 373, 645], [1049, 5975, 284, 502], [284, 3285, 326, 11]] (8, 4)\n(8, 4, 256) (4, 256) (8, 4, 256)\nparams tok 12865792 pos 1024\n[1.3, -0.1, 0.1] [0.9, -0.3, 0.8]\nrow0 ['I', ' H', 'AD', ' always']\n[0, 1, 2, 3]",
+ "identity": "“Concert Seat Tickets”: plum-night background with a grid motif. Tokens are amber tickets and positions are teal dashed seat stubs. Relative distance is shown as pink arcs.",
+ "interaction": "Predict: does “man” at pos 0 and at pos 2 get the same Token Embedding? (3.4 s think ring, cursor press with snap zoom, then the answer: same, because the lookup uses only the Token ID.) Then an illustrative 3-D sum shows the two Input Embeddings now differ. Quick Check: (8, 4, 256) + (4, 256) → ? (3.6 s think, select, then the answer (8, 4, 256), with the positional plate dropping into all 8 samples).",
+ "effects": [
+  "#9 Studio Reveal (title)",
+  "#13 Magazine Cover (term line)",
+  "#11 Paper Cutout (ticket tokens)",
+  "#3 Frame Escape (word-order swap)",
+  "#4 Snap Zoom (selections and differing sums)",
+  "#7 Zoom Portal (Absolute / Relative doors)",
+  "#14 Liquid Glass (learned vs fixed cards)",
+  "#18 Digital Zoom (code card)",
+  "#12 Dolly Zoom (8 × 4 × 256 depth stack)",
+  "#15 Zoom Through Cut (Chapter 2 pipeline)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 2.7 used a walnut card-catalog look with a ring motif and a pick-the-row lookup. This lesson uses a plum ticket and seat look with a grid motif and a two-door contrast. The predict-then-sum interaction resolves the problem the lesson opens with, and the second interaction is a shape quiz that shows broadcasting.",
+ "improved": [
+  "Covers all of §2.8: order-blind lookup, why Self-Attention needs position, Absolute vs Relative (definitions, generalization to unseen lengths, a shared goal, and that the choice depends on the application), GPT's learned absolute embeddings vs the original Transformer's fixed encodings, the book's code shapes, and the Figure 2.19 pipeline.",
+  "Real numbers recomputed with the author's code: the first batch's Token IDs (8 × 4), and the shapes (8, 4, 256), (4, 256) and (8, 4, 256).",
+  "Two hands-on moments, each with think time, a simulated selection and an explained answer.",
+  "Two-column Absolute vs Relative contrast board (6 s reading hold)."
+ ],
+ "factRows": [
+  [
+   "Embedding layer gives identical vectors regardless of position",
+   "l03, l06–l07",
+   "ch02.ipynb §2.8 (Fig 2.17)",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Self-attention itself has no notion of token order",
+   "l04",
+   "§2.8 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "dog bites man / man bites dog example",
+   "l05",
+   "not from the book",
+   "Illustration (labelled)",
+   "Illustration"
+  ],
+  [
+   "Two categories: absolute and relative positional embeddings",
+   "l08–l12",
+   "§2.8 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Relative helps with varying and unseen sequence lengths",
+   "l12",
+   "§2.8 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Both aim to convey order; choice depends on application and data",
+   "l13",
+   "§2.8 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "OpenAI GPT uses absolute positional embeddings optimized in training",
+   "l14",
+   "ch02.ipynb (“GPT-2 uses absolute position embeddings”); §2.8 text",
+   "Notebook + recollection",
+   "Supported (optimized wording: re-check)"
+  ],
+  [
+   "Original Transformer used fixed, predefined (sin/cos) encodings",
+   "l15",
+   "§2.8 text; Vaswani et al. 2017",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "3-D vectors for man, pos 0 and pos 2, and their sums",
+   "l16–l17",
+   "not from the book",
+   "Illustration; sums computed in code",
+   "Illustration"
+  ],
+  [
+   "vocab 50,257; output_dim 256",
+   "l18",
+   "ch02.ipynb",
+   "Notebook; recomputed with the repo's BPE files",
+   "Supported"
+  ],
+  [
+   "batch 8 × max_length 4, stride 4; first batch IDs",
+   "l19, h04",
+   "ch02.ipynb cell output",
+   "Recomputed (matches the notebook)",
+   "Supported"
+  ],
+  [
+   "token_embeddings (8, 4, 256)",
+   "l20",
+   "ch02.ipynb",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "pos layer: context_length = max_length = 4; arange(4) → (4, 256)",
+   "l21–l22, h05",
+   "ch02.ipynb",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "context_length = maximum supported input size",
+   "h05",
+   "§2.8 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "token + pos → (8, 4, 256) via broadcasting",
+   "l23–l24",
+   "ch02.ipynb",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Pipeline: text → tokens → IDs → token emb + pos emb → input embeddings",
+   "l25–l26",
+   "ch02.ipynb (Fig 2.19)",
+   "Author's notebook",
+   "Supported"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 43–49 is from LESSON-ORDER.md (PDF unavailable).",
+  "Six recollection-based statements marked re-check in FACT-CHECK.md."
+ ],
+ "fixes": [
+  "none needed after the still review (Khmer shaping, card placement and z-order checked at 23 offsets)"
+ ]
+}

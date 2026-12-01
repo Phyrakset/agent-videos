@@ -1,0 +1,28 @@
+{
+  "poc_slides": 11,
+  "renderers": [
+    "PowerPoint 16.0",
+    "LibreOffice 26.8.3.1"
+  ],
+  "os": "Windows 11",
+  "ok": [
+    "Khmer shaping",
+    "colour emoji",
+    "3-stop gradient",
+    "merged cells",
+    "installed font (Calibri)"
+  ],
+  "differs": [
+    "missing font substitute + line breaks",
+    "chart gridline style + legend placement",
+    "table header bold",
+    "2-stop gradient blend",
+    "Khmer line break inside a word (PowerPoint)"
+  ],
+  "not_tested": [
+    "Linux server without fonts",
+    "SmartArt",
+    "WordArt",
+    "other LibreOffice versions"
+  ]
+}

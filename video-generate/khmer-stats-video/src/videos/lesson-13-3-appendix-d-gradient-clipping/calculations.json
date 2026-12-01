@@ -1,0 +1,33 @@
+{
+  "matrix": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "sumSquares": 25,
+  "norm": 5.0,
+  "scale": 0.2,
+  "newNorm": 1.0,
+  "belowThresholdExample": {
+    "gradient": [
+      0.3,
+      0.4
+    ],
+    "norm": 0.5,
+    "scale": 1
+  },
+  "printComponents": [
+    0.0411,
+    0.0185
+  ],
+  "notebookComponents": [
+    0.0446,
+    0.0201
+  ],
+  "note": "Source outputs, not a fresh GPT training run. Exact math versus PyTorch epsilon distinguished."
+}

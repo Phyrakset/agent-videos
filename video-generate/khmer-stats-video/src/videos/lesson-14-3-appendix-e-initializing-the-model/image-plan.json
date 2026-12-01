@@ -1,0 +1,171 @@
+{
+  "slug": "lesson-14-3-appendix-e-initializing-the-model",
+  "videoTitle": "Initializing the Model",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "title",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "title",
+      "narration": "មេរៀន E ចុចបី៖ Initializing the Model។ យើង Load GPT-2 Small មួយរយម្ភៃបួនលាន Parameter ជាមួយ Pretrained Weights ដូចជំពូកប្រាំមួយ។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "check",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "check",
+      "narration": "ដើម្បីពិនិត្យថា Load ត្រឹមត្រូវ យើងឱ្យ Model បន្តប្រយោគ Every effort moves you។ វាបង្កើតអត្ថបទដែលមានន័យ៖ forward។ The first step is to understand the importance of your work។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r01",
+      "partTitle": "listingE4",
+      "items": [
+        "r01"
+      ],
+      "teachingPoint": "listingE4",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-14-3-appendix-e-initializing-the-model/listing-e4.png",
+          "kind": "book-excerpt",
+          "purpose": "listingE4",
+          "showFrom": "r01+0",
+          "seconds": 8,
+          "credit": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Listing E.4, p. 326",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "head",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "head",
+      "narration": "បន្ទាប់មក ដូចជំពូកប្រាំមួយ យើងជំនួស Output Layer ដោយ Linear Layer ថ្មី ដែលមាន Input ប្រាំពីររយហុកសិបប្រាំបី និង Output ពីរ សម្រាប់ Class ពីរ គឺ Spam និង Not Spam។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "compare"
+    },
+    {
+      "part": "r02",
+      "partTitle": "listingE5",
+      "items": [
+        "r02"
+      ],
+      "teachingPoint": "listingE5",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-14-3-appendix-e-initializing-the-model/listing-e5.png",
+          "kind": "book-excerpt",
+          "purpose": "listingE5",
+          "showFrom": "r02+0",
+          "seconds": 7,
+          "credit": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Listing E.5, p. 327",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "r03",
+      "partTitle": "pytorchLinear",
+      "items": [
+        "r03"
+      ],
+      "teachingPoint": "pytorchLinear",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-14-3-appendix-e-initializing-the-model/pytorch-linear-head.png",
+          "kind": "screenshot",
+          "purpose": "pytorchLinear",
+          "showFrom": "r03+0",
+          "seconds": 7,
+          "credit": "PyTorch · torch.nn.Linear · official documentation",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "l04",
+      "partTitle": "quiz",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "quiz",
+      "narration": "សាកទាយ។ មុន Fine-Tune Head ថ្មីមាន Weight ចៃដន្យ។ តើ Classification Accuracy គួរប្រហែលប៉ុន្មាន?",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "quiz"
+    },
+    {
+      "part": "l05",
+      "partTitle": "answer",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "answer",
+      "narration": "ចម្លើយ៖ ប្រហែលហាសិបភាគរយ ដូចការទាយចៃដន្យ។ Notebook វាស់លើដប់ Batch បានប្រហែល សែសិបប្រាំមួយ សែសិបប្រាំ និងសែសិបប្រាំបួនភាគរយ សម្រាប់ Train, Validation និង Test។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "bar-chart"
+    },
+    {
+      "part": "l06",
+      "partTitle": "recap",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "recap",
+      "narration": "សូមចាំ៖ Load GPT-2 Small ពិនិត្យដោយបង្កើតអត្ថបទ ជំនួស Output Head ដោយ Class ពីរ ហើយ Accuracy ដំបូងប្រហែលហាសិបភាគរយ។ មេរៀនបន្ទាប់ យើងអនុវត្ត LoRA។",
+      "needsImage": false,
+      "whyNoImage": "Dimensions, computed comparison or concept cards explain this part",
+      "visual": "checklist"
+    }
+  ],
+  "minRealImages": 3
+}

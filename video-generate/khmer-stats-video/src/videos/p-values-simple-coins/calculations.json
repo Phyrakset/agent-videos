@@ -1,0 +1,14 @@
+{
+  "illustrative": true,
+  "assumptions": [
+    "independent tosses",
+    "fair coin under H0",
+    "two-sided exact binomial test",
+    "alpha specified before data"
+  ],
+  "outcomes": 32,
+  "extremeOutcomes": 2,
+  "pValue": 0.0625,
+  "alpha": 0.05,
+  "reject": false
+}

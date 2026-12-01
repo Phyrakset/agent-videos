@@ -1,0 +1,144 @@
+{
+ "lesson": "Lesson 3.4",
+ "title": "Implementing Self-Attention with Trainable Weights",
+ "comp": "Lesson34TrainableSelfAttentionVoiced",
+ "section": "§3.4 (3.4.1 Computing the attention weights step by step; 3.4.2 Implementing a compact SelfAttention class)",
+ "pages": "print pp. 64–73, PDF pp. 86–95",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-3-4-trainable-self-attention/calc-l34.py",
+ "calcOut": "Wq [0.2961, 0.5166, 0.2517, 0.6886, 0.074, 0.8665] Wk [0.1366, 0.1025, 0.1841, 0.7264, 0.3153, 0.6871] Wv [0.0756, 0.1966, 0.3164, 0.4017, 0.1186, 0.8274]\nq2 [0.4306, 1.4551] k2 [0.4433, 1.1419] v2 [0.3951, 1.0037] keys (6, 2)\nw22 1.8524\nscores [1.2705, 1.8524, 1.8111, 1.0795, 0.5577, 1.544]\nsqrt dk 1.4142 weights [0.15, 0.2264, 0.2199, 0.1311, 0.0906, 0.182] sum 1.0\nunscaled softmax [0.1401, 0.2507, 0.2406, 0.1157, 0.0687, 0.1842]\nz2 [0.3061, 0.821]\nv1 [0.2996, 0.8053, 0.3061, 0.821, 0.3058, 0.8203, 0.2948, 0.7939, 0.2927, 0.7891, 0.299, 0.804]\nv2 [-0.0739, 0.0713, -0.0748, 0.0703, -0.0749, 0.0702, -0.076, 0.0685, -0.0763, 0.0679, -0.0754, 0.0693]",
+ "identity": "“Card Index Desk”: forest-green desk with a ruled-paper motif. Query is an orange search slip, Keys are blue drawer labels and Values are green drawer contents. Weight matrices appear as cream paper cards.",
+ "interaction": "Predict: after dividing the scores by √2, does journey's top weight go up, go down or stay the same? (3.4 s think ring, cursor press with snap zoom, then the answer: down, 0.2507 → 0.2264.) The bars morph from softmax(ω) to softmax(ω/√2), followed by why: large dot products make softmax step-like, which gives small gradients.",
+ "effects": [
+  "#9 Studio Reveal (title)",
+  "#13 Magazine Cover (Scaled Dot-Product Attention)",
+  "#11 Paper Cutout (W_q, W_k, W_v cards)",
+  "#18 Digital Zoom (q2 value)",
+  "#7 Zoom Portal (card catalog)",
+  "#8 Growth Curve (score bars, flattening bars)",
+  "#4 Snap Zoom (selection, matched value)",
+  "#15 Zoom Through Cut (into the class code)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 3.3 used a graphite mixing desk with faders and no weights. This lesson uses a green card-index desk that visualizes Q/K/V as a search slip, labels and contents. The interaction moves from finding the top weight to predicting what scaling does.",
+ "improved": [
+  "Covers all of 3.4.1 and 3.4.2: scaled dot-product attention as used in GPT; W_q, W_k, W_v projections; d_in 3 → d_out 2; requires_grad; the Q/K/V naming from information retrieval; scores q·k (ω22 = 1.8524); scaling by √d_k and why; context vector from values; weight parameters vs attention weights; SelfAttention_v1; v2 with nn.Linear (bias off, better initialization); why v1 and v2 differ.",
+  "All matrices, scores, weights, z2 and both class outputs were recomputed and match the author's notebook."
+ ],
+ "factRows": [
+  [
+   "Scaled dot-product attention as used in original Transformer, GPT and most LLMs",
+   "l02",
+   "ch03.ipynb §3.4.1",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Trainable W_q, W_k, W_v updated in training; q = xW_q etc.",
+   "l03–l05",
+   "ch03.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "d_in = 3, d_out = 2; GPT usually equal",
+   "l06",
+   "ch03.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "seed 123 weights; q2 = [0.4306, 1.4551]; keys/values (6, 2)",
+   "l07",
+   "ch03.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "requires_grad=False for display only",
+   "h01",
+   "ch03.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Query/Key/Value names from information retrieval and databases",
+   "l08–l09",
+   "§3.4.1 sidebar",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "ω22 = 1.8524; scores for q2",
+   "l10–l11",
+   "ch03.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Scale by √d_k (d_k = 2)",
+   "l12",
+   "ch03.ipynb",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Unscaled top 0.2507 → scaled 0.2264",
+   "l14",
+   "computed (scaled value in notebook)",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Reason for scaling: large dot products → step-like softmax → small gradients",
+   "l15",
+   "§3.4.1 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "z2 = [0.3061, 0.8210]",
+   "l16",
+   "ch03.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Weight parameters vs attention weights distinction",
+   "h04",
+   "§3.4.1 sidebar",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "SelfAttention_v1 output (6, 2), row 2 = z2",
+   "l17–l18",
+   "ch03.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "v2 nn.Linear(bias=False) = matmul with better init → more stable training",
+   "l19",
+   "ch03.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "v1 and v2 differ due to different initial weights",
+   "l20",
+   "ch03.ipynb",
+   "Recomputed (seeds 123 / 789)",
+   "Supported"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 64–73 is from LESSON-ORDER.md (PDF unavailable).",
+  "Three recollection-based statements marked re-check."
+ ],
+ "fixes": [
+  "none: same visuals as the reviewed draft; encoded effects sheet re-checked after re-timing"
+ ],
+ "jobId": "433cb70ef0ae3fac6cdffbdbc7be1c9b647f52a36a3532346b65930c45cc0d9d",
+ "silentDraft": "lesson-3-4-trainable-self-attention"
+}

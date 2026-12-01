@@ -1,0 +1,58 @@
+{
+  "id": "lesson-7-6-fine-tuning-on-instruction-data",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំពីរចុចប្រាំមួយ៖ Fine-Tuning the LLM on Instruction Data។ Dataset, Data Loader និង Pretrained Model រួចរាល់ហើយ។ ឥឡូវដល់ពេល Train ពិតប្រាកដ។"
+    },
+    {
+      "id": "l02",
+      "scene": "reuse",
+      "text": "យើងមិនចាំបាច់សរសេរ Training Code ថ្មីទេ។ Function calc_loss_loader និង train_model_simple ពីជំពូកប្រាំ ប្រើបានដដែល ព្រោះ Target នៅតែជា Token បន្ទាប់។"
+    },
+    {
+      "id": "l03",
+      "scene": "initial",
+      "text": "មុន Train យើងវាស់ Loss លើប្រាំ Batch។ Training Loss ប្រហែលបីចុចប៉ែតសិបបី ហើយ Validation Loss ប្រហែលបីចុចចិតសិបប្រាំមួយ។ គោលដៅគឺធ្វើឱ្យ Loss ទាំងនេះថយចុះ។"
+    },
+    {
+      "id": "l04",
+      "scene": "setup",
+      "text": "យើងប្រើ Optimizer AdamW ដែលមាន Learning Rate សូន្យចុចសូន្យសូន្យសូន្យសូន្យប្រាំ និង Weight Decay សូន្យចុចមួយ ហើយ Train ពីរ Epoch។ រៀងរាល់ប្រាំជំហាន យើងវាស់ Loss ម្ដង។"
+    },
+    {
+      "id": "l05",
+      "scene": "cost",
+      "text": "ដោយសារ Model មានបីរយហាសិបប្រាំលាន Parameter ការ Train ថ្លៃជាងជំពូកមុន។ Notebook រាយការណ៍ថា ពីរ Epoch ប្រើប្រហែលដប់ប្រាំនាទីលើ CPU របស់ MacBook Air M3 ប៉ុន្តែតិចជាងមួយនាទីលើ GPU A100។"
+    },
+    {
+      "id": "l06",
+      "scene": "log",
+      "text": "សូមមើល Log។ នៅជំហានសូន្យ Loss ប្រហែលពីរចុចហុកសិបបួន។ ត្រឹមជំហានមួយរយដប់ប្រាំ Training Loss ធ្លាក់មកប្រហែលសូន្យចុចហាសិបពីរ ហើយ Validation Loss ប្រហែលសូន្យចុចហុកសិបប្រាំពីរ។"
+    },
+    {
+      "id": "l07",
+      "scene": "response",
+      "text": "ក្រោយ Train ពីរ Epoch Model ឆ្លើយឧទាហរណ៍ Validation ថា The meal is cooked every day by the chef។ ក្នុងមេរៀនមុន វាគ្រាន់តែចម្លងសំណួរ ឥឡូវវាធ្វើតាម Instruction បានហើយ។"
+    },
+    {
+      "id": "l08",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ក្នុង Loss Curve, Training Loss បន្តធ្លាក់ចុះ។ តើ Notebook និយាយថាមានអ្វីកើតឡើង នៅប្រហែលមួយ Epoch?"
+    },
+    {
+      "id": "l09",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ Overfitting បន្តិចចាប់ផ្ដើមកើតឡើង។ Loss ធ្លាក់ខ្លាំងនៅដើម Epoch ទីមួយ មានន័យថា Model រៀនលឿន។ ប៉ុន្តែក្រោយមក Validation Loss លែងធ្លាក់ទាន់ Training Loss ដែលជាសញ្ញាធម្មតានៃ Overfitting។"
+    },
+    {
+      "id": "l10",
+      "scene": "recap",
+      "text": "សូមចាំ៖ ប្រើ Training Function ដដែល, AdamW ពីរ Epoch ហើយ Training Loss ធ្លាក់ពីប្រហែលបីចុចប៉ែតសិបបី មកប្រហែលសូន្យចុចសាមសិប ក្រោយ Epoch ទីពីរ។ មេរៀនបន្ទាប់ យើងនឹងទាញយក និងរក្សាទុក Response។"
+    }
+  ],
+  "bookFix": "2026-11-23: l06/l07/l10 corrected against the book pp. 231-232 (user approved); held job 696cbff8 has the OLD text and must be superseded"
+}

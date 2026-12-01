@@ -1,0 +1,189 @@
+{
+  "videoTitle": "Organizing Data into Training Batches",
+  "slug": "lesson-7-3-organizing-data-into-training-batches",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "headline",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "headline",
+      "narration": "មេរៀនប្រាំពីរចុចបី៖ Organizing Data into Training Batches។ ឧទាហរណ៍នីមួយៗមានប្រវែងខុសគ្នា។ តើយើងដាក់វាចូលក្នុង Batch តែមួយដោយរបៀបណា?",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l02",
+      "partTitle": "uneven token rows",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "uneven token rows",
+      "narration": "ដំបូង Class InstructionDataset បំប្លែងធាតុនីមួយៗជា Alpaca Prompt រួមទាំង Response ហើយ Tokenize ទុកជាមុន។ លទ្ធផលគឺបញ្ជី Token ID ដែលវែងខ្លីខុសៗគ្នា។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l03",
+      "partTitle": "pad token chip",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "pad token chip",
+      "narration": "ដើម្បីដាក់ជា Tensor យើងត្រូវ Pad ឱ្យប្រវែងស្មើគ្នា ដោយប្រើ Token endoftext ដែលមាន ID ហាសិបពាន់ពីររយហាសិបប្រាំមួយ។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l04",
+      "partTitle": "global vs per-batch padding",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "global vs per-batch padding",
+      "narration": "ជំពូកមុន យើង Pad គ្រប់ឧទាហរណ៍ឱ្យប្រវែងដូចគ្នាទាំងអស់។ លើកនេះ Custom Collate Function Pad តែក្នុង Batch នីមួយៗ តាមឧទាហរណ៍វែងជាងគេ។ ដូច្នេះ Batch ផ្សេងគ្នាអាចមានប្រវែងខុសគ្នា។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l05",
+      "partTitle": "grid padding fill",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "grid padding fill",
+      "narration": "សាកមើលឧទាហរណ៍តូច៖ Input បីគឺ សូន្យដល់បួន ប្រាំនិងប្រាំមួយ ហើយប្រាំពីរដល់ប្រាំបួន។ ជួរវែងបំផុតមានប្រាំ Token ដូច្នេះជួរខ្លីត្រូវបន្ថែម Token ហាសិបពាន់ពីររយហាសិបប្រាំមួយ។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l06",
+      "partTitle": "shift arrow",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "shift arrow",
+      "narration": "Model ត្រូវរៀនទាយ Token បន្ទាប់។ ដូច្នេះ Target នៅទីតាំងនីមួយៗ គឺជា Token បន្ទាប់របស់ Input។ ឧទាហរណ៍ Input សូន្យ មួយ ពីរ បី បួន មាន Target មួយ ពីរ បី បួន ហើយបន្ទាប់មក endoftext។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l07",
+      "partTitle": "prediction",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "prediction",
+      "narration": "សាកទាយ។ ក្នុង Target ជួរទីពីរ មាន endoftext បួន។ តើយើងប្ដូរវាទាំងអស់ទៅជា ដកមួយរយ ឬទុកមួយដំបូងទុក?",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "h01",
+      "partTitle": "think",
+      "items": [
+        "h01"
+      ],
+      "teachingPoint": "think",
+      "narration": "",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "h02",
+      "partTitle": "simulated selection",
+      "items": [
+        "h02"
+      ],
+      "teachingPoint": "simulated selection",
+      "narration": "",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l08",
+      "partTitle": "mask flip",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "mask flip",
+      "narration": "ចម្លើយ៖ ទុក endoftext ទីមួយ ហើយប្ដូរតែអ្វីដែលនៅសល់ទៅជា ដកមួយរយ។ Token ទីមួយនោះ ជួយឱ្យ Model ដឹងថា ចម្លើយត្រូវបញ្ចប់នៅទីនេះ។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l09",
+      "partTitle": "loss equality check",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "loss equality check",
+      "narration": "ហេតុអ្វីដកមួយរយ? Cross Entropy របស់ PyTorch មាន ignore_index ស្មើដកមួយរយ។ ក្នុង Notebook Loss នៃឧទាហរណ៍ពីរ គឺប្រហែលមួយចុចដប់បី។ បន្ថែមឧទាហរណ៍ទីបី Loss ប្ដូរ ប៉ុន្តែបើ Label របស់វាជាដកមួយរយ Loss ត្រលប់មកមួយចុចដប់បីដដែលវិញ។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "l10",
+      "partTitle": "card reveal",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "card reveal",
+      "narration": "Function នេះក៏មាន allowed_max_length សម្រាប់កាត់ឧទាហរណ៍ដែលវែងពេក ដូចជាលើស Context មួយពាន់ម្ភៃបួន Token របស់ GPT-2។ ក្នុងការអនុវត្ត គេក៏ច្រើន Mask Token របស់ Instruction ផងដែរ ដែលជាលំហាត់បន្ថែម។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    },
+    {
+      "part": "h03",
+      "partTitle": "Check the Author’s Batching Code",
+      "items": [
+        "h03"
+      ],
+      "teachingPoint": "Locate the chapter notebook containing InstructionDataset and custom_collate_fn.",
+      "narration": "",
+      "needsImage": true,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified",
+      "image": "images/lesson-7-3-organizing-data-into-training-batches/author-batching-notebook.png",
+      "kind": "screenshot",
+      "purpose": "Real repository and notebook location; supporting text names the functions. Small code is context, not required reading.",
+      "showFrom": "h03+0",
+      "seconds": 5,
+      "credit": "Sebastian Raschka · GitHub screenshot · 2026-11-22",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11",
+      "partTitle": "checklist",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "checklist",
+      "narration": "សូមចាំ៖ Pad ក្នុង Batch នីមួយៗ, Target រំកិលមួយទីតាំង ហើយប្ដូរ Padding បន្ថែមទៅជាដកមួយរយ។ មេរៀនបន្ទាប់ យើងនឹងបង្កើត Data Loader។",
+      "needsImage": false,
+      "whyNoImage": "Animated token arrays, calculations or quiz states directly explain this step.",
+      "status": "verified"
+    }
+  ]
+}

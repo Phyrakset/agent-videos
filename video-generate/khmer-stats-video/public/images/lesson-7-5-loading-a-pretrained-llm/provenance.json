@@ -1,0 +1,35 @@
+[
+  {
+    "file": "images/lesson-7-5-loading-a-pretrained-llm/author-model-config.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/ch07.ipynb",
+    "part": "l05",
+    "selector": "iframe pre containing BASE_CONFIG = {",
+    "deviceScaleFactor": 3,
+    "license": "Apache-2.0",
+    "author": "Sebastian Raschka",
+    "captured": "2026-11-22T22:46:05.020622"
+  },
+  {
+    "file": "images/lesson-7-5-loading-a-pretrained-llm/author-generation-settings.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/ch07.ipynb",
+    "part": "l06",
+    "selector": "iframe pre containing max_new_tokens=35",
+    "deviceScaleFactor": 3,
+    "license": "Apache-2.0",
+    "author": "Sebastian Raschka",
+    "captured": "2026-11-22T22:46:05.611590"
+  },
+  {
+    "file": "images/lesson-7-5-loading-a-pretrained-llm/author-baseline-response.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/ch07.ipynb",
+    "part": "l08",
+    "selector": "iframe pre containing The chef cooks the meal every day.",
+    "deviceScaleFactor": 3,
+    "license": "Apache-2.0",
+    "author": "Sebastian Raschka",
+    "captured": "2026-11-22T22:46:06.016249"
+  }
+]

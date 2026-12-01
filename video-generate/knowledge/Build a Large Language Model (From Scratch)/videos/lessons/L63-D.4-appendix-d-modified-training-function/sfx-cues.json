@@ -1,0 +1,222 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title",
+      "gainDb": -16
+    },
+    {
+      "frame": 374,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 392,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 648,
+      "sfx": "key",
+      "note": "Code reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 791,
+      "sfx": "click-soft",
+      "note": "Code focus",
+      "gainDb": -5
+    },
+    {
+      "frame": 1148,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 1176,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1204,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1420,
+      "sfx": "shutter",
+      "note": "Source reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 1632,
+      "sfx": "key",
+      "note": "Code reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 1716,
+      "sfx": "click-soft",
+      "note": "Code focus",
+      "gainDb": -5
+    },
+    {
+      "frame": 1938,
+      "sfx": "shutter",
+      "note": "Source reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 2296,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 2324,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2352,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2772,
+      "sfx": "pop",
+      "note": "Source loss bar reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 2805,
+      "sfx": "click-soft",
+      "note": "Source loss bar reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 2839,
+      "sfx": "tick",
+      "note": "Source loss bar reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 2872,
+      "sfx": "key",
+      "note": "Source loss bar reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 2906,
+      "sfx": "click",
+      "note": "Source loss bar reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 2940,
+      "sfx": "notification",
+      "note": "Source loss bar reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 3094,
+      "sfx": "shutter",
+      "note": "Source reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 3332,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 3360,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3388,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3940,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 3974,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 4008,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 4064,
+      "sfx": "click",
+      "note": "Select training-set memorization",
+      "gainDb": -2
+    },
+    {
+      "frame": 4094,
+      "sfx": "ding",
+      "note": "Answer",
+      "gainDb": -14
+    },
+    {
+      "frame": 4472,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 4500,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4528,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4798,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 4816,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4834,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    }
+  ]
+}

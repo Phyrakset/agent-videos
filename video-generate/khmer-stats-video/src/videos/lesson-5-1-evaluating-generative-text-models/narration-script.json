@@ -1,0 +1,87 @@
+{
+  "id": "lesson-5-1-evaluating-generative-text-models",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំចុចមួយ៖ Evaluating Generative Text Models។ តើធ្វើដូចម្តេចទើបដឹងថា Model មួយទាយ Token បន្ទាប់បានល្អ?"
+    },
+    {
+      "id": "l02",
+      "scene": "sample",
+      "text": "យើងអាចឲ្យ GPT បន្តប្រយោគមួយ ហើយអានលទ្ធផល។ ប៉ុន្តែការអានតែគំរូមួយ មិនទាន់ប្រាប់ថា Model ទាយបានល្អកម្រិតណាទេ។"
+    },
+    {
+      "id": "l03",
+      "scene": "setup",
+      "text": "ក្នុងសៀវភៅ GPT ចាប់ផ្តើមពី Random Weights។ គេកាត់ Context Length ពីមួយពាន់ម្ភៃបួន មកពីររយហាសិបប្រាំមួយ Token ដើម្បីសម្រួលការសាកល្បងលើកុំព្យូទ័រផ្ទាល់ខ្លួន។"
+    },
+    {
+      "id": "l04",
+      "scene": "tokens",
+      "text": "Tokenizer បម្លែងអត្ថបទទៅជា Token IDs។ GPT បន្តដោយបង្កើត Token IDs ថ្មី ហើយ Tokenizer បម្លែង IDs ទាំងនោះត្រឡប់ទៅជាអត្ថបទវិញ។"
+    },
+    {
+      "id": "l05",
+      "scene": "shift",
+      "text": "ពេលវាស់ Loss យើងប្រើអត្ថបទដែលមានស្រាប់។ Target គឺ Token ពិតដែលនៅមួយទីតាំងបន្ទាប់ពី Input ក្នុងជួរនីមួយៗ។"
+    },
+    {
+      "id": "l06",
+      "scene": "probs",
+      "text": "នៅរាល់ទីតាំង GPT ផ្តល់ Logits សម្រាប់ Vocabulary ទាំងមូល។ Softmax បម្លែង Logits ទៅជា Probability។ យើងយកតែ Probability របស់ Target Token នៅទីតាំងនីមួយៗ។"
+    },
+    {
+      "id": "l07",
+      "scene": "question",
+      "text": "សាកមើលឧទាហរណ៍នេះ។ Model A ផ្តល់ឱកាសហាសិបភាគរយឲ្យ Target ទាំងពីរ។ Model B ផ្តល់ម្ភៃប្រាំភាគរយឲ្យ Target ទាំងពីរ។ តើមួយណាមាន Loss ទាបជាង?"
+    },
+    {
+      "id": "l08",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ Model A។ វាផ្តល់ Probability ខ្ពស់ជាងទៅឲ្យចម្លើយត្រឹមត្រូវទាំងពីរ។ ឥឡូវយើងមើលថាតើ Loss វាស់ភាពខុសគ្នានេះយ៉ាងដូចម្តេច។"
+    },
+    {
+      "id": "l09",
+      "scene": "loss",
+      "text": "យើងយក Negative Log របស់ Probability នីមួយៗ រួចគណនាមធ្យម។ នេះហៅថា Cross-Entropy Loss។ Probability របស់ Target កាន់តែទាប វាទទួលពិន្ទុពិន័យកាន់តែខ្ពស់។"
+    },
+    {
+      "id": "l10",
+      "scene": "calc",
+      "text": "ក្នុងឧទាហរណ៍នេះ Loss របស់ Model A ប្រហែលសូន្យចុចហុកសិបប្រាំបួន។ Loss របស់ Model B ប្រហែលមួយចុចសាមសិបប្រាំបួន។"
+    },
+    {
+      "id": "l11",
+      "scene": "ppl",
+      "text": "Perplexity គឺ Exponential នៃ Loss។ លទ្ធផលគឺពីរសម្រាប់ Model A និងបួនសម្រាប់ Model B។ វាដូចជាចំនួនជម្រើសស្មើឱកាសដែលបង្កើតភាពមិនប្រាកដប្រជាកម្រិតដូចគ្នា។"
+    },
+    {
+      "id": "l12",
+      "scene": "batch",
+      "text": "ក្នុង PyTorch យើងរៀប Logits ជាមួយជួរសម្រាប់រាល់ទីតាំងក្នុង Batch ហើយផ្គូផ្គងជួរនីមួយៗជាមួយ Target ID មួយ។ Cross-Entropy ទទួល Logits ដោយផ្ទាល់។"
+    },
+    {
+      "id": "l13",
+      "scene": "split",
+      "text": "សៀវភៅបែងចែកអត្ថបទ The Verdict តាមលំដាប់ដើម។ កៅសិបភាគរយដំបូងសម្រាប់ Training និងដប់ភាគរយចុងក្រោយទុកសម្រាប់ Validation។"
+    },
+    {
+      "id": "l14",
+      "scene": "loader",
+      "text": "Data Loader បង្កើត Input និង Target ជាគូ ហើយប្រមូលគូទាំងនេះជា Batch។ យើងត្រូវមាន Token គ្រប់គ្រាន់ក្នុងផ្នែកទាំងពីរ ដើម្បីបង្កើត Window។"
+    },
+    {
+      "id": "l15",
+      "scene": "eval",
+      "text": "សៀវភៅគណនា Loss ក្នុង Batch នីមួយៗ រួចយកមធ្យមតាម Data Loader។ ពេលវាស់នេះ យើងបិទ Gradient Tracking ហើយមិនធ្វើបច្ចុប្បន្នភាព Weights ទេ។"
+    },
+    {
+      "id": "l16",
+      "scene": "recap",
+      "text": "Training Loss បង្ហាញលទ្ធផលលើទិន្នន័យសម្រាប់រៀន។ Validation Loss បង្ហាញលទ្ធផលលើទិន្នន័យដែលទុកដោយឡែក។ នៅមេរៀនបន្ទាប់ យើងនឹងប្រើ Loss ដើម្បីតាមដានការរៀនរបស់ GPT។"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lesson-7-1-introduction-to-instruction-fine-tuning",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំពីរចុចមួយ៖ Introduction to Instruction Fine-Tuning។ យើងបានបង្រៀន Model ឱ្យទាយ Token បន្ទាប់រួចហើយ។ ប៉ុន្តែតើវាអាចធ្វើតាមការណែនាំរបស់យើងបានទេ?"
+    },
+    {
+      "id": "l02",
+      "scene": "pretrain",
+      "text": "ពេល Pretraining, Model រៀនបង្កើតអត្ថបទម្ដងមួយពាក្យ។ ដូច្នេះ Pretrained LLM ពូកែបន្តអត្ថបទ ដែលហៅថា Text Completion ប៉ុន្តែមិនទាន់ពូកែធ្វើតាម Instruction ទេ។"
+    },
+    {
+      "id": "l03",
+      "scene": "example",
+      "text": "សូមមើល Instruction មួយ៖ Convert the active sentence to passive។ ប្រយោគគឺ The chef cooks the meal every day។ មនុស្សយើងដឹងភ្លាមថា ត្រូវសរសេរវាជា Passive Voice។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ បើយើងផ្ដល់ Instruction នេះទៅ GPT-2 Medium ដែលទើប Pretrain រួច តើវាបំប្លែងប្រយោគបានត្រឹមត្រូវ ឬធ្វើអ្វីផ្សេង?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ក្នុង Notebook, Model បង្កើតផ្នែក Response មែន ប៉ុន្តែវាគ្រាន់តែនិយាយប្រយោគដើមឡើងវិញ ហើយចម្លង Instruction ម្ដងទៀត។ វាមិនទាន់ធ្វើតាមការណែនាំទេ។"
+    },
+    {
+      "id": "l06",
+      "scene": "pairs",
+      "text": "Instruction Fine-Tuning ដោះស្រាយបញ្ហានេះ។ យើងបន្ត Training លើគូ Instruction និង Response ដែលមានចម្លើយត្រឹមត្រូវស្រាប់។ ដោយសារមានចម្លើយគំរូ គេហៅវាថា Supervised Instruction Fine-Tuning។"
+    },
+    {
+      "id": "l07",
+      "scene": "after",
+      "text": "ក្រោយ Fine-Tune, Model ដដែលឆ្លើយថា The meal is cooked every day by the chef។ វាលែងចម្លងសំណួរ ហើយឆ្លើយតាមការណែនាំ ដូចដែល Chatbot ត្រូវធ្វើ។"
+    },
+    {
+      "id": "l08",
+      "scene": "roadmap",
+      "text": "ជំពូកនេះមានបីដំណាក់កាល។ ទីមួយ រៀបចំ Dataset, Batch និង Data Loader។ ទីពីរ Load Pretrained LLM, Fine-Tune ហើយពិនិត្យ Loss។ ទីបី ទាញយក Response ពិនិត្យមើល និងដាក់ពិន្ទុ។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Pretraining ផ្ដល់ចំណេះដឹងភាសា ហើយ Instruction Fine-Tuning បង្រៀន Model ឱ្យឆ្លើយតាមការណែនាំ។ មេរៀនបន្ទាប់ យើងនឹងរៀបចំ Instruction Dataset។"
+    }
+  ]
+}

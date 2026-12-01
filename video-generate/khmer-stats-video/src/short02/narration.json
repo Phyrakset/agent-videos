@@ -1,0 +1,152 @@
+{
+  "status": "music-only-authorized-user-will-add-voice",
+  "fps": 30,
+  "tailSeconds": 1.2,
+  "segments": [
+    {
+      "id": "s01",
+      "scene": "everywhere",
+      "text": "តើអ្នកដឹងទេថា ស្ថិតិមាននៅគ្រប់ទីកន្លែង?",
+      "durationSeconds": 3.2,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s02",
+      "scene": "everywhere",
+      "text": "ចាប់ពីការស្ទង់មតិ រហូតដល់ការស្រាវជ្រាវផ្នែកវេជ្ជសាស្ត្រ។ ប៉ុន្តែ តើស្ថិតិពិតប្រាកដជាអ្វី?",
+      "durationSeconds": 6,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s03",
+      "scene": "definition",
+      "text": "ស្ថិតិ ឬ Statistics គឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល ការវិភាគ ការបកស្រាយ និងការបង្ហាញទិន្នន័យ។",
+      "durationSeconds": 7,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s04",
+      "scene": "definition",
+      "text": "ជាទូទៅ ស្ថិតិមានពីរផ្នែកសំខាន់ៗ។",
+      "durationSeconds": 2.6,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s05",
+      "scene": "descriptive",
+      "text": "ទីមួយ គឺស្ថិតិពិពណ៌នា ឬ Descriptive Statistics។",
+      "durationSeconds": 4,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s06",
+      "scene": "descriptive",
+      "text": "វាជួយសង្ខេបទិន្នន័យដែលយើងមាន ដោយប្រើមធ្យមភាគ (Mean) មេដ្យាន (Median) ម៉ូដ (Mode)",
+      "durationSeconds": 6.5,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s07",
+      "scene": "descriptive",
+      "text": "គម្លាតស្តង់ដារ (Standard Deviation) តារាងប្រេកង់ និងក្រាហ្វ។",
+      "durationSeconds": 4.5,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s08",
+      "scene": "inferential",
+      "text": "ទីពីរ គឺស្ថិតិអនុមាន ឬ Inferential Statistics។",
+      "durationSeconds": 4,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s09",
+      "scene": "inferential",
+      "text": "វាប្រើទិន្នន័យពីក្រុមគំរូ ដើម្បីប៉ាន់ប្រមាណ ឬធ្វើសេចក្តីសន្និដ្ឋានអំពីប្រជាជនគោលដៅទាំងមូល",
+      "durationSeconds": 7,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s10",
+      "scene": "inferential",
+      "text": "ដោយប្រើវិធីសាស្ត្រដូចជា Hypothesis Testing, P-value និង Confidence Interval។",
+      "durationSeconds": 5,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s11",
+      "scene": "survey",
+      "text": "ឧទាហរណ៍ យើងស្ទង់មតិមនុស្ស ១០០ នាក់ អំពីប្រភេទកាសែតដែលពួកគេចូលចិត្ត។",
+      "durationSeconds": 5,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s12",
+      "scene": "survey",
+      "text": "ការសង្ខេបចម្លើយរបស់មនុស្សទាំង ១០០ នាក់ គឺ Descriptive Statistics។",
+      "durationSeconds": 5,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s13",
+      "scene": "survey",
+      "text": "ប៉ុន្តែការប្រើលទ្ធផលនោះ ដើម្បីប៉ាន់ប្រមាណចំណូលចិត្តរបស់ប្រជាជនគោលដៅទាំងមូល គឺ Inferential Statistics។",
+      "durationSeconds": 7,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s14",
+      "scene": "survey",
+      "text": "ទោះយ៉ាងណា ភាពត្រឹមត្រូវនៃការប៉ាន់ប្រមាណ អាស្រ័យលើរបៀបជ្រើសរើសគំរូ និងភាពមិនប្រាកដប្រជា។",
+      "durationSeconds": 6,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s15",
+      "scene": "cta",
+      "text": "ចុះអ្នកវិញ ចាប់អារម្មណ៍ផ្នែកមួយណាជាងគេ?",
+      "durationSeconds": 3.4,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s16",
+      "scene": "cta",
+      "text": "Descriptive ឬ Inferential Statistics? សូម Comment ខាងក្រោម!",
+      "durationSeconds": 4.8,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    }
+  ],
+  "edition": "music-only"
+}

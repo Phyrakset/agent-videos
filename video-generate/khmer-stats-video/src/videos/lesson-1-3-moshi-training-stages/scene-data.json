@@ -1,0 +1,238 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "យើងមិនអាចថតការសន្ទនារាប់លានម៉ោង សម្រាប់បង្ហាត់ model បានទេ។ ដូច្នេះ តើ Kyutai បង្រៀន Moshi ឱ្យចេះនិយាយដោយរបៀបណា?",
+    "heading": "How Did a Model Learn to Talk?",
+    "points": [
+      "Millions of hours of conversation?",
+      "Impossible to record"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន Mimi បម្លែងសំឡេង frame ប៉ែតសិប ms មួយ ទៅជា tokens ប្រាំបី។ ថ្ងៃនេះ យើងមើលថា Moshi រៀនប្រើ tokens ទាំងនោះ ដើម្បីស្តាប់ និងនិយាយ។",
+    "heading": "Last Lesson: Mimi Makes Audio Tokens",
+    "points": [
+      "1 frame = 80 ms → 8 tokens",
+      "Today: how Moshi learns to use them"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "helium",
+    "text": "Moshi មិនចាប់ផ្តើមពីសូន្យទេ។ វាចាប់ផ្តើមពី text LLM ឈ្មោះ Helium ដែលមាន parameters ប្រាំពីរពាន់លាន ហើយរៀនពីអត្ថបទអង់គ្លេសសាធារណៈ ពីរក្បៀសមួយ trillion tokens។",
+    "heading": "Step 1 · Start from a Text LLM: Helium",
+    "points": [
+      "Helium: 7B parameters",
+      "2.1 trillion tokens of public English text"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "helium",
+    "text": "ទិន្នន័យរបស់ Helium ដប់ពីរក្បៀសប្រាំភាគរយ មកពីប្រភពដែលបានជ្រើសរើស ហើយប៉ែតសិបប្រាំពីរក្បៀសប្រាំភាគរយ មកពី CommonCrawl ដែលបានច្រោះរួច។ ដូច្នេះ Moshi មានចំណេះដឹងពីអត្ថបទ មុនពេលស្តាប់សំឡេង។",
+    "heading": "Helium Data: 12.5 % Curated, 87.5 % Web",
+    "points": [
+      "12.5 % curated sources",
+      "87.5 % filtered CommonCrawl"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "stage1",
+    "text": "ដំណាក់កាលទីមួយ គឺ audio pre-training។ Moshi ស្តាប់សំឡេង ប្រាំពីរលានម៉ោង ដែលភាគច្រើនជាភាសាអង់គ្លេស។ សំឡេងនេះគ្មានស្លាកទេ ដូច្នេះអត្ថបទត្រូវបានសរសេរដោយ Whisper large-v3។",
+    "heading": "Stage 1 · Audio Pre-training: 7 Million Hours",
+    "points": [
+      "7,000,000 h of audio, mostly English",
+      "No labels; transcripts by Whisper large-v3"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "stage1",
+    "text": "ចំណុចសំខាន់មួយ៖ ពាក់កណ្តាលនៃពេលបង្ហាត់ Moshi រៀនតែអត្ថបទប៉ុណ្ណោះ។ ហេតុផលគឺ កុំឱ្យវាភ្លេចចំណេះដឹង ដែល Helium បានរៀនពីអត្ថបទ។",
+    "heading": "Half of the Steps: Text Only",
+    "points": [
+      "50 % of batches = text only",
+      "So Helium's knowledge is not forgotten"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "stage2",
+    "text": "ដំណាក់កាលទីពីរ គឺ post-training។ ឧបករណ៍ PyAnnote ធ្វើ diarization គឺរកថា អ្នកណានិយាយពេលណា។ បន្ទាប់មក សំឡេងត្រូវបានបំបែកជាពីរ stream គឺ stream របស់ Moshi និង stream របស់អ្នកប្រើ។",
+    "heading": "Stage 2 · Post-training: Two Speakers",
+    "points": [
+      "PyAnnote diarization: who speaks when",
+      "Two streams: Moshi + user"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "stage2",
+    "text": "ហេតុអ្វីត្រូវការពីរ stream? ព្រោះក្នុងការសន្ទនាពិត មនុស្សស្តាប់ ហើយនិយាយក្នុងពេលតែមួយ។ ការរៀបចំបែបនេះ អនុញ្ញាតឱ្យ Moshi ស្តាប់ និងនិយាយព្រមគ្នា ដែលហៅថា full-duplex។",
+    "heading": "Why Two Streams?",
+    "points": [
+      "Listen and speak at the same time",
+      "Full-duplex conversation"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "stage3",
+    "text": "ដំណាក់កាលទីបី ប្រើការសន្ទនាពិត។ Fisher គឺជាសំណុំទិន្នន័យការហៅទូរស័ព្ទ ពីរពាន់ម៉ោង រវាងមនុស្សពីរនាក់។ នេះជាទិន្នន័យសន្ទនាពិតតែមួយគត់ ដែលតូចជាងដំណាក់កាលទីមួយច្រើនណាស់។",
+    "heading": "Stage 3 · Fine-tuning on Real Calls: Fisher",
+    "points": [
+      "Fisher: 2,000 h of phone conversations",
+      "Real two-person dialogue"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "stage3",
+    "text": "សំឡេងទូរស័ព្ទ Fisher មានគុណភាពត្រឹមតែ ប្រាំបី kHz ប៉ុន្តែ Mimi ត្រូវការ ម្ភៃបួន kHz។ ដូច្នេះ Kyutai ប្រើ model មួយឈ្មោះ AudioSR ដើម្បីលើកគុណភាពសំឡេង ទៅ ម្ភៃបួន kHz។",
+    "heading": "Phone Audio: 8 kHz → 24 kHz with AudioSR",
+    "points": [
+      "Phone calls are 8 kHz",
+      "Raised to 24 kHz with AudioSR (super-resolution)"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "stage4",
+    "text": "ដំណាក់កាលទីបួន បង្រៀន Moshi ឱ្យឆ្លើយតាមសំណើ។ ព្រោះគ្មានការសន្ទនាបែបនេះគ្រប់គ្រាន់ Kyutai បង្កើតការសន្ទនាសំយោគ ច្រើនជាងម្ភៃពាន់ម៉ោង ដោយប្រើ TTS ផ្ទាល់ខ្លួន។",
+    "heading": "Stage 4 · Instruct Fine-tuning: Synthetic Dialogues",
+    "points": [
+      "More than 20,000 h of synthetic speech",
+      "Made with Kyutai's own TTS"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "stage4",
+    "text": "សំឡេងរបស់ Moshi មកពីតារាសម្តែងតែម្នាក់ ដែលថតការនិយាយ ក្នុងរបៀបច្រើនជាងចិតសិបប្រភេទ។ ដូច្នេះ Moshi អាចនិយាយដោយអារម្មណ៍ និងរបៀបផ្សេងៗ ប៉ុន្តែដោយសំឡេងតែមួយ។",
+    "heading": "One Voice Actor, 70+ Speaking Styles",
+    "points": [
+      "A single actor recorded monologues",
+      "More than 70 speaking styles"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "tools",
+    "text": "សម្រាប់ការបង្ហាត់ Kyutai ប្រើ optimizer AdamW លើ GPU H100 ជាមួយ FSDP ដែលបែងចែក model ទៅលើ GPU ច្រើន។ នេះជាការងារដែលត្រូវការធនធានធំណាស់។",
+    "heading": "Step 6 · Tools: AdamW, H100 GPUs, FSDP",
+    "points": [
+      "Optimizer: AdamW",
+      "Hardware: H100 GPUs",
+      "FSDP + activation checkpointing"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "recipe",
+    "text": "សរុបមក រូបមន្តទូទៅមានប្រាំមួយជំហាន៖ text LLM មួយ codec មួយ pre-training សំឡេងនិងអត្ថបទ រចនាសម្ព័ន្ធពីរ stream ទិន្នន័យសន្ទនាពិត និងទិន្នន័យសំណើសំយោគ។ Lab នីមួយៗ អាចធ្វើខុសគ្នាបន្តិច។",
+    "heading": "Step 7 · The General Recipe",
+    "points": [
+      "Text LLM → codec → speech-text pre-training",
+      "→ two streams → real dialogue → synthetic instructions"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "example",
+    "text": "តោះមើលជណ្តើរទិន្នន័យ។ ដំណាក់កាលទីមួយ ប្រាំពីរលានម៉ោង។ ដំណាក់កាលទីបី ពីរពាន់ម៉ោង។ ដំណាក់កាលទីបួន ច្រើនជាងម្ភៃពាន់ម៉ោង។ ទិន្នន័យកាន់តែតូច ប៉ុន្តែកាន់តែជាក់លាក់។",
+    "heading": "Worked Example: The Data Staircase",
+    "points": [
+      "Stage 1: 7,000,000 h",
+      "Stage 3: 2,000 h",
+      "Stage 4: 20,000+ h"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "example",
+    "text": "ប្រាំពីរលានម៉ោង ចែកនឹង ម្ភៃបួន ចែកនឹង បីរយហុកសិបប្រាំ ប្រហែល ប្រាំពីររយកៅសិបប្រាំបួនឆ្នាំ។ បើយើងស្តាប់មិនឈប់ ត្រូវការជិតប្រាំបីរយឆ្នាំ។ ឯពីរពាន់ម៉ោង ប្រហែលប៉ែតសិបបីថ្ងៃ។",
+    "heading": "7 Million Hours ≈ 800 Years of Audio",
+    "points": [
+      "7,000,000 ÷ 24 ÷ 365 ≈ 799 years",
+      "2,000 h ≈ 83 days"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីមួយ៖ ទំហំនេះធំពេក។ ទិន្នន័យរាប់លានម៉ោង និង GPU H100 ច្រើន មិនមែនជារឿងដែលក្រុមតូចអាចធ្វើបានទេ។ ក្រុមតូចគួរចាប់ផ្តើមពី model ដែលមានស្រាប់ ហើយ fine-tune។",
+    "heading": "Limitation · This Scale Is Out of Reach",
+    "points": [
+      "Millions of hours + H100 clusters",
+      "Not possible for a small team"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ ទិន្នន័យសំយោគមានសំឡេងតែមួយ ហើយសំឡេងបង្ហាត់ភាគច្រើនជាភាសាអង់គ្លេស។ ដូច្នេះ វាមិនងាយប្រើសម្រាប់ភាសាខ្មែរទេ។ ហើយ lab ផ្សេងៗ ប្រើរូបមន្តខុសគ្នា។",
+    "heading": "Limitation · One Voice, Mostly English",
+    "points": [
+      "Synthetic data: one voice",
+      "Training audio mostly English",
+      "Recipe differs per lab"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅពីរ។ មួយ គិតថា S2S model បង្ហាត់ពីសូន្យ ដោយគ្មាន text LLM។ ពីរ ភ្លេចថា ពាក់កណ្តាលនៃការបង្ហាត់ ជាអត្ថបទសុទ្ធ ដើម្បីរក្សាចំណេះដឹង។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "\"S2S is trained from zero audio\"",
+      "Forgetting the text-only batches"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ ចាប់ផ្តើមពី text LLM។ សំឡេងគ្មានស្លាករាប់លានម៉ោង។ ពីរ stream សម្រាប់ការសន្ទនា។ ទិន្នន័យសន្ទនាពិតតូចមួយ។ ហើយការសន្ទនាសំយោគ សម្រាប់ធ្វើតាមសំណើ។",
+    "heading": "Five Ideas to Remember",
+    "points": [
+      "Start from a text LLM",
+      "Huge unlabeled audio",
+      "Two streams",
+      "Small real dialogue set",
+      "Synthetic instructions"
+    ]
+  },
+  {
+    "id": "l21",
+    "scene": "quiz",
+    "text": "សំណួរ៖ ដំណាក់កាលណា ប្រើការហៅទូរស័ព្ទពិត រវាងមនុស្សពីរនាក់? A Helium។ B Fisher។ C ការសន្ទនាសំយោគពី TTS។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Which Stage Uses Real Phone Calls?",
+    "points": [
+      "A · Helium",
+      "B · Fisher",
+      "C · Synthetic TTS"
+    ]
+  },
+  {
+    "id": "l22",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B Fisher។ វាជាការហៅទូរស័ព្ទពិត ពីរពាន់ម៉ោង។ Helium ជា text model ហើយ TTS បង្កើតការសន្ទនាសំយោគ មិនមែនការហៅពិតទេ។",
+    "heading": "B · Fisher (2,000 h of Calls)",
+    "points": [
+      "Fisher = 2,000 h of real phone calls",
+      "Helium = text · TTS = synthetic"
+    ]
+  },
+  {
+    "id": "l23",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងមើលថា Moshi គិតជាអត្ថបទសិន ហើយនិយាយជាសំឡេង ក្នុងពេលត្រឹមតែមួយរយហុកសិប ms ដោយរបៀបណា។",
+    "heading": "Next: Inner Monologue and 160 ms",
+    "points": [
+      "Lesson 1.4 · how one model predicts text + 8 codebooks"
+    ]
+  }
+]

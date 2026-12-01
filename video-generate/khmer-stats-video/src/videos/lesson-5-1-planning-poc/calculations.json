@@ -1,0 +1,16 @@
+{
+  "poc_plan": "key note PART 5 [DESIGN]",
+  "clips": 20,
+  "listeners": 3,
+  "score_range": [
+    1,
+    5
+  ],
+  "decks": 10,
+  "security_tests": 3,
+  "our_timing_seconds": {
+    "first_cold_run_8_slides": 76.5,
+    "warm_run_11_slides": 12,
+    "caveat": "busy shared PC; soffice per call, not unoserver"
+  }
+}

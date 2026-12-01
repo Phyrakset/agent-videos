@@ -1,0 +1,1071 @@
+{
+ "active": {
+  "lesson-4-1-what-is-ssrf": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-4-2-ssrf-ai-chatbot": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-4-3-eight-defences": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-5-1-planning-poc": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-5-2-feasibility": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-6-1-why-ai-english-better-than-khmer": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-6-2-khmer-speech-recognition": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-6-3-khmer-text-to-speech": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-6-4-khmer-voice-assistant": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-6-5-khmer-slides-render": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  "lesson-6-6-khmer-ai-feasibility": {
+   "agent": "codex",
+   "stage": "production",
+   "since": "2026-11-29T07:49:48",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  }
+ },
+ "history": [
+  {
+   "at": "2026-11-22T22:45:29",
+   "agent": "codex",
+   "slug": "lesson-7-5-loading-a-pretrained-llm",
+   "event": "claim full",
+   "note": "registered by claude from Codex's SESSION-MEMORY note: 7.5 source checks, then release job d7144394 (Codex owns this lesson)"
+  },
+  {
+   "at": "2026-11-22T22:45:29",
+   "agent": "claude",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "claim prep",
+   "note": "Claude: source check, image plan with >=3 real images, visual kit, scene code, silent stills. Narration text unchanged. Codex then does voice/export/QA only."
+  },
+  {
+   "at": "2026-11-22T23:02:36",
+   "agent": "claude",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "claim prep",
+   "note": "Images + visuals DONE (image_review PASS, 4 real images). Waiting for the user's OK on 3 Khmer narration fixes (l06, l07, l10) before voicing; read src/videos/lesson-7-6-fine-tuning-on-instruction-data/PREP-HANDOFF.md"
+  },
+  {
+   "at": "2026-11-23T00:34:52",
+   "agent": "claude",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "4 real images (image_review PASS), visuals + book corrections in Video.tsx, narration l06/l07/l10 fixed (user approved). Codex: supersede held job 696cbff8, submit the new script, then voice/assemble/export/QA. Read PREP-HANDOFF.md"
+  },
+  {
+   "at": "2026-11-23T00:40:09",
+   "agent": "codex",
+   "slug": "lesson-7-5-loading-a-pretrained-llm",
+   "event": "release full",
+   "status": "done",
+   "note": "122.77s; full+preview+2 clips; all12 sync anchors0ms; audio/image QA PASS; human pronunciation/phone pending."
+  },
+  {
+   "at": "2026-11-23T00:40:09",
+   "agent": "codex",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "claim production",
+   "note": "Using Claude prep and user-approved corrected script. Voice, measured timeline, export, QA and delivery only."
+  },
+  {
+   "at": "2026-11-23T00:47:19",
+   "agent": "codex",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "release production",
+   "status": "abandoned",
+   "note": "Handed over to Claude at the user's request (Codex out of tokens). Codex's waiting helper (pwsh PID 25380) still runs prepare-lesson76-delivery.py when job 94267ecd completes; Claude does not rerun it."
+  },
+  {
+   "at": "2026-11-23T00:47:19",
+   "agent": "claude",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "claim production",
+   "note": "Taken over from Codex (user request). Voice job 94267ecd running; Codex helper assembles; Claude: stills, export, master, QA, clips, delivery. Then 7.7 onward."
+  },
+  {
+   "at": "2026-11-23T00:48:56",
+   "agent": "claude",
+   "slug": "lesson-7-7-extracting-and-saving-responses",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images, visuals while 7.6 voice runs. Production follows only after 7.6 is delivered."
+  },
+  {
+   "at": "2026-11-23T00:56:34",
+   "agent": "claude",
+   "slug": "lesson-7-7-extracting-and-saving-responses",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 233-238 (no narration change), 5 real images (image_review PASS), scenes updated. Production after 7.6 delivery."
+  },
+  {
+   "at": "2026-11-23T01:41:15",
+   "agent": "claude",
+   "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 141.87 s, all QA PASS, L47 DONE"
+  },
+  {
+   "at": "2026-11-23T01:41:15",
+   "agent": "claude",
+   "slug": "lesson-7-7-extracting-and-saving-responses",
+   "event": "claim production",
+   "note": "Voice job 846b52b42139 queued 2026-11-23; then prepare-lesson77-delivery.py, stills, export, master, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T02:04:26",
+   "agent": "claude",
+   "slug": "lesson-7-8-evaluating-the-fine-tuned-llm",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images, visuals, sound wiring while 7.7 exports"
+  },
+  {
+   "at": "2026-11-23T02:33:58",
+   "agent": "claude",
+   "slug": "lesson-7-7-extracting-and-saving-responses",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 135.60 s, all QA PASS, L48 DONE"
+  },
+  {
+   "at": "2026-11-23T02:33:58",
+   "agent": "claude",
+   "slug": "lesson-7-8-evaluating-the-fine-tuned-llm",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check, 4 real images, scenes, helpers"
+  },
+  {
+   "at": "2026-11-23T02:33:59",
+   "agent": "claude",
+   "slug": "lesson-7-8-evaluating-the-fine-tuned-llm",
+   "event": "claim production",
+   "note": "Voice job 298be3d7e62b running; then prepare-lesson78-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T02:36:08",
+   "agent": "claude",
+   "slug": "lesson-7-9-conclusions",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images, sound wiring while 7.8 voices"
+  },
+  {
+   "at": "2026-11-23T02:41:46",
+   "agent": "claude",
+   "slug": "lesson-7-9-conclusions",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 247-249 (no narration change), 5 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T02:57:54",
+   "agent": "claude",
+   "slug": "lesson-10-1-appendix-a-what-is-pytorch",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images, sound wiring while 7.8 exports"
+  },
+  {
+   "at": "2026-11-23T03:22:10",
+   "agent": "claude",
+   "slug": "lesson-7-8-evaluating-the-fine-tuned-llm",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 132.00 s, all QA PASS, L49 DONE"
+  },
+  {
+   "at": "2026-11-23T03:22:10",
+   "agent": "claude",
+   "slug": "lesson-7-9-conclusions",
+   "event": "claim production",
+   "note": "Voice job 3e21801a278b queued; then prepare-lesson79-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T03:24:50",
+   "agent": "claude",
+   "slug": "lesson-10-1-appendix-a-what-is-pytorch",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 251-257 (no narration change), 4 real images (PASS), scenes, sound, helpers prepare-lesson-10-1-delivery.py / split-lesson-10-1.py"
+  },
+  {
+   "at": "2026-11-23T03:25:01",
+   "agent": "claude",
+   "slug": "lesson-10-2-appendix-a-understanding-tensors",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images, sound wiring while 7.9 voices"
+  },
+  {
+   "at": "2026-11-23T03:30:26",
+   "agent": "claude",
+   "slug": "lesson-10-2-appendix-a-understanding-tensors",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 258-261 + official docs (no narration change), 3 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T05:35:35",
+   "agent": "claude",
+   "slug": "lesson-7-9-conclusions",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 101.50 s, all QA PASS, L50 DONE; chapter 7 complete"
+  },
+  {
+   "at": "2026-11-23T05:35:35",
+   "agent": "claude",
+   "slug": "lesson-10-1-appendix-a-what-is-pytorch",
+   "event": "claim production",
+   "note": "Voice job 3d9cee1b6f2f queued; then prepare-lesson-10-1-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T05:37:59",
+   "agent": "claude",
+   "slug": "lesson-10-3-appendix-a-computation-graphs",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images, sound wiring while A.1 voices"
+  },
+  {
+   "at": "2026-11-23T05:45:35",
+   "agent": "claude",
+   "slug": "lesson-10-3-appendix-a-computation-graphs",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 261-262 (no narration change), 3 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T05:45:47",
+   "agent": "claude",
+   "slug": "lesson-10-4-appendix-a-automatic-differentiation",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images while A.1 voices"
+  },
+  {
+   "at": "2026-11-23T05:51:11",
+   "agent": "claude",
+   "slug": "lesson-10-4-appendix-a-automatic-differentiation",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 263-265 (no narration change), 4 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T06:18:44",
+   "agent": "claude",
+   "slug": "lesson-10-1-appendix-a-what-is-pytorch",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 107.53 s, all QA PASS, L51 DONE"
+  },
+  {
+   "at": "2026-11-23T06:18:44",
+   "agent": "claude",
+   "slug": "lesson-10-2-appendix-a-understanding-tensors",
+   "event": "claim production",
+   "note": "Voice job queued; then prepare-lesson-10-2-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T06:25:06",
+   "agent": "claude",
+   "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images while A.2 voices"
+  },
+  {
+   "at": "2026-11-23T06:31:31",
+   "agent": "claude",
+   "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 265-269 (no narration change), 4 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T07:11:00",
+   "agent": "claude",
+   "slug": "lesson-10-2-appendix-a-understanding-tensors",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 113.50 s, all QA PASS, L52 DONE"
+  },
+  {
+   "at": "2026-11-23T07:11:00",
+   "agent": "claude",
+   "slug": "lesson-10-3-appendix-a-computation-graphs",
+   "event": "claim production",
+   "note": "Voice job queued; then prepare-lesson-10-3-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T07:26:08",
+   "agent": "claude",
+   "slug": "lesson-10-6-appendix-a-efficient-data-loaders",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images while A.3 exports"
+  },
+  {
+   "at": "2026-11-23T07:48:28",
+   "agent": "claude",
+   "slug": "lesson-10-3-appendix-a-computation-graphs",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 86.43 s, all QA PASS, L53 DONE"
+  },
+  {
+   "at": "2026-11-23T07:48:29",
+   "agent": "claude",
+   "slug": "lesson-10-4-appendix-a-automatic-differentiation",
+   "event": "claim production",
+   "note": "Voice job queued; then prepare-lesson-10-4-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T07:50:30",
+   "agent": "claude",
+   "slug": "lesson-10-6-appendix-a-efficient-data-loaders",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 270-274 (no narration change), 3 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T08:05:47",
+   "agent": "claude",
+   "slug": "lesson-10-7-appendix-a-typical-training-loop",
+   "event": "claim prep",
+   "note": "Book check, >=3 real images while A.4 exports"
+  },
+  {
+   "at": "2026-11-23T08:32:45",
+   "agent": "claude",
+   "slug": "lesson-10-4-appendix-a-automatic-differentiation",
+   "event": "release production",
+   "status": "done",
+   "note": "Delivered 105.27 s, all QA PASS, L54 DONE"
+  },
+  {
+   "at": "2026-11-23T08:32:45",
+   "agent": "claude",
+   "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+   "event": "claim production",
+   "note": "Voice job queued; then prepare-lesson-10-5-delivery.py, stills, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-23T08:41:38",
+   "agent": "claude",
+   "slug": "lesson-10-7-appendix-a-typical-training-loop",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 274-279 (no narration change), 4 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T08:52:12",
+   "agent": "claude",
+   "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "User confirmed Claude stopped and authorized Codex takeover"
+  },
+  {
+   "at": "2026-11-23T08:52:13",
+   "agent": "codex",
+   "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+   "event": "claim production",
+   "note": "User authorized completion of 10-5 through 10-7"
+  },
+  {
+   "at": "2026-11-23T08:58:35",
+   "agent": "claude",
+   "slug": "lesson-10-8-appendix-a-saving-and-loading-models",
+   "event": "claim prep",
+   "note": "Prep only (book check, real images, scenes, helpers). Codex owns 10-5..10-7 production."
+  },
+  {
+   "at": "2026-11-23T09:01:54",
+   "agent": "claude",
+   "slug": "lesson-10-8-appendix-a-saving-and-loading-models",
+   "event": "release prep",
+   "status": "prep-done",
+   "note": "Book check pp. 278-279 + docs (no narration change), 3 real images (PASS), scenes, sound, helpers"
+  },
+  {
+   "at": "2026-11-23T09:37:29",
+   "agent": "codex",
+   "slug": "lesson-10-5-appendix-a-multilayer-neural-networks",
+   "event": "release production",
+   "status": "done",
+   "note": "108.67 s; master preview clips; audio image sync effects QA passed"
+  },
+  {
+   "at": "2026-11-23T09:37:29",
+   "agent": "codex",
+   "slug": "lesson-10-6-appendix-a-efficient-data-loaders",
+   "event": "claim production",
+   "note": "Continue in book order using Claude prep"
+  },
+  {
+   "at": "2026-11-23T10:20:13",
+   "agent": "codex",
+   "slug": "lesson-10-6-appendix-a-efficient-data-loaders",
+   "event": "release production",
+   "status": "done",
+   "note": "101.77 s; all exports clips and automated QA passed"
+  },
+  {
+   "at": "2026-11-23T10:20:13",
+   "agent": "codex",
+   "slug": "lesson-10-7-appendix-a-typical-training-loop",
+   "event": "claim production",
+   "note": "Continue in order using Claude prep"
+  },
+  {
+   "at": "2026-11-23T11:14:21",
+   "agent": "codex",
+   "slug": "lesson-10-7-appendix-a-typical-training-loop",
+   "event": "release production",
+   "status": "done",
+   "note": "106.90 s; all exports clips and automated QA passed"
+  },
+  {
+   "at": "2026-11-23T11:14:21",
+   "agent": "codex",
+   "slug": "lesson-10-8-appendix-a-saving-and-loading-models",
+   "event": "claim production",
+   "note": "Continue as many as possible in order, reusing Claude prep"
+  },
+  {
+   "at": "2026-11-23T11:49:06",
+   "agent": "codex",
+   "slug": "lesson-10-8-appendix-a-saving-and-loading-models",
+   "event": "release production",
+   "status": "done",
+   "note": "78.23 s; all exports clips and QA passed; supplemental end sync 0 ms"
+  },
+  {
+   "at": "2026-11-23T11:53:01",
+   "agent": "codex",
+   "slug": "lesson-10-9-appendix-a-training-with-gpus",
+   "event": "claim full",
+   "note": "Next requested lesson; verify full A.9.1–A.9.3, real images, voice and delivery"
+  },
+  {
+   "at": "2026-11-23T13:10:44",
+   "agent": "codex",
+   "slug": "lesson-1-1-speech-to-speech-basics",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-23T13:52:58",
+   "agent": "codex",
+   "slug": "lesson-1-1-speech-to-speech-basics",
+   "event": "release full",
+   "status": "abandoned",
+   "note": "codex usage limit; handed to claude-code"
+  },
+  {
+   "at": "2026-11-23T13:53:05",
+   "agent": "claude-code",
+   "slug": "lesson-1-1-speech-to-speech-basics",
+   "event": "claim full",
+   "note": "Prep only (task avss-1-1-prep2): audit Codex partial files"
+  },
+  {
+   "at": "2026-11-23T22:55:31",
+   "agent": "codex",
+   "slug": "lesson-10-9-appendix-a-training-with-gpus",
+   "event": "release full",
+   "status": "done",
+   "note": "183.47 s voiced master/preview, two clips; audio/image/sync/effects/picture QA passed; pronunciation and phone review pending"
+  },
+  {
+   "at": "2026-11-23T22:59:43",
+   "agent": "codex",
+   "slug": "lesson-13-1-appendix-d-learning-rate-warmup",
+   "event": "claim full",
+   "note": "Next requested lesson D.1; verify queued script and full source coverage"
+  },
+  {
+   "at": "2026-11-24T00:18:59",
+   "agent": "claude-code",
+   "slug": "lesson-1-1-speech-to-speech-basics",
+   "event": "release full",
+   "status": "done",
+   "note": "L01 DONE: 276.5 s, QA PASS, loudness fixed by +3 dB re-mux"
+  },
+  {
+   "at": "2026-11-24T00:23:38",
+   "agent": "claude-code",
+   "slug": "lesson-1-2-audio-tokens-codec",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T00:38:51",
+   "agent": "codex",
+   "slug": "lesson-13-1-appendix-d-learning-rate-warmup",
+   "event": "release full",
+   "status": "done",
+   "note": "136.23 s voiced master/preview and two viewing parts; all automated QA passed; pronunciation and phone review pending"
+  },
+  {
+   "at": "2026-11-24T06:39:14",
+   "agent": "codex",
+   "slug": "lesson-13-2-appendix-d-cosine-decay",
+   "event": "claim full",
+   "note": "Continue in order as far as possible; D.2 full source review and production"
+  },
+  {
+   "at": "2026-11-24T08:00:49",
+   "agent": "codex",
+   "slug": "lesson-13-2-appendix-d-cosine-decay",
+   "event": "release full",
+   "status": "done",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T08:01:12",
+   "agent": "codex",
+   "slug": "lesson-13-3-appendix-d-gradient-clipping",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T08:37:56",
+   "agent": "codex",
+   "slug": "lesson-13-3-appendix-d-gradient-clipping",
+   "event": "release full",
+   "status": "done",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T08:38:00",
+   "agent": "codex",
+   "slug": "lesson-13-4-appendix-d-modified-training-function",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T09:18:36",
+   "agent": "codex",
+   "slug": "lesson-13-4-appendix-d-modified-training-function",
+   "event": "release full",
+   "status": "done",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T09:18:39",
+   "agent": "codex",
+   "slug": "lesson-14-1-appendix-e-introduction-to-lora",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T09:46:52",
+   "agent": "claude-code",
+   "slug": "lesson-1-3-moshi-training-stages",
+   "event": "claim full",
+   "note": "next lesson in order (user request); L02 exporting"
+  },
+  {
+   "at": "2026-11-24T10:05:58",
+   "agent": "codex",
+   "slug": "lesson-14-1-appendix-e-introduction-to-lora",
+   "event": "release full",
+   "status": "abandoned",
+   "note": "codex hit usage limit; handing to antigravity"
+  },
+  {
+   "at": "2026-11-24T10:06:05",
+   "agent": "antigravity",
+   "slug": "lesson-14-1-appendix-e-introduction-to-lora",
+   "event": "claim production",
+   "note": "continue production: render, export, QA, clips, delivery"
+  },
+  {
+   "at": "2026-11-24T13:03:21",
+   "agent": "antigravity",
+   "slug": "lesson-14-1-appendix-e-introduction-to-lora",
+   "event": "release production",
+   "status": "done",
+   "note": "E.1 complete: 157.2s, all QA PASS, 2 posting clips, delivery verified"
+  },
+  {
+   "at": "2026-11-24T13:04:07",
+   "agent": "antigravity",
+   "slug": "lesson-14-2-appendix-e-preparing-the-dataset",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T13:56:06",
+   "agent": "claude-code",
+   "slug": "lesson-1-4-moshi-inner-monologue",
+   "event": "claim full",
+   "note": "next in order (user request)"
+  },
+  {
+   "at": "2026-11-24T14:46:53",
+   "agent": "claude-code",
+   "slug": "lesson-2-1-lfm2-audio-parts",
+   "event": "claim full",
+   "note": "next in order (user request)"
+  },
+  {
+   "at": "2026-11-24T16:59:11",
+   "agent": "claude-code",
+   "slug": "lesson-2-2-lfm-audio-generations",
+   "event": "claim full",
+   "note": "next in order (user request)"
+  },
+  {
+   "at": "2026-11-24T17:11:08",
+   "agent": "claude-code",
+   "slug": "lesson-2-3-audio-model-fine-tuning",
+   "event": "claim full",
+   "note": "next in order (user request)"
+  },
+  {
+   "at": "2026-11-24T17:20:36",
+   "agent": "claude-code",
+   "slug": "lesson-3-1-ai-chatbot-makes-slides",
+   "event": "claim full",
+   "note": "next in order (user request)"
+  },
+  {
+   "at": "2026-11-24T17:55:25",
+   "agent": "claude-code",
+   "slug": "lesson-1-2-audio-tokens-codec",
+   "event": "release full",
+   "status": "done",
+   "note": "L02 DONE: 294.9 s, QA PASS after +2.9 dB re-mux"
+  },
+  {
+   "at": "2026-11-24T17:58:27",
+   "agent": "antigravity",
+   "slug": "lesson-14-2-appendix-e-preparing-the-dataset",
+   "event": "release full",
+   "status": "done",
+   "note": "E.2 complete: 100.1s, all QA PASS, 2 posting clips, delivery verified"
+  },
+  {
+   "at": "2026-11-24T17:58:57",
+   "agent": "antigravity",
+   "slug": "lesson-14-3-appendix-e-initializing-the-model",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-24T18:44:18",
+   "agent": "antigravity",
+   "slug": "lesson-14-3-appendix-e-initializing-the-model",
+   "event": "release full",
+   "status": "done",
+   "note": "E.3 complete: 92.97s, all QA PASS, 2 posting clips, delivery verified"
+  },
+  {
+   "at": "2026-11-24T20:37:07",
+   "agent": "claude-code",
+   "slug": "lesson-3-2-libreoffice-headless",
+   "event": "claim full",
+   "note": "next in order (user request)"
+  },
+  {
+   "at": "2026-11-24T23:42:42",
+   "agent": "claude-code",
+   "slug": "lesson-1-3-moshi-training-stages",
+   "event": "release full",
+   "status": "done",
+   "note": "L03 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-24T23:51:49",
+   "agent": "claude-code",
+   "slug": "lesson-3-3-document-to-image",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:10:02",
+   "agent": "claude-code",
+   "slug": "lesson-3-4-libreoffice-render-limits",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:15:10",
+   "agent": "claude-code",
+   "slug": "lesson-4-1-what-is-ssrf",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:23:53",
+   "agent": "claude-code",
+   "slug": "lesson-4-2-ssrf-ai-chatbot",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:30:22",
+   "agent": "claude-code",
+   "slug": "lesson-4-3-eight-defences",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:38:33",
+   "agent": "claude-code",
+   "slug": "lesson-5-1-planning-poc",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:43:26",
+   "agent": "claude-code",
+   "slug": "lesson-5-2-feasibility",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T00:58:25",
+   "agent": "claude-code",
+   "slug": "lesson-6-1-why-ai-english-better-than-khmer",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T01:14:31",
+   "agent": "claude-code",
+   "slug": "lesson-6-2-khmer-speech-recognition",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T01:27:50",
+   "agent": "claude-code",
+   "slug": "lesson-6-3-khmer-text-to-speech",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T01:48:23",
+   "agent": "claude-code",
+   "slug": "lesson-6-4-khmer-voice-assistant",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T04:42:17",
+   "agent": "claude-code",
+   "slug": "lesson-1-4-moshi-inner-monologue",
+   "event": "release full",
+   "status": "done",
+   "note": "L04 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-25T07:09:57",
+   "agent": "claude-code",
+   "slug": "lesson-6-5-khmer-slides-render",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T07:27:59",
+   "agent": "claude-code",
+   "slug": "lesson-6-6-khmer-ai-feasibility",
+   "event": "claim full",
+   "note": ""
+  },
+  {
+   "at": "2026-11-25T10:16:21",
+   "agent": "claude-code",
+   "slug": "lesson-2-1-lfm2-audio-parts",
+   "event": "release full",
+   "status": "done",
+   "note": "L05 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-28T13:24:49",
+   "agent": "claude-code",
+   "slug": "lesson-2-2-lfm-audio-generations",
+   "event": "release full",
+   "status": "done",
+   "note": "L06 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-28T19:13:55",
+   "agent": "claude-code",
+   "slug": "lesson-2-3-audio-model-fine-tuning",
+   "event": "release full",
+   "status": "done",
+   "note": "L07 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-28T23:59:50",
+   "agent": "claude-code",
+   "slug": "lesson-3-1-ai-chatbot-makes-slides",
+   "event": "release full",
+   "status": "done",
+   "note": "L08 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-29T05:27:09",
+   "agent": "claude-code",
+   "slug": "lesson-3-2-libreoffice-headless",
+   "event": "release full",
+   "status": "done",
+   "note": "L09 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-29T07:49:33",
+   "agent": "claude-code",
+   "slug": "lesson-3-3-document-to-image",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-3-3-document-to-image",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-3-4-libreoffice-render-limits",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-3-4-libreoffice-render-limits",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-4-1-what-is-ssrf",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-4-1-what-is-ssrf",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-4-2-ssrf-ai-chatbot",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-4-2-ssrf-ai-chatbot",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-4-3-eight-defences",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-4-3-eight-defences",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-5-1-planning-poc",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-5-1-planning-poc",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-5-2-feasibility",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-5-2-feasibility",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-6-1-why-ai-english-better-than-khmer",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-6-1-why-ai-english-better-than-khmer",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-6-2-khmer-speech-recognition",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-6-2-khmer-speech-recognition",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-6-3-khmer-text-to-speech",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-6-3-khmer-text-to-speech",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-6-4-khmer-voice-assistant",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-6-4-khmer-voice-assistant",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-6-5-khmer-slides-render",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-6-5-khmer-slides-render",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "claude-code",
+   "slug": "lesson-6-6-khmer-ai-feasibility",
+   "event": "release full",
+   "status": "prep-done",
+   "note": "User-authorized Codex takeover 2026-11-29; prepared content preserved"
+  },
+  {
+   "at": "2026-11-29T07:49:48",
+   "agent": "codex",
+   "slug": "lesson-6-6-khmer-ai-feasibility",
+   "event": "claim production",
+   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
+  },
+  {
+   "at": "2026-11-29T09:14:41",
+   "agent": "codex",
+   "slug": "lesson-3-3-document-to-image",
+   "event": "release production",
+   "status": "done",
+   "note": "L10 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-11-29T12:19:05",
+   "agent": "codex",
+   "slug": "lesson-3-4-libreoffice-render-limits",
+   "event": "release production",
+   "status": "done",
+   "note": "L11 DONE by avss_queue: QA PASS"
+  }
+ ]
+}

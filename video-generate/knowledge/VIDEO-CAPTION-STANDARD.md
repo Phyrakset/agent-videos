@@ -1,0 +1,8 @@
+# Video production · Live speech caption standard
+
+## Live speech captions — user preference, 2026-11-24
+For the current unfinished lesson and all future videos, match `knowledge/references/live-captions-2026-11-24.png`: use `<K.Shell live captionBudget={46} />`, at most two readable caption lines per page, one yellow/gold active-word highlight with dark text, bright completed words, dim upcoming words, accent-coloured English terms, and page dots. Apply this when claiming an already-prepared lesson too; older prepared files may omit `live`. Measure timing from the actual authorized narration, pause the highlight with speech pauses, and inspect early/middle/late words and page changes in the encoded output. The existing `LiveCaption` energy/weighted-text timing is approximate, not forced word alignment; never claim exact spoken-word boundaries without verification. Preserve Khmer shaping and keep captions clear of the presenter and stage. Do not rerender or alter finished lesson compositions solely to change captions.
+
+Reference: [User-approved example](references/live-captions-2026-11-24.png). Existing reference implementation: khmer-stats-video/src/videos/comparison-kit/LiveCaption.tsx; example lesson uses captionBudget46. Template updated; each queued lesson must opt in when claimed.
+
+Encoded QA: run `python scripts/video-method/review-live-captions.py <slug>` from khmer-stats-video after export. Inspect `out/<slug>/live-caption-review.jpg` (every caption page plus early/late samples). The JSON names estimated highlighted words; it is not a forced-alignment receipt. Fix any three-line page, clipped Khmer glyph, missing highlight, or page turn detached from speech before delivery.

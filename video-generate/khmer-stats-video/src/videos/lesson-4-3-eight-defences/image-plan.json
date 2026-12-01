@@ -1,0 +1,354 @@
+{
+  "slug": "lesson-4-3-eight-defences",
+  "videoTitle": "Eight Defences for a Safe Slide Pipeline",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "One Lock Is Not Enough — We Build Eight",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Defence in depth",
+      "narration": "សោតែមួយមិនគ្រប់គ្រាន់ទេ។ ថ្ងៃនេះ យើងសាងសង់ការការពារប្រាំបីជាន់ សម្រាប់ខ្សែការងារស្លាយ AI ដែលមានសុវត្ថិភាព។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Two Lessons: Two Attack Paths",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "A file makes LibreOffice fetch; Text makes the AI fetch",
+      "narration": "មេរៀនពីរមុន យើងឃើញផ្លូវវាយប្រហារពីរ៖ file ធ្វើឱ្យ LibreOffice ទៅយក URL និងអក្សរលាក់ ធ្វើឱ្យ AI ទៅយក URL។ ឥឡូវ យើងបិទផ្លូវទាំងនោះ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-d1",
+      "partTitle": "Defence 1 · JSON-Only Output from the LLM",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Fields: title, bullets, image id; No raw HTML, no free URLs",
+      "narration": "ការពារទីមួយ៖ LLM ឆ្លើយតែជា JSON ដែលមាន title, bullets និងលេខសម្គាល់រូបភាព។ មិនអនុញ្ញាត HTML ឬ URL សេរីទេ។ នេះជាការរចនារបស់យើង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-d2",
+      "partTitle": "Defence 2 · A Careful Image Fetcher",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Allow-list of hosts · http(s) only; Resolve DNS, block private + 169.254.x; No redirects · size and time limits",
+      "narration": "ការពារទីពីរ៖ កម្មវិធីទាញរូបភាពមានបញ្ជី host ដែលអនុញ្ញាត។ ពិនិត្យ IP ក្រោយ DNS បិទអាសយដ្ឋានឯកជន និង 169.254 ហើយ OWASP ណែនាំឱ្យបិទការ redirect។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/owasp-redirect.png",
+      "kind": "screenshot",
+      "purpose": "Allow-list of hosts · http(s) only; Resolve DNS, block private + 169.254.x; No redirects · size and time limits",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "cheatsheetseries.owasp.org · SSRF Prevention Cheat Sheet",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-d3",
+      "partTitle": "Defence 3 · Renderer With No Network",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "docker run --network none; Only the loopback device exists",
+      "narration": "ការពារទីបី ខ្លាំងបំផុត៖ ដំណើរការ renderer ដោយគ្មានបណ្តាញ។ ឯកសារ Docker និយាយថា network none បង្កើតតែ loopback ប៉ុណ្ណោះ។ គ្មានផ្លូវចេញក្រៅទាល់តែសោះ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/docker-none.png",
+      "kind": "screenshot",
+      "purpose": "docker run --network none; Only the loopback device exists",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "docs.docker.com · None network driver",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-d4",
+      "partTitle": "Defence 4 · A Tight Sandbox",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Non-root user · read-only files; No secrets inside; CPU, memory and time limits",
+      "narration": "ការពារទីបួន៖ sandbox តឹងរ៉ឹង។ មិនប្រើ root, file អានបានតែប៉ុណ្ណោះ, គ្មានពាក្យសម្ងាត់នៅខាងក្នុង និងកំណត់ CPU, memory និងពេលវេលា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-d5",
+      "partTitle": "Defence 5 · Macros Off",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "LIBREOFFICE_ENABLE_MACROS: only for trusted documents; Macros run code inside the container",
+      "narration": "ការពារទីប្រាំ៖ បិទ macro។ ឯកសារ Gotenberg ព្រមានថា macro ដំណើរការ code ក្នុង container ដូច្នេះបើកតែសម្រាប់ឯកសារដែលទុកចិត្តប៉ុណ្ណោះ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/gb-macros.png",
+      "kind": "screenshot",
+      "purpose": "LIBREOFFICE_ENABLE_MACROS: only for trusted documents; Macros run code inside the container",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "gotenberg.dev · Configuration",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-d6",
+      "partTitle": "Defence 6 · Gotenberg Settings",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Version 8.34.0 or newer; LIBREOFFICE_DENY_PRIVATE_IPS=true; Default is false: turn it on",
+      "narration": "ការពារទីប្រាំមួយ៖ ប្រើ Gotenberg កំណែ 8.34.0 ឬថ្មីជាង ហើយបើក LIBREOFFICE_DENY_PRIVATE_IPS។ ចំណាំ៖ លំនាំដើមរបស់វាគឺ false ដូច្នេះត្រូវបើកដោយខ្លួនឯង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/gb-deny-private.png",
+      "kind": "screenshot",
+      "purpose": "Version 8.34.0 or newer; LIBREOFFICE_DENY_PRIVATE_IPS=true; Default is false: turn it on",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "gotenberg.dev · Configuration",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-d7",
+      "partTitle": "Defence 7 · Clean HTML and Markdown",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Do not render images from untrusted domains; Content Security Policy · output encoding",
+      "narration": "ការពារទីប្រាំពីរ៖ សម្អាត HTML និង Markdown។ Rehberger ណែនាំថា កុំបង្ហាញរូបភាព ឬ link ពី domain មិនគួរទុកចិត្ត ហើយប្រើ Content Security Policy។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/tnai-mitigations.png",
+      "kind": "screenshot",
+      "purpose": "Do not render images from untrusted domains; Content Security Policy · output encoding",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "arXiv 2412.06090 · Trust No AI (Rehberger) · CC BY 4.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-d8",
+      "partTitle": "Defence 8 · Watch, Limit, Clean Up",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Log and alert on outbound attempts; Upload size limits; Delete temp files after use",
+      "narration": "ការពារទីប្រាំបី៖ កត់ត្រា និងជូនដំណឹងពេលមានការព្យាយាមចេញក្រៅ កំណត់ទំហំ file ដែល upload ហើយលុប file បណ្តោះអាសន្នក្រោយប្រើរួច។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-evidence",
+      "partTitle": "Evidence: Prompt Warnings vs Network Checks",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "System prompt: 66.7 % still leaked; Delimiter tags: 100 % still leaked; Allow-list, redirect check: 0 %",
+      "narration": "ភស្តុតាងពី Silent Egress៖ ការព្រមានក្នុង system prompt នៅតែលេចធ្លាយ ហុកសិបប្រាំមួយភាគរយ។ ប៉ុន្តែ allow-list និងការពិនិត្យ redirect បិទបានទាំងអស់ គឺសូន្យភាគរយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/se-table7.png",
+      "kind": "screenshot",
+      "purpose": "System prompt: 66.7 % still leaked; Delimiter tags: 100 % still leaked; Allow-list, redirect check: 0 %",
+      "showFrom": "l11+6",
+      "seconds": 6,
+      "credit": "arXiv 2602.22450 · Silent Egress (Lan et al., eBay) · CC BY 4.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l12-evidence",
+      "partTitle": "Why Network Checks Win",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Checks run when the tool executes; They do not depend on the model obeying",
+      "narration": "ហេតុអ្វី? ព្រោះការពិនិត្យនៅកម្រិតបណ្តាញ ដំណើរការពេល tool ធ្វើការ។ វាមិនពឹងលើការស្តាប់បង្គាប់របស់ model ទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-3-eight-defences/se-network.png",
+      "kind": "screenshot",
+      "purpose": "Checks run when the tool executes; They do not depend on the model obeying",
+      "showFrom": "l12+6",
+      "seconds": 6,
+      "credit": "arXiv 2602.22450 · Silent Egress (Lan et al., eBay) · CC BY 4.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l13-example",
+      "partTitle": "Worked Example: Replay the Attack",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Hidden text asks for an internal image; D1: no free URL in JSON → stopped; D3: renderer has no network → stopped",
+      "narration": "ឧទាហរណ៍៖ យើងលេងការវាយប្រហារមេរៀនមុនម្តងទៀត។ អក្សរលាក់សុំរូបភាពខាងក្នុង។ JSON មិនអនុញ្ញាត URL សេរី ដូច្នេះត្រូវបញ្ឈប់។ ហើយ renderer គ្មានបណ្តាញ ក៏បញ្ឈប់ម្តងទៀត។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-limits",
+      "partTitle": "Limitation · Defences Have a Cost",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "More parts to build and run; Linked images in user files will not show; Allow-lists need upkeep",
+      "narration": "ដែនកំណត់៖ ការការពារទាំងនេះ បន្ថែមការងារ និងតម្លៃ។ រូបភាពដែលភ្ជាប់តាម link ក្នុង file អ្នកប្រើនឹងមិនបង្ហាញ ដូច្នេះត្រូវប្រាប់គេឱ្យបញ្ចូលរូបភាពក្នុង file។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-limits",
+      "partTitle": "Limitation · Allow-Lists Are Not Magic",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Tested against a clearly outside domain; Compromised sites, open redirects can slip through; Test your own setup (Chapter 5)",
+      "narration": "ដែនកំណត់ទីពីរ៖ Silent Egress សាក allow-list ជាមួយ domain ខាងក្រៅច្បាស់លាស់។ ក្រដាសស្រាវជ្រាវខ្លួនឯងព្រមានថា គេហទំព័រដែលត្រូវគេលួចចូល ឬ open redirect អាចរំលងបាន។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "Relying on one layer; Forgetting redirects and DNS tricks",
+      "narration": "កំហុសទូទៅពីរ។ មួយ ពឹងលើការការពារតែមួយជាន់។ ពីរ ភ្លេចពិនិត្យ redirect និងល្បិច DNS ដែលភ្ជាប់ឈ្មោះល្អ ទៅ IP ខាងក្នុង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "Many layers, not one; No network for the renderer; Turn on DENY_PRIVATE_IPS; Prompt warnings alone fail",
+      "narration": "ចងចាំ៖ ការពារច្រើនជាន់។ Renderer គ្មានបណ្តាញ។ បើក DENY_PRIVATE_IPS។ ហើយការព្រមានក្នុង prompt តែមួយមុខ មិនគ្រប់គ្រាន់ទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-quiz",
+      "partTitle": "Strongest Single Defence for the Renderer?",
+      "items": [
+        "l18",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · A warning in the prompt; B · No network access; C · A bigger model",
+      "narration": "សំណួរ៖ ការពារណាខ្លាំងបំផុតសម្រាប់ renderer? A ការព្រមានក្នុង prompt។ B គ្មានការចូលបណ្តាញ។ C model ធំជាងមុន។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-answer",
+      "partTitle": "B · No Network Access",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "No route out = no SSRF from the renderer; Prompt warning: 66.7 % still leaked",
+      "narration": "ចម្លើយគឺ B។ បើគ្មានផ្លូវចេញក្រៅ renderer ក៏មិនអាចផ្ញើសំណើ SSRF បានដែរ។ ឯការព្រមានក្នុង prompt នៅតែលេចធ្លាយ ហុកសិបប្រាំមួយភាគរយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-next",
+      "partTitle": "Next Chapter: Planning a Small Proof of Concept",
+      "items": [
+        "l20"
+      ],
+      "teachingPoint": "Lesson 5.1",
+      "narration": "ជំពូកបន្ទាប់ យើងរៀបចំគម្រោងសាកល្បងតូចមួយ ដើម្បីភ្ជាប់គ្រប់អ្វីដែលយើងបានរៀន។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, code card or comparison (see SCENE-PLAN.md)"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parameterRatio": 2.8629032258064515,
+  "mediumEmbeddingPerHead": 64.0,
+  "smallEmbeddingPerHead": 64.0,
+  "float32ApproxCheckpointGB": 1.42,
+  "note": "Nominal model sizes; 1.42 GB is approximate checkpoint storage, not training RAM."
+}

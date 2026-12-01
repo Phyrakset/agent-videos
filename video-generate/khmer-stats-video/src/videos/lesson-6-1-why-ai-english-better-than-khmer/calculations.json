@@ -1,0 +1,49 @@
+{
+  "tokenizer_test": {
+    "LFM2": {
+      "en": 44,
+      "km": 557,
+      "ratio": 12.66
+    },
+    "Whisper large-v3": {
+      "en": 45,
+      "km": 422,
+      "ratio": 9.38
+    },
+    "Qwen2.5": {
+      "en": 44,
+      "km": 230,
+      "ratio": 5.23
+    },
+    "LFM3-Audio": {
+      "en": 44,
+      "km": 133,
+      "ratio": 3.02
+    }
+  },
+  "khmer_chars": 190,
+  "khmer_bytes": 564,
+  "lfm2_tokens_per_byte": 0.988,
+  "lfm2_tokens_per_char": 2.93,
+  "word": {
+    "text": "ព្រះរាជាណាចក្រកម្ពុជា",
+    "chars": 21,
+    "bytes": 63,
+    "LFM2": 63,
+    "Whisper": 46,
+    "Qwen2.5": 23,
+    "LFM3-Audio": 15
+  },
+  "jmoshi_vs_largest_khmer": 94.8,
+  "khmer_hours": {
+    "SLR42": 3.97,
+    "FLEURS (approx.)": 12,
+    "km-speech-corpus": 10.41,
+    "Common Voice validated": 0.28,
+    "DDD HF card": 727.94
+  },
+  "petrov_2023": {
+    "cl100k": 8.88,
+    "gpt2": 15.33
+  }
+}

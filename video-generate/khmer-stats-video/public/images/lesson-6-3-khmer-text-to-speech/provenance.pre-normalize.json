@@ -1,0 +1,111 @@
+[
+ {
+  "file": "vox-intro.png",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "phrase": "2B parameter model trained on over 2 million hours",
+  "captured": "2026-11-25T01:29:04",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "vox-langs.png",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "phrase": "Burmese, Chinese, Danish",
+  "captured": "2026-11-25T01:29:26",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "vox-km-cer.png",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "phrase": "km (Khmer)",
+  "captured": "2026-11-25T01:29:45",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "vox-lora.png",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "phrase": "With as little as",
+  "captured": "2026-11-25T01:30:04",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "ms-300.png",
+  "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/record-custom-voice-samples",
+  "phrase": "more than 30 minutes of total audio or 300 utterances",
+  "captured": "2026-11-25T01:30:49",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "lora-mos.png",
+  "url": "https://arxiv.org/html/2606.26618",
+  "phrase": "Adaptation helps only where the base model is weak",
+  "captured": "2026-11-25T01:32:31",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "lora-table.png",
+  "url": "https://arxiv.org/html/2606.26618",
+  "phrase": "3,717",
+  "captured": "2026-11-25T01:33:04",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "lora-idri.png",
+  "url": "https://arxiv.org/html/2606.26618",
+  "phrase": "These are a Khmer corpus provided by the Institute",
+  "captured": "2026-11-25T01:33:23",
+  "tool": "capture-text.py"
+ },
+ {
+  "url": "https://arxiv.org/html/2606.26618",
+  "phrase": "These are a Khmer corpus provided by the Institute",
+  "file": "images/lesson-6-3-khmer-text-to-speech/lora-idri-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "lora-idri.png",
+  "box": [
+   0,
+   0,
+   1464,
+   400
+  ],
+  "cropScript": "scripts/prepare-avss-l19-crops.py",
+  "captured": "2026-11-25T01:33:23",
+  "added": "2026-11-25T01:33:43"
+ },
+ {
+  "url": "https://arxiv.org/html/2606.26618",
+  "phrase": "Adaptation helps only where the base model is weak",
+  "file": "images/lesson-6-3-khmer-text-to-speech/lora-mos-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "lora-mos.png",
+  "box": [
+   0,
+   0,
+   1323,
+   405
+  ],
+  "cropScript": "scripts/prepare-avss-l19-crops.py",
+  "captured": "2026-11-25T01:32:31",
+  "added": "2026-11-25T01:34:08"
+ },
+ {
+  "file": "vox-cer-head.png",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "phrase": "Fish S2-Pro",
+  "captured": "2026-11-25T01:45:19",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "images/lesson-6-3-khmer-text-to-speech/vox-km-cer-table.png",
+  "type": "screenshot",
+  "crop": "crop-stitch",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "note": "header row (Language | Metric | VoxCPM2 | Fish S2-Pro) + km (Khmer) row of the internal 30-language ASR benchmark, stitched",
+  "derivedFrom": [
+   "vox-cer-head.png",
+   "vox-km-cer.png"
+  ],
+  "added": "2026-11-25T01:45:22"
+ }
+]

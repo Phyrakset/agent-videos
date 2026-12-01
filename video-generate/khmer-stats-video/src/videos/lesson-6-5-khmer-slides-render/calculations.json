@@ -1,0 +1,15 @@
+{
+  "coeng": "U+17D2",
+  "zwsp": "U+200B",
+  "dotted_circle": "U+25CC",
+  "khmer_block": "U+1780-U+17FF",
+  "libreoffice_harfbuzz_since": "5.3",
+  "our_tests": {
+    "variants_ok_on_windows": 3,
+    "dotted_circle_in": [
+      "PowerPoint 16.0",
+      "LibreOffice 26.8.3"
+    ],
+    "pdffonts_khmerui_embedded": true
+  }
+}

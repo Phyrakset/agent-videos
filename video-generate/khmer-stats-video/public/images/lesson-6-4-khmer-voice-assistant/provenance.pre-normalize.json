@@ -1,0 +1,53 @@
+[
+ {
+  "file": "sea-langs.png",
+  "url": "https://huggingface.co/SeaLLMs/SeaLLMs-v3-7B-Chat",
+  "phrase": "tailored for handling a wide range of languages spoken in the SEA region",
+  "captured": "2026-11-25T01:51:48",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "az-head.png",
+  "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt",
+  "phrase": "Real-time transcription support",
+  "captured": "2026-11-25T01:52:11",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "az-km.png",
+  "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt",
+  "phrase": "Khmer (Cambodia)",
+  "captured": "2026-11-25T01:52:33",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "images/lesson-6-4-khmer-voice-assistant/az-km-table.png",
+  "type": "screenshot",
+  "crop": "crop-stitch",
+  "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt",
+  "note": "speech-to-text table header + km-KH Khmer (Cambodia) row, stitched",
+  "derivedFrom": [
+   "az-head.png",
+   "az-km.png"
+  ],
+  "added": "2026-11-25T01:52:36"
+ },
+ {
+  "file": "images/lesson-6-4-khmer-voice-assistant/jmoshi-69k.png",
+  "url": "https://arxiv.org/html/2506.02979",
+  "phrase": "which contains 69,000 hours of Japanese spoken dialogue",
+  "captured": "2026-11-25T00:59:53",
+  "tool": "capture-text.py",
+  "copiedFrom": "images/lesson-6-1-why-ai-english-better-than-khmer/jmoshi-69k.png",
+  "added": "2026-11-25T01:52:36"
+ },
+ {
+  "file": "images/lesson-6-4-khmer-voice-assistant/vox-langs.png",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "phrase": "Burmese, Chinese, Danish",
+  "captured": "2026-11-25T01:29:26",
+  "tool": "capture-text.py",
+  "copiedFrom": "images/lesson-6-3-khmer-text-to-speech/vox-langs.png",
+  "added": "2026-11-25T01:52:36"
+ }
+]

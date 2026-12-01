@@ -1,0 +1,201 @@
+{
+  "videoTitle": "Fine-Tuning the LLM on Instruction Data",
+  "slug": "lesson-7-6-fine-tuning-on-instruction-data",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Step 5 of 9: Instruction Fine-Tuning",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Stages 1-4 are done; this lesson is step 5, training on the instruction data",
+      "narration": "មេរៀនប្រាំពីរចុចប្រាំមួយ៖ Fine-Tuning the LLM on Instruction Data។ Dataset, Data Loader និង Pretrained Model រួចរាល់ហើយ។ ឥឡូវដល់ពេល Train ពិតប្រាកដ។",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-6-fine-tuning-on-instruction-data/fig-7-16-three-stages.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure 7.16: the three-stage map with steps 1-4 checked and step 5 highlighted",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. 7.16, p. 229",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 7.933333333333334,
+          "showFrom": "l01+156"
+        }
+      ],
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "Reuse the Chapter 5 Training Functions",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "calc_loss_loader and train_model_simple are reused because the target is still the next token",
+      "narration": "យើងមិនចាំបាច់សរសេរ Training Code ថ្មីទេ។ Function calc_loss_loader និង train_model_simple ពីជំពូកប្រាំ ប្រើបានដដែល ព្រោះ Target នៅតែជា Token បន្ទាប់។",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly.",
+      "visual": "code"
+    },
+    {
+      "part": "l03",
+      "partTitle": "Loss Before Training",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Initial loss on 5 batches: train 3.83, validation 3.76",
+      "narration": "មុន Train យើងវាស់ Loss លើប្រាំ Batch។ Training Loss ប្រហែលបីចុចប៉ែតសិបបី ហើយ Validation Loss ប្រហែលបីចុចចិតសិបប្រាំមួយ។ គោលដៅគឺធ្វើឱ្យ Loss ទាំងនេះថយចុះ។",
+      "needsImage": false,
+      "whyNoImage": "Animated gauges show the two measured values.",
+      "visual": "animation"
+    },
+    {
+      "part": "l04",
+      "partTitle": "Training Settings",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "AdamW, lr 0.00005, weight decay 0.1, 2 epochs, evaluate every 5 steps",
+      "narration": "យើងប្រើ Optimizer AdamW ដែលមាន Learning Rate សូន្យចុចសូន្យសូន្យសូន្យសូន្យប្រាំ និង Weight Decay សូន្យចុចមួយ ហើយ Train ពីរ Epoch។ រៀងរាល់ប្រាំជំហាន យើងវាស់ Loss ម្ដង។",
+      "needsImage": false,
+      "whyNoImage": "Setting chips; exact values from Listing 7.8.",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l05",
+      "partTitle": "2 Epochs of GPT-2 Medium: Runtime",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Same training costs 15.78 min on an M3 MacBook Air CPU but 0.86 min on an A100 GPU",
+      "narration": "ដោយសារ Model មានបីរយហាសិបប្រាំលាន Parameter ការ Train ថ្លៃជាងជំពូកមុន។ Notebook រាយការណ៍ថា ពីរ Epoch ប្រើប្រហែលដប់ប្រាំនាទីលើ CPU របស់ MacBook Air M3 ប៉ុន្តែតិចជាងមួយនាទីលើ GPU A100។",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-6-fine-tuning-on-instruction-data/macbook-air-m3.jpeg",
+          "kind": "photo",
+          "purpose": "The M3 MacBook Air named in the runtime table (CPU row, 15.78 min)",
+          "credit": "Amit Bajracharya, CC0",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-7-6-fine-tuning-on-instruction-data/a100-ga100-die.jpg",
+          "kind": "photo",
+          "purpose": "The GA100 chip inside the NVIDIA A100 named in the runtime table (0.86 min)",
+          "credit": "GA100 die, CC BY 3.0, Wikimedia Commons",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ],
+      "visual": "bar-chart"
+    },
+    {
+      "part": "l06",
+      "partTitle": "Epoch 1 Log: Loss Drops Fast",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Logged loss falls from about 2.6 at step 0 to 0.52 / 0.67 at step 115",
+      "narration": "សូមមើល Log។ នៅជំហានសូន្យ Loss ប្រហែលពីរចុចហុកសិបបួន។ ត្រឹមជំហានមួយរយដប់ប្រាំ Training Loss ធ្លាក់មកប្រហែលសូន្យចុចហាសិបពីរ ហើយ Validation Loss ប្រហែលសូន្យចុចហុកសិបប្រាំពីរ។",
+      "needsImage": false,
+      "whyNoImage": "Chart drawn from the printed log values.",
+      "visual": "line-chart"
+    },
+    {
+      "part": "l07",
+      "partTitle": "It Now Follows the Instruction",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "After training the model converts the sentence to passive voice instead of echoing it",
+      "narration": "ក្រោយ Train ពីរ Epoch Model ឆ្លើយឧទាហរណ៍ Validation ថា The meal is cooked every day by the chef។ ក្នុងមេរៀនមុន វាគ្រាន់តែចម្លងសំណួរ ឥឡូវវាធ្វើតាម Instruction បានហើយ។",
+      "needsImage": false,
+      "whyNoImage": "Before/after response bubbles quote the book output.",
+      "visual": "compare"
+    },
+    {
+      "part": "l08",
+      "partTitle": "What Happens Around Epoch 1?",
+      "items": [
+        "l08",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ ក្នុង Loss Curve, Training Loss បន្តធ្លាក់ចុះ។ តើ Notebook និយាយថាមានអ្វីកើតឡើង នៅប្រហែលមួយ Epoch?",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction.",
+      "visual": "quiz"
+    },
+    {
+      "part": "l09",
+      "partTitle": "Slight Overfitting Around Epoch 1",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Validation loss flattens above training loss after the steep start: slight overfitting",
+      "narration": "ចម្លើយ៖ Overfitting បន្តិចចាប់ផ្ដើមកើតឡើង។ Loss ធ្លាក់ខ្លាំងនៅដើម Epoch ទីមួយ មានន័យថា Model រៀនលឿន។ ប៉ុន្តែក្រោយមក Validation Loss លែងធ្លាក់ទាន់ Training Loss ដែលជាសញ្ញាធម្មតានៃ Overfitting។",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-6-fine-tuning-on-instruction-data/fig-7-17-loss-two-epochs.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure 7.17: the real two-epoch loss curves; the focus box marks the gap from epoch 1 to 2",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. 7.17, p. 233",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 6.566666666666666,
+          "showFrom": "l09+4"
+        }
+      ],
+      "visual": "line-chart"
+    },
+    {
+      "part": "l10",
+      "partTitle": "Instruction Fine-Tuning Done",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Recap and next lesson (7.7)",
+      "narration": "សូមចាំ៖ ប្រើ Training Function ដដែល, AdamW ពីរ Epoch ហើយ Training Loss ធ្លាក់ពីប្រហែលបីចុចប៉ែតសិបបី មកប្រហែលសូន្យចុចសាមសិប ក្រោយ Epoch ទីពីរ។ មេរៀនបន្ទាប់ យើងនឹងទាញយក និងរក្សាទុក Response។",
+      "needsImage": false,
+      "whyNoImage": "Checklist recap.",
+      "visual": "checklist"
+    }
+  ]
+}

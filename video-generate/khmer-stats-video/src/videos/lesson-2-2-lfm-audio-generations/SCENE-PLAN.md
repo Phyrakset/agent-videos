@@ -1,0 +1,3 @@
+# [AI Voice and Smart Slides] Lesson 2.2 · LFM2 to LFM3 Audio: What Improved · scene plan
+
+Follows LESSON-PLANS.md L06 in order (hook → recap → steps 1–7 → example → limitations → mistakes → key points → quiz → next). Look: plum + teal + amber, "grid" motif. Live word-highlight captions. Real images: 8 crops of the official LFM2.5 and LFM3 model cards (l03, l04, l05, l06, l07, l08, l11, l16); kit visuals elsewhere: three-generation cards (l02/l03/l05), WER bars (l04), tokens-per-80-ms bars (l06), same-model-different-card bars (l10), ASR bars (l12), VoiceBench comparison (l13), metric compare (l14), mistakes compare (l18), checklist (l19), quiz A/B (l20), answer (l21), next (l22).

@@ -1,0 +1,42 @@
+{
+  "id": "lesson-13-4-appendix-d-modified-training-function",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន D ចុចបួន៖ The Modified Training Function។ ឥឡូវយើងបញ្ចូល Warmup, Cosine Decay និង Gradient Clipping ទៅក្នុង Function train_model តែមួយ។"
+    },
+    {
+      "id": "l02",
+      "scene": "schedule",
+      "text": "train_model ផ្អែកលើ train_model_simple ពីជំពូកប្រាំ។ ក្នុងជំហាននីមួយៗ វាគណនា Learning Rate៖ Warmup ជាបន្ទាត់ត្រង់ មុនជំហាន warmup_steps ហើយ Cosine បន្ទាប់ពីនោះ។ វាកត់ត្រា Learning Rate ទុកផងដែរ។"
+    },
+    {
+      "id": "l03",
+      "scene": "clip",
+      "text": "ក្រោយ backward វាហៅ clip_grad_norm_ ជាមួយ max_norm មួយ ប៉ុន្តែតែចាប់ពីចប់ Warmup ប៉ុណ្ណោះ។ បន្ទាប់មក optimizer step ដូចធម្មតា។"
+    },
+    {
+      "id": "l04",
+      "scene": "run",
+      "text": "ក្នុង Notebook peak_lr ស្មើសូន្យចុចសូន្យសូន្យមួយ ហើយ initial_lr និង min_lr ស្មើសូន្យចុចសូន្យសូន្យសូន្យសូន្យមួយ។ Train ដប់ប្រាំ Epoch។ Training Loss ចាប់ផ្ដើមប្រហែលដប់មួយ ហើយធ្លាក់ចុះលឿន។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ Model នេះ Train ដប់ប្រាំ Epoch លើរឿងខ្លី The Verdict តែមួយ។ នៅចុងបញ្ចប់ អត្ថបទដែលវាបង្កើត ជាអត្ថបទថ្មីទាំងស្រុង ឬចម្លងពី Training Set?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ ភាគច្រើនចម្លងពី Training Set។ Dataset តូចពេក ហើយ Train ច្រើនដង ដូច្នេះ Model Overfit និងទន្ទេញ។ គោលបំណងនៅទីនេះ គឺអប់រំ ដើម្បីមើលថា Model អាចរៀនបង្កើតអត្ថបទដែលមានន័យ។"
+    },
+    {
+      "id": "l07",
+      "scene": "recap",
+      "text": "សូមចាំ៖ train_model ស្មើ Warmup បូក Cosine Decay បូក Gradient Clipping ដែលជួយឱ្យ Training LLM ស្ថិរ។ មេរៀនបន្ទាប់ យើងចូល Appendix E ស្តីពី LoRA។"
+    }
+  ]
+}

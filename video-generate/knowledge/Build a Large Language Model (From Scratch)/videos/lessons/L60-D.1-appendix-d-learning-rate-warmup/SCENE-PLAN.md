@@ -1,0 +1,7 @@
+# Build a Large Language Model (From Scratch) · D.1 · Scene plan
+Compared with A.9 green GPU grid: sunrise violet/orange waves, a rising learning-rate line and a percentage slider. Saved transparent presenter and Khmer captions remain consistent.
+Original approved eight narration lines retained. Six reading holds add full source setup, two official API comparisons, print erratum, optimizer schedule actions and zero-based boundary.
+Catalog treatments: headline reveal, left/right comparison, step/chip reveal, slider selection, prediction, countdown, cursor selection/snap zoom, number counter, line draw, source image reveal and recap checklist. Measure cues against completed narration; review start/peak/settled states.
+Three individually reviewed real images: HF definition (zero-start distinguished from book), PyTorch LinearLR definition (alternative API), printed Fig.D.1 (six seconds, caption20 flagged as leftover; computed27 used). Source-only credits. A GitHub error-page capture was rejected and is unused.
+No training code blocks on screen; schedule explained through diagrams, settings, arithmetic and cards. Model updates are explicitly omitted in the template. Local chart retains shared mathematical function but corrects last index label to134. No completed shared composition changed.
+Sound: bed-calm ducked under narration, whoosh opening, selection click, countdown ticks, row pops, counter chime and chart swipe. Draft and measured stills reviewed before export.

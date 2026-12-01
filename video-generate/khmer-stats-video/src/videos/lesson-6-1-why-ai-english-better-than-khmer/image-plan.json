@@ -1,0 +1,300 @@
+{
+  "slug": "lesson-6-1-why-ai-english-better-than-khmer",
+  "videoTitle": "Why AI Speaks English Better Than Khmer",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Ask in English, Then in Khmer — Why Is Khmer Worse?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Data + tokens",
+      "narration": "សាកសួរជំនួយការសំឡេងជាភាសាអង់គ្លេស ហើយសួរម្តងទៀតជាភាសាខ្មែរ។ ហេតុអ្វីចម្លើយខ្មែរខ្សោយជាង ឬគ្មានតែម្តង? ថ្ងៃនេះ យើងរកមូលហេតុពីរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Chapter 6: AI and the Khmer Language",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Reason 1: little Khmer speech data; Reason 2: Khmer costs more tokens",
+      "narration": "ជំពូកទីប្រាំមួយនេះ និយាយពី AI និងភាសាខ្មែរ។ មូលហេតុទីមួយ ទិន្នន័យសំឡេងខ្មែរមានតិច។ មូលហេតុទីពីរ ភាសាខ្មែរចំណាយ token ច្រើនជាង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-models",
+      "partTitle": "Step 1 · No Open Speech-to-Speech Model Speaks Khmer",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "LFM2-Audio: \"Supported languages: English\"; LFM3-Audio: 18 languages, none Southeast Asian; SeamlessM4T v2: hears Khmer, answers in text",
+      "narration": "ជំហានទីមួយ៖ គ្មាន model speech-to-speech បើកចំហណាមួយ និយាយខ្មែរបានទេ។ LFM2-Audio គាំទ្រតែអង់គ្លេស។ LFM3 មានដប់ប្រាំបីភាសា គ្មានភាសាអាស៊ីអាគ្នេយ៍ទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-1-why-ai-english-better-than-khmer/lfm2-lang.png",
+      "kind": "screenshot",
+      "purpose": "LFM2-Audio: \"Supported languages: English\"; LFM3-Audio: 18 languages, none Southeast Asian; SeamlessM4T v2: hears Khmer, answers in text",
+      "showFrom": "l03+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2-Audio-1.5B · model card",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l04-english",
+      "partTitle": "Step 2 · Trained Mostly on English",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Moshi: \"the majority of which contains English speech\"; LFM2 audio: dominated by English",
+      "narration": "ជំហានទីពីរ៖ model ទាំងនេះរៀនពីភាសាអង់គ្លេសភាគច្រើន។ ក្រដាសស្រាវជ្រាវ Moshi សរសេរថា សំឡេងភាគច្រើនជាភាសាអង់គ្លេស ហើយ LFM2 ក៏ដូចគ្នា។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-1-why-ai-english-better-than-khmer/moshi-english.png",
+      "kind": "screenshot",
+      "purpose": "Moshi: \"the majority of which contains English speech\"; LFM2 audio: dominated by English",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "arXiv 2410.00037 · Moshi (Kyutai) §4.2 · CC BY-NC-SA 4.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-data",
+      "partTitle": "Step 3 · How Much Khmer Speech Exists?",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "OpenSLR SLR42: about 4 h, male speakers only; FLEURS: about 12 h · Common Voice: 0.28 h validated; Largest card: 727.94 h, 12 speakers",
+      "narration": "ជំហានទីបី៖ ទិន្នន័យសំឡេងខ្មែរមានប៉ុន្មាន? OpenSLR មានប្រហែលបួនម៉ោង តែសំឡេងបុរស។ FLEURS ប្រហែលដប់ពីរម៉ោង។ Common Voice ត្រឹមតែសូន្យក្បៀសម្ភៃប្រាំបីម៉ោង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-1-why-ai-english-better-than-khmer/slr42.png",
+      "kind": "screenshot",
+      "purpose": "OpenSLR SLR42: about 4 h, male speakers only; FLEURS: about 12 h · Common Voice: 0.28 h validated; Largest card: 727.94 h, 12 speakers",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "openslr.org · SLR42 Khmer (Google)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-data",
+      "partTitle": "Khmer Speech Sets, in Hours",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Mostly read speech from few speakers; Not conversations",
+      "narration": "សំណុំធំបំផុត មានប្រាំពីររយម្ភៃប្រាំពីរម៉ោង ពីអ្នកនិយាយដប់ពីរនាក់។ ភាគច្រើនជាការអានអត្ថបទ មិនមែនការសន្ទនាធម្មជាតិទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-japanese",
+      "partTitle": "Step 4 · What a New Language Took: Japanese",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "J-Moshi: 69,000 h of Japanese dialogue; 69,000 ÷ 727.94 ≈ 95× the largest Khmer set",
+      "narration": "ជំហានទីបួន៖ ពេលគេបង្កើត Moshi ជាភាសាជប៉ុន គេប្រើការសន្ទនា ហុកសិបប្រាំបួនពាន់ម៉ោង។ នោះច្រើនជាងសំណុំខ្មែរធំបំផុត ប្រហែលកៅសិបប្រាំដង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-1-why-ai-english-better-than-khmer/jmoshi-69k.png",
+      "kind": "screenshot",
+      "purpose": "J-Moshi: 69,000 h of Japanese dialogue; 69,000 ÷ 727.94 ≈ 95× the largest Khmer set",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "arXiv 2506.02979 · J-Moshi",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-token",
+      "partTitle": "Step 5 · What Is a Token? (Recap)",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Text is cut into pieces called tokens; Each model has a fixed vocabulary; More tokens = more work",
+      "narration": "ជំហានទីប្រាំ រំលឹក៖ អក្សរត្រូវបានកាត់ជាបំណែកតូចៗ ហៅថា token។ Model នីមួយៗមានវាក្យសព្ទថេរ។ Token កាន់តែច្រើន ការងារកាន់តែច្រើន។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l09-test",
+      "partTitle": "Step 6 · Our Test: Same Meaning, Different Cost",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "LFM2: 44 → 557 tokens (12.7×); Whisper: 9.4× · Qwen2.5: 5.2×; LFM3-Audio: 3.0×",
+      "narration": "ជំហានទីប្រាំមួយ ការសាកល្បងរបស់យើង៖ ប្រយោគប្រាំ អត្ថន័យដូចគ្នា។ LFM2 ប្រើ token សែសិបបួនសម្រាប់អង់គ្លេស ប៉ុន្តែប្រាំរយហាសិបប្រាំពីរសម្រាប់ខ្មែរ ច្រើនជាងដប់ពីរដង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l10-example",
+      "partTitle": "One Word, Four Tokenizers",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "ព្រះរាជាណាចក្រកម្ពុជា: 21 letters, 63 bytes; LFM2: 63 tokens · LFM3-Audio: 15 tokens",
+      "narration": "មើលពាក្យមួយ ព្រះរាជាណាចក្រកម្ពុជា។ វាមានអក្សរម្ភៃមួយ ស្មើហុកសិបបី bytes។ LFM2 កាត់វាជា ហុកសិបបី token ឯ LFM3 ត្រឹមតែដប់ប្រាំ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-1-why-ai-english-better-than-khmer/token-split.png",
+      "kind": "screenshot",
+      "purpose": "ព្រះរាជាណាចក្រកម្ពុជា: 21 letters, 63 bytes; LFM2: 63 tokens · LFM3-Audio: 15 tokens",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "Our test · tokenizers 0.23.3",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-bytes",
+      "partTitle": "Step 7 · Why Bytes? One Khmer Letter = 3 Bytes",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "LFM2 was tuned for 7 other languages; Khmer falls back to about 1 token per byte; 557 tokens for 564 bytes",
+      "narration": "ជំហានទីប្រាំពីរ ហេតុអ្វី? អក្សរខ្មែរមួយ ស្មើបី bytes។ Tokenizer របស់ LFM2 ត្រូវបានរៀបចំសម្រាប់ភាសាប្រាំពីរផ្សេងទៀត ដូច្នេះខ្មែរធ្លាក់មកជិតមួយ token ក្នុងមួយ byte។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-cost",
+      "partTitle": "Step 8 · What It Costs",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "The same context holds about 12× less Khmer; Training and answers take longer; Published: Khmer 8.88× (GPT-3.5/4), 15.33× (GPT-2)",
+      "narration": "ជំហានទីប្រាំបី តម្លៃ៖ context ដដែល ផ្ទុកអក្សរខ្មែរបានតិចជាងប្រហែលដប់ពីរដង ហើយការហ្វឹកហាត់ និងចម្លើយយឺតជាង។ ការស្រាវជ្រាវ Petrov ក៏រកឃើញខ្មែរ ប្រាំបីទៅដប់ប្រាំដងដែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-limits",
+      "partTitle": "Limitation · A Small Test, and Pages That Disagree",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "5 sentences: a direction, not a benchmark; Newer vocabularies help (LFM3: 3.0×); Dataset pages disagree: 727.94 h vs 106.53 h",
+      "narration": "ដែនកំណត់៖ ការសាកល្បងរបស់យើងមានតែប្រយោគប្រាំ បង្ហាញទិសដៅ មិនមែន benchmark ទេ។ Tokenizer ថ្មីល្អជាង។ ហើយគេហទំព័រ dataset ខ្លះ ផ្តល់លេខខុសគ្នា ត្រូវប្រាប់ឈ្មោះប្រភព។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "\"Multilingual\" does not mean Khmer is included; Comparing token counts without the same meaning",
+      "narration": "កំហុសទូទៅពីរ។ មួយ គិតថាពាក្យ multilingual មានន័យថាមានខ្មែរ។ ពីរ ប្រៀបធៀបចំនួន token ដោយមិនប្រើអត្ថន័យដូចគ្នា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "No open Khmer speech-to-speech yet; Training data is English-heavy; Khmer speech: about 100–750 h; Khmer costs 3–13× more tokens",
+      "narration": "ចងចាំ៖ មិនទាន់មាន model speech-to-speech ខ្មែរបើកចំហ។ ទិន្នន័យភាគច្រើនជាអង់គ្លេស។ សំឡេងខ្មែរមានប្រហែលមួយរយ ទៅប្រាំពីររយម្ភៃប្រាំពីរម៉ោង។ ហើយខ្មែរចំណាយ token ច្រើនជាង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-quiz",
+      "partTitle": "Which Tokenizer Used the MOST Khmer Tokens?",
+      "items": [
+        "l16",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · Qwen2.5; B · LFM2; C · Whisper",
+      "narration": "សំណួរ៖ ក្នុងការសាកល្បងរបស់យើង tokenizer មួយណាប្រើ token ច្រើនបំផុតសម្រាប់ប្រយោគខ្មែរ? A Qwen2.5។ B LFM2។ C Whisper។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-answer",
+      "partTitle": "B · LFM2",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "557 tokens for 5 Khmer sentences; About one token per byte",
+      "narration": "ចម្លើយគឺ B LFM2។ វាប្រើប្រាំរយហាសិបប្រាំពីរ token សម្រាប់ប្រយោគខ្មែរប្រាំ គឺជិតមួយ token ក្នុងមួយ byte។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-next",
+      "partTitle": "Next: Teaching AI to Hear Khmer",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Lesson 6.2",
+      "narration": "ដូច្នេះ តើយើងបង្រៀន AI ឱ្យស្តាប់ភាសាខ្មែរយ៉ាងដូចម្តេច? មេរៀនបន្ទាប់ យើងរៀនពី Khmer speech recognition។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Numbers shown with a visual-kit bar chart, checklist or flow (see SCENE-PLAN.md)"
+    }
+  ]
+}

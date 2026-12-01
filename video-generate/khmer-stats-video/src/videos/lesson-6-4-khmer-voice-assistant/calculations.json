@@ -1,0 +1,8 @@
+{
+  "kame_cascade_median_s": 2.1,
+  "seallms_v3_khmer_chrF": 27.3,
+  "jmoshi_hours": 69000,
+  "typhoon2_audio_synthetic_utts": 404000,
+  "speechless_utts": 880000,
+  "our_khmer_cascade_latency": "not measured (PoC)"
+}

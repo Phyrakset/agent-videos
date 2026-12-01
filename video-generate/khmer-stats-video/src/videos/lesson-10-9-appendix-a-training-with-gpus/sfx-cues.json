@@ -1,0 +1,294 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title",
+      "gainDb": -16
+    },
+    {
+      "frame": 422,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 478,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 688,
+      "sfx": "swipe",
+      "note": "Tensors move to GPU",
+      "gainDb": -14
+    },
+    {
+      "frame": 814,
+      "sfx": "ding",
+      "note": "Addition result",
+      "gainDb": -14
+    },
+    {
+      "frame": 964,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 1267,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 1301,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 1335,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 1391,
+      "sfx": "click",
+      "note": "Select RuntimeError",
+      "gainDb": -2
+    },
+    {
+      "frame": 1421,
+      "sfx": "error-soft",
+      "note": "Same-device error reveal",
+      "gainDb": -12
+    },
+    {
+      "frame": 1742,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1798,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1896,
+      "sfx": "typing",
+      "note": "Three code changes",
+      "gainDb": -5
+    },
+    {
+      "frame": 2252,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2308,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2432,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2488,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2618,
+      "sfx": "pop",
+      "note": "GPU model replica",
+      "gainDb": -15
+    },
+    {
+      "frame": 2628,
+      "sfx": "pop",
+      "note": "GPU model replica",
+      "gainDb": -15
+    },
+    {
+      "frame": 2638,
+      "sfx": "pop",
+      "note": "GPU model replica",
+      "gainDb": -15
+    },
+    {
+      "frame": 2648,
+      "sfx": "pop",
+      "note": "GPU model replica",
+      "gainDb": -15
+    },
+    {
+      "frame": 3094,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 3274,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 3452,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3508,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3659,
+      "sfx": "pop",
+      "note": "DDP call",
+      "gainDb": -15
+    },
+    {
+      "frame": 3814,
+      "sfx": "pop",
+      "note": "DDP call",
+      "gainDb": -15
+    },
+    {
+      "frame": 3969,
+      "sfx": "pop",
+      "note": "DDP call",
+      "gainDb": -15
+    },
+    {
+      "frame": 4124,
+      "sfx": "pop",
+      "note": "DDP call",
+      "gainDb": -15
+    },
+    {
+      "frame": 4252,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4280,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4308,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4432,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4460,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4488,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4612,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4640,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4668,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4792,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4820,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4848,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 4972,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 5028,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 5103,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 5121,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 5139,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 5157,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    }
+  ]
+}

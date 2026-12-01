@@ -1,0 +1,375 @@
+{
+  "slug": "lesson-2-1-lfm2-audio-parts",
+  "videoTitle": "Inside LFM2-Audio",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Can a Small Model Listen and Speak?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Moshi: more than 7B parameters; LFM2-Audio: 1.5B",
+      "narration": "Moshi មាន parameters ច្រើនជាងប្រាំពីរពាន់លាន។ តើ model តូចមួយ មានតែមួយក្បៀសប្រាំពាន់លាន អាចស្តាប់ និងនិយាយបានដែរឬទេ? ថ្ងៃនេះ យើងបើកមើលខាងក្នុង LFM2-Audio។",
+      "needsImage": false,
+      "visual": "title",
+      "whyNoImage": "Explained with the visual-kit 'title' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Chapter 1 in One Line",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Codec → audio tokens; Two streams · Inner Monologue · 160 ms",
+      "narration": "ជំពូកទីមួយ យើងរៀនពី Moshi៖ codec បម្លែងសំឡេងទៅជា tokens ពីរ stream សម្រាប់ស្តាប់ និងនិយាយ និង Inner Monologue។ ឥឡូវ យើងមើល model ពីក្រុមហ៊ុនមួយទៀត។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-name",
+      "partTitle": "Step 1 · The Name: LFM2-Audio by Liquid AI",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Task note said \"Liquid Audio LMF2\"; Real name: LFM2-Audio (Liquid AI)",
+      "narration": "ក្នុងកំណត់ត្រាដើមរបស់យើង ឈ្មោះសរសេរថា Liquid Audio LMF2។ ឈ្មោះពិតគឺ LFM2-Audio ពីក្រុមហ៊ុន Liquid AI។ Package ដែលប្រើវា ហៅថា liquid-audio។",
+      "needsImage": false,
+      "visual": "compare",
+      "whyNoImage": "Explained with the visual-kit 'compare' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-what",
+      "partTitle": "What the Model Card Says",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "End-to-end audio foundation model; Low latency, real-time conversation; 1.5 billion parameters",
+      "narration": "Model card ហៅវាថា end-to-end audio foundation model ដំបូងរបស់ Liquid AI ដែលរចនាសម្រាប់ latency ទាប និងការសន្ទនាពេលជាក់ស្តែង ដោយមានតែមួយក្បៀសប្រាំពាន់លាន parameters។",
+      "needsImage": true,
+      "visual": "keypoint",
+      "image": "images/lesson-2-1-lfm2-audio-parts/card-intro.png",
+      "kind": "screenshot",
+      "purpose": "End-to-end audio foundation model; Low latency, real-time conversation; 1.5 billion parameters",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2-Audio-1.5B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-backbone",
+      "partTitle": "Step 2 · Backbone: LFM2, 1.2B",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Language model: 1.2B parameters; Hybrid convolution + attention layers",
+      "narration": "ក្នុងនោះ language model មានមួយក្បៀសពីរពាន់លាន parameters។ វាជា model LFM2 ដែលមាន layers ប្រភេទ convolution និង attention លាយគ្នា ហៅថា hybrid។",
+      "needsImage": false,
+      "visual": "keypoint",
+      "whyNoImage": "Explained with the visual-kit 'keypoint' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l06-input",
+      "partTitle": "Step 3 · Input: FastConformer Encoder (115M)",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "FastConformer, 115M parameters; From canary-180m-flash",
+      "narration": "ផ្លូវចូល៖ សំឡេងចូលតាម audio encoder ឈ្មោះ FastConformer ដែលមានមួយរយដប់ប្រាំលាន parameters យកចេញពី model canary-180m-flash។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-input",
+      "partTitle": "Input Is Continuous, Not Tokens",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Waveform → log-mel features; Encoder reads them directly",
+      "narration": "ចំណុចសំខាន់៖ សំឡេងចូល មិនមែនជា tokens ទេ។ Processor បម្លែងរលកសំឡេង ទៅជា log-mel features ដែលជាលេខបន្ត ហើយ encoder អានវាដោយផ្ទាល់។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l08-output",
+      "partTitle": "Step 4 · Output: RQ-Transformer → Mimi Tokens",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "RQ-transformer writes Mimi tokens; 8 codebooks → audio (24 kHz)",
+      "narration": "ផ្លូវចេញ៖ RQ-transformer បង្កើត Mimi tokens ប្រាំបី codebooks ដូចដែលយើងរៀនក្នុង Moshi។ បន្ទាប់មក Mimi decoder ប្តូរ tokens ទៅជាសំឡេង ម្ភៃបួន kHz។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l09-numbers",
+      "partTitle": "Step 5 · The Numbers Card",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Context 32,768 tokens; Vocab 65,536 text / 2049 × 8 audio; bfloat16",
+      "narration": "តារាងក្នុង model card៖ context សាមសិបពីរពាន់ប្រាំពីររយហុកសិបប្រាំបី tokens។ Vocab អត្ថបទ ហុកសិបប្រាំពាន់ប្រាំរយសាមសិបប្រាំមួយ។ Vocab សំឡេង ពីរពាន់សែសិបប្រាំបួន គុណប្រាំបី។ Precision គឺ bfloat16។",
+      "needsImage": true,
+      "visual": "table",
+      "image": "images/lesson-2-1-lfm2-audio-parts/card-details.png",
+      "kind": "screenshot",
+      "purpose": "Context 32,768 tokens; Vocab 65,536 text / 2049 × 8 audio; bfloat16",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2-Audio-1.5B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-numbers",
+      "partTitle": "Text Token = 1 Value · Audio Token = 8 Values",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Text: tensor with 1 entry; Audio: tensor with 8 entries (8 Mimi codebooks)",
+      "narration": "ក្នុង code text token មួយ មានតែលេខមួយ។ ប៉ុន្តែ audio token មួយ ជាជួរលេខប្រាំបី ត្រូវនឹង Mimi codebooks ទាំងប្រាំបី។",
+      "needsImage": true,
+      "visual": "table",
+      "image": "images/lesson-2-1-lfm2-audio-parts/repo-usage.png",
+      "kind": "screenshot",
+      "purpose": "Text: tensor with 1 entry; Audio: tensor with 8 entries (8 Mimi codebooks)",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-modes",
+      "partTitle": "Step 6 · Interleaved Mode: Live Chat",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "Text and audio alternate in a fixed pattern; Fastest time to first audio",
+      "narration": "LFM2-Audio មានរបៀបបង្កើតពីរ។ ទីមួយ interleaved៖ text និង audio tokens ឆ្លាស់គ្នាតាមលំនាំថេរ ដើម្បីឱ្យសំឡេងដំបូងចេញលឿនបំផុត។ ល្អសម្រាប់ការជជែកផ្ទាល់។",
+      "needsImage": true,
+      "visual": "own-diagram",
+      "image": "images/lesson-2-1-lfm2-audio-parts/repo-modes.png",
+      "kind": "screenshot",
+      "purpose": "Text and audio alternate in a fixed pattern; Fastest time to first audio",
+      "showFrom": "l11+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l12-modes",
+      "partTitle": "Step 7 · Sequential Mode: ASR and TTS",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Model decides when to switch (special tokens); Good for speech-to-text and text-to-speech",
+      "narration": "ទីពីរ sequential៖ model សម្រេចចិត្តខ្លួនឯង ថាពេលណាប្តូរពីអត្ថបទ ទៅសំឡេង តាម special tokens។ របៀបនេះល្អសម្រាប់ ASR និង TTS។",
+      "needsImage": false,
+      "visual": "own-diagram",
+      "whyNoImage": "Explained with the visual-kit 'own-diagram' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-run",
+      "partTitle": "Step 8 · Run It: One pip install",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "pip install liquid-audio; liquid-audio-demo → localhost:7860",
+      "narration": "របៀបដំណើរការ៖ ដំឡើងដោយ pip install liquid-audio។ បន្ទាប់មក វាយ liquid-audio-demo ហើយបើក localhost ប៉ោតប្រាំពីរពាន់ប្រាំបីរយហុកសិប ក្នុង browser។",
+      "needsImage": true,
+      "visual": "code",
+      "image": "images/lesson-2-1-lfm2-audio-parts/card-run.png",
+      "kind": "screenshot",
+      "purpose": "pip install liquid-audio; liquid-audio-demo → localhost:7860",
+      "showFrom": "l13+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2-Audio-1.5B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l14-run",
+      "partTitle": "Choose the Job with a System Prompt",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "\"Perform ASR.\"; \"Perform TTS. Use the US male voice.\" (4 voices)",
+      "narration": "ការងារត្រូវជ្រើសតាម system prompt។ សម្រាប់ ASR សរសេរថា Perform ASR។ សម្រាប់ TTS មានសំឡេងបួន៖ US male, US female, UK male និង UK female។",
+      "needsImage": true,
+      "visual": "code",
+      "image": "images/lesson-2-1-lfm2-audio-parts/repo-tts.png",
+      "kind": "screenshot",
+      "purpose": "\"Perform ASR.\"; \"Perform TTS. Use the US male voice.\" (4 voices)",
+      "showFrom": "l14+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l15-example",
+      "partTitle": "Worked Example: One Chat Turn in Code",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "system → user audio → assistant generate; Text step: 1 value · audio step: 8 values",
+      "narration": "ឧទាហរណ៍ code៖ ChatState ដាក់ system prompt មុន បន្ទាប់មក សំឡេងរបស់ user ហើយបញ្ចប់ដោយ assistant ដែល model បង្កើតចម្លើយ។ ជំហាន text ចេញលេខមួយ ជំហាន audio ចេញលេខប្រាំបី។",
+      "needsImage": false,
+      "visual": "code",
+      "whyNoImage": "Explained with the visual-kit 'code' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-limits",
+      "partTitle": "Limitation · English Only",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "\"Supported languages: English\"; No Khmer yet",
+      "narration": "ដែនកំណត់ទីមួយ៖ model card សរសេរថា Supported languages: English តែប៉ុណ្ណោះ។ ដូច្នេះ LFM2-Audio មិនទាន់និយាយភាសាខ្មែរទេ។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-limits",
+      "partTitle": "Limitation · No Published Latency Number",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "\"Low latency\" is a design goal; Measure it yourself",
+      "narration": "ដែនកំណត់ទីពីរ៖ card និយាយថា latency ទាប ប៉ុន្តែមិនបោះពុម្ពលេខ latency ច្បាស់លាស់ទេ។ បើយើងចង់ដឹង យើងត្រូវវាស់ខ្លួនឯង។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-limits",
+      "partTitle": "Limitation · Read the License",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "LFM Open License v1.0; Parts: Apache 2.0 · CC-BY 4.0 · MIT",
+      "narration": "ដែនកំណត់ទីបី គឺអាជ្ញាប័ណ្ណ៖ LFM Open License v1.0 ហើយផ្នែកខ្លះប្រើ Apache 2.0, CC-BY 4.0 និង MIT។ សូមអានឱ្យច្បាស់ មុនប្រើក្នុងពាណិជ្ជកម្ម។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "Input = Mimi tokens? No: continuous features; It speaks Khmer? No: English only",
+      "narration": "កំហុសទូទៅពីរ។ មួយ គិតថាសំឡេងចូលជា Mimi tokens តាមពិតវាជា features បន្ត។ ពីរ សន្មតថាវានិយាយខ្មែរបាន តាមពិតវាគាំទ្រតែភាសាអង់គ្លេស។",
+      "needsImage": false,
+      "visual": "compare",
+      "whyNoImage": "Explained with the visual-kit 'compare' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-recap2",
+      "partTitle": "Five Ideas to Remember",
+      "items": [
+        "l20"
+      ],
+      "teachingPoint": "1.5B total; Encoder → LFM2 → Mimi; Interleaved vs sequential; One pip install; English only",
+      "narration": "ចងចាំ៖ មួយក្បៀសប្រាំពាន់លាន parameters។ Encoder ទៅ LFM2 ទៅ Mimi។ របៀប interleaved និង sequential។ ដំឡើងដោយ pip តែមួយ។ ហើយគាំទ្រតែភាសាអង់គ្លេស។",
+      "needsImage": false,
+      "visual": "checklist",
+      "whyNoImage": "Explained with the visual-kit 'checklist' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l21-quiz",
+      "partTitle": "Which Mode Is for Live Voice Chat?",
+      "items": [
+        "l21",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · Interleaved; B · Sequential",
+      "narration": "សំណួរ៖ របៀបណា សម្រាប់ការជជែកដោយសំឡេងផ្ទាល់? A interleaved។ B sequential។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "quiz",
+      "whyNoImage": "Explained with the visual-kit 'quiz' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l22-answer",
+      "partTitle": "A · Interleaved",
+      "items": [
+        "l22"
+      ],
+      "teachingPoint": "Fastest first audio → live chat; Sequential → ASR / TTS",
+      "narration": "ចម្លើយគឺ A interleaved។ វាបញ្ចេញសំឡេងដំបូងលឿនបំផុត ដូច្នេះសមសម្រាប់ការជជែកផ្ទាល់។ ឯ sequential សម្រាប់ ASR និង TTS។",
+      "needsImage": false,
+      "visual": "keypoint",
+      "whyNoImage": "Explained with the visual-kit 'keypoint' visual (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l23-next",
+      "partTitle": "Next: LFM2 to LFM3 Audio",
+      "items": [
+        "l23"
+      ],
+      "teachingPoint": "Lesson 2.2 · what improved",
+      "narration": "មេរៀនបន្ទាប់ យើងប្រៀបធៀប LFM2, LFM2.5 និង LFM3 Audio ថាអ្វីខ្លះប្រសើរឡើង ហើយត្រូវអានលេខ benchmark ដោយស្មោះត្រង់ យ៉ាងដូចម្តេច។",
+      "needsImage": false,
+      "visual": "flow",
+      "whyNoImage": "Explained with the visual-kit 'flow' visual (see SCENE-PLAN.md)"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "ហេតុអ្វីពេលយើងនិយាយទៅកាន់ voice assistant វាអាចឱ្យយើងរង់ចាំពីរ ទៅបីវិនាទី ហើយឆ្លើយដោយសំឡេងរាបស្មើ? នេះជាស្ថានការណ៍ឧទាហរណ៍។",
+    "heading": "Why Does a Voice Assistant Wait?",
+    "points": [
+      "Illustrative wait: 2–3 s",
+      "Not a measured benchmark"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "definition",
+    "text": "មេរៀននេះសួរថា What Is a Speech-to-Speech Model? S2S មានន័យថា ទទួលសំឡេងនិយាយចូល ហើយបញ្ចេញសំឡេងនិយាយតបមកវិញ។",
+    "heading": "Speech In, Speech Out",
+    "points": [
+      "Spoken audio → S2S → Spoken audio"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "output",
+    "text": "ដូច្នេះ input និង output ជាសំឡេងទាំងពីរ។ កុំច្រឡំជាមួយប្រព័ន្ធដែលស្តាប់សំឡេង ប៉ុន្តែឆ្លើយតែជាអក្សរ។",
+    "heading": "Spoken Output, Not Just Text",
+    "points": [
+      "Output is audible speech",
+      "Speech input alone is not S2S"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "terms",
+    "text": "យើងស្គាល់ពាក្យបីសិន។ ASR បម្លែងសំឡេងទៅជាអក្សរ។ LLM ទទួលអក្សរ ហើយបង្កើតចម្លើយជាអក្សរ។ TTS បម្លែងអក្សរទៅជាសំឡេង។",
+    "heading": "ASR, LLM and TTS",
+    "points": [
+      "ASR: speech → text",
+      "LLM: text → text",
+      "TTS: text → speech"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "cascade",
+    "text": "Cascade ភ្ជាប់ model បីជាជួរ គឺ ASR បន្ទាប់មក LLM ហើយចុងក្រោយ TTS។ សំឡេងរបស់អ្នកត្រូវឆ្លងកាត់ជំហានទាំងនេះ មុនបានចម្លើយជាសំឡេង។",
+    "heading": "Cascade: Three Models in a Row",
+    "points": [
+      "ASR",
+      "LLM",
+      "TTS"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "latency",
+    "text": "ក្នុង cascade ជំហានក្រោយត្រូវរង់ចាំលទ្ធផលពីជំហានមុន ដូច្នេះ latency របស់ជំហាននីមួយៗបូកបញ្ចូលគ្នា។ ក្នុង paper KAME ប្រព័ន្ធ cascade ឈ្មោះ Unmute មាន median latency 2.1 វិនាទី គិតពីពេលអ្នកសួរនិយាយចប់ រហូតដល់វាចាប់ផ្តើមឆ្លើយ។",
+    "heading": "Sequential Latency Adds Up",
+    "points": [
+      "ASR time + LLM time + TTS time",
+      "Example: Unmute cascade, median 2.1 s (KAME paper, Table 2)"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "errors",
+    "text": "បញ្ហាមួយទៀតគឺកំហុសអាចបន្តតាមខ្សែ។ បើ ASR ស្តាប់ខុស LLM អាចឆ្លើយតាមអក្សរខុសនោះ ហើយ TTS គ្រាន់តែអានចម្លើយនោះចេញ។",
+    "heading": "An Error Travels Along the Chain",
+    "points": [
+      "ASR mistake",
+      "LLM sees mistaken text",
+      "TTS speaks that answer"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "bleu",
+    "text": "ក្នុងការប្រៀបធៀបជាក់លាក់របស់ paper SLM លើ CoVoST2 បកប្រែពី French ទៅ English end-to-end ទទួល BLEU 38 ខណៈ cascade បាន 32។ នេះមិនមែនជាលទ្ធផលគ្រប់ប្រព័ន្ធទេ។",
+    "heading": "SLM: A Specific Translation Comparison",
+    "points": [
+      "CoVoST2 French → English",
+      "End-to-end SLM: 38",
+      "Cascade: 32"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "bleu",
+    "text": "ភាពខុសគ្នាគឺប្រាំមួយពិន្ទុ BLEU។ អ្នកនិពន្ធសន្និដ្ឋានថា កំហុស ASR ទំនងជាមូលហេតុ។ វាមិនមែនជាការវាស់គុណភាពសំឡេង ឬភាគរយត្រឹមត្រូវទេ។",
+    "heading": "38 − 32 = 6 BLEU Points",
+    "points": [
+      "38 − 32 = 6 points",
+      "Not accuracy % or voice quality"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "prosody",
+    "text": "បើផ្នែកនីមួយៗផ្ញើតែអក្សរ ព័ត៌មានដូចជា tone អារម្មណ៍ និង prosody របស់អ្នកនិយាយ មិនត្រូវបានបញ្ជូនដោយផ្ទាល់ទេ។ TTS អាចបង្កើតសំឡេងបាន ប៉ុន្តែមិនបានទទួលអារម្មណ៍ដើមនោះទេ។",
+    "heading": "Text Alone Drops Vocal Cues",
+    "points": [
+      "Tone / emotion / prosody",
+      "Plain text is an information bottleneck"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "e2e",
+    "text": "End-to-end S2S រៀនភ្ជាប់សំឡេងចូលទៅសំឡេងចេញក្នុង model តែមួយ។ គំនូរសាមញ្ញនេះប្រើ audio tokens ជាលេខកូដតំណាងសំឡេង ជំនួសឱ្យការបញ្ជូនតែអក្សរឆ្លងកាត់ model បី។",
+    "heading": "End-to-End: One Model, Audio In and Out",
+    "points": [
+      "Audio tokens in",
+      "ONE S2S model",
+      "Audio tokens out"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "moshi",
+    "text": "Moshi ជាឧទាហរណ៍ S2S ដែលអាចស្តាប់ និងនិយាយក្នុងការសន្ទនាបន្ត។ ការរចនាបែបនេះអាចកាត់បន្ថយ latency ហើយគាំទ្រចង្វាក់សំឡេង និងការនិយាយកាត់គ្នា។",
+    "heading": "Moshi: Continuous Spoken Dialogue",
+    "points": [
+      "Moshi · Kyutai",
+      "Full-duplex: listens and speaks at once",
+      "Lower latency, natural turn-taking"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "lfm",
+    "text": "ឧទាហរណ៍មួយទៀតគឺ LFM2-Audio របស់ Liquid AI។ Model card ហៅវាថា end-to-end audio foundation model ដែលរចនាសម្រាប់ latency ទាប និងការសន្ទនាពេលជាក់ស្តែង។",
+    "heading": "LFM2-Audio: A Real End-to-End Model",
+    "points": [
+      "LFM2-Audio-1.5B · Liquid AI",
+      "End-to-end audio foundation model",
+      "Low latency · real-time conversation"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "hybrid",
+    "text": "ក៏មានការរចនា hybrid ដែរ។ KAME ប្រើ front end ដែលកែពី Moshi សម្រាប់ឆ្លើយរហ័ស ហើយ text LLM នៅ back end ផ្ញើអក្សរណែនាំ ហៅថា oracle មកជួយបន្ថែមចំណេះដឹង។",
+    "heading": "KAME: Fast Speech + Text Guidance",
+    "points": [
+      "Front end: Moshi-based S2S → fast speech",
+      "Back end: text LLM → oracle guidance",
+      "Front every 80 ms · back every 100–500 ms"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "example1",
+    "text": "សាកឧទាហរណ៍ដែលយើងបង្កើត មិនមែនដកពី paper។ អ្នកសួរថា What time does the bank open? ប៉ុន្តែសន្មតថា ASR ស្តាប់ bank ទៅជា tank។",
+    "heading": "Illustration: Bank Becomes Tank",
+    "points": [
+      "What time does the bank open?",
+      "ASR: bank → tank",
+      "Illustration — not from the paper"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "example2",
+    "text": "ឥឡូវ LLM ទទួលសំណួរអំពី tank ជំនួស bank។ បើវាមិនសួរបញ្ជាក់ វាអាចឆ្លើយខុសប្រធានបទ ហើយ TTS អានចម្លើយខុសនោះដោយរលូន។",
+    "heading": "Fluent Speech Can Carry a Wrong Answer",
+    "points": [
+      "tank → LLM → irrelevant answer → TTS",
+      "Illustration — not from the paper"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "example3",
+    "text": "នៅផ្លូវ end-to-end សំឡេងចូលទៅ model ដោយផ្ទាល់ ដូច្នេះគ្មានច្រកអក្សរ bank ទៅ tank ដាច់ដោយឡែកនេះទេ។ ប៉ុន្តែ model នៅតែអាចស្តាប់ខុស ឬយល់ខុសបាន។",
+    "heading": "Direct Audio Still Can Be Misunderstood",
+    "points": [
+      "Audio → S2S → spoken answer",
+      "No separate ASR transcript hand-off",
+      "Understanding can still fail"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "limits",
+    "text": "End-to-end មិនឈ្នះគ្រប់ករណីទេ។ វាពិបាកបង្ហាត់ ត្រូវការទិន្នន័យសំឡេងច្រើន ហើយការត្រួតពិនិត្យផ្នែកខាងក្នុង អាចពិបាកជាងប្រព័ន្ធដែលបំបែកជាផ្នែក។",
+    "heading": "End-to-End Has Training Costs",
+    "points": [
+      "More audio training data",
+      "Harder training",
+      "Less direct internal visibility"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "limits2",
+    "text": "Cascade នៅតែមានអត្ថប្រយោជន៍។ យើងអាចប្តូរ ASR LLM ឬ TTS មួយៗ និងប្រើចំណេះដឹងពី text LLM ធំបាន។ ជម្រើសអាស្រ័យលើតម្រូវការ និងធនធាន។",
+    "heading": "Cascade Keeps Modular Control",
+    "points": [
+      "Swap ASR / LLM / TTS",
+      "Use a strong text LLM",
+      "Choose for the task"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "mistakes",
+    "text": "កំហុសដែលគួរជៀសវាងមានពីរ។ មួយ គិតថា end-to-end តែងតែល្អជាង។ ពីរ ភ្លេចថាក្នុង cascade កំហុសពី ASR បន្តទៅ LLM និង TTS ទោះសំឡេងចម្លើយស្តាប់ទៅរលូនក៏ដោយ។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "End-to-end is not always better",
+      "Cascade errors pile up, even in a smooth voice"
+    ]
+  },
+  {
+    "id": "l21",
+    "scene": "recap",
+    "text": "ចងចាំថា S2S គឺសំឡេងចូល និងសំឡេងចេញ។ Cascade មានបី model latency បូកគ្នា កំហុសបន្តតាមខ្សែ ហើយ tone ដើមបាត់។ End-to-end អាចលឿន និងធម្មជាតិជាង តែពិបាកបង្ហាត់។ Hybrid ផ្សំទាំងពីរ។",
+    "heading": "Key Points to Remember",
+    "points": [
+      "S2S: speech in, speech out",
+      "Cascade: 3 models · latency adds up, error chain, tone lost",
+      "End-to-end: can be faster + more natural, hard to train",
+      "Hybrid: mixes both"
+    ]
+  },
+  {
+    "id": "l22",
+    "scene": "quiz",
+    "text": "សំណួរខ្លី៖ តើការរចនាមួយណា បាត់បង់អារម្មណ៍ក្នុងសំឡេងរបស់អ្នកនិយាយ? A គឺ cascade។ B គឺ end-to-end។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Which Design Loses the Speaker's Emotion?",
+    "points": [
+      "A · Cascade",
+      "B · End-to-end"
+    ]
+  },
+  {
+    "id": "l23",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ A cascade។ ព្រោះផ្នែកនីមួយៗផ្ញើតែអក្សរ ហើយអក្សរមិនផ្ទុក tone និង prosody ដើមទេ។ ប៉ុន្តែ end-to-end ក៏មិនធានាថារក្សាអារម្មណ៍បានត្រឹមត្រូវគ្រប់ពេលដែរ។",
+    "heading": "Answer: A · Cascade",
+    "points": [
+      "Only text passes between the three models",
+      "Tone and prosody are lost",
+      "End-to-end is not a guarantee"
+    ]
+  },
+  {
+    "id": "l24",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងមើលថា audio codec បម្លែងសំឡេងទៅជា audio tokens ដូចម្តេច ដើម្បីឱ្យ model អាចដំណើរការបាន។",
+    "heading": "Next: How Audio Becomes Tokens",
+    "points": [
+      "Waveform → codec → tokens"
+    ]
+  }
+]

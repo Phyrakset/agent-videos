@@ -1,0 +1,230 @@
+{
+ "id": "lesson-6-1-why-ai-english-better-than-khmer",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6845,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "សាកសួរជំនួយការសំឡេងជាភាសាអង់គ្លេស ហើយសួរម្តងទៀតជាភាសាខ្មែរ។ ហេតុអ្វីចម្លើយខ្មែរខ្សោយជាង ឬគ្មានតែម្តង? ថ្ងៃនេះ យើងរកមូលហេតុពីរ។",
+   "startFrame": 0,
+   "durationFrames": 344,
+   "speechFrames": 338,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "ជំពូកទីប្រាំមួយនេះ និយាយពី AI និងភាសាខ្មែរ។ មូលហេតុទីមួយ ទិន្នន័យសំឡេងខ្មែរមានតិច។ មូលហេតុទីពីរ ភាសាខ្មែរចំណាយ token ច្រើនជាង។",
+   "startFrame": 344,
+   "durationFrames": 344,
+   "speechFrames": 338,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ជំហានទីមួយ៖ គ្មាន model speech-to-speech បើកចំហណាមួយ និយាយខ្មែរបានទេ។ LFM2-Audio គាំទ្រតែអង់គ្លេស។ LFM3 មានដប់ប្រាំបីភាសា គ្មានភាសាអាស៊ីអាគ្នេយ៍ទេ។",
+   "startFrame": 688,
+   "durationFrames": 401,
+   "speechFrames": 395,
+   "scene": "models",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ៖ model ទាំងនេះរៀនពីភាសាអង់គ្លេសភាគច្រើន។ ក្រដាសស្រាវជ្រាវ Moshi សរសេរថា សំឡេងភាគច្រើនជាភាសាអង់គ្លេស ហើយ LFM2 ក៏ដូចគ្នា។",
+   "startFrame": 1089,
+   "durationFrames": 355,
+   "speechFrames": 349,
+   "scene": "english",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ជំហានទីបី៖ ទិន្នន័យសំឡេងខ្មែរមានប៉ុន្មាន? OpenSLR មានប្រហែលបួនម៉ោង តែសំឡេងបុរស។ FLEURS ប្រហែលដប់ពីរម៉ោង។ Common Voice ត្រឹមតែសូន្យក្បៀសម្ភៃប្រាំបីម៉ោង។",
+   "startFrame": 1444,
+   "durationFrames": 412,
+   "speechFrames": 406,
+   "scene": "data",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "សំណុំធំបំផុត មានប្រាំពីររយម្ភៃប្រាំពីរម៉ោង ពីអ្នកនិយាយដប់ពីរនាក់។ ភាគច្រើនជាការអានអត្ថបទ មិនមែនការសន្ទនាធម្មជាតិទេ។",
+   "startFrame": 1856,
+   "durationFrames": 314,
+   "speechFrames": 308,
+   "scene": "data",
+   "pose": 4,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ជំហានទីបួន៖ ពេលគេបង្កើត Moshi ជាភាសាជប៉ុន គេប្រើការសន្ទនា ហុកសិបប្រាំបួនពាន់ម៉ោង។ នោះច្រើនជាងសំណុំខ្មែរធំបំផុត ប្រហែលកៅសិបប្រាំដង។",
+   "startFrame": 2170,
+   "durationFrames": 355,
+   "speechFrames": 349,
+   "scene": "japanese",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំ រំលឹក៖ អក្សរត្រូវបានកាត់ជាបំណែកតូចៗ ហៅថា token។ Model នីមួយៗមានវាក្យសព្ទថេរ។ Token កាន់តែច្រើន ការងារកាន់តែច្រើន។",
+   "startFrame": 2525,
+   "durationFrames": 344,
+   "speechFrames": 338,
+   "scene": "token",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំមួយ ការសាកល្បងរបស់យើង៖ ប្រយោគប្រាំ អត្ថន័យដូចគ្នា។ LFM2 ប្រើ token សែសិបបួនសម្រាប់អង់គ្លេស ប៉ុន្តែប្រាំរយហាសិបប្រាំពីរសម្រាប់ខ្មែរ ច្រើនជាងដប់ពីរដង។",
+   "startFrame": 2869,
+   "durationFrames": 437,
+   "speechFrames": 431,
+   "scene": "test",
+   "pose": 4,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "មើលពាក្យមួយ ព្រះរាជាណាចក្រកម្ពុជា។ វាមានអក្សរម្ភៃមួយ ស្មើហុកសិបបី bytes។ LFM2 កាត់វាជា ហុកសិបបី token ឯ LFM3 ត្រឹមតែដប់ប្រាំ។",
+   "startFrame": 3306,
+   "durationFrames": 341,
+   "speechFrames": 335,
+   "scene": "example",
+   "pose": 2,
+   "effect": "paper-cutout"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំពីរ ហេតុអ្វី? អក្សរខ្មែរមួយ ស្មើបី bytes។ Tokenizer របស់ LFM2 ត្រូវបានរៀបចំសម្រាប់ភាសាប្រាំពីរផ្សេងទៀត ដូច្នេះខ្មែរធ្លាក់មកជិតមួយ token ក្នុងមួយ byte។",
+   "startFrame": 3647,
+   "durationFrames": 442,
+   "speechFrames": 436,
+   "scene": "bytes",
+   "pose": 1,
+   "effect": "snap-zoom"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំបី តម្លៃ៖ context ដដែល ផ្ទុកអក្សរខ្មែរបានតិចជាងប្រហែលដប់ពីរដង ហើយការហ្វឹកហាត់ និងចម្លើយយឺតជាង។ ការស្រាវជ្រាវ Petrov ក៏រកឃើញខ្មែរ ប្រាំបីទៅដប់ប្រាំដងដែរ។",
+   "startFrame": 4089,
+   "durationFrames": 448,
+   "speechFrames": 442,
+   "scene": "cost",
+   "pose": 2,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ ការសាកល្បងរបស់យើងមានតែប្រយោគប្រាំ បង្ហាញទិសដៅ មិនមែន benchmark ទេ។ Tokenizer ថ្មីល្អជាង។ ហើយគេហទំព័រ dataset ខ្លះ ផ្តល់លេខខុសគ្នា ត្រូវប្រាប់ឈ្មោះប្រភព។",
+   "startFrame": 4537,
+   "durationFrames": 442,
+   "speechFrames": 436,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "កំហុសទូទៅពីរ។ មួយ គិតថាពាក្យ multilingual មានន័យថាមានខ្មែរ។ ពីរ ប្រៀបធៀបចំនួន token ដោយមិនប្រើអត្ថន័យដូចគ្នា។",
+   "startFrame": 4979,
+   "durationFrames": 298,
+   "speechFrames": 292,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ចងចាំ៖ មិនទាន់មាន model speech-to-speech ខ្មែរបើកចំហ។ ទិន្នន័យភាគច្រើនជាអង់គ្លេស។ សំឡេងខ្មែរមានប្រហែលមួយរយ ទៅប្រាំពីររយម្ភៃប្រាំពីរម៉ោង។ ហើយខ្មែរចំណាយ token ច្រើនជាង។",
+   "startFrame": 5277,
+   "durationFrames": 453,
+   "speechFrames": 447,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "សំណួរ៖ ក្នុងការសាកល្បងរបស់យើង tokenizer មួយណាប្រើ token ច្រើនបំផុតសម្រាប់ប្រយោគខ្មែរ? A Qwen2.5។ B LFM2។ C Whisper។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5730,
+   "durationFrames": 366,
+   "speechFrames": 360,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 6096,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 6198,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ចម្លើយគឺ B LFM2។ វាប្រើប្រាំរយហាសិបប្រាំពីរ token សម្រាប់ប្រយោគខ្មែរប្រាំ គឺជិតមួយ token ក្នុងមួយ byte។",
+   "startFrame": 6240,
+   "durationFrames": 281,
+   "speechFrames": 275,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "ដូច្នេះ តើយើងបង្រៀន AI ឱ្យស្តាប់ភាសាខ្មែរយ៉ាងដូចម្តេច? មេរៀនបន្ទាប់ យើងរៀនពី Khmer speech recognition។",
+   "startFrame": 6521,
+   "durationFrames": 279,
+   "speechFrames": 273,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

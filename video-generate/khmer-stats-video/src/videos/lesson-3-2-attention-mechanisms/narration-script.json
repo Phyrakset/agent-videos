@@ -1,0 +1,88 @@
+{
+ "id": "lesson-3-2-attention-mechanisms",
+ "status": "needs-authorized-voice-synthesis",
+ "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+ "note": "Synthesize each line as one phrase WAV (48 kHz mono) into public/audio/<slug>/chunks/<id>.wav, then switch plan kinds to say and re-run assemble_generic.py. Numbers may need spelling out in Khmer for synthesis.",
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "title",
+   "text": "មេរៀន 3.2៖ Capturing Data Dependencies with Attention Mechanisms។ តើ Attention ដោះស្រាយបញ្ហារបស់ RNN យ៉ាងដូចម្ដេច?"
+  },
+  {
+   "id": "l02",
+   "scene": "recall",
+   "text": "RNN ដំណើរការល្អសម្រាប់ប្រយោគខ្លី តែមិនល្អសម្រាប់អត្ថបទវែង ព្រោះវាមិនអាចចូលមើលពាក្យមុនៗដោយផ្ទាល់។"
+  },
+  {
+   "id": "l03",
+   "scene": "bahdanau",
+   "text": "នៅឆ្នាំ 2014 អ្នកស្រាវជ្រាវបានបង្កើត Bahdanau Attention Mechanism សម្រាប់ RNN។"
+  },
+  {
+   "id": "l04",
+   "scene": "bahdanau",
+   "text": "វាកែ Encoder-Decoder RNN ឲ្យ Decoder អាចជ្រើសចូលមើលផ្នែកផ្សេងៗនៃ Input នៅជំហាន Decode នីមួយៗ។"
+  },
+  {
+   "id": "l05",
+   "scene": "bahdanau",
+   "text": "មានន័យថា Decoder អាចចូលដល់ Input Tokens ទាំងអស់ ដោយជ្រើសរើស។"
+  },
+  {
+   "id": "l06",
+   "scene": "bahdanau",
+   "text": "ប៉ុន្តែ Token ខ្លះសំខាន់ជាង Token ខ្លះ សម្រាប់ការបង្កើត Output Token មួយ។"
+  },
+  {
+   "id": "l07",
+   "scene": "choose",
+   "text": "សាកជ្រើសមើល៖ ពេល Decoder បង្កើតពាក្យ help តើពាក្យ Input ណាគួរទទួល Attention ខ្លាំងជាងគេ?"
+  },
+  {
+   "id": "l08",
+   "scene": "choose",
+   "text": "ចម្លើយ៖ helfen ព្រោះវាមានន័យថា help។ Decoder ផ្ដោតលើវាខ្លាំងជាងពាក្យដទៃ។"
+  },
+  {
+   "id": "l09",
+   "scene": "weights",
+   "text": "កម្រិតសំខាន់នេះ ត្រូវបានកំណត់ដោយ Attention Weights ដែលយើងនឹងគណនានៅមេរៀនក្រោយៗ។"
+  },
+  {
+   "id": "l10",
+   "scene": "transformer",
+   "text": "បីឆ្នាំក្រោយមក ឆ្នាំ 2017 អ្នកស្រាវជ្រាវរកឃើញថា RNN មិនចាំបាច់ សម្រាប់ Deep Neural Networks ផ្នែក Natural Language Processing ទេ។"
+  },
+  {
+   "id": "l11",
+   "scene": "transformer",
+   "text": "ពួកគេបានស្នើ Transformer Architecture ដើម ដែលមាន Self-Attention ដោយទាញគំនិតពី Bahdanau Attention។"
+  },
+  {
+   "id": "l12",
+   "scene": "self",
+   "text": "Self-Attention អនុញ្ញាតឲ្យទីតាំងនីមួយៗក្នុង Input Sequence ពិនិត្យភាពពាក់ព័ន្ធ ឬ Attend ទៅគ្រប់ទីតាំងផ្សេងទៀត ក្នុង Sequence តែមួយ។"
+  },
+  {
+   "id": "l13",
+   "scene": "self",
+   "text": "ដោយវិធីនេះ វាធ្វើឲ្យ Representation នៃ Input នីមួយៗ កាន់តែមានបរិបទ។"
+  },
+  {
+   "id": "l14",
+   "scene": "self",
+   "text": "Self-Attention ជាធាតុសំខាន់នៃ LLM សម័យថ្មី ដែលផ្អែកលើ Transformer ដូចជា GPT Series។"
+  },
+  {
+   "id": "l15",
+   "scene": "self",
+   "text": "Chapter នេះ ផ្ដោតលើការសរសេរកូដ និងយល់ Self-Attention ដែលប្រើក្នុង GPT-like Models។"
+  },
+  {
+   "id": "l16",
+   "scene": "recap",
+   "text": "មេរៀនបន្ទាប់៖ 3.3 Attending to Different Parts of the Input with Self-Attention។"
+  }
+ ]
+}

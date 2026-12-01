@@ -1,0 +1,315 @@
+{
+  "slug": "lesson-6-6-khmer-ai-feasibility",
+  "videoTitle": "Khmer AI: What Works Now and What Cambodia Still Needs",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Khmer Voice AI and Khmer Smart Slides — Yes or No?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "The Khmer verdict",
+      "narration": "សំណួរចុងក្រោយ៖ តើយើងអាចសាងសង់ AI សំឡេងខ្មែរ និងស្លាយឆ្លាតវៃជាភាសាខ្មែរបានដែរឬទេ? ចម្លើយមានទាំងបាទ និងមិនទាន់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Chapter 6 in One Breath",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Data and tokens · ears · voice; Assistant · slides",
+      "narration": "ជំពូកនេះ យើងរៀនពីទិន្នន័យ និង token ត្រចៀក សំឡេង ជំនួយការ និងស្លាយខ្មែរ។ ថ្ងៃនេះ យើងដាក់វាទាំងអស់ចូលគ្នា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-matrix",
+      "partTitle": "Step 1 · The Verdict Matrix",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Yes: cascade assistant, Khmer TTS, slides, SSRF-safe pipeline; Yes, paid: real-time Khmer in the cloud; No: end-to-end Khmer S2S, Khmer on LFM2",
+      "narration": "ជំហានទីមួយ តារាងសេចក្តីសន្និដ្ឋាន៖ បាទ គឺជំនួយការ cascade សំឡេងខ្មែរ ស្លាយខ្មែរ និងសុវត្ថិភាព។ បាទ តែបង់ប្រាក់ គឺ cloud។ មិនទាន់ គឺ end-to-end និង LFM2 សម្រាប់ខ្មែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-nos2s",
+      "partTitle": "Step 2 · Why Not End-to-End Yet",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "No Khmer speech-to-speech base model; LFM2-Audio: \"Supported languages: English\"",
+      "narration": "ជំហានទីពីរ ហេតុអ្វីមិនទាន់ end-to-end? ព្រោះមិនទាន់មាន model មូលដ្ឋាន speech-to-speech ខ្មែរ។ ឧទាហរណ៍ LFM2-Audio គាំទ្រតែភាសាអង់គ្លេស។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-6-khmer-ai-feasibility/lfm2-lang.png",
+      "kind": "screenshot",
+      "purpose": "No Khmer speech-to-speech base model; LFM2-Audio: \"Supported languages: English\"",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2-Audio-1.5B · model card",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-nos2s",
+      "partTitle": "The Data Gap",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Japanese precedent: 69,000 h; Open Khmer speech: about 100–750 h",
+      "narration": "ហើយទិន្នន័យខុសគ្នាខ្លាំង៖ ភាសាជប៉ុនប្រើ ហុកសិបប្រាំបួនពាន់ម៉ោង ឯសំឡេងខ្មែរបើកចំហ មានត្រឹមប្រហែលមួយរយ ទៅប្រាំពីររយម៉ោងប៉ុណ្ណោះ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-6-khmer-ai-feasibility/jmoshi-69k.png",
+      "kind": "screenshot",
+      "purpose": "Japanese precedent: 69,000 h; Open Khmer speech: about 100–750 h",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "arXiv 2506.02979 · J-Moshi",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-nolfm",
+      "partTitle": "Step 3 · Why Not LFM2 for Khmer",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "English only; Our test: 12.7× more tokens for Khmer; No published recipe for a new language",
+      "narration": "ជំហានទីបី ហេតុអ្វីមិនប្រើ LFM2 សម្រាប់ខ្មែរ? វាគាំទ្រតែអង់គ្លេស ក្នុងការសាកល្បងរបស់យើង ខ្មែរចំណាយ token ច្រើនជាងដប់ពីរដង ហើយគ្មានរូបមន្តសម្រាប់ភាសាថ្មីទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-6-khmer-ai-feasibility/token-split.png",
+      "kind": "screenshot",
+      "purpose": "English only; Our test: 12.7× more tokens for Khmer; No published recipe for a new language",
+      "showFrom": "l06+6",
+      "seconds": 6,
+      "credit": "Our test · tokenizers 0.23.3",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l07-works",
+      "partTitle": "Step 4 · What Works Today",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Khmer ASR → Khmer-listing LLM → VoxCPM2; Cloud: Gemini Live, Azure km-KH; Khmer slides: fonts + <a:cs> + ZWSP",
+      "narration": "ជំហានទីបួន អ្វីដែលដំណើរការថ្ងៃនេះ៖ cascade ខ្មែរ ASR, LLM និង VoxCPM2។ សេវា cloud ក៏មានដែរ។ ហើយស្លាយខ្មែរ ដំណើរការជាមួយ font, a:cs និង ZWSP។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l08-slides",
+      "partTitle": "Khmer Slides: Our Tests Rendered Them Correctly",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "With Khmer fonts installed; Validate the character order",
+      "narration": "ការសាកល្បងរបស់យើង បង្ហាញស្លាយខ្មែរត្រឹមត្រូវ នៅពេលមាន font ខ្មែរ។ គ្រាន់តែត្រូវពិនិត្យលំដាប់តួអក្សរ ដើម្បីកុំឱ្យមានរង្វង់ចុច។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-6-khmer-ai-feasibility/poc-khmer-variants.png",
+      "kind": "screenshot",
+      "purpose": "With Khmer fonts installed; Validate the character order",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "Our test · LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-ssrf",
+      "partTitle": "Step 5 · SSRF Is the Same in Khmer",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Injected text can be written in Khmer; English keyword filters do not read Khmer; Use network and tool controls (Table 7: 100 % blocked)",
+      "narration": "ជំហានទីប្រាំ SSRF ក្នុងភាសាខ្មែរ ដូចគ្នាទាំងស្រុង។ អក្សរលាក់អាចសរសេរជាខ្មែរ ដែលតម្រងពាក្យគន្លឹះអង់គ្លេសមិនស្គាល់។ ដូច្នេះ ប្រើការការពារកម្រិតបណ្តាញ និង tool។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-6-khmer-ai-feasibility/se-table7.png",
+      "kind": "screenshot",
+      "purpose": "Injected text can be written in Khmer; English keyword filters do not read Khmer; Use network and tool controls (Table 7: 100 % blocked)",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "arXiv 2602.22450 · Silent Egress (Lan et al., eBay) · CC BY 4.0",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-needs",
+      "partTitle": "Step 6 · What Cambodia Still Needs",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Open conversational Khmer speech, many speakers; Khmer benchmarks for LLMs; Codecs tested on Khmer audio",
+      "narration": "ជំហានទីប្រាំមួយ កម្ពុជានៅត្រូវការ៖ សំឡេងសន្ទនាខ្មែរបើកចំហ ពីអ្នកនិយាយច្រើន។ Benchmark ខ្មែរសម្រាប់ LLM។ និងការតេស្ត codec លើសំឡេងខ្មែរ។ នេះជាអនុសាសន៍របស់យើង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-help",
+      "partTitle": "Step 7 · How Anyone Can Help",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "Mozilla Common Voice: record and validate Khmer; Only 0.28 h validated so far (CV 27.0)",
+      "narration": "ជំហានទីប្រាំពីរ អ្នកណាក៏អាចជួយបាន៖ ថតសំឡេង និងពិនិត្យសំឡេងខ្មែរ នៅ Mozilla Common Voice។ បច្ចុប្បន្ន មានត្រឹមសូន្យក្បៀសម្ភៃប្រាំបីម៉ោង ដែលបានផ្ទៀងផ្ទាត់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-change",
+      "partTitle": "Step 8 · What Would Change the Verdict",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "A Khmer-capable speech-to-speech release; A large open Khmer dialogue corpus; A codec tested on Khmer",
+      "narration": "ជំហានទីប្រាំបី អ្វីដែលអាចផ្លាស់ប្តូរសេចក្តីសន្និដ្ឋាន៖ model speech-to-speech ដែលស្គាល់ខ្មែរ សំណុំសន្ទនាខ្មែរធំបើកចំហ ឬ codec ដែលបានតេស្តលើខ្មែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-example",
+      "partTitle": "Our Own Evidence in This Series",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Tokenizer test: 3.0× to 12.7×; Render tests: Khmer shaping OK, dotted circle on bad order; Not yet: our full PoC",
+      "narration": "ភស្តុតាងផ្ទាល់របស់យើង ក្នុងស៊េរីនេះ៖ តេស្ត tokenizer ពីបី ទៅដប់ពីរដង និងតេស្ត render ដែលបង្ហាញខ្មែរត្រឹមត្រូវ និងរង្វង់ចុចពេលលំដាប់ខុស។ PoC ពេញលេញ នៅមិនទាន់ធ្វើ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-6-khmer-ai-feasibility/poc-order.png",
+      "kind": "screenshot",
+      "purpose": "Tokenizer test: 3.0× to 12.7×; Render tests: Khmer shaping OK, dotted circle on bad order; Not yet: our full PoC",
+      "showFrom": "l13+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l14-limits",
+      "partTitle": "Limitation · A Dated Verdict",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "Based on sources and small tests, not a full PoC; Dated November 2026: the field moves fast; We will update it after the PoC",
+      "narration": "ដែនកំណត់៖ សេចក្តីសន្និដ្ឋាននេះ ផ្អែកលើប្រភព និងតេស្តតូចៗ មិនមែន PoC ពេញលេញទេ។ វាមានកាលបរិច្ឆេទ ខែវិច្ឆិកា ឆ្នាំពីរពាន់ម្ភៃប្រាំមួយ ហើយយើងនឹងធ្វើបច្ចុប្បន្នភាព។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-recap2",
+      "partTitle": "Five Ideas to Remember",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Cascade now, end-to-end later; Data is the bottleneck; Slides: fonts + <a:cs> + ZWSP; Security does not depend on language; Measure, then decide",
+      "narration": "ចងចាំ៖ cascade ឥឡូវ end-to-end ពេលក្រោយ។ ទិន្នន័យ ជាឧបសគ្គធំបំផុត។ ស្លាយត្រូវការ font, a:cs និង ZWSP។ សុវត្ថិភាពមិនអាស្រ័យលើភាសា។ ហើយវាស់មុនសម្រេចចិត្ត។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-quiz",
+      "partTitle": "The Biggest Gap for Khmer Speech-to-Speech?",
+      "items": [
+        "l16",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · Conversational Khmer speech data; B · Khmer fonts; C · LibreOffice",
+      "narration": "សំណួរចុងក្រោយ៖ ចន្លោះខ្វះខាតធំបំផុត សម្រាប់ speech-to-speech ខ្មែរ ជាអ្វី? A ទិន្នន័យសំឡេងសន្ទនាខ្មែរ។ B font ខ្មែរ។ C LibreOffice។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-answer",
+      "partTitle": "A · Conversational Khmer Speech Data",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "69,000 h precedent vs about 100–750 h; Fonts and LibreOffice already work",
+      "narration": "ចម្លើយគឺ A ទិន្នន័យសំឡេងសន្ទនាខ្មែរ។ Font និង LibreOffice ដំណើរការរួចហើយ ប៉ុន្តែទិន្នន័យនៅខ្វះច្រើនណាស់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-next",
+      "partTitle": "End of the Series — Next: Our PoC Results",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Thank you for learning with us",
+      "narration": "នេះជាមេរៀនចុងក្រោយនៃស៊េរី AI Voice and Smart Slides។ អរគុណដែលបានរៀនជាមួយយើង។ វីដេអូបន្ទាប់ យើងនឹងបង្ហាញលទ្ធផល PoC ពិត។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Verdict and lists explained with a visual-kit matrix, checklist or flow (see SCENE-PLAN.md)"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "Moshi មាន parameters ច្រើនជាងប្រាំពីរពាន់លាន។ តើ model តូចមួយ មានតែមួយក្បៀសប្រាំពាន់លាន អាចស្តាប់ និងនិយាយបានដែរឬទេ? ថ្ងៃនេះ យើងបើកមើលខាងក្នុង LFM2-Audio។",
+    "heading": "Can a Small Model Listen and Speak?",
+    "points": [
+      "Moshi: more than 7B parameters",
+      "LFM2-Audio: 1.5B"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "ជំពូកទីមួយ យើងរៀនពី Moshi៖ codec បម្លែងសំឡេងទៅជា tokens ពីរ stream សម្រាប់ស្តាប់ និងនិយាយ និង Inner Monologue។ ឥឡូវ យើងមើល model ពីក្រុមហ៊ុនមួយទៀត។",
+    "heading": "Chapter 1 in One Line",
+    "points": [
+      "Codec → audio tokens",
+      "Two streams · Inner Monologue · 160 ms"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "name",
+    "text": "ក្នុងកំណត់ត្រាដើមរបស់យើង ឈ្មោះសរសេរថា Liquid Audio LMF2។ ឈ្មោះពិតគឺ LFM2-Audio ពីក្រុមហ៊ុន Liquid AI។ Package ដែលប្រើវា ហៅថា liquid-audio។",
+    "heading": "Step 1 · The Name: LFM2-Audio by Liquid AI",
+    "points": [
+      "Task note said \"Liquid Audio LMF2\"",
+      "Real name: LFM2-Audio (Liquid AI)"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "what",
+    "text": "Model card ហៅវាថា end-to-end audio foundation model ដំបូងរបស់ Liquid AI ដែលរចនាសម្រាប់ latency ទាប និងការសន្ទនាពេលជាក់ស្តែង ដោយមានតែមួយក្បៀសប្រាំពាន់លាន parameters។",
+    "heading": "What the Model Card Says",
+    "points": [
+      "End-to-end audio foundation model",
+      "Low latency, real-time conversation",
+      "1.5 billion parameters"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "backbone",
+    "text": "ក្នុងនោះ language model មានមួយក្បៀសពីរពាន់លាន parameters។ វាជា model LFM2 ដែលមាន layers ប្រភេទ convolution និង attention លាយគ្នា ហៅថា hybrid។",
+    "heading": "Step 2 · Backbone: LFM2, 1.2B",
+    "points": [
+      "Language model: 1.2B parameters",
+      "Hybrid convolution + attention layers"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "input",
+    "text": "ផ្លូវចូល៖ សំឡេងចូលតាម audio encoder ឈ្មោះ FastConformer ដែលមានមួយរយដប់ប្រាំលាន parameters យកចេញពី model canary-180m-flash។",
+    "heading": "Step 3 · Input: FastConformer Encoder (115M)",
+    "points": [
+      "FastConformer, 115M parameters",
+      "From canary-180m-flash"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "input",
+    "text": "ចំណុចសំខាន់៖ សំឡេងចូល មិនមែនជា tokens ទេ។ Processor បម្លែងរលកសំឡេង ទៅជា log-mel features ដែលជាលេខបន្ត ហើយ encoder អានវាដោយផ្ទាល់។",
+    "heading": "Input Is Continuous, Not Tokens",
+    "points": [
+      "Waveform → log-mel features",
+      "Encoder reads them directly"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "output",
+    "text": "ផ្លូវចេញ៖ RQ-transformer បង្កើត Mimi tokens ប្រាំបី codebooks ដូចដែលយើងរៀនក្នុង Moshi។ បន្ទាប់មក Mimi decoder ប្តូរ tokens ទៅជាសំឡេង ម្ភៃបួន kHz។",
+    "heading": "Step 4 · Output: RQ-Transformer → Mimi Tokens",
+    "points": [
+      "RQ-transformer writes Mimi tokens",
+      "8 codebooks → audio (24 kHz)"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "numbers",
+    "text": "តារាងក្នុង model card៖ context សាមសិបពីរពាន់ប្រាំពីររយហុកសិបប្រាំបី tokens។ Vocab អត្ថបទ ហុកសិបប្រាំពាន់ប្រាំរយសាមសិបប្រាំមួយ។ Vocab សំឡេង ពីរពាន់សែសិបប្រាំបួន គុណប្រាំបី។ Precision គឺ bfloat16។",
+    "heading": "Step 5 · The Numbers Card",
+    "points": [
+      "Context 32,768 tokens",
+      "Vocab 65,536 text / 2049 × 8 audio",
+      "bfloat16"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "numbers",
+    "text": "ក្នុង code text token មួយ មានតែលេខមួយ។ ប៉ុន្តែ audio token មួយ ជាជួរលេខប្រាំបី ត្រូវនឹង Mimi codebooks ទាំងប្រាំបី។",
+    "heading": "Text Token = 1 Value · Audio Token = 8 Values",
+    "points": [
+      "Text: tensor with 1 entry",
+      "Audio: tensor with 8 entries (8 Mimi codebooks)"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "modes",
+    "text": "LFM2-Audio មានរបៀបបង្កើតពីរ។ ទីមួយ interleaved៖ text និង audio tokens ឆ្លាស់គ្នាតាមលំនាំថេរ ដើម្បីឱ្យសំឡេងដំបូងចេញលឿនបំផុត។ ល្អសម្រាប់ការជជែកផ្ទាល់។",
+    "heading": "Step 6 · Interleaved Mode: Live Chat",
+    "points": [
+      "Text and audio alternate in a fixed pattern",
+      "Fastest time to first audio"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "modes",
+    "text": "ទីពីរ sequential៖ model សម្រេចចិត្តខ្លួនឯង ថាពេលណាប្តូរពីអត្ថបទ ទៅសំឡេង តាម special tokens។ របៀបនេះល្អសម្រាប់ ASR និង TTS។",
+    "heading": "Step 7 · Sequential Mode: ASR and TTS",
+    "points": [
+      "Model decides when to switch (special tokens)",
+      "Good for speech-to-text and text-to-speech"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "run",
+    "text": "របៀបដំណើរការ៖ ដំឡើងដោយ pip install liquid-audio។ បន្ទាប់មក វាយ liquid-audio-demo ហើយបើក localhost ប៉ោតប្រាំពីរពាន់ប្រាំបីរយហុកសិប ក្នុង browser។",
+    "heading": "Step 8 · Run It: One pip install",
+    "points": [
+      "pip install liquid-audio",
+      "liquid-audio-demo → localhost:7860"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "run",
+    "text": "ការងារត្រូវជ្រើសតាម system prompt។ សម្រាប់ ASR សរសេរថា Perform ASR។ សម្រាប់ TTS មានសំឡេងបួន៖ US male, US female, UK male និង UK female។",
+    "heading": "Choose the Job with a System Prompt",
+    "points": [
+      "\"Perform ASR.\"",
+      "\"Perform TTS. Use the US male voice.\" (4 voices)"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "example",
+    "text": "ឧទាហរណ៍ code៖ ChatState ដាក់ system prompt មុន បន្ទាប់មក សំឡេងរបស់ user ហើយបញ្ចប់ដោយ assistant ដែល model បង្កើតចម្លើយ។ ជំហាន text ចេញលេខមួយ ជំហាន audio ចេញលេខប្រាំបី។",
+    "heading": "Worked Example: One Chat Turn in Code",
+    "points": [
+      "system → user audio → assistant generate",
+      "Text step: 1 value · audio step: 8 values"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីមួយ៖ model card សរសេរថា Supported languages: English តែប៉ុណ្ណោះ។ ដូច្នេះ LFM2-Audio មិនទាន់និយាយភាសាខ្មែរទេ។",
+    "heading": "Limitation · English Only",
+    "points": [
+      "\"Supported languages: English\"",
+      "No Khmer yet"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ card និយាយថា latency ទាប ប៉ុន្តែមិនបោះពុម្ពលេខ latency ច្បាស់លាស់ទេ។ បើយើងចង់ដឹង យើងត្រូវវាស់ខ្លួនឯង។",
+    "heading": "Limitation · No Published Latency Number",
+    "points": [
+      "\"Low latency\" is a design goal",
+      "Measure it yourself"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីបី គឺអាជ្ញាប័ណ្ណ៖ LFM Open License v1.0 ហើយផ្នែកខ្លះប្រើ Apache 2.0, CC-BY 4.0 និង MIT។ សូមអានឱ្យច្បាស់ មុនប្រើក្នុងពាណិជ្ជកម្ម។",
+    "heading": "Limitation · Read the License",
+    "points": [
+      "LFM Open License v1.0",
+      "Parts: Apache 2.0 · CC-BY 4.0 · MIT"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅពីរ។ មួយ គិតថាសំឡេងចូលជា Mimi tokens តាមពិតវាជា features បន្ត។ ពីរ សន្មតថាវានិយាយខ្មែរបាន តាមពិតវាគាំទ្រតែភាសាអង់គ្លេស។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "Input = Mimi tokens? No: continuous features",
+      "It speaks Khmer? No: English only"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ មួយក្បៀសប្រាំពាន់លាន parameters។ Encoder ទៅ LFM2 ទៅ Mimi។ របៀប interleaved និង sequential។ ដំឡើងដោយ pip តែមួយ។ ហើយគាំទ្រតែភាសាអង់គ្លេស។",
+    "heading": "Five Ideas to Remember",
+    "points": [
+      "1.5B total",
+      "Encoder → LFM2 → Mimi",
+      "Interleaved vs sequential",
+      "One pip install",
+      "English only"
+    ]
+  },
+  {
+    "id": "l21",
+    "scene": "quiz",
+    "text": "សំណួរ៖ របៀបណា សម្រាប់ការជជែកដោយសំឡេងផ្ទាល់? A interleaved។ B sequential។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Which Mode Is for Live Voice Chat?",
+    "points": [
+      "A · Interleaved",
+      "B · Sequential"
+    ]
+  },
+  {
+    "id": "l22",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ A interleaved។ វាបញ្ចេញសំឡេងដំបូងលឿនបំផុត ដូច្នេះសមសម្រាប់ការជជែកផ្ទាល់។ ឯ sequential សម្រាប់ ASR និង TTS។",
+    "heading": "A · Interleaved",
+    "points": [
+      "Fastest first audio → live chat",
+      "Sequential → ASR / TTS"
+    ]
+  },
+  {
+    "id": "l23",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងប្រៀបធៀប LFM2, LFM2.5 និង LFM3 Audio ថាអ្វីខ្លះប្រសើរឡើង ហើយត្រូវអានលេខ benchmark ដោយស្មោះត្រង់ យ៉ាងដូចម្តេច។",
+    "heading": "Next: LFM2 to LFM3 Audio",
+    "points": [
+      "Lesson 2.2 · what improved"
+    ]
+  }
+]

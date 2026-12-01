@@ -1,0 +1,17 @@
+{
+  "runtimeMinutes": [
+    15.78,
+    10.77,
+    1.83,
+    0.86
+  ],
+  "a100Seconds": 51.6,
+  "cpuToA100Ratio": 18.348837209302324,
+  "initialTrainRounded": 3.83,
+  "initialValRounded": 3.76,
+  "step0TrainRounded": 2.64,
+  "step115TrainRounded": 0.52,
+  "step115ValRounded": 0.67,
+  "finalBookTrain": 0.3,
+  "note": "Runtime measurements are source reference results, not a prediction for this laptop."
+}

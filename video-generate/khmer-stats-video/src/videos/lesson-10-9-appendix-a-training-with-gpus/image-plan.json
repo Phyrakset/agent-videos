@@ -1,0 +1,318 @@
+{
+  "videoTitle": "Optimizing Training Performance with GPUs",
+  "slug": "lesson-10-9-appendix-a-training-with-gpus",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Optimizing Training Performance with GPUs",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Explain title",
+      "narration": "មេរៀន A ចុចប្រាំបួន៖ Optimizing Training Performance with GPUs។ GPU អាចគណនាប្រតិបត្តិការច្រើនស្របគ្នា ដូច្នេះ Training លឿនជាង CPU ច្រើន។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r01",
+      "partTitle": "Choose an Available Device",
+      "items": [
+        "r01"
+      ],
+      "teachingPoint": "Explain availability",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "l02",
+      "partTitle": "Move Tensors With .to(\"cuda\")",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Explain device",
+      "narration": "ក្នុង PyTorch យើងផ្ទេរ Tensor ទៅ GPU ដោយ Method to ជាមួយពាក្យ cuda។ ឧទាហរណ៍ Tensor មួយពីរបី បូក បួនប្រាំប្រាំមួយ ផ្ដល់ ប្រាំ ប្រាំពីរ ប្រាំបួន ហើយលទ្ធផលនៅលើ cuda សូន្យ។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r02",
+      "partTitle": "Move Tensors With Tensor.to",
+      "items": [
+        "r02"
+      ],
+      "teachingPoint": "Shows the actual Tensor.to API transfer description",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-9-appendix-a-training-with-gpus/docs-tensor-to-summary.png",
+          "kind": "screenshot",
+          "purpose": "Shows the actual Tensor.to API transfer description",
+          "credit": "docs.pytorch.org · Tensor.to",
+          "showFrom": "r02+0",
+          "seconds": 5,
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "CPU Tensor + GPU Tensor?",
+      "items": [
+        "l03",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Explain quiz",
+      "narration": "សាកទាយ។ បើ Tensor មួយនៅលើ CPU ហើយមួយទៀតនៅលើ GPU តើបូកគ្នាបានទេ?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "l04",
+      "partTitle": "This Addition Needs the Same Device",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Explain answer",
+      "narration": "ចម្លើយ៖ មិនបានទេ។ PyTorch បញ្ចេញ RuntimeError ព្រោះ Tensor ទាំងអស់ក្នុងប្រតិបត្តិការមួយ ត្រូវនៅលើ Device តែមួយ។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r03",
+      "partTitle": "Apple Silicon Uses MPS",
+      "items": [
+        "r03"
+      ],
+      "teachingPoint": "Explain mac",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "l05",
+      "partTitle": "Single GPU: Three Changes",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Explain single",
+      "narration": "សម្រាប់ Single-GPU Training យើងកែតែបីកន្លែង៖ កំណត់ device ជា cuda បើមាន បើមិនមានប្រើ CPU, ផ្ទេរ Model ទៅ device ហើយផ្ទេរ Feature និង Label នៃ Batch នីមួយៗទៅ device ដូចគ្នា។",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r04",
+      "partTitle": "A GPU Is Not Always Faster",
+      "items": [
+        "r04"
+      ],
+      "teachingPoint": "Explain benchmark",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r05",
+      "partTitle": "Single-GPU Book Results",
+      "items": [
+        "r05"
+      ],
+      "teachingPoint": "Explain results",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "l06",
+      "partTitle": "Many GPUs: DistributedDataParallel",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Explain multi",
+      "narration": "សម្រាប់ GPU ច្រើន PyTorch មាន DistributedDataParallel ឬ DDP។ GPU នីមួយៗមានច្បាប់ចម្លង Model ហើយ DistributedSampler ចែក Batch ផ្សេងគ្នាឱ្យ GPU នីមួយៗ។ បន្ទាប់មក Gradient ត្រូវបានធ្វើមធ្យមភាគ ដើម្បីឱ្យ Model ទាំងអស់នៅដូចគ្នា។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r06",
+      "partTitle": "DDP: Model Copies and Different Minibatches",
+      "items": [
+        "r06"
+      ],
+      "teachingPoint": "Book Figure A.12 illustrates model replication and data splitting",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-9-appendix-a-training-with-gpus/fig-a-12.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.12 illustrates model replication and data splitting",
+          "credit": "Raschka · Build a Large Language Model (From Scratch) · Fig. A.12 · p. 283",
+          "showFrom": "r06+0",
+          "seconds": 6,
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "r07",
+      "partTitle": "DDP: Synchronize Gradients, Then Update",
+      "items": [
+        "r07"
+      ],
+      "teachingPoint": "Book Figure A.13 shows independent forward/backward and synchronized updates",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-9-appendix-a-training-with-gpus/fig-a-13.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.13 shows independent forward/backward and synchronized updates",
+          "credit": "Raschka · Build a Large Language Model (From Scratch) · Fig. A.13 · p. 283",
+          "showFrom": "r07+0",
+          "seconds": 6,
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "r08",
+      "partTitle": "DDP Scaling Has Communication Costs",
+      "items": [
+        "r08"
+      ],
+      "teachingPoint": "Explain scaling",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "l07",
+      "partTitle": "DDP-script.py in Four Calls",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Explain script",
+      "narration": "Script DDP ក្នុង Repository ធ្វើបួនជំហាន៖ init_process_group, រុំ Model ដោយ DDP, ប្រើ DistributedSampler ហើយចុងក្រោយ destroy_process_group។ mp.spawn បង្កើត Process មួយក្នុងមួយ GPU។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r09",
+      "partTitle": "DDP Setup: Rank and World Size",
+      "items": [
+        "r09"
+      ],
+      "teachingPoint": "Explain setupDetails",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r10",
+      "partTitle": "Let the Sampler Partition the Data",
+      "items": [
+        "r10"
+      ],
+      "teachingPoint": "Explain loaderDetails",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r11",
+      "partTitle": "Choose GPUs Without Editing the Script",
+      "items": [
+        "r11"
+      ],
+      "teachingPoint": "Explain selection",
+      "narration": "On-screen reading card",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r12",
+      "partTitle": "Each DDP Process Prints Its Own Logs",
+      "items": [
+        "r12"
+      ],
+      "teachingPoint": "Explain logs",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "r13",
+      "partTitle": "Optional: A Higher-Level Training API",
+      "items": [
+        "r13"
+      ],
+      "teachingPoint": "Explain fabric",
+      "narration": "On-screen reading card",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    },
+    {
+      "part": "l08",
+      "partTitle": "Appendix A Complete",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Explain recap",
+      "narration": "សូមចាំ៖ Tensor និង Model ត្រូវនៅលើ Device តែមួយ, Single GPU ត្រូវការតែបីបន្ទាត់ថ្មី ហើយ DDP ចែក Data ទៅ GPU ច្រើន។ នេះជាចុងបញ្ចប់ Appendix A។ បន្ទាប់ យើងចូល Appendix D។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Drawn visual or reading card explains this point directly."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lesson-13-1-appendix-d-learning-rate-warmup",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន D ចុចមួយ៖ Learning Rate Warmup។ Appendix D បន្ថែមបច្ចេកទេសបីទៅ Training Loop ពីជំពូកប្រាំ។ បច្ចេកទេសទីមួយគឺ Warmup។"
+    },
+    {
+      "id": "l02",
+      "scene": "why",
+      "text": "ពេល Train Model ធំដូច LLM, Update ធំៗនៅដើមដំបូងអាចធ្វើឱ្យ Training មិនស្ថិរ។ Warmup ចាប់ផ្ដើម Learning Rate ពីតម្លៃតូចណាស់ ហើយបង្កើនបន្តិចម្ដងៗ ដល់តម្លៃខ្ពស់បំផុត ដែលហៅថា Peak។"
+    },
+    {
+      "id": "l03",
+      "scene": "setup",
+      "text": "ក្នុង Notebook យើងប្រើ GPT Model និង Data Loader ពីជំពូកប្រាំ។ initial_lr ស្មើសូន្យចុចសូន្យសូន្យសូន្យមួយ, peak_lr ស្មើសូន្យចុចសូន្យមួយ ហើយ Train ដប់ប្រាំ Epoch។"
+    },
+    {
+      "id": "l04",
+      "scene": "share",
+      "text": "ជាទូទៅ ចំនួនជំហាន Warmup ស្ថិតនៅចន្លោះ សូន្យចុចមួយភាគរយ ដល់ម្ភៃភាគរយ នៃជំហានសរុប។ ក្នុងឧទាហរណ៍នេះ យើងជ្រើសម្ភៃភាគរយ។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ Data Loader មានប្រាំបួន Batch ក្នុងមួយ Epoch ហើយយើង Train ដប់ប្រាំ Epoch។ ម្ភៃភាគរយនៃជំហានសរុប ស្មើប៉ុន្មានជំហាន?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ចម្លើយគឺម្ភៃប្រាំពីរ។ ប្រាំបួនគុណដប់ប្រាំ ស្មើមួយរយសាមសិបប្រាំជំហាន ហើយម្ភៃភាគរយនៃវា គឺម្ភៃប្រាំពីរ។ Notebook ក៏បោះពុម្ពម្ភៃប្រាំពីរដែរ។"
+    },
+    {
+      "id": "l07",
+      "scene": "ramp",
+      "text": "រៀងរាល់ជំហាន Learning Rate កើនឡើងដោយចំនួនថេរ ដែលស្មើផលដករវាង peak_lr និង initial_lr ចែកនឹងចំនួនជំហាន Warmup។ ក្រោយជំហានម្ភៃប្រាំពីរ Learning Rate នៅត្រឹម Peak។"
+    },
+    {
+      "id": "l08",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Warmup ចាប់ផ្ដើមពីតូច ហើយកើនជាបន្ទាត់ត្រង់ដល់ Peak ដើម្បីកុំឱ្យ Update ដំបូងធំពេក។ មេរៀនបន្ទាប់៖ Cosine Decay។"
+    }
+  ]
+}

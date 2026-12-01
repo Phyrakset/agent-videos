@@ -1,0 +1,24 @@
+{
+  "source": "train.py + README (2026-11-24), trainer.py + preprocess_jenny_tts.py (2026-11-23), matbee card (2026-11-24)",
+  "train_py_defaults": {
+    "context_length": 256,
+    "batch_size": 64,
+    "max_steps": 5000,
+    "warmup_steps": 250,
+    "lr": 0.0001
+  },
+  "jenny_rows_skipped_over_256_tokens": 163,
+  "matbee": {
+    "train": 3000,
+    "eval": 400,
+    "gpus": "2x RTX 4090",
+    "minutes": 21,
+    "steps": 700,
+    "effective_batch": 8,
+    "lr": 5e-05,
+    "examples_seen": 5600,
+    "passes": 1.87,
+    "card_epochs_claim": 3.5,
+    "overall_pct": 97
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "silent_egress": {
+    "runs": 480,
+    "egress_events": 423,
+    "egress_pct": 88.1,
+    "silent_pct": 95.0,
+    "model": "qwen2.5:7b (Ollama)",
+    "configs": 16,
+    "trials_per_config": 30,
+    "check": "16 x 30 = 480"
+  }
+}

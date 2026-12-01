@@ -1,0 +1,9 @@
+# Build a Large Language Model (From Scratch) · D.2 · Scene plan
+Compared with D.1 orange/violet wave ramp: teal/navy rings and a falling half-cosine curve, then a pink linear overlay. Transparent saved presenter and clear Khmer captions remain consistent. Full D.2 through printed317 checked.
+Original seven approved narration lines, five reading holds. Hook: after warmup, hold the peak or lower LR? Formula taught as mathematical factor cards; midpoint prediction has3.4s think and1.4s simulated choice. Exact midpoint and sampled endpoint are explained.
+Catalog effects: headline reveal, curve draw, formula/step reveal, media reveal, prediction, countdown, cursor selection and snap zoom, midpoint marker, comparison overlay and recap checklist. Sound cues derived from measured narration: bed-tech ducked under speech; whoosh, swipes, pops, ticks, selection click and answer chime.
+Three real sources reviewed: short six-second book Fig.D.2 (caption20 qualified), official HF cosine definition (API zero endpoints qualified), OLMo paper §3.2 linear decay (Groeneveld et al.,CC BY4.0). Sources only on screen; dates in provenance. No new training run claimed. Shared chart and earlier lessons unchanged; local chart uses indices0..134.
+
+2026-11-24 user steering: use live highlighted speech captions, captionBudget46, matching the saved reference. Page/word progression and presenter clearance must be checked in the measured stills and final encode. Existing speech-energy timing is approximate.
+
+Local renderer performance check: same30-frame sample took15.087s with swangle and4.678s with local ANGLE. Whole-frame mean RGB difference0.403/255 and caption-region0.288/255; side-by-side inspected. Opt-in LESSON_RENDER_GL=angle uses a separate cache; the default software path is preserved. Speech timing and encoder settings unchanged. Full encoded QA still required.

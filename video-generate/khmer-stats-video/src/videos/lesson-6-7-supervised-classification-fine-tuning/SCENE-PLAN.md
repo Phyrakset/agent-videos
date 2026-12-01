@@ -1,0 +1,1 @@
+Use an amber training log with an update checklist, count-up arithmetic and a measured loss chart. Quiz the batch reset step, reveal the ordered updates, then distinguish sampled training metrics from the full-loader accuracy report.

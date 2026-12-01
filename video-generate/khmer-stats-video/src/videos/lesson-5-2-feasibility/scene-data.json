@@ -1,0 +1,183 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "បន្ទាប់ពីមេរៀនទាំងអស់នេះ សំណួរចុងក្រោយគឺ៖ តើយើងអាចសាងសង់វាបានដែរឬទេ? ចម្លើយ គឺបាទ សម្រាប់ផ្នែកខ្លះ និងទេ សម្រាប់ផ្នែកខ្លះទៀត។",
+    "heading": "So — Yes or No?",
+    "points": [
+      "Feasibility verdict"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន យើងរៀបចំផែនការ PoC។ ថ្ងៃនេះ យើងផ្តល់សេចក្តីសន្និដ្ឋាន ដោយផ្អែកលើប្រភពដែលបានបោះពុម្ព និងការរចនារបស់យើង។",
+    "heading": "Last Lesson: The PoC Plan",
+    "points": [
+      "Two tracks, measured against a baseline",
+      "Today: the verdict before the PoC"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "scratch",
+    "text": "ទីមួយ ការបង្កើត model speech-to-speech ផ្ទាល់ខ្លួនពីសូន្យ៖ មិនអាចធ្វើបានទេ។ Moshi ប្រើសំឡេងប្រហែល ប្រាំពីរលានម៉ោង និង GPU H100 ច្រើន។",
+    "heading": "Step 1 · Our Own S2S Model From Scratch: No",
+    "points": [
+      "Moshi: about 7 million hours of audio",
+      "H100 GPU clusters"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "finetune",
+    "text": "ទីពីរ ការ fine-tune LFM2.5 ឬ LFM3 សម្រាប់ភាសាអង់គ្លេស៖ អាចធ្វើបាន។ Model តូច មាន trainer ផ្លូវការ ហើយសហគមន៍ម្នាក់ fine-tune ប្រហែលម្ភៃមួយនាទី លើ GPU ពីរ។",
+    "heading": "Step 2 · Fine-Tune LFM2.5 / LFM3 for English: Yes",
+    "points": [
+      "Small, open weights, official trainer",
+      "Community run: about 21 min on 2× RTX 4090"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "khmer",
+    "text": "ទីបី speech-to-speech ជាភាសាខ្មែរ៖ មិនទាន់អាចក្នុងរយៈពេលខ្លីទេ ព្រោះ model ទាំងនេះមិនគាំទ្រខ្មែរ។ ជម្រើសគឺ cascade ខ្មែរ ឬរង់ចាំ model ពហុភាសា។ ជំពូកទីប្រាំមួយនឹងពន្យល់។",
+    "heading": "Step 3 · Khmer Speech-to-Speech: Not Yet",
+    "points": [
+      "No Khmer in these models",
+      "Option: Khmer cascade (ASR + LLM + TTS)",
+      "Or wait for multilingual releases"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "render",
+    "text": "ទីបួន ការ render ដោយ LibreOffice៖ អាចធ្វើបាន ហើយឥតគិតថ្លៃ។ ល្អសម្រាប់អក្សរ រូបភាព តារាង និង chart ប៉ុន្តែខ្សោយលើ SmartArt ដែលគ្មានរូបបម្រុង effects និង font ដែលបាត់។",
+    "heading": "Step 4 · LibreOffice Rendering: Yes, With Limits",
+    "points": [
+      "Free; fine for text, images, tables, charts",
+      "Weaker: SmartArt without fallback, effects, missing fonts"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "fidelity",
+    "text": "ទីប្រាំ បើចង់បានភាពដូចដើម ស្ទើរតែឥតខ្ចោះ៖ ប្រើ Microsoft Graph ដែលកំណត់ត្រឹមពីរ MB ហើយ file ត្រូវនៅក្នុង OneDrive ឬ SharePoint ឬប្រើកម្មវិធីពាណិជ្ជកម្ម។",
+    "heading": "Step 5 · Near-Perfect Fidelity: Graph or Commercial",
+    "points": [
+      "Microsoft Graph: 2 MB limit",
+      "File must be in OneDrive or SharePoint",
+      "Or a commercial engine"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "ssrf",
+    "text": "ទីប្រាំមួយ SSRF៖ ជាហានិភ័យពិត។ Gotenberg មាន CVE ពីរ ដែលត្រូវបានរាយការណ៍ និងជួសជុល ហើយការស្រាវជ្រាវបានបង្ហាញ SSRF តាម LLM។ ការពារប្រាំបីជាន់ ត្រូវមានតាំងពីថ្ងៃដំបូង។",
+    "heading": "Step 6 · SSRF: Real, and Manageable",
+    "points": [
+      "Two Gotenberg CVEs: reported and fixed",
+      "LLM-mediated SSRF shown in research",
+      "Defences from day one"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "risks",
+    "text": "ទីប្រាំពីរ ហានិភ័យ៖ លក្ខខណ្ឌ LFM Open License សំឡេងមានតែភាសាអង់គ្លេស model តូចអាចឆ្លើយខុស ហើយមិនមានលេខ latency ផ្លូវការសម្រាប់ LFM2.5 ទេ។",
+    "heading": "Step 7 · Risks to Track",
+    "points": [
+      "LFM Open License terms",
+      "English-only voices",
+      "Small models can hallucinate",
+      "No published LFM2.5 latency"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "future",
+    "text": "ទីប្រាំបី អនាគត៖ renderer ទីពីរជាជម្រើសបម្រុង សេវា font និងកញ្ចប់ font ខ្មែរ ជួរការងារ និង cache តាម hash ហើយមុខងារ AI ពន្យល់ស្លាយដោយសំឡេង។",
+    "heading": "Step 8 · What Comes Next",
+    "points": [
+      "Second renderer as a fallback",
+      "Font service + Khmer font pack",
+      "Queue, autoscaled workers, cache by hash",
+      "Spoken \"explain this slide\""
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "open",
+    "text": "ទីប្រាំបួន សំណួរនៅចំហ៖ ការសាកល្បងរបស់យើង បានឆ្លើយខ្លះហើយ ដូចជា PNG ផ្ទាល់ តារាង និងអក្សរខ្មែរលើ Windows។ នៅសល់ GPU memory សម្រាប់ fine-tune និង licence ONLYOFFICE។",
+    "heading": "Step 9 · Open Questions",
+    "points": [
+      "Answered by our test: direct PNG, tables, Khmer on Windows",
+      "Still open: GPU memory for fine-tuning",
+      "Still open: ONLYOFFICE licence, LFM3 release date"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "example",
+    "text": "តារាងសេចក្តីសន្និដ្ឋាន៖ បាទ គឺ fine-tune ភាសាអង់គ្លេស និង LibreOffice។ ត្រូវប្រុងប្រយ័ត្ន គឺ SSRF និងភាពដូចដើម។ មិនទាន់ គឺ model ពីសូន្យ និង speech-to-speech ខ្មែរ។",
+    "heading": "The Verdict Matrix",
+    "points": [
+      "Yes: English fine-tune, LibreOffice rendering",
+      "With care: SSRF defences, fidelity",
+      "Not yet: S2S from scratch, Khmer S2S"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ សេចក្តីសន្និដ្ឋាននេះ ផ្អែកលើប្រភពដែលបានបោះពុម្ព និងការរចនារបស់យើង មិនទាន់ផ្អែកលើលទ្ធផល PoC ពិតទេ។ យើងនឹងធ្វើបច្ចុប្បន្នភាពក្រោយ PoC។",
+    "heading": "Limitation · A Verdict Before the PoC",
+    "points": [
+      "Based on published sources + our design",
+      "Not yet on our own PoC measurements",
+      "We will update it after the PoC"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ សំឡេងអង់គ្លេស បាទ។ សំឡេងខ្មែរ មិនទាន់។ ស្លាយ បាទ តែមានដែនកំណត់។ ហើយសុវត្ថិភាព ត្រូវរចនាតាំងពីដំបូង។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "English voice: yes",
+      "Khmer voice: not yet",
+      "Slides: yes, with limits",
+      "Security by design"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "quiz",
+    "text": "សំណួរ៖ មួយណាមិនអាចធ្វើបានក្នុងរយៈពេលខ្លី? A fine-tune ភាសាអង់គ្លេស។ B speech-to-speech ខ្មែរ។ C ការ render ដោយ LibreOffice។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Which Is NOT Feasible Short-Term?",
+    "points": [
+      "A · English fine-tune",
+      "B · Khmer speech-to-speech",
+      "C · LibreOffice rendering"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B។ Model ទាំងនេះមិនទាន់គាំទ្រភាសាខ្មែរ។ ជំពូកទីប្រាំមួយ យើងនឹងមើលថា សព្វថ្ងៃ AI អាចធ្វើអ្វីបានខ្លះសម្រាប់ភាសាខ្មែរ។",
+    "heading": "B · Khmer Speech-to-Speech",
+    "points": [
+      "These models have no Khmer yet",
+      "Chapter 6: what Khmer can do today"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "next",
+    "text": "ជំពូកបន្ទាប់ យើងស្វែងយល់ថា ហេតុអ្វី AI និយាយភាសាអង់គ្លេសបានល្អជាងភាសាខ្មែរ។",
+    "heading": "Next Chapter: Why AI Speaks English Better Than Khmer",
+    "points": [
+      "Lesson 6.1"
+    ]
+  }
+]

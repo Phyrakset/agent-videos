@@ -1,0 +1,330 @@
+{
+  "slug": "lesson-3-3-document-to-image",
+  "videoTitle": "From Document to Image",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Chat Apps Show Pictures, Not PowerPoint Files",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Document → image",
+      "narration": "កម្មវិធី chat បង្ហាញរូបភាពបាន ប៉ុន្តែមិនអាចបង្ហាញ file PowerPoint ដោយផ្ទាល់ទេ។ ថ្ងៃនេះ យើងរៀនបម្លែងស្លាយនីមួយៗ ទៅជារូបភាព។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: LibreOffice Headless",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "soffice --headless --convert-to pdf; Today: PDF → images",
+      "narration": "មេរៀនមុន យើងប្រើ LibreOffice ដោយគ្មានអេក្រង់ ដើម្បីបម្លែង PowerPoint ទៅជា PDF។ ថ្ងៃនេះ យើងបន្តពី PDF ទៅជារូបភាព។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-path",
+      "partTitle": "Step 1 · The Reliable Path",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Office file → PDF (LibreOffice); PDF → one image per page (pdftoppm)",
+      "narration": "ផ្លូវដែលទុកចិត្តបាន មានពីរជំហាន។ ទីមួយ បម្លែង file Office ទៅជា PDF ដោយ LibreOffice។ ទីពីរ បម្លែង PDF ទៅជារូបភាព មួយទំព័រ មួយរូប។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-pdftoppm",
+      "partTitle": "Step 2 · pdftoppm",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "pdftoppm -png -r 150 deck.pdf slide; → slide-1.png, slide-2.png …",
+      "narration": "pdftoppm ជាកម្មវិធីក្នុង poppler-utils។ វាបម្លែងទំព័រ PDF ទៅជារូបភាព។ Command គឺ pdftoppm dash png dash r មួយរយហាសិប បន្ទាប់មកឈ្មោះ PDF និងឈ្មោះខាងមុខ file។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/pdftoppm-intro.png",
+      "kind": "screenshot",
+      "purpose": "pdftoppm -png -r 150 deck.pdf slide; → slide-1.png, slide-2.png …",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "manpages.debian.org · pdftoppm(1), poppler-utils",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-dpi",
+      "partTitle": "Step 3 · Resolution: -r in DPI",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Default: 150 DPI; 13.33 in × 150 = 2000 px wide",
+      "narration": "ជម្រើស dash r កំណត់ resolution ជា DPI។ ឯកសារ pdftoppm និយាយថា លំនាំដើមគឺ មួយរយហាសិប DPI។ ស្លាយធំ ដប់បីអ៊ីញ គុណមួយរយហាសិប បានទទឹងពីរពាន់ pixel គ្រប់គ្រាន់សម្រាប់អេក្រង់។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/pdftoppm-r.png",
+      "kind": "screenshot",
+      "purpose": "Default: 150 DPI; 13.33 in × 150 = 2000 px wide",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "manpages.debian.org · pdftoppm(1), poppler-utils",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-direct",
+      "partTitle": "Step 4 · Direct PNG from LibreOffice? Test It",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "--convert-to png on an 8-slide deck; Our test: 1 file only",
+      "narration": "LibreOffice ក៏អាច convert-to png ដោយផ្ទាល់ដែរ។ ប៉ុន្តែក្នុងការសាកល្បងរបស់យើង ជាមួយស្លាយប្រាំបីទំព័រ វាបង្កើតតែ file មួយប៉ុណ្ណោះ។ ដូច្នេះ កុំពឹងលើវាសម្រាប់ស្លាយច្រើន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/poc-direct.png",
+      "kind": "screenshot",
+      "purpose": "--convert-to png on an 8-slide deck; Our test: 1 file only",
+      "showFrom": "l06+6",
+      "seconds": 6,
+      "credit": "Our test · LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l07-onlyoffice",
+      "partTitle": "Step 5 · ONLYOFFICE Conversion API",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "thumbnail.first: default true; false → ZIP of all pages",
+      "narration": "ជម្រើសមួយទៀតគឺ ONLYOFFICE Conversion API។ Option thumbnail first មានលំនាំដើម true គឺតែទំព័រដំបូង។ បើដាក់ false វាផ្ញើ zip ដែលមានរូបភាពគ្រប់ទំព័រ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/oo-thumb.png",
+      "kind": "screenshot",
+      "purpose": "thumbnail.first: default true; false → ZIP of all pages",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "api.onlyoffice.com · Conversion API",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-graph",
+      "partTitle": "Step 6 · Microsoft Graph: format=pdf",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "pptx → pdf; File stored in OneDrive or SharePoint",
+      "narration": "Microsoft Graph ក៏អាចបម្លែង file ដែលនៅក្នុង OneDrive ឬ SharePoint បានដែរ។ ដាក់ format ស្មើ pdf ហើយវាគាំទ្រ pptx, docx និង xlsx។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/graph-pdf.png",
+      "kind": "screenshot",
+      "purpose": "pptx → pdf; File stored in OneDrive or SharePoint",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "learn.microsoft.com · Microsoft Graph",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-graph",
+      "partTitle": "Graph: jpg Needs Width + Height · 2 MB Limit",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "format=jpg: width + height required; Max file size for conversion: 2 MB; No png option",
+      "narration": "Graph មាន format jpg ផងដែរ ប៉ុន្តែត្រូវដាក់ width និង height។ ហើយឯកសាររបស់វាបញ្ជាក់ថា file ធំបំផុតសម្រាប់ការបម្លែងគឺ ពីរ MB។ គ្មានជម្រើស png ទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/graph-2mb.png",
+      "kind": "screenshot",
+      "purpose": "format=jpg: width + height required; Max file size for conversion: 2 MB; No png option",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "learn.microsoft.com · Microsoft Graph",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-design",
+      "partTitle": "Step 7 · Showing Slides in a Chat App",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Thumbnails in the chat; Click → large viewer or PDF; Cache by file hash; Always offer the original file",
+      "narration": "ការរចនារបស់យើង៖ បង្ហាញរូបតូចៗក្នុង chat ចុចដើម្បីមើលធំ ឬបើក PDF។ រក្សាទុករូបភាពតាម hash របស់ file កុំបម្លែងម្តងទៀត ហើយផ្តល់ file ដើមជានិច្ច។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-example",
+      "partTitle": "Worked Example: Our 8-Slide Test Deck",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "PPTX → PDF → pdftoppm -r 150; 8 slides → 8 PNG files, 2000×1125",
+      "narration": "ឧទាហរណ៍ពីការសាកល្បងរបស់យើង៖ ស្លាយប្រាំបីទំព័រ បម្លែងទៅ PDF ហើយ pdftoppm មួយរយហាសិប DPI។ លទ្ធផល file PNG ប្រាំបី ទំហំពីរពាន់ គុណ មួយពាន់មួយរយម្ភៃប្រាំ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-3-document-to-image/poc-pages.png",
+      "kind": "screenshot",
+      "purpose": "PPTX → PDF → pdftoppm -r 150; 8 slides → 8 PNG files, 2000×1125",
+      "showFrom": "l11+6",
+      "seconds": 6,
+      "credit": "Our test · LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l12-limits",
+      "partTitle": "Limitation · Each Path Has a Catch",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Direct PNG: one file in our test; Graph: 2 MB, file must be in OneDrive or SharePoint; ONLYOFFICE: check its licence",
+      "narration": "ដែនកំណត់៖ PNG ផ្ទាល់ពី LibreOffice ឱ្យតែ file មួយ ក្នុងការសាកល្បងរបស់យើង។ Graph កំណត់ត្រឹមពីរ MB ហើយ file ត្រូវនៅក្នុង OneDrive ឬ SharePoint។ ONLYOFFICE ត្រូវពិនិត្យ licence មុនប្រើ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-limits",
+      "partTitle": "Limitation · Images Are Static",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "No animations or transitions; Big decks = many files → cache them",
+      "narration": "ដែនកំណត់ទីពីរ៖ រូបភាពមិនមានចលនា ឬ transition ទេ។ ហើយស្លាយច្រើនទំព័រ បង្កើត file ច្រើន ដូច្នេះត្រូវមាន cache។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "Trusting direct PNG export without a test; Re-rendering the same file every time",
+      "narration": "កំហុសទូទៅពីរ។ មួយ ជឿលើ PNG ផ្ទាល់ ដោយមិនបានសាកល្បង។ ពីរ បម្លែង file ដដែលម្តងហើយម្តងទៀត ជំនួសឱ្យការប្រើ cache។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "PDF first, then pdftoppm; -r 150 for screens; Alternatives: ONLYOFFICE, Graph; Cache, and keep the original",
+      "narration": "ចងចាំ៖ PDF មុន បន្ទាប់មក pdftoppm។ មួយរយហាសិប DPI សម្រាប់អេក្រង់។ មានជម្រើសផ្សេងដូចជា ONLYOFFICE និង Graph។ ប្រើ cache ហើយរក្សា file ដើម។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-quiz",
+      "partTitle": "Every Slide as PNG: Most Reliable Way?",
+      "items": [
+        "l16",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · --convert-to png; B · PDF, then pdftoppm; C · Graph format=png",
+      "narration": "សំណួរ៖ វិធីណាទុកចិត្តបំផុត ដើម្បីបានស្លាយគ្រប់ទំព័រជា PNG? A convert-to png ផ្ទាល់។ B PDF សិន បន្ទាប់មក pdftoppm។ C Graph format png។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-answer",
+      "partTitle": "B · PDF, Then pdftoppm",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "One PNG per page; Direct PNG gave 1 file · Graph has no png",
+      "narration": "ចម្លើយគឺ B។ PDF សិន បន្ទាប់មក pdftoppm ឱ្យ PNG មួយក្នុងមួយទំព័រ។ PNG ផ្ទាល់ឱ្យតែ file មួយក្នុងការសាកល្បងរបស់យើង ហើយ Graph គ្មាន png ទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-next",
+      "partTitle": "Next: What Breaks When LibreOffice Renders",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Lesson 3.4",
+      "narration": "មេរៀនបន្ទាប់ យើងប្រៀបធៀប PowerPoint និង LibreOffice ដើម្បីមើលថា អ្វីខ្លះបង្ហាញខុសគ្នា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit code card, table or flow (see SCENE-PLAN.md)"
+    }
+  ]
+}

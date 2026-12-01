@@ -1,0 +1,339 @@
+{
+  "slug": "lesson-4-1-what-is-ssrf",
+  "videoTitle": "What Is SSRF? A Real Converter Attack",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "One Uploaded File, Your Server Makes the Request",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "SSRF",
+      "narration": "តើការ upload file មួយ អាចធ្វើឱ្យ server របស់យើង ផ្ញើសំណើទៅកន្លែងដែលមនុស្សចម្លែកជ្រើសរើសបានទេ? ថ្ងៃនេះ យើងរៀនពី SSRF និងករណីពិតមួយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Chapter 3 Recap: The Converter",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Upload → LibreOffice → PDF → PNG; Today: how a converter is attacked",
+      "narration": "ជំពូកមុន យើងបង្កើត converter ដែលបម្លែង file ទៅជា PDF និងរូបភាព។ ជំពូកនេះ យើងរៀនពីរបៀបដែលគេវាយប្រហារ converter ហើយការពារវា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-define",
+      "partTitle": "Step 1 · What Is SSRF?",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Server-Side Request Forgery; The attacker chooses the address; YOUR server sends the request",
+      "narration": "SSRF មកពី Server-Side Request Forgery។ អ្នកវាយប្រហារជ្រើសរើសអាសយដ្ឋាន ប៉ុន្តែ server របស់យើង ជាអ្នកផ្ញើសំណើទៅកាន់អាសយដ្ឋាននោះ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-why",
+      "partTitle": "Step 2 · Why a Server Is Special",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Internal services: localhost, 10.x, 192.168.x; Cloud metadata: 169.254.169.254; Things the internet cannot reach",
+      "narration": "ហេតុអ្វី server ពិសេស? វាអាចចូលទៅ service ខាងក្នុង ដូចជា localhost និងបណ្តាញឯកជន ព្រមទាំង cloud metadata នៅ 169.254.169.254 ដែលមនុស្សខាងក្រៅចូលមិនបាន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-1-what-is-ssrf/ghsa-impact.png",
+      "kind": "screenshot",
+      "purpose": "Internal services: localhost, 10.x, 192.168.x; Cloud metadata: 169.254.169.254; Things the internet cannot reach",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "github.com/gotenberg · GHSA-rm4c-xj6x-49mw (CVE-2026-42591)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-analogy",
+      "partTitle": "Step 3 · An Analogy",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "A visitor cannot open the locked office; The receptionist can; SSRF = tricking the receptionist",
+      "narration": "ឧបមាថា ភ្ញៀវម្នាក់មិនអាចចូលបន្ទប់ការិយាល័យដែលចាក់សោបានទេ ប៉ុន្តែអ្នកទទួលភ្ញៀវអាចចូលបាន។ SSRF គឺបោកអ្នកទទួលភ្ញៀវ ឱ្យបើកទ្វារជំនួស។ នេះជាការប្រៀបធៀបរបស់យើង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l06-links",
+      "partTitle": "Step 4 · Documents Can Point Outside",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "A document can link an image by URL; LibreOffice loads it during conversion",
+      "narration": "ឯកសារ Office អាចភ្ជាប់រូបភាពតាម link ជំនួសឱ្យការដាក់រូបភាពក្នុង file។ ពេលបម្លែង LibreOffice ទៅយករូបភាពនោះដោយខ្លួនឯង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-case1",
+      "partTitle": "Case 1 · CVE-2026-42591 (Gotenberg)",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "SSRF filters covered only Gotenberg's Go code; LibreOffice fetched URLs on its own; CVSS 8.2 · fixed in 8.32.0",
+      "narration": "ករណីទីមួយ CVE-2026-42591 ក្នុង Gotenberg។ តម្រង SSRF ការពារតែសំណើរបស់ Go code ប៉ុណ្ណោះ។ ឯ LibreOffice ទៅយក URL ដោយខ្លួនឯង ហើយរំលងតម្រងទាំងស្រុង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-1-what-is-ssrf/ghsa-bypass.png",
+      "kind": "screenshot",
+      "purpose": "SSRF filters covered only Gotenberg's Go code; LibreOffice fetched URLs on its own; CVSS 8.2 · fixed in 8.32.0",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "github.com/gotenberg · GHSA-rm4c-xj6x-49mw (CVE-2026-42591)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-case2",
+      "partTitle": "Case 2 · CVE-2026-55229, Default Configuration",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Crafted DOCX → /forms/libreoffice/convert; Gotenberg 8.33.0, default settings; CVSS 7.5 · fixed in 8.34.0",
+      "narration": "ករណីទីពីរ CVE-2026-55229។ អ្នកស្រាវជ្រាវបានរកឃើញថា file DOCX ពិសេស អាចធ្វើឱ្យ Gotenberg កំណែ 8.33.0 ផ្ញើសំណើចេញក្រៅ ទោះបីប្រើ settings លំនាំដើមក៏ដោយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-1-what-is-ssrf/ghsa-default.png",
+      "kind": "screenshot",
+      "purpose": "Crafted DOCX → /forms/libreoffice/convert; Gotenberg 8.33.0, default settings; CVSS 7.5 · fixed in 8.34.0",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "github.com/gotenberg · GHSA-2mrg-35hw-x3x9 (CVE-2026-55229)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-case2",
+      "partTitle": "Blind SSRF: No Response Comes Back",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "The attacker does not see the reply; Still useful to map the internal network",
+      "narration": "វាជា blind SSRF មានន័យថា អ្នកវាយប្រហារមិនឃើញចម្លើយទេ។ ប៉ុន្តែវានៅតែអាចប្រើស្វែងរក service ក្នុងបណ្តាញខាងក្នុងបាន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-1-what-is-ssrf/ghsa-blind.png",
+      "kind": "screenshot",
+      "purpose": "The attacker does not see the reply; Still useful to map the internal network",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "github.com/gotenberg · GHSA-2mrg-35hw-x3x9 (CVE-2026-55229)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-case2",
+      "partTitle": "Limited, Image-Only File Disclosure",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Only files LibreOffice can load as images; Not \"read any file\"",
+      "narration": "ម្យ៉ាងទៀត វាអាចបង្ហាញ file ក្នុងម៉ាស៊ីនបានតិចតួច គឺតែ file ដែល LibreOffice អាចបើកជារូបភាពបានប៉ុណ្ណោះ មិនមែនអាន file ណាក៏បាននោះទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-1-what-is-ssrf/ghsa-limited.png",
+      "kind": "screenshot",
+      "purpose": "Only files LibreOffice can load as images; Not \"read any file\"",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "github.com/gotenberg · GHSA-2mrg-35hw-x3x9 (CVE-2026-55229)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-filters",
+      "partTitle": "Step 7 · Why the App Filter Failed",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "The app checked ITS OWN requests; LibreOffice made separate requests; Nobody checked those",
+      "narration": "ហេតុអ្វីតម្រងបរាជ័យ? កម្មវិធីពិនិត្យតែសំណើរបស់ខ្លួនឯង ប៉ុន្តែ LibreOffice ផ្ញើសំណើដាច់ដោយឡែក ដែលគ្មាននរណាពិនិត្យ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-network",
+      "partTitle": "Step 8 · Protect at the Network Level",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Block the converter's outbound traffic; Details: Lesson 4.3",
+      "narration": "មេរៀនសំខាន់៖ ត្រូវការពារនៅកម្រិតបណ្តាញ គឺបិទមិនឱ្យ converter ផ្ញើសំណើចេញក្រៅ មិនមែនពឹងលើ code តែមួយមុខទេ។ យើងនឹងរៀនលម្អិតក្នុងមេរៀន 4.3។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-html",
+      "partTitle": "Step 9 · HTML-to-PDF Renderers Too",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "User input in an HTML template; → HTML injection → SSRF, local file disclosure",
+      "narration": "មិនមែនតែ LibreOffice ទេ។ កម្មវិធីបម្លែង HTML ទៅ PDF ក៏ងាយរងគ្រោះដែរ បើយកអក្សររបស់អ្នកប្រើដាក់ក្នុង HTML ដោយមិនសម្អាត វាអាចក្លាយជា SSRF។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-4-1-what-is-ssrf/intigriti-html.png",
+      "kind": "screenshot",
+      "purpose": "User input in an HTML template; → HTML injection → SSRF, local file disclosure",
+      "showFrom": "l13+6",
+      "seconds": 6,
+      "credit": "intigriti.com · Exploiting PDF generators (SSRF guide)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l14-example",
+      "partTitle": "Worked Example: The Request Path",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "1 · Upload a document; 2 · Converter opens it; 3 · LibreOffice requests an internal address; 4 · The server, not the attacker, made the call",
+      "narration": "ឧទាហរណ៍៖ មួយ អ្នកវាយប្រហារ upload ឯកសារ។ ពីរ converter បើកវា។ បី LibreOffice ផ្ញើសំណើទៅអាសយដ្ឋានខាងក្នុង។ បួន គឺ server ជាអ្នកផ្ញើ មិនមែនអ្នកវាយប្រហារទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-limits",
+      "partTitle": "Limitation · What We Can and Cannot Say",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Facts from GitHub advisories + OSV; Dates differ between sources: not used; Only image-loadable files leak",
+      "narration": "ដែនកំណត់៖ ព័ត៌មានទាំងនេះមកពី GitHub advisories និង OSV។ កាលបរិច្ឆេទខុសគ្នារវាងប្រភព ដូច្នេះយើងមិននិយាយ។ ហើយ file ដែលលេចធ្លាយ មានតែប្រភេទរូបភាពប៉ុណ្ណោះ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "\"A private-IP check in my code is enough\"; Trusting uploaded files",
+      "narration": "កំហុសទូទៅពីរ។ មួយ គិតថាការពិនិត្យ IP ក្នុង code គឺគ្រប់គ្រាន់។ ពីរ ទុកចិត្ត file ដែលអ្នកប្រើ upload មក។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "SSRF: your server makes the request; Documents can fetch URLs; Two real Gotenberg CVEs; Fix at the network level",
+      "narration": "ចងចាំ៖ SSRF គឺ server របស់យើងជាអ្នកផ្ញើសំណើ។ ឯកសារអាចទៅយក URL បាន។ Gotenberg មាន CVE ពិតពីរ។ ហើយត្រូវការពារនៅកម្រិតបណ្តាញ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-quiz",
+      "partTitle": "Why Did the First Filter Fail?",
+      "items": [
+        "l18",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · LibreOffice made its own requests; B · A weak password; C · The server was too slow",
+      "narration": "សំណួរ៖ ហេតុអ្វីតម្រង SSRF ដំបូងរបស់ Gotenberg បរាជ័យ? A LibreOffice ផ្ញើសំណើដោយខ្លួនឯង។ B ពាក្យសម្ងាត់ខ្សោយ។ C server យឺតពេក។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-answer",
+      "partTitle": "A · LibreOffice Made Its Own Requests",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "The filter covered only the Go code; \"completely bypassing the SSRF filters\"",
+      "narration": "ចម្លើយគឺ A។ តម្រងការពារតែ Go code ប៉ុណ្ណោះ ឯ LibreOffice ទៅយក URL ដោយខ្លួនឯង ដូច្នេះវារំលងតម្រងទាំងស្រុង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-next",
+      "partTitle": "Next: SSRF in an AI Slide Chatbot",
+      "items": [
+        "l20"
+      ],
+      "teachingPoint": "Lesson 4.2",
+      "narration": "មេរៀនបន្ទាប់ យើងមើលថា SSRF អាចកើតឡើងយ៉ាងដូចម្តេច នៅក្នុង chatbot AI ដែលបង្កើតស្លាយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit flow, comparison or key-point card (see SCENE-PLAN.md)"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/ollama-llama3-page.png",
+  "type": "screenshot",
+  "url": "https://ollama.com/library/llama3",
+  "pageTitle": "llama3",
+  "viewport": [
+   760,
+   540
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T02:05:43",
+  "part": "l02",
+  "purpose": "Ollama library page for llama3 (Meta Llama 3, 8b/70b, ollama run llama3, 4.7GB)"
+ },
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/ollama-home.png",
+  "type": "screenshot",
+  "url": "https://ollama.com",
+  "pageTitle": "Ollama · Run AI models locally and in the cloud",
+  "viewport": [
+   760,
+   540
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T02:05:56",
+  "part": null,
+  "purpose": "superseded capture (not used in the video)"
+ },
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/llama-cpp-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "pageTitle": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+  "viewport": [
+   900,
+   600
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T02:06:11",
+  "part": null,
+  "purpose": "superseded capture (not used in the video)"
+ },
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/llama-cpp-repo-clean.png",
+  "type": "screenshot",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "pageTitle": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+  "viewport": [
+   900,
+   600
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T02:07:06",
+  "part": null,
+  "purpose": "superseded capture (not used in the video)"
+ },
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/fig-7-19-scoring.png",
+  "part": "l01",
+  "purpose": "Where this lesson sits: the last step, 9) scoring the responses with another LLM",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 261,
+  "bookPage": 239,
+  "figure": "Figure 7.19",
+  "box": "0.17,0.075,0.81,0.45",
+  "width": 944,
+  "height": 693,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure 7.19, p. 239",
+  "sha256": "c935113f6df6333a5707651cfd67d503fe05085c76a1777221e8cac68add5ae8",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/llama-cpp-mobile.png",
+  "type": "screenshot",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "pageTitle": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:08:24",
+  "part": "l03",
+  "purpose": "llama.cpp repository: LLM inference in C/C++ (Ollama is built on it)"
+ },
+ {
+  "file": "images/lesson-7-8-evaluating-the-fine-tuned-llm/ollama-home-mobile.png",
+  "type": "screenshot",
+  "url": "https://ollama.com",
+  "pageTitle": "Ollama · Run AI models locally and in the cloud",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:08:36",
+  "part": "l03",
+  "purpose": "Ollama, the app that runs LLMs locally"
+ }
+]

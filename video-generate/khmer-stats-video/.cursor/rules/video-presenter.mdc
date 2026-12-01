@@ -1,0 +1,10 @@
+---
+description: Default saved presenter poses, contextual body language, Khmer voiceover, and clear educational slides
+alwaysApply: true
+---
+
+First read `D:/My Agent/video-generate/VIDEO-METHOD.md`, the user-approved video method. Then read and follow the project `AGENTS.md` for every video task. It records the user's standing preferences.
+
+Use `public/presenter/presenter-poses-v2.png` and reusable `src/presenter/` components by default for explainer, presentation and promotional videos. Match expressions and pointing/body-language poses to narration. Display the cutout person directly on the slide background without a shaded presenter card, border or shadow. Lip sync is not required.
+
+Reuse the approved VoxCPM2 voice pipeline and derive timing from actual speech. Create clear animated teaching slides and synchronized Khmer captions. Preserve original photos and completed videos.

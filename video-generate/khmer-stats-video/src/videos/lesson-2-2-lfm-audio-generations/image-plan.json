@@ -1,0 +1,393 @@
+{
+  "slug": "lesson-2-2-lfm-audio-generations",
+  "videoTitle": "LFM2 to LFM3 Audio: What Improved",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Three Generations: Which One?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "LFM2-Audio · LFM2.5-Audio · LFM3-Audio",
+      "narration": "ក្រុមហ៊ុនតែមួយ បញ្ចេញ audio model បីជំនាន់៖ LFM2, LFM2.5 និង LFM3។ តើជំនាន់នីមួយៗ ប្រសើរឡើងអ្វីខ្លះ ហើយយើងគួរប្រើមួយណា?",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: Inside LFM2-Audio",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "1.5B · encoder → LFM2 → Mimi; Two modes · English only",
+      "narration": "មេរៀនមុន យើងបើកមើល LFM2-Audio៖ មួយក្បៀសប្រាំពាន់លាន parameters, encoder ទៅ LFM2 ទៅ Mimi និងរបៀបពីរ។ ថ្ងៃនេះ យើងមើលជំនាន់បន្ទាប់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-lfm25",
+      "partTitle": "Step 1 · LFM2.5-Audio-1.5B",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Custom LFM-based audio detokenizer; llama.cpp GGUFs for CPU; Better ASR and TTS",
+      "narration": "LFM2.5-Audio នៅតែ មួយក្បៀសប្រាំពាន់លាន parameters។ Card ប្រាប់ថា វាមាន detokenizer ថ្មីផ្អែកលើ LFM, file GGUF សម្រាប់ដំណើរការលើ CPU ជាមួយ llama.cpp និង ASR និង TTS ល្អជាងមុន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm25-intro.png",
+      "kind": "screenshot",
+      "purpose": "Custom LFM-based audio detokenizer; llama.cpp GGUFs for CPU; Better ASR and TTS",
+      "showFrom": "l03+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2.5-Audio-1.5B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l04-lfm25",
+      "partTitle": "LFM2.5 Card: ASR Word Error Rate",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "LFM2.5: 7.53 · LFM2: 9.38; Whisper-large-v3 (ASR only): 7.44; Lower = better",
+      "narration": "លើ card របស់ LFM2.5 word error rate មធ្យម គឺ ប្រាំពីរក្បៀសប្រាំបី សម្រាប់ LFM2.5 ធៀបនឹង ប្រាំបួនក្បៀសបីប្រាំបី សម្រាប់ LFM2។ WER ទាបជាង គឺល្អជាង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm25-asr.png",
+      "kind": "screenshot",
+      "purpose": "LFM2.5: 7.53 · LFM2: 9.38; Whisper-large-v3 (ASR only): 7.44; Lower = better",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2.5-Audio-1.5B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-lfm3",
+      "partTitle": "Step 2 · LFM3-Audio-2B",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "2B, runs on laptops and edge devices; Voice chat: English only; Speech: 18 languages",
+      "narration": "LFM3-Audio មាន parameters ពីរពាន់លាន ហើយ card និយាយថា វាដំណើរការលើ laptop និង edge devices។ ការជជែកដោយសំឡេង នៅតែភាសាអង់គ្លេសប៉ុណ្ណោះ ប៉ុន្តែការស្តាប់ និងនិយាយ គាំទ្រ ដប់ប្រាំបីភាសា។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm3-intro.png",
+      "kind": "screenshot",
+      "purpose": "2B, runs on laptops and edge devices; Voice chat: English only; Speech: 18 languages",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM3-Audio-2B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-lfm3",
+      "partTitle": "New Codec: LiquidCodec, 12 Tokens per 80 ms",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Mimi (LFM2): 8 tokens per 80 ms; LiquidCodec (LFM3): 12 tokens per 80 ms",
+      "narration": "LFM3 ប្រើ codec ថ្មីឈ្មោះ LiquidCodec។ វាតំណាងសំឡេង ប៉ែតសិប ms ដោយ tokens ដប់ពីរ ធៀបនឹង Mimi ដែលប្រើ tokens ប្រាំបី ក្នុង ប៉ែតសិប ms ដូចគ្នា។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm3-codec.png",
+      "kind": "screenshot",
+      "purpose": "Mimi (LFM2): 8 tokens per 80 ms; LiquidCodec (LFM3): 12 tokens per 80 ms",
+      "showFrom": "l06+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM3-Audio-2B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l07-lfm3",
+      "partTitle": "Streaming: First Token in as Little as 50 ms",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Time to first token: as low as 50 ms; LiquidCodec ≈ 87× real time (1 CPU thread, Apple M4 Max)",
+      "narration": "ចំពោះល្បឿន card សរសេរថា token ដំបូងអាចចេញក្នុងរយៈពេលត្រឹម ហាសិប ms។ ហើយ LiquidCodec បង្កើតសំឡេង លឿនជាងពេលពិតប្រហែល ប៉ែតសិបប្រាំពីរដង លើ CPU thread មួយ របស់ Apple M4 Max។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm3-streaming.png",
+      "kind": "screenshot",
+      "purpose": "Time to first token: as low as 50 ms; LiquidCodec ≈ 87× real time (1 CPU thread, Apple M4 Max)",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM3-Audio-2B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-lfm3",
+      "partTitle": "Step 3 · The 18 Languages",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Arabic … Chinese: 18 locales; No Southeast Asian language; No Khmer",
+      "narration": "សូមមើលបញ្ជីភាសាទាំងដប់ប្រាំបី៖ មានអារ៉ាប់ ជប៉ុន កូរ៉េ ចិន និងភាសាអឺរ៉ុប ប៉ុន្តែគ្មានភាសាអាស៊ីអាគ្នេយ៍ណាមួយទេ។ ដូច្នេះ ភាសាខ្មែរ មិនទាន់មាននៅឡើយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm3-limits.png",
+      "kind": "screenshot",
+      "purpose": "Arabic … Chinese: 18 locales; No Southeast Asian language; No Khmer",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM3-Audio-2B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-honest",
+      "partTitle": "Step 4 · Read Benchmarks Honestly",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Each card runs its own evaluation; Always name the card a number comes from",
+      "narration": "ឥឡូវ ចំណុចសំខាន់៖ card នីមួយៗ វាស់ដោយខ្លួនឯង។ ដូច្នេះ model តែមួយ អាចមានពិន្ទុខុសគ្នា នៅលើ card ផ្សេងគ្នា។ យើងត្រូវប្រាប់ជានិច្ច ថាលេខមកពី card ណា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l10-honest",
+      "partTitle": "Same Model, Different Scores",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "LFM2 VoiceBench: 56.78 (own card) vs 52.77 (LFM2.5 card); LFM2.5: 54.92 (own card) vs 55.17 (LFM3 card)",
+      "narration": "ឧទាហរណ៍៖ VoiceBench របស់ LFM2 គឺ ហាសិបប្រាំមួយក្បៀសប្រាំពីរប្រាំបី លើ card ផ្ទាល់ខ្លួន ប៉ុន្តែ ហាសិបពីរក្បៀសប្រាំពីរប្រាំពីរ លើ card របស់ LFM2.5។ ខុសគ្នាបួនពិន្ទុ សម្រាប់ model តែមួយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-bench",
+      "partTitle": "Step 5 · VoiceBench on the LFM3 Card",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "LFM3-Audio 2B: 73.13; LFM2.5-Audio 1.5B: 55.17; Higher = better",
+      "narration": "លើ card របស់ LFM3 VoiceBench គឺ ចិតសិបបីក្បៀសមួយបី សម្រាប់ LFM3 ធៀបនឹង ហាសិបប្រាំក្បៀសមួយប្រាំពីរ សម្រាប់ LFM2.5។ ពិន្ទុខ្ពស់ជាង គឺល្អជាង។ នេះជាការលោតឡើងធំ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm3-voicebench-row.png",
+      "kind": "screenshot",
+      "purpose": "LFM3-Audio 2B: 73.13; LFM2.5-Audio 1.5B: 55.17; Higher = better",
+      "showFrom": "l11+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM3-Audio-2B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l12-bench",
+      "partTitle": "Step 6 · ASR and TTS: Not Everything Improved",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "English ASR WER: LFM3 6.23 · LFM2.5 6.13; Multilingual ASR: LFM3 6.03 (new); English TTS UTMOS: 3.83 vs 3.22",
+      "narration": "ប៉ុន្តែមិនមែនអ្វីៗទាំងអស់ប្រសើរឡើងទេ។ លើ card ដដែល English ASR របស់ LFM2.5 ល្អជាងបន្តិច គឺ ប្រាំមួយក្បៀសមួយបី ធៀបនឹង ប្រាំមួយក្បៀសពីរបី។ ឯ LFM3 បន្ថែម multilingual ASR និងសំឡេង TTS ល្អជាង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-bench",
+      "partTitle": "Step 7 · Compared with Other Models",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Gemma 4 E4B: 72.90; Qwen2.5-Omni 3B: 66.37; all on the LFM3 card",
+      "narration": "លើ card របស់ LFM3 ដដែល model ផ្សេងទៀតដូចជា Gemma 4 E4B បាន ចិតសិបពីរក្បៀសប្រាំបួន និង Qwen2.5-Omni បាន ហុកសិបប្រាំមួយក្បៀសបីប្រាំពីរ។ LFM3 តូចជាង ប៉ុន្តែពិន្ទុជិតគ្នា ឬខ្ពស់ជាង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-example",
+      "partTitle": "Worked Example: Reading One Chart",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "VoiceBench: higher = better; WER: lower = fewer word mistakes",
+      "narration": "តោះអានតារាងមួយជាមួយគ្នា។ VoiceBench ខ្ពស់ មានន័យថាចម្លើយដោយសំឡេងល្អ។ WER ទាប មានន័យថាសរសេរពាក្យខុសតិច។ ហើយត្រូវមើលជានិច្ច ថា card ណា និង test set ណា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-limits",
+      "partTitle": "Limitation · Self-Reported Numbers",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Measured by Liquid AI, not by us; Different test sets between cards",
+      "narration": "ដែនកំណត់ទីមួយ៖ លេខទាំងអស់នេះ Liquid AI វាស់ខ្លួនឯង យើងមិនទាន់សាកល្បងវិញទេ។ ហើយ card ផ្សេងគ្នា ប្រើ test sets ខុសគ្នា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-limits",
+      "partTitle": "Limitation · Not for Agentic Coding",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "\"not recommended for agentic coding or complex multi-step reasoning\"; Use retrieval for knowledge-heavy tasks",
+      "narration": "ដែនកំណត់ទីពីរ៖ card របស់ LFM3 សរសេរថា វាមិនត្រូវបានណែនាំ សម្រាប់ agentic coding ឬការគិតច្រើនជំហានស្មុគស្មាញ ព្រោះវាតូច។ សម្រាប់ចំណេះដឹងច្រើន គួរប្រើ retrieval ឬ search។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-2-lfm-audio-generations/lfm3-limits.png",
+      "kind": "screenshot",
+      "purpose": "\"not recommended for agentic coding or complex multi-step reasoning\"; Use retrieval for knowledge-heavy tasks",
+      "showFrom": "l16+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM3-Audio-2B · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l17-limits",
+      "partTitle": "Limitation · No Khmer, No Release Date on the Card",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "18 locales, no Khmer; Voice chat English only",
+      "narration": "ដែនកំណត់ទីបី៖ គ្មានភាសាខ្មែរ ហើយការជជែកដោយសំឡេង នៅតែភាសាអង់គ្លេស។ Card ក៏មិនបានប្រាប់កាលបរិច្ឆេទចេញផ្សាយច្បាស់ដែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Comparing numbers from different cards; Reading WER as \"higher is better\"",
+      "narration": "កំហុសទូទៅពីរ។ មួយ យកលេខពី card ផ្សេងគ្នា មកប្រៀបធៀបដូចជា test តែមួយ។ ពីរ អាន WER ថាខ្ពស់គឺល្អ តាមពិត WER ទាប ទើបល្អ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-recap2",
+      "partTitle": "Five Ideas to Remember",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "Each generation improved; LFM3: 2B · 50 ms · 18 locales; Always name the card; Self-reported; No Khmer",
+      "narration": "ចងចាំ៖ ជំនាន់នីមួយៗប្រសើរឡើង។ LFM3 មានពីរពាន់លាន parameters, token ដំបូង ហាសិប ms និងដប់ប្រាំបីភាសា។ ប្រាប់ឈ្មោះ card ជានិច្ច។ លេខជារបាយការណ៍ផ្ទាល់ខ្លួន។ ហើយគ្មានខ្មែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-quiz",
+      "partTitle": "Why Does LFM2 Have Two VoiceBench Scores?",
+      "items": [
+        "l20",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · The model got worse; B · Each card ran its own evaluation",
+      "narration": "សំណួរ៖ ហេតុអ្វី LFM2 មានពិន្ទុ VoiceBench ពីរខុសគ្នា? A ព្រោះ model កាន់តែខ្សោយ។ B ព្រោះ card នីមួយៗ វាស់ដោយខ្លួនឯង។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l21-answer",
+      "partTitle": "B · Each Card Ran Its Own Evaluation",
+      "items": [
+        "l21"
+      ],
+      "teachingPoint": "Same model, different measurement; So always cite the card",
+      "narration": "ចម្លើយគឺ B។ Model ដដែល ប៉ុន្តែការវាស់ខុសគ្នា។ Card មិនបានពន្យល់ពីភាពខុសគ្នានេះទេ ដូច្នេះយើងត្រូវប្រាប់ជានិច្ច ថាលេខមកពី card ណា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l22-next",
+      "partTitle": "Next: Fine-Tuning a Small Audio Model",
+      "items": [
+        "l22"
+      ],
+      "teachingPoint": "Lesson 2.3",
+      "narration": "មេរៀនបន្ទាប់ យើងរៀនពីរបៀប fine-tune audio model តូចមួយ ដោយប្រើ code ផ្លូវការរបស់ Liquid AI និងថាវាត្រូវចំណាយប៉ុន្មាន។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, card or flow (see SCENE-PLAN.md)"
+    }
+  ]
+}

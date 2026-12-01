@@ -1,0 +1,186 @@
+{
+ "videoTitle": "A Typical Training Loop",
+ "slug": "lesson-10-7-appendix-a-typical-training-loop",
+ "minRealImages": 3,
+ "realImageWaiver": "",
+ "parts": [
+  {
+   "part": "l01",
+   "partTitle": "A Typical Training Loop",
+   "items": [
+    "l01"
+   ],
+   "teachingPoint": "Combine model, dataset and data loader into a training loop",
+   "narration": "មេរៀន A ចុចប្រាំពីរ៖ A Typical Training Loop។ យើងមាន Model, Dataset និង DataLoader រួចហើយ។ ឥឡូវយើងភ្ជាប់វាទាំងអស់ជា Training Loop មួយ។",
+   "visual": "title",
+   "needsImage": false,
+   "whyNoImage": "Title card."
+  },
+  {
+   "part": "l02",
+   "partTitle": "Model, Optimizer, Epochs",
+   "items": [
+    "l02"
+   ],
+   "teachingPoint": "NeuralNetwork(2, 2), SGD lr 0.5, 3 epochs",
+   "narration": "យើងបង្កើត NeuralNetwork ដែលមាន Input ពីរ និង Output ពីរ ប្រើ Optimizer SGD ដែលមាន Learning Rate សូន្យចុចប្រាំ ហើយ Train បី Epoch។",
+   "visual": "flow",
+   "needsImage": true,
+   "images": [
+    {
+     "image": "images/lesson-10-7-appendix-a-typical-training-loop/docs-sgd-summary.png",
+     "kind": "screenshot",
+     "purpose": "Docs: torch.optim.SGD implements stochastic gradient descent",
+     "credit": "docs.pytorch.org · torch.optim.SGD",
+     "fitCheck": {
+      "showsExactSubject": true,
+      "supportsTeachingPoint": true,
+      "matchesPartTitle": true,
+      "fitsVideoTitle": true,
+      "readableAtUsedSize": true,
+      "noWatermarkTextOrPrivatePerson": true,
+      "factuallyCorrect": true
+     },
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "part": "l03",
+   "partTitle": "Five Steps per Batch",
+   "items": [
+    "l03"
+   ],
+   "teachingPoint": "logits, loss, zero_grad, backward, step",
+   "narration": "ក្នុង Batch នីមួយៗ៖ គណនា Logits, គណនា Cross Entropy Loss, កំណត់ Gradient ឱ្យសូន្យ, ហៅ backward ដើម្បីគណនា Gradient ថ្មី ហើយហៅ step ដើម្បី Update Weight។",
+   "visual": "flow",
+   "needsImage": true,
+   "images": [
+    {
+     "image": "images/lesson-10-7-appendix-a-typical-training-loop/docs-zero-grad-summary.png",
+     "kind": "screenshot",
+     "purpose": "Docs: zero_grad resets the gradients of all optimized tensors",
+     "credit": "docs.pytorch.org · Optimizer.zero_grad",
+     "fitCheck": {
+      "showsExactSubject": true,
+      "supportsTeachingPoint": true,
+      "matchesPartTitle": true,
+      "fitsVideoTitle": true,
+      "readableAtUsedSize": true,
+      "noWatermarkTextOrPrivatePerson": true,
+      "factuallyCorrect": true
+     },
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "part": "l04",
+   "partTitle": "Why Call zero_grad() Before backward()?",
+   "items": [
+    "l04",
+    "h01",
+    "h02"
+   ],
+   "teachingPoint": "Prediction quiz",
+   "narration": "សាកទាយ។ ហេតុអ្វីបានជាយើងត្រូវហៅ optimizer ចុច zero_grad មុន backward?",
+   "visual": "quiz",
+   "needsImage": false,
+   "whyNoImage": "Quiz interaction."
+  },
+  {
+   "part": "l05",
+   "partTitle": "Gradients Accumulate by Default",
+   "items": [
+    "l05"
+   ],
+   "teachingPoint": "Without zero_grad the previous batch gradients add up",
+   "narration": "ចម្លើយ៖ PyTorch បូក Gradient បន្ថែមលើគ្នាតាម Default។ បើមិនកំណត់ឱ្យសូន្យ Gradient ពី Batch មុននឹងលាយជាមួយ Batch ថ្មី ហើយ Update ខុស។",
+   "visual": "bar-chart",
+   "needsImage": true,
+   "images": [
+    {
+     "image": "images/lesson-10-7-appendix-a-typical-training-loop/docs-grad-accumulates.png",
+     "kind": "screenshot",
+     "purpose": "Docs: future backward() calls accumulate (add) gradients into .grad",
+     "credit": "docs.pytorch.org · Tensor.grad",
+     "fitCheck": {
+      "showsExactSubject": true,
+      "supportsTeachingPoint": true,
+      "matchesPartTitle": true,
+      "fitsVideoTitle": true,
+      "readableAtUsedSize": true,
+      "noWatermarkTextOrPrivatePerson": true,
+      "factuallyCorrect": true
+     },
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "part": "l06",
+   "partTitle": "model.train() and model.eval()",
+   "items": [
+    "l06"
+   ],
+   "teachingPoint": "Good practice for layers like dropout and batch norm",
+   "narration": "យើងហៅ model ចុច train មុន Training និង model ចុច eval ពេលវាយតម្លៃ។ Model នេះគ្មាន Dropout ឬ Batch Normalization ទេ ប៉ុន្តែការហៅទាំងនេះជាទម្លាប់ល្អ សម្រាប់ Layer ដែលមានឥរិយាបថខុសគ្នា។",
+   "visual": "compare",
+   "needsImage": true,
+   "images": [
+    {
+     "image": "images/lesson-10-7-appendix-a-typical-training-loop/docs-module-training-flag.png",
+     "kind": "screenshot",
+     "purpose": "Docs: Module.training tells training vs evaluation mode",
+     "credit": "docs.pytorch.org · torch.nn.Module",
+     "fitCheck": {
+      "showsExactSubject": true,
+      "supportsTeachingPoint": true,
+      "matchesPartTitle": true,
+      "fitsVideoTitle": true,
+      "readableAtUsedSize": true,
+      "noWatermarkTextOrPrivatePerson": true,
+      "factuallyCorrect": true
+     },
+     "status": "verified"
+    }
+   ]
+  },
+  {
+   "part": "l07",
+   "partTitle": "Loss Falls to Near Zero · 5/5 Correct",
+   "items": [
+    "l07"
+   ],
+   "teachingPoint": "Loss 0.75 → 0.00 over 3 epochs; predictions all correct",
+   "narration": "Loss ធ្លាក់ពីប្រហែលសូន្យចុចចិតសិបប្រាំ មកជិតសូន្យ ក្នុងរយៈពេលបី Epoch។ បន្ទាប់មក យើងប្រើ Softmax និង Argmax ដើម្បីទទួលបាន Prediction ហើយទាំងប្រាំត្រឹមត្រូវ។",
+   "visual": "bar-chart",
+   "needsImage": false,
+   "whyNoImage": "Kit / animated visual explains this step directly."
+  },
+  {
+   "part": "l08",
+   "partTitle": "compute_accuracy(): Train 1.0 · Test 1.0",
+   "items": [
+    "l08"
+   ],
+   "teachingPoint": "compute_accuracy compares predictions and labels: 100% on the toy data",
+   "narration": "Function compute_accuracy ដើរកាត់ DataLoader ប្រៀបធៀប Prediction ជាមួយ Label ហើយគណនាសមាមាត្រត្រឹមត្រូវ។ Accuracy លើ Training និង Test គឺមួយរយភាគរយ ទាំងពីរ សម្រាប់ទិន្នន័យតូចនេះ។",
+   "visual": "keypoint",
+   "needsImage": false,
+   "whyNoImage": "Kit / animated visual explains this step directly."
+  },
+  {
+   "part": "l09",
+   "partTitle": "The Loop You Will Reuse Everywhere",
+   "items": [
+    "l09"
+   ],
+   "teachingPoint": "Recap; next: saving and loading models",
+   "narration": "សូមចាំលំដាប់៖ Logits, Loss, zero_grad, backward, step។ ហើយប្ដូររវាង train និង eval។ មេរៀនបន្ទាប់៖ Saving and Loading Models។",
+   "visual": "checklist",
+   "needsImage": false,
+   "whyNoImage": "Recap."
+  }
+ ]
+}

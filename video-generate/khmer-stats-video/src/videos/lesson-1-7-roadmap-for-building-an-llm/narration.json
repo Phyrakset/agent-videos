@@ -1,0 +1,148 @@
+{
+  "id": "lesson-1-7-roadmap-for-building-an-llm",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើយើងបង្កើត Assistant ពី Raw Text ដោយរបៀបណា? សៀវភៅនេះនាំយើងបង្កើត LLM ប្រភេទ GPT តាមបីដំណាក់កាល។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "តើយើងបង្កើត Assistant ពី Raw Text ដោយរបៀបណា?"
+        },
+        {
+          "start": 4.48,
+          "end": 9.28,
+          "text": "សៀវភៅនេះនាំយើងបង្កើត LLM ប្រភេទ GPT តាមបីដំណាក់កាល។"
+        }
+      ],
+      "audio": "audio/lesson-1-7-roadmap-for-building-an-llm/s01.wav",
+      "audioHash": "22f42769053bbdc5ad2be7c4d8e6e51c252107fe10e7e8efce51c0a1b2fd7d85",
+      "durationSeconds": 9.44,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ដំបូង យើងរៀបចំអត្ថបទឱ្យគំរូអាចប្រើបាន។ បន្ទាប់មក យើងបង្កើត Attention និងផ្គុំស្ថាបត្យកម្មប្រភេទ GPT។ ដំណាក់កាលនេះផ្ដល់គំរូ និង Data Pipeline សម្រាប់បង្វឹក។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.68,
+          "text": "ដំបូង យើងរៀបចំអត្ថបទឱ្យគំរូអាចប្រើបាន។"
+        },
+        {
+          "start": 3.84,
+          "end": 7.84,
+          "text": "បន្ទាប់មក យើងបង្កើត Attention និងផ្គុំស្ថាបត្យកម្មប្រភេទ GPT។"
+        },
+        {
+          "start": 8.0,
+          "end": 12.0,
+          "text": "ដំណាក់កាលនេះផ្ដល់គំរូ និង Data Pipeline សម្រាប់បង្វឹក។"
+        }
+      ],
+      "audio": "audio/lesson-1-7-roadmap-for-building-an-llm/s02.wav",
+      "audioHash": "2aaaefe27417ef918c59338ae1b85a9a7dac284331a3b811b70bee11325be8d9",
+      "durationSeconds": 12.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ដំណាក់កាលទីពីរ យើងធ្វើ Pretraining លើទិន្នន័យតូចមួយដើម្បីសិក្សា។ លទ្ធផលគឺ Foundation Model ដែលអាចបង្កើតអត្ថបទ។ យើងប្រើ Evaluation ដើម្បីពិនិត្យថាវាធ្វើបានល្អកម្រិតណា។ Pretraining ទ្រង់ទ្រាយធំត្រូវការធនធានច្រើន ដូច្នេះ សៀវភៅក៏បង្ហាញពីរបៀបផ្ទុក Model Weights ដែលមានស្រាប់។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "ដំណាក់កាលទីពីរ យើងធ្វើ Pretraining លើទិន្នន័យតូចមួយដើម្បីសិក្សា។"
+        },
+        {
+          "start": 4.8,
+          "end": 8.48,
+          "text": "លទ្ធផលគឺ Foundation Model ដែលអាចបង្កើតអត្ថបទ។"
+        },
+        {
+          "start": 8.64,
+          "end": 12.32,
+          "text": "យើងប្រើ Evaluation ដើម្បីពិនិត្យថាវាធ្វើបានល្អកម្រិតណា។"
+        },
+        {
+          "start": 12.48,
+          "end": 17.6,
+          "text": "Pretraining ទ្រង់ទ្រាយធំត្រូវការធនធានច្រើន ដូច្នេះ សៀវភៅក៏បង្ហាញពីរបៀបផ្ទុក Model"
+        },
+        {
+          "start": 17.76,
+          "end": 19.36,
+          "text": "Weights ដែលមានស្រាប់។"
+        }
+      ],
+      "audio": "audio/lesson-1-7-roadmap-for-building-an-llm/s03.wav",
+      "audioHash": "b94d4f296d77ce6c3719ed27de0d7997e1111f30e11c8276d44f2b6e5a3ab4b3",
+      "durationSeconds": 19.52,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ដំណាក់កាលទីបី យើងចាប់ផ្ដើមពីគំរូដែលបានឆ្លងកាត់ Pretraining ហើយប្រើ Fine-Tuning សម្រាប់ការងារជាក់លាក់។ សៀវភៅបង្កើត Text Classifier និងបង្វឹក Assistant ឱ្យធ្វើតាមសេចក្ដីណែនាំ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.56,
+          "text": "ដំណាក់កាលទីបី យើងចាប់ផ្ដើមពីគំរូដែលបានឆ្លងកាត់ Pretraining ហើយប្រើ Fine-Tuning"
+        },
+        {
+          "start": 6.72,
+          "end": 8.32,
+          "text": "សម្រាប់ការងារជាក់លាក់។"
+        },
+        {
+          "start": 8.48,
+          "end": 13.6,
+          "text": "សៀវភៅបង្កើត Text Classifier និងបង្វឹក Assistant ឱ្យធ្វើតាមសេចក្ដីណែនាំ។"
+        }
+      ],
+      "audio": "audio/lesson-1-7-roadmap-for-building-an-llm/s04.wav",
+      "audioHash": "562e6e52d997573e386f01c144f498ecbcb3c13ed5d5919548e686c1af643d73",
+      "durationSeconds": 13.76,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "សាកឆ្លើយមើល។ តើដំណាក់កាលណាផ្ដល់ Foundation Model? ការបង្កើតស្ថាបត្យកម្ម Pretraining ឬ Fine-Tuning?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 5.6,
+          "text": "តើដំណាក់កាលណាផ្ដល់ Foundation Model?"
+        },
+        {
+          "start": 5.76,
+          "end": 9.92,
+          "text": "ការបង្កើតស្ថាបត្យកម្ម Pretraining ឬ Fine-Tuning?"
+        }
+      ],
+      "audio": "audio/lesson-1-7-roadmap-for-building-an-llm/s05.wav",
+      "audioHash": "60f3a2bcd941387317f23aa130ebd7724f4b986d292589e5379678bdfff33026",
+      "durationSeconds": 10.08,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2071,
+  "audio": "audio/lesson-1-7-roadmap-for-building-an-llm/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 3.3126623870737064,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

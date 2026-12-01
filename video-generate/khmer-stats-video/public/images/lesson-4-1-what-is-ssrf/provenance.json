@@ -1,0 +1,50 @@
+[
+  {
+    "file": "images/lesson-4-1-what-is-ssrf/ghsa-bypass.png",
+    "url": "https://github.com/gotenberg/gotenberg/security/advisories/GHSA-rm4c-xj6x-49mw",
+    "phrase": "completely bypassing the SSRF filters",
+    "captured": "2026-11-25T00:21:49",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-4-1-what-is-ssrf/ghsa-impact.png",
+    "url": "https://github.com/gotenberg/gotenberg/security/advisories/GHSA-rm4c-xj6x-49mw",
+    "phrase": "Grab cloud metadata",
+    "captured": "2026-11-25T00:21:57",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-4-1-what-is-ssrf/ghsa-blind.png",
+    "url": "https://github.com/gotenberg/gotenberg/security/advisories/GHSA-2mrg-35hw-x3x9",
+    "phrase": "Although response bodies are not returned",
+    "captured": "2026-11-25T00:22:05",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-4-1-what-is-ssrf/ghsa-default.png",
+    "url": "https://github.com/gotenberg/gotenberg/security/advisories/GHSA-2mrg-35hw-x3x9",
+    "phrase": "running with the default configuration",
+    "captured": "2026-11-25T00:22:12",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-4-1-what-is-ssrf/ghsa-limited.png",
+    "url": "https://github.com/gotenberg/gotenberg/security/advisories/GHSA-2mrg-35hw-x3x9",
+    "phrase": "limited local filesystem resource disclosure",
+    "captured": "2026-11-25T00:22:20",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-4-1-what-is-ssrf/intigriti-html.png",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/exploiting-pdf-generators-a-complete-guide-to-finding-ssrf-vulnerabilities-in-pdf-generators",
+    "phrase": "susceptible to HTML injection",
+    "captured": "2026-11-25T00:17:13",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  }
+]

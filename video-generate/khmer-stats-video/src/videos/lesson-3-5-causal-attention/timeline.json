@@ -1,0 +1,258 @@
+{
+ "id": "lesson-3-5-causal-attention",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 4011,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 3.5៖ Hiding Future Words with Causal Attention។ ពេលទាយពាក្យបន្ទាប់ Model មិនត្រូវមើលពាក្យអនាគតឡើយ។",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal curtain",
+   "startFrame": 0,
+   "speechFrames": 225,
+   "durationFrames": 231
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "Causal Attention ឬ Masked Attention ជា Self-Attention ពិសេស ដែលអនុញ្ញាតឲ្យមើលតែ Tokens មុន និង Token បច្ចុប្បន្ន។",
+   "scene": "title",
+   "pose": 1,
+   "effect": "#13 magazine-cover term",
+   "startFrame": 231,
+   "speechFrames": 248,
+   "durationFrames": 254
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ព្រោះ GPT បង្កើតអត្ថបទម្ដងមួយពាក្យ ការទាយនៅទីតាំងនីមួយៗ ត្រូវពឹងតែលើពាក្យមុនៗប៉ុណ្ណោះ។",
+   "scene": "mask",
+   "pose": 2,
+   "effect": "tokens reveal left to right",
+   "startFrame": 485,
+   "speechFrames": 151,
+   "durationFrames": 157
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ផ្នែក 3.5.1៖ យក Attention Weights ពី SelfAttention_v2 ហើយលុប Weights ខាងលើ Diagonal។",
+   "scene": "mask",
+   "pose": 2,
+   "effect": "#12 6x6 grid build",
+   "startFrame": 642,
+   "speechFrames": 202,
+   "durationFrames": 208
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "torch.tril បង្កើត Mask ដែលមានលេខ 1 នៅលើ និងក្រោម Diagonal ហើយ 0 នៅខាងលើ។",
+   "scene": "mask",
+   "pose": 3,
+   "effect": "curtain drops on upper triangle",
+   "startFrame": 850,
+   "speechFrames": 158,
+   "durationFrames": 164
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "សាកតាមដាន៖ សម្រាប់ជួរដេក starts តើ Attention Weights របស់ពាក្យណាខ្លះត្រូវរក្សាទុក?",
+   "scene": "trace",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1014,
+   "speechFrames": 168,
+   "durationFrames": 174
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "trace",
+   "pose": 4,
+   "effect": "think: which columns stay",
+   "startFrame": 1188,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "trace",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 1290,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ចម្លើយ៖ Your, journey និង starts។ ពាក្យ with, one, step នៅអនាគត ដូច្នេះត្រូវ Mask។",
+   "scene": "trace",
+   "pose": 1,
+   "effect": "row 3 traced",
+   "startFrame": 1332,
+   "speechFrames": 184,
+   "durationFrames": 190
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "គុណ Weights នឹង Mask ធ្វើឲ្យខាងលើ Diagonal ក្លាយជា 0 ប៉ុន្តែជួរដេកលែងបូកស្មើ 1 ទៀតហើយ។",
+   "scene": "renorm",
+   "pose": 2,
+   "effect": "row sums drop",
+   "startFrame": 1522,
+   "speechFrames": 172,
+   "durationFrames": 178
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "យើងចែកជួរដេកនីមួយៗនឹងផលបូករបស់វា។ ជួរដេក journey ក្លាយជា 0.5517 និង 0.4483។",
+   "scene": "renorm",
+   "pose": 2,
+   "effect": "#4 snap-zoom renormalized row",
+   "startFrame": 1700,
+   "speechFrames": 161,
+   "durationFrames": 167
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "renorm",
+   "pose": 4,
+   "effect": "reading: no information leakage",
+   "startFrame": 1867,
+   "durationFrames": 144,
+   "text": ""
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "វិធីល្អជាង៖ ដាក់ −∞ លើ Scores ខាងលើ Diagonal មុន Softmax ដោយប្រើ torch.triu និង masked_fill។",
+   "scene": "inf",
+   "pose": 2,
+   "effect": "-inf stamps",
+   "startFrame": 2011,
+   "speechFrames": 204,
+   "durationFrames": 210
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "Softmax ប្រែ −∞ ទៅជា 0 ព្រោះ e^−∞ = 0។ ជួរដេកនីមួយៗបូកស្មើ 1 ដោយស្វ័យប្រវត្តិ ហើយលទ្ធផលដូចមុនទាំងស្រុង។",
+   "scene": "inf",
+   "pose": 3,
+   "effect": "#8 growth-curve exp to zero",
+   "startFrame": 2221,
+   "speechFrames": 198,
+   "durationFrames": 204
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ផ្នែក 3.5.2៖ Dropout កាត់បន្ថយ Overfitting ដោយលុប Units ចៃដន្យ ហើយប្រើតែពេល Training ប៉ុណ្ណោះ។",
+   "scene": "dropout",
+   "pose": 2,
+   "effect": "random holes",
+   "startFrame": 2425,
+   "speechFrames": 198,
+   "durationFrames": 204
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "នៅទីនេះ យើងដាក់ Dropout លើ Attention Weights ក្រោយគណនារួច ដែលជាវិធីទូទៅជាងគេ។",
+   "scene": "dropout",
+   "pose": 2,
+   "effect": "dropout on weights",
+   "startFrame": 2629,
+   "speechFrames": 156,
+   "durationFrames": 162
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "ជាមួយ Dropout Rate 50% ពាក់កណ្ដាលត្រូវលុប ហើយតម្លៃដែលនៅសល់ត្រូវគុណនឹង 1 ÷ (1 − 0.5) = 2។",
+   "scene": "dropout",
+   "pose": 3,
+   "effect": "#3 frame-escape dropped cells",
+   "startFrame": 2791,
+   "speechFrames": 184,
+   "durationFrames": 190
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "dropout",
+   "pose": 4,
+   "effect": "reading: GPT uses 0.1 or 0.2",
+   "startFrame": 2981,
+   "durationFrames": 132,
+   "text": ""
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ផ្នែក 3.5.3៖ Class CausalAttention បន្ថែម Dropout និង Mask ដែលចុះឈ្មោះជា Buffer។",
+   "scene": "code",
+   "pose": 2,
+   "effect": "#15 zoom-through-cut into class",
+   "startFrame": 3113,
+   "speechFrames": 181,
+   "durationFrames": 187
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "វាគាំទ្រ Batch៖ Input 2 × 6 × 3 ផ្ដល់ Context Vectors 2 × 6 × 2។",
+   "scene": "code",
+   "pose": 3,
+   "effect": "batch stack",
+   "startFrame": 3300,
+   "speechFrames": 158,
+   "durationFrames": 164
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "register_buffer ធ្វើឲ្យ Mask ផ្លាស់ទៅ CPU ឬ GPU ជាមួយ Model ដោយស្វ័យប្រវត្តិ។",
+   "scene": "code",
+   "pose": 3,
+   "effect": "mask rides along",
+   "startFrame": 3464,
+   "speechFrames": 168,
+   "durationFrames": 174
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 3638,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 3.6 Extending Single-Head Attention to Multi-Head Attention។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 3776,
+   "speechFrames": 184,
+   "durationFrames": 190
+  }
+ ]
+}

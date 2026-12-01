@@ -1,0 +1,52 @@
+{
+  "id": "lesson-6-6-classification-loss-and-accuracy",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចប្រាំមួយ៖ Classification Loss and Accuracy។ តើយើងវាស់ថា Model ចម្រោះសារបានល្អដោយរបៀបណា?"
+    },
+    {
+      "id": "l02",
+      "scene": "last",
+      "text": "យើងយក Logits ទាំងពីរពីទីតាំងចុងក្រោយ។ មួយសម្រាប់ Not Spam និងមួយសម្រាប់ Spam។ យើងប្រើវាដើម្បីទាយ Label មួយសម្រាប់សារមួយ។"
+    },
+    {
+      "id": "l03",
+      "scene": "quiz",
+      "text": "ក្នុង Notebook ពិន្ទុរបស់ Class សូន្យអវិជ្ជមាន ហើយពិន្ទុរបស់ Class មួយវិជ្ជមាន។ តើ Argmax នឹងជ្រើស Class មួយណា?"
+    },
+    {
+      "id": "l04",
+      "scene": "predict",
+      "text": "ចម្លើយគឺ Class មួយ ព្រោះ Logit របស់វាធំជាង។ Softmax ប្ដូរ Logits ទៅជា Probability ប៉ុន្តែរក្សាលំដាប់ដដែល។ ដូច្នេះ Argmax អាចប្រើ Logits ផ្ទាល់។"
+    },
+    {
+      "id": "l05",
+      "scene": "accuracy",
+      "text": "Accuracy គឺចំនួនសារដែលទាយត្រូវ ចែកនឹងចំនួនសារសរុប។ ក្នុងឧទាហរណ៍នេះ ទាយត្រូវបីក្នុងចំណោមបួន ស្មើចិតសិបប្រាំភាគរយ។"
+    },
+    {
+      "id": "l06",
+      "scene": "loss",
+      "text": "Accuracy នៅដដែលដរាបណា Class ដែលឈ្នះមិនប្ដូរ។ Cross-Entropy Loss អាចប្រែប្រួលពេលពិន្ទុផ្លាស់ប្ដូរតិចៗ។ វាផ្ដល់ Gradient សម្រាប់បង្វឹក Model។"
+    },
+    {
+      "id": "l07",
+      "scene": "batch",
+      "text": "Cross-Entropy ទទួល Logits ដើម និង Label ពិត។ យើងគណនា Loss ក្នុង Batch រួចយកមធ្យមតាម Data Loader ដូចក្នុងសៀវភៅ។"
+    },
+    {
+      "id": "l08",
+      "scene": "baseline",
+      "text": "មុន Fine-Tuning លទ្ធផលក្នុង Notebook គឺ Baseline។ វាវាស់ Accuracy លើដប់ Batch ក្នុងមួយផ្នែក ហើយវាស់ Loss លើប្រាំ Batch។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "ពេលវាស់ យើងដាក់ Model និង Batch លើ Device ដូចគ្នា ប្រើ Evaluation Mode ហើយបិទ Gradient Tracking។ មេរៀនបន្ទាប់នឹងប្រើ Loss ដើម្បីបង្វឹក។"
+    }
+  ]
+}

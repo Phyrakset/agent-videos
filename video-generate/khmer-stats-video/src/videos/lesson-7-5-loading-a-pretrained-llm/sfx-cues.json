@@ -1,0 +1,174 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 346,
+      "sfx": "pop",
+      "note": "Loading step 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 409,
+      "sfx": "pop",
+      "note": "Loading step 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 472,
+      "sfx": "pop",
+      "note": "Loading step 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 535,
+      "sfx": "pop",
+      "note": "Loading step 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 1019,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1053,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1087,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1143,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1171,
+      "sfx": "whoosh-short",
+      "note": "Small model bar",
+      "gainDb": -16
+    },
+    {
+      "frame": 1217,
+      "sfx": "notification",
+      "note": "Chosen model badge",
+      "gainDb": -13
+    },
+    {
+      "frame": 1519,
+      "sfx": "pop",
+      "note": "Download budget card",
+      "gainDb": -14
+    },
+    {
+      "frame": 1849,
+      "sfx": "pop",
+      "note": "Changed configuration row 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1926,
+      "sfx": "pop",
+      "note": "Changed configuration row 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2003,
+      "sfx": "pop",
+      "note": "Changed configuration row 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 2063,
+      "sfx": "shutter",
+      "note": "Author notebook evidence",
+      "gainDb": -14
+    },
+    {
+      "frame": 2191,
+      "sfx": "swipe",
+      "note": "Validation prompt",
+      "gainDb": -16
+    },
+    {
+      "frame": 2389,
+      "sfx": "pop",
+      "note": "Generation option 1",
+      "gainDb": -14
+    },
+    {
+      "frame": 2399,
+      "sfx": "pop",
+      "note": "Generation option 2",
+      "gainDb": -14
+    },
+    {
+      "frame": 2438,
+      "sfx": "shutter",
+      "note": "Author notebook evidence",
+      "gainDb": -14
+    },
+    {
+      "frame": 2659,
+      "sfx": "swipe",
+      "note": "Remove prompt prefix",
+      "gainDb": -16
+    },
+    {
+      "frame": 2743,
+      "sfx": "key",
+      "note": "Remove response label",
+      "gainDb": -13
+    },
+    {
+      "frame": 2914,
+      "sfx": "notification",
+      "note": "Echoed sentence",
+      "gainDb": -13
+    },
+    {
+      "frame": 3182,
+      "sfx": "shutter",
+      "note": "Author notebook evidence",
+      "gainDb": -14
+    },
+    {
+      "frame": 3302,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3320,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3338,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3356,
+      "sfx": "pop",
+      "note": "Recap 4",
+      "gainDb": -15
+    }
+  ]
+}

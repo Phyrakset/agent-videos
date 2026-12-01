@@ -1,0 +1,67 @@
+{
+  "id": "lesson-5-3-decoding-strategies",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំចុចបី៖ Decoding Strategies។ បើ Prompt ដដែល តើធ្វើដូចម្តេចឲ្យ GPT អាចបន្តបានច្រើនបែប?"
+    },
+    {
+      "id": "l02",
+      "scene": "greedy",
+      "text": "Greedy Decoding ជ្រើស Token ដែលមានពិន្ទុខ្ពស់បំផុត។ ជាមួយ Model និង Prompt ដដែល វានឹងជ្រើសតាមលំដាប់ដដែល ពេលលក្ខខណ្ឌមិនផ្លាស់ប្ដូរ។"
+    },
+    {
+      "id": "l03",
+      "scene": "sample",
+      "text": "Sampling ដូចជាចាប់ឆ្នោតមានទម្ងន់។ Token ដែលមាន Probability ខ្ពស់ ចេញញឹកញាប់ជាង។ Token ពិន្ទុទាប ក៏នៅតែអាចចេញដែរ។"
+    },
+    {
+      "id": "l04",
+      "scene": "base",
+      "text": "ក្នុងឧទាហរណ៍នេះ GPT ត្រូវបន្តឃ្លា I drink។ ជម្រើសមាន tea, coffee និង shoes។ Softmax បម្លែង Logits ទៅជា Probability សម្រាប់ជម្រើសនីមួយៗ។"
+    },
+    {
+      "id": "l05",
+      "scene": "cool",
+      "text": "Temperature Scaling គឺចែក Logits ដោយ Temperature មុនធ្វើ Softmax។ Temperature វិជ្ជមានក្រោមមួយ ធ្វើឲ្យជម្រើសពិន្ទុខ្ពស់កាន់តែលេចធ្លោ។"
+    },
+    {
+      "id": "l06",
+      "scene": "warm",
+      "text": "Temperature លើសមួយ ធ្វើឲ្យ Probability ខិតជិតគ្នា។ ឱកាសបានជម្រើសផ្សេងៗកើនឡើង ហើយជម្រើសមិនសមហេតុផលក៏អាចចេញដែរ។"
+    },
+    {
+      "id": "l07",
+      "scene": "quiz",
+      "text": "សាកទាយ។ បើយើងប្រើ Top-k ដោយទុកជម្រើសកំពូលពីរ តើ shoes នៅអាចត្រូវបានជ្រើសដែរឬទេ?"
+    },
+    {
+      "id": "l08",
+      "scene": "answer",
+      "text": "ចម្លើយគឺអត់។ Top-k បិទជម្រើសក្រៅក្រុមកំពូល។ ក្នុងឧទាហរណ៍នេះ shoes ទទួល Probability សូន្យ បន្ទាប់ពី Softmax។"
+    },
+    {
+      "id": "l09",
+      "scene": "renorm",
+      "text": "Softmax គណនាឱកាសឡើងវិញលើជម្រើសដែលនៅសល់។ នៅ Temperature មួយ tea មានឱកាសពីរភាគបី ហើយ coffee មានមួយភាគបី។"
+    },
+    {
+      "id": "l10",
+      "scene": "loop",
+      "text": "ក្នុង Generation Loop យើងយក Logits របស់ទីតាំងចុងក្រោយ រួចអនុវត្ត Top-k បើបានកំណត់។ បើ Temperature វិជ្ជមាន យើងគណនា Probability ហើយធ្វើ Sampling។"
+    },
+    {
+      "id": "l11",
+      "scene": "stop",
+      "text": "ក្នុង Function របស់សៀវភៅ Temperature សូន្យជ្រើស Greedy Decoding។ យើងបន្ថែម Token ដែលបានជ្រើស ហើយធ្វើម្ដងទៀត រហូតដល់កំណត់ ឬដល់ End-of-Sequence Token។"
+    },
+    {
+      "id": "l12",
+      "scene": "recap",
+      "text": "Temperature ផ្លាស់ប្ដូរការចែកចាយ Probability។ Top-k ផ្លាស់ប្ដូរជម្រើសដែលអាចចេញ។ ទាំងពីរប្ដូររបៀបជ្រើស Token ពេលបង្កើតអត្ថបទ។"
+    }
+  ]
+}

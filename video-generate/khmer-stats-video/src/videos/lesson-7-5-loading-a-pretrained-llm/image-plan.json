@@ -1,0 +1,204 @@
+{
+  "videoTitle": "Loading a Pretrained LLM",
+  "slug": "lesson-7-5-loading-a-pretrained-llm",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Loading a Pretrained LLM",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Loading a Pretrained LLM",
+      "narration": "មេរៀនប្រាំពីរចុចប្រាំ៖ Loading a Pretrained LLM។ មុន Fine-Tune យើងត្រូវការ Model ដែលបាន Pretrain រួច។ លើកនេះ យើងនឹងជ្រើស GPT-2 ទំហំណា?",
+      "visual": "title",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "l02",
+      "partTitle": "Same Loading Code as Lessons 5.5 and 6.4",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Same Loading Code as Lessons 5.5 and 6.4",
+      "narration": "យើងប្រើ Code ដដែលពីមេរៀនប្រាំចុចប្រាំ និងប្រាំមួយចុចបួន៖ Download Weights របស់ OpenAI បង្កើត GPTModel ហើយ Load Weights ចូល រួចដាក់ Model ក្នុង Evaluation Mode។",
+      "visual": "flow",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "l03",
+      "partTitle": "Why Switch From 124M to 355M?",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Why Switch From 124M to 355M?",
+      "narration": "សាកទាយ។ ជំពូកមុនប្រើ GPT-2 Small មួយរយម្ភៃបួនលាន Parameter។ ហេតុអ្វីបានជាជំពូកនេះប្ដូរទៅ GPT-2 Medium បីរយហាសិបប្រាំលាន?",
+      "visual": "quiz",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "h01",
+      "partTitle": "Why Switch From 124M to 355M?",
+      "items": [
+        "h01"
+      ],
+      "teachingPoint": "Why Switch From 124M to 355M?",
+      "narration": "",
+      "visual": "quiz",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "h02",
+      "partTitle": "Why Switch From 124M to 355M?",
+      "items": [
+        "h02"
+      ],
+      "teachingPoint": "Why Switch From 124M to 355M?",
+      "narration": "",
+      "visual": "quiz",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "l04",
+      "partTitle": "Why the Book Chooses GPT-2 Medium",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Why the Book Chooses GPT-2 Medium",
+      "narration": "ចម្លើយ៖ សម្រាប់ការសាកល្បងក្នុងសៀវភៅនេះ Model មួយរយម្ភៃបួនលាន តូចពេក ដើម្បីទទួលបានលទ្ធផលល្អសមរម្យ ពេល Instruction Fine-Tuning។ ដូច្នេះអ្នកនិពន្ធប្រើ Model ធំជាងនេះ។",
+      "visual": "bar-chart",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "h03",
+      "partTitle": "Plan for the Model Download",
+      "items": [
+        "h03"
+      ],
+      "teachingPoint": "Plan for the Model Download",
+      "narration": "",
+      "visual": "keypoint",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "l05",
+      "partTitle": "The Notebook’s Base Configuration",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Verify vocabulary, context, dropout and QKV bias in the actual source.",
+      "narration": "GPT-2 Medium រក្សា Vocabulary ហាសិបពាន់ពីររយហាសិបប្រាំពីរ និង Context មួយពាន់ម្ភៃបួនដដែល។ ប៉ុន្តែ Embedding Dimension កើនពីប្រាំពីររយហុកសិបប្រាំបី ទៅមួយពាន់ម្ភៃបួន, Layer ពីដប់ពីរ ទៅម្ភៃបួន ហើយ Attention Head ពីដប់ពីរ ទៅដប់ប្រាំមួយ។",
+      "visual": "compare",
+      "needsImage": true,
+      "status": "verified",
+      "image": "images/lesson-7-5-loading-a-pretrained-llm/author-model-config.png",
+      "kind": "screenshot",
+      "seconds": 4,
+      "credit": "github.com/rasbt/LLMs-from-scratch · ch07.ipynb",
+      "purpose": "Verify vocabulary, context, dropout and QKV bias in the actual source.",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      },
+      "showFrom": "l05+394"
+    },
+    {
+      "part": "l06",
+      "partTitle": "The Notebook’s Generation Settings",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Verify the 35-token cap, context limit and EOS identifier in the actual call.",
+      "narration": "មុន Fine-Tune យើងសាកល្បងលើ Validation Example ទីមួយ ដែលសុំបំប្លែងប្រយោគ The chef cooks the meal every day ជា Passive។ យើងបង្កើតយ៉ាងច្រើនសាមសិបប្រាំ Token ថ្មី ហើយឈប់ពេលជួប endoftext។",
+      "visual": "code",
+      "needsImage": true,
+      "status": "verified",
+      "image": "images/lesson-7-5-loading-a-pretrained-llm/author-generation-settings.png",
+      "kind": "screenshot",
+      "seconds": 4,
+      "credit": "github.com/rasbt/LLMs-from-scratch · ch07.ipynb",
+      "purpose": "Verify the 35-token cap, context limit and EOS identifier in the actual call.",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      },
+      "showFrom": "l06+255"
+    },
+    {
+      "part": "l07",
+      "partTitle": "Keep Only the Response Text",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Keep Only the Response Text",
+      "narration": "Function generate ត្រឡប់ Input និង Output រួមគ្នា។ ដើម្បីយកតែចម្លើយ យើងកាត់តួអក្សរចោលប៉ុនប្រវែង Input ពីខាងដើម លុបស្លាក Response ហើយលុបចន្លោះទទេ។",
+      "visual": "code",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    },
+    {
+      "part": "l08",
+      "partTitle": "The Actual Baseline Repeats the Sentence",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Show the real baseline output repeating the active sentence and instruction heading.",
+      "narration": "លទ្ធផល៖ Model គ្រាន់តែនិយាយប្រយោគដើមឡើងវិញ ហើយចាប់ផ្ដើមសរសេរ Instruction ម្ដងទៀត។ វាមិនទាន់ធ្វើតាមការណែនាំទេ ហើយនេះជាហេតុផលដែលយើងត្រូវ Fine-Tune។",
+      "visual": "code",
+      "needsImage": true,
+      "status": "verified",
+      "image": "images/lesson-7-5-loading-a-pretrained-llm/author-baseline-response.png",
+      "kind": "screenshot",
+      "seconds": 4,
+      "credit": "github.com/rasbt/LLMs-from-scratch · ch07.ipynb",
+      "purpose": "Show the real baseline output repeating the active sentence and instruction heading.",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      },
+      "showFrom": "l08+288"
+    },
+    {
+      "part": "l09",
+      "partTitle": "Pretrained Model Loaded",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Pretrained Model Loaded",
+      "narration": "សូមចាំ៖ Load GPT-2 Medium បីរយហាសិបប្រាំលាន Parameter សាកល្បងមុន Fine-Tune ហើយកាត់យកតែ Response។ មេរៀនបន្ទាប់ យើងនឹង Fine-Tune Model លើ Instruction Data។",
+      "visual": "checklist",
+      "needsImage": false,
+      "status": "verified",
+      "whyNoImage": "The animated diagram, code comparison or reading card explains this point directly."
+    }
+  ]
+}

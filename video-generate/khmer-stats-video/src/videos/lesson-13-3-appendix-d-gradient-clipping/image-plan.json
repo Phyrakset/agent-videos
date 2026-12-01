@@ -1,0 +1,219 @@
+{
+  "slug": "lesson-13-3-appendix-d-gradient-clipping",
+  "videoTitle": "Gradient Clipping",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "title",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "title",
+      "narration": "មេរៀន D ចុចបី៖ Gradient Clipping។ ពេលខ្លះ Gradient ធំខ្លាំងពេក ហើយធ្វើឱ្យ Update លោតខ្លាំង។ Gradient Clipping ដាក់ដែនកំណត់ឱ្យវា។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "idea",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "idea",
+      "narration": "យើងកំណត់ max_norm។ បើ Norm នៃ Gradient ធំជាងនោះ PyTorch បង្រួម Gradient ទាំងមូល ឱ្យ Norm ស្មើ max_norm។ Norm នេះគឺ L2 Norm ឬ Euclidean Norm ពោលគឺឫសការេនៃផលបូកការេនៃធាតុទាំងអស់។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "own-diagram"
+    },
+    {
+      "part": "r01",
+      "partTitle": "One Norm Across All Parameter Gradients",
+      "items": [
+        "r01"
+      ],
+      "teachingPoint": "One Norm Across All Parameter Gradients",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-3-appendix-d-gradient-clipping/total-norm.png",
+          "kind": "screenshot",
+          "purpose": "One Norm Across All Parameter Gradients",
+          "showFrom": "r01+0",
+          "seconds": 10,
+          "credit": "PyTorch · get_total_norm",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "example",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "example",
+      "narration": "ឧទាហរណ៍ Gradient Matrix មួយពីរ និង ពីរបួន។ ការេរបស់វាគឺ មួយ បួន បួន និងដប់ប្រាំមួយ ដែលបូកគ្នាស្មើម្ភៃប្រាំ ហើយឫសការេនៃម្ភៃប្រាំ គឺប្រាំ។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "matrix"
+    },
+    {
+      "part": "l04",
+      "partTitle": "quiz",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "quiz",
+      "narration": "សាកទាយ។ Norm ស្មើប្រាំ ហើយ max_norm ស្មើមួយ។ តើយើងត្រូវគុណ Gradient នឹងប៉ុន្មាន?",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "quiz"
+    },
+    {
+      "part": "l05",
+      "partTitle": "answer",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "answer",
+      "narration": "ចម្លើយគឺមួយភាគប្រាំ។ Gradient ថ្មីក្លាយជា មួយភាគប្រាំ ពីរភាគប្រាំ ពីរភាគប្រាំ និងបួនភាគប្រាំ ហើយ Norm របស់វាស្មើមួយបេះបិទ។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "matrix"
+    },
+    {
+      "part": "r02",
+      "partTitle": "PyTorch Changes Gradients In Place",
+      "items": [
+        "r02"
+      ],
+      "teachingPoint": "PyTorch Changes Gradients In Place",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-3-appendix-d-gradient-clipping/clip-api.png",
+          "kind": "screenshot",
+          "purpose": "PyTorch Changes Gradients In Place",
+          "showFrom": "r02+0",
+          "seconds": 12,
+          "credit": "PyTorch · clip_grad_norm_",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "r05",
+      "partTitle": "Norm, Components, and Actual Updates",
+      "items": [
+        "r05"
+      ],
+      "teachingPoint": "Norm, Components, and Actual Updates",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l06",
+      "partTitle": "real",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "real",
+      "narration": "ក្នុង GPT Model ពិត Gradient ធំបំផុតគឺប្រហែលសូន្យចុចសូន្យសែសិបប្រាំ។ ក្រោយហៅ clip_grad_norm_ ជាមួយ max_norm មួយ វាធ្លាក់មកប្រហែលសូន្យចុចសូន្យម្ភៃ។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "bar-chart"
+    },
+    {
+      "part": "r06",
+      "partTitle": "Two Source Runs, Different Components",
+      "items": [
+        "r06"
+      ],
+      "teachingPoint": "Two Source Runs, Different Components",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r03",
+      "partTitle": "backward() Accumulates into .grad",
+      "items": [
+        "r03"
+      ],
+      "teachingPoint": "backward() Accumulates into .grad",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-3-appendix-d-gradient-clipping/backward.png",
+          "kind": "screenshot",
+          "purpose": "backward() Accumulates into .grad",
+          "showFrom": "r03+0",
+          "seconds": 10,
+          "credit": "PyTorch · Tensor.backward",
+          "status": "verified",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          }
+        }
+      ]
+    },
+    {
+      "part": "r04",
+      "partTitle": "Compute, Inspect, Clip, Then Update",
+      "items": [
+        "r04"
+      ],
+      "teachingPoint": "Compute, Inspect, Clip, Then Update",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l07",
+      "partTitle": "recap",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "recap",
+      "narration": "សូមចាំ៖ គណនា L2 Norm បើលើស max_norm ត្រូវគុណ Gradient នឹង max_norm ចែកនឹង Norm។ មេរៀនបន្ទាប់ យើងបញ្ចូលបច្ចេកទេសទាំងបី ទៅក្នុង Training Function។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or step cards explain this concept",
+      "visual": "checklist"
+    }
+  ],
+  "minRealImages": 3
+}

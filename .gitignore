@@ -1,0 +1,107 @@
+# ==============================================================================
+# agent-videos (D:/My Agent) — Root .gitignore
+# ==============================================================================
+# This repository is PUBLIC. Only source code, scripts, skills, knowledge docs,
+# and essential shared assets (presenter poses, fonts, base music) are tracked.
+# Never commit:
+#   - Private voice recordings, voice profiles, or cloned lesson audio WAVs
+#   - Local TTS model weights (*.gguf, *.onnx, *.pt, *.safetensors)
+#   - Copyrighted source books (video-generate/knowledge/book/*.pdf)
+#   - Rendered MP4s, build caches, local archives, SQLite databases, or venvs
+#   - Auto-generated mirrors (Obsidian Project Library, SFX WAVs, per-lesson media)
+#   - Unrelated scratch/PoC files or OS-specific skill junctions
+# ==============================================================================
+
+# --- Separate nested git repository (clone separately if needed) ---
+/VoxCPM/
+
+# --- Private voice data, model weights, and generated cloned speech ---
+/video-generate/my-voice/
+/video-generate/khmer-stats-video/private/
+/video-generate/khmer-stats-video/public/audio/lesson-*/
+/video-generate/khmer-stats-video/public/audio/*-voiced/
+/video-generate/khmer-stats-video/public/audio/narration.mp3
+/multi-ai-harness/narration-jobs/
+*.gguf
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# --- Copyrighted source books & local PoC test outputs ---
+/video-generate/knowledge/book/*.pdf
+/video-generate/knowledge/book/*.epub
+/video-generate/knowledge/book/*.mp4
+/video-generate/knowledge/book/*.mkv
+/video-generate/knowledge/book/*.mov
+/video-generate/knowledge/**/poc-tests/
+/video-generate/knowledge/**/tokenizers/*.json
+
+# --- Rendered outputs, build caches, archives, and machine-local manifests ---
+/video-generate/khmer-stats-video/out/
+/video-generate/khmer-stats-video/build/
+/video-generate/khmer-stats-video/_archive/
+/video-generate/khmer-stats-video/archive/
+/video-generate/khmer-stats-video/LOCAL-ASSETS.json
+/video-generate/explain-image/
+/video-generate/skills/
+
+# --- Regenerable & per-lesson binary media (keep canonical presenter poses, fonts, provenance) ---
+/video-generate/khmer-stats-video/public/audio/sfx/
+/video-generate/khmer-stats-video/public/presenter/lesson-*/
+/video-generate/khmer-stats-video/public/presenter/sample-*.jpg
+/video-generate/khmer-stats-video/public/images/lesson-*/*.png
+/video-generate/khmer-stats-video/public/images/lesson-*/*.jpg
+/video-generate/khmer-stats-video/public/images/lesson-*/*.jpeg
+/video-generate/khmer-stats-video/public/images/lesson-*/*.webp
+/video-generate/khmer-stats-video/public/images/lesson-*/*.gif
+
+# --- Auto-generated Obsidian mirror & local Obsidian UI config ---
+# Regenerated cleanly from video-generate/ via `python scripts/video-method/vp.py knowledge`.
+/AI-Shared-Brain/.obsidian/
+/AI-Shared-Brain/Projects/video-generate/Project Library/
+/AI-Shared-Brain/Projects/video-generate/Project Library Index.md
+
+# --- Skill discovery junctions (canonical skills live in video-generate/khmer-stats-video/.agents/skills/) ---
+# Git on Windows follows NTFS junctions as normal folders, which would duplicate files
+# and break workspace_check.py. Run `python setup-machine.py` after cloning to recreate links.
+/.agents/skills/
+/.claude/skills/
+/video-generate/.agents/skills/
+/video-generate/.claude/skills/
+/video-generate/khmer-stats-video/.claude/skills/
+
+# --- Dependencies, virtual environments, and build/test caches ---
+node_modules/
+.venv/
+.voice-venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- Local runtime state, databases, secrets, and OS/editor files ---
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

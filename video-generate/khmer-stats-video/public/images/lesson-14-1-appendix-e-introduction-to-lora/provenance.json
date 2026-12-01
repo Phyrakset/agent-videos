@@ -1,0 +1,32 @@
+[
+  {
+    "file": "images/lesson-14-1-appendix-e-introduction-to-lora/microsoft-lora.png",
+    "type": "screenshot",
+    "url": "https://github.com/microsoft/LoRA",
+    "pageTitle": "Microsoft \u00b7 LoRA",
+    "captureMethod": "Playwright original source sentence/paragraph excerpt, CSS reflow, white padding; unchanged wording",
+    "rightsBasis": "Official repository/docs excerpt with source credit",
+    "licenceUrl": "https://github.com/microsoft/LoRA/blob/main/LICENSE.md",
+    "date": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-14-1-appendix-e-introduction-to-lora/peft-rank.png",
+    "type": "screenshot",
+    "url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/lora",
+    "pageTitle": "Hugging Face \u00b7 PEFT \u00b7 rank parameter",
+    "captureMethod": "Playwright original source sentence/paragraph excerpt, CSS reflow, white padding; unchanged wording",
+    "rightsBasis": "Official repository/docs excerpt with source credit",
+    "licenceUrl": "https://github.com/huggingface/peft/blob/main/LICENSE",
+    "date": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-14-1-appendix-e-introduction-to-lora/adapter-storage.png",
+    "type": "screenshot",
+    "url": "https://huggingface.co/docs/peft/main/en/developer_guides/checkpoint",
+    "pageTitle": "Hugging Face \u00b7 PEFT \u00b7 checkpoint format",
+    "captureMethod": "Playwright original source sentence/paragraph excerpt, CSS reflow, white padding; unchanged wording",
+    "rightsBasis": "Official repository/docs excerpt with source credit",
+    "licenceUrl": "https://github.com/huggingface/peft/blob/main/LICENSE",
+    "date": "2026-11-24"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "id": "lesson-5-2-training-an-llm",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំចុចពីរ៖ Training an LLM។ បើ Training Loss ធ្លាក់ចុះ តើ GPT កំពុងរៀនទូទៅ ឬកំពុងចាំអត្ថបទដដែល?"
+    },
+    {
+      "id": "l02",
+      "scene": "batch",
+      "text": "សូមគិតពីការហាត់បំពេញពាក្យបន្ទាប់។ GPT ទទួល Input និង Target ជាគូក្នុង Batch មួយ។ យើងប្រើ Cross-Entropy ដើម្បីវាស់ថាវាទាយបានល្អកម្រិតណា។"
+    },
+    {
+      "id": "l03",
+      "scene": "loop",
+      "text": "មុនដំណើរការ Batch ថ្មី យើងសម្អាត Gradients ចាស់។ បន្ទាប់មក GPT ទាយ ហើយយើងគណនា Loss។"
+    },
+    {
+      "id": "l04",
+      "scene": "update",
+      "text": "Backpropagation គណនា Gradients។ Gradients បង្ហាញទិសដែល Loss ប្រែប្រួល។ AdamW ប្រើព័ត៌មាននេះដើម្បីកែ Weights ហើយអនុវត្ត Weight Decay ដាច់ពីការគណនា Gradient Update។"
+    },
+    {
+      "id": "l05",
+      "scene": "epochs",
+      "text": "យើងធ្វើជំហានដដែលលើ Batch នីមួយៗ។ ការឆ្លងកាត់ Training Loader មួយជុំហៅថា Epoch។ យើងរាប់ Input Tokens ដែល Model បានឃើញ ទោះវាជួប Token ដដែលម្ដងទៀតក៏ដោយ។"
+    },
+    {
+      "id": "l06",
+      "scene": "settings",
+      "text": "ការសាកល្បងក្នុងសៀវភៅ Train ដប់ Epoch។ វាប្រើ AdamW ជាមួយ Learning Rate សូន្យចុចសូន្យសូន្យសូន្យបួន និង Weight Decay សូន្យចុចមួយ។"
+    },
+    {
+      "id": "l07",
+      "scene": "evaluate",
+      "text": "រៀងរាល់ប្រាំជំហាន វាឈប់កែ Weights បណ្ដោះអាសន្ន ហើយវាស់ Training Loss និង Validation Loss។ វាបិទ Gradient Tracking រួចត្រឡប់ទៅ Training Mode។"
+    },
+    {
+      "id": "l08",
+      "scene": "sample",
+      "text": "នៅចុង Epoch នីមួយៗ វាបន្តពី Prompt ដដែល ដើម្បីឲ្យយើងមើលការផ្លាស់ប្ដូរ។ ដំបូងវាបង្កើតសញ្ញាដដែលៗ។ ក្រោយមកវាអាចបង្កើតប្រយោគដែលអានបាន។"
+    },
+    {
+      "id": "l09",
+      "scene": "quiz",
+      "text": "ឥឡូវសាកទាយ។ បើ Training Loss បន្តធ្លាក់ តែ Validation Loss ចាប់ផ្ដើមឡើងវិញ តើនេះជាសញ្ញានៃ Overfitting ឬការទាយកាន់តែល្អលើអត្ថបទថ្មី?"
+    },
+    {
+      "id": "l10",
+      "scene": "answer",
+      "text": "នេះជាសញ្ញានៃ Overfitting។ Model កាន់តែពូកែលើអត្ថបទដែលវាហាត់ តែលទ្ធផលលើអត្ថបទដែលទុកដោយឡែកចាប់ផ្ដើមអន់ឡើង។"
+    },
+    {
+      "id": "l11",
+      "scene": "why",
+      "text": "ក្នុងការសាកល្បងនេះ ទិន្នន័យមានតិច ហើយ Model ហាត់លើវាច្រើនជុំ។ អត្ថបទខ្លះដែលវាបង្កើតនៅចុងក្រោយ មាននៅក្នុង Training Data ដូចគ្នាពាក្យមួយៗ។"
+    },
+    {
+      "id": "l12",
+      "scene": "recap",
+      "text": "សូមចាំពីរចំណុច។ AdamW កែ Weights តាម Batch។ ចំណែក Validation Loss ជួយឲ្យយើងមើលថា Model ទាយអត្ថបទដែលវាមិនបានហាត់យ៉ាងណា។ មេរៀនបន្ទាប់នឹងសាក Decoding Strategies។"
+    }
+  ]
+}

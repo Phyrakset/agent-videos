@@ -1,0 +1,47 @@
+{
+  "id": "lesson-14-1-appendix-e-introduction-to-lora",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន E ចុចមួយ៖ Introduction to LoRA។ ការ Fine-Tune Model ធំទាំងមូល ត្រូវការ Memory និងពេលច្រើន។ LoRA ផ្ដល់វិធីមួយដែលស្រាលជាងនេះ។"
+    },
+    {
+      "id": "l02",
+      "scene": "what",
+      "text": "LoRA មកពី Low-Rank Adaptation។ វាកែសម្រួល Pretrained Model ឱ្យសមនឹង Dataset ជាក់លាក់ ដោយ Train តែផ្នែកតូចមួយ ដែលមាន Rank ទាប ជំនួសឱ្យ Parameter ទាំងអស់។"
+    },
+    {
+      "id": "l03",
+      "scene": "full",
+      "text": "ក្នុង Fine-Tuning ធម្មតា យើងរៀន Delta W ដែលមានទំហំស្មើ Weight Matrix W ទាំងមូល ហើយ Weight ថ្មីស្មើ W បូក Delta W។"
+    },
+    {
+      "id": "l04",
+      "scene": "lora",
+      "text": "LoRA ដែលស្នើដោយ Hu និងសហការី ប្រហាក់ប្រហែល Delta W ដោយផលគុណនៃ Matrix តូចពីរ គឺ A និង B។ ដូច្នេះ Weight ថ្មីស្មើ W បូក A គុណ B។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ Matrix W មានទំហំ ប្រាំពីររយហុកសិបប្រាំបី គុណ ប្រាំពីររយហុកសិបប្រាំបី។ បើ Rank ស្មើដប់ប្រាំមួយ តើ A និង B មាន Parameter សរុបប៉ុន្មាន?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ ពីរម៉ឺនបួនពាន់ប្រាំរយចិតសិបប្រាំមួយ។ Delta W ពេញមាន ប្រាំសែនប្រាំបីម៉ឺនប្រាំបួនពាន់ប្រាំបីរយម្ភៃបួន ដូច្នេះ A និង B តិចជាងម្ភៃបួនដង។"
+    },
+    {
+      "id": "l07",
+      "scene": "split",
+      "text": "ដោយសារច្បាប់បំបែកនៃការគុណ Matrix, x គុណ W បូក AB ស្មើ xW បូក xAB។ ដូច្នេះយើងរក្សា A និង B ដាច់ដោយឡែក ហើយមិនចាំបាច់កែ Weight ដើមរបស់ Pretrained Model ទេ។"
+    },
+    {
+      "id": "l08",
+      "scene": "recap",
+      "text": "សូមចាំ៖ LoRA រៀន A និង B តូចៗ ជំនួស Delta W ធំ ហើយទុក W ដើមដដែល។ មេរៀនបន្ទាប់ យើងរៀបចំ Dataset សម្រាប់សាកល្បង LoRA។"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title",
+      "gainDb": -16
+    },
+    {
+      "frame": 294,
+      "sfx": "swipe",
+      "note": "Draw cosine schedule",
+      "gainDb": -14
+    },
+    {
+      "frame": 674,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 883,
+      "sfx": "pop",
+      "note": "Formula term reveal",
+      "gainDb": -15
+    },
+    {
+      "frame": 1057,
+      "sfx": "pop",
+      "note": "Formula term reveal",
+      "gainDb": -15
+    },
+    {
+      "frame": 1231,
+      "sfx": "pop",
+      "note": "Formula term reveal",
+      "gainDb": -15
+    },
+    {
+      "frame": 1405,
+      "sfx": "pop",
+      "note": "Formula term reveal",
+      "gainDb": -15
+    },
+    {
+      "frame": 1550,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 1728,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1756,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1784,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2063,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 2097,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 2131,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 2187,
+      "sfx": "click",
+      "note": "Select midpoint LR",
+      "gainDb": -2
+    },
+    {
+      "frame": 2217,
+      "sfx": "ding",
+      "note": "Midpoint marker",
+      "gainDb": -14
+    },
+    {
+      "frame": 2672,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2700,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2728,
+      "sfx": "pop",
+      "note": "Reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2962,
+      "sfx": "swipe",
+      "note": "Reveal linear overlay",
+      "gainDb": -14
+    },
+    {
+      "frame": 3163,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 3337,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 3355,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 3373,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    }
+  ]
+}

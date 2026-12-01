@@ -1,0 +1,45 @@
+{
+  "source": "Moshi paper arXiv 2410.00037v2; verified 2026-11-24 (RESEARCH-BRIEFS.md L04)",
+  "steps_per_second_flat": 100.0,
+  "latency_ms": {
+    "frame": 80,
+    "one_step_delay": 80,
+    "theoretical": 160,
+    "practice_abstract": 200
+  },
+  "perplexity_table5": {
+    "rq_transformer": 36.8,
+    "independent_heads": 135.4,
+    "delay": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "padding_share_text_tokens": 0.65,
+  "mmlu": {
+    "helium_bf16": 54.3,
+    "moshi_bf16_weights": 49.7,
+    "moshi_w4a8_block256": 39.8,
+    "moshi_w4a8_block32": 42.2,
+    "drop_block256": 9.9
+  },
+  "audioseal_table15_10s": {
+    "no_mark": 0.0855,
+    "watermarked_no_attack": 0.9999,
+    "after_mimi": 0.0805
+  },
+  "alert_table18": {
+    "moshi": 83.05,
+    "gpt4": 99.18
+  },
+  "quiz_wrong_options": {
+    "12.5x8_tokens": 100.0,
+    "2x100_ms": 200
+  }
+}

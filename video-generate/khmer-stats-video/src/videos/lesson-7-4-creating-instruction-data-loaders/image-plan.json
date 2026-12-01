@@ -1,0 +1,220 @@
+{
+  "videoTitle": "Creating Instruction Data Loaders",
+  "slug": "lesson-7-4-creating-instruction-data-loaders",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "headline",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "headline",
+      "narration": "មេរៀនប្រាំពីរចុចបួន៖ Creating Data Loaders for an Instruction Dataset។ យើងមាន Dataset និង Collate Function រួចហើយ។ ឥឡូវយើងភ្ជាប់វាជា Data Loader សម្រាប់ Training, Validation និង Test។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "conveyor to device",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "conveyor to device",
+      "narration": "Collate Function ផ្ទេរ Tensor ទៅ Device មុន Training Loop ទទួល Batch។ ប៉ុន្តែឧទាហរណ៍នេះប្រើ num_workers សូន្យ ដូច្នេះការរៀបចំ Batch នៅក្នុង Main Process មិនមែន Background Worker ទេ។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "flow"
+    },
+    {
+      "part": "l10",
+      "partTitle": "device options",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "device options",
+      "narration": "កូដជ្រើសរើស CUDA បើមាន NVIDIA GPU ដែលអាចប្រើបាន បើមិនដូច្នោះទេ វាប្រើ CPU។ សម្រាប់ Mac ដែលមាន Apple Silicon អាចជ្រើស MPS ជាជម្រើស ហើយលទ្ធផលលេខអាចខុសគ្នាបន្តិច។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l03",
+      "partTitle": "pre-filled argument highlight",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "pre-filled argument highlight",
+      "narration": "យើងប្រើ partial ពី functools ដើម្បីបង្កើត Function ថ្មី ដែលកំណត់ Device និង allowed_max_length មួយពាន់ម្ភៃបួនទុកជាមុន។ បន្ទាប់មក ហុចវាទៅ Data Loader ជា collate_fn។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "code"
+    },
+    {
+      "part": "l04",
+      "partTitle": "Three Loaders, Batch Size 8",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Verify the actual notebook settings: num_workers=0, batch_size=8 and seed123.",
+      "narration": "Data Loader ទាំងបីប្រើ Batch Size ប្រាំបី។ Train Loader លាយលំដាប់ដោយ shuffle ហើយបោះចោល Batch ចុងក្រោយដែលមិនពេញ ដោយ drop_last។ Validation និង Test មិនលាយ ហើយរក្សា Batch ចុងក្រោយទុក។",
+      "needsImage": true,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "compare",
+      "image": "images/lesson-7-4-creating-instruction-data-loaders/author-loader-settings.png",
+      "kind": "screenshot",
+      "showFrom": "l04+303",
+      "seconds": 4,
+      "credit": "github.com/rasbt/LLMs-from-scratch · ch07.ipynb",
+      "purpose": "Verify the actual notebook settings: num_workers=0, batch_size=8 and seed123.",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05",
+      "partTitle": "prediction",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "prediction",
+      "narration": "សាកទាយ។ Training Set មានប្រាំបួនរយសាមសិបប្រាំឧទាហរណ៍ ហើយ Batch Size ប្រាំបី។ ដោយមាន drop_last តើមាន Batch ប៉ុន្មានក្នុងមួយ Epoch?",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "quiz"
+    },
+    {
+      "part": "h01",
+      "partTitle": "think",
+      "items": [
+        "h01"
+      ],
+      "teachingPoint": "think",
+      "narration": "",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "quiz"
+    },
+    {
+      "part": "h02",
+      "partTitle": "simulated selection",
+      "items": [
+        "h02"
+      ],
+      "teachingPoint": "simulated selection",
+      "narration": "",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "quiz"
+    },
+    {
+      "part": "l06",
+      "partTitle": "batch grid + dropped remainder",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "batch grid + dropped remainder",
+      "narration": "ចម្លើយគឺ មួយរយដប់ប្រាំមួយ។ ប្រាំបីគុណមួយរយដប់ប្រាំមួយ ស្មើប្រាំបួនរយម្ភៃប្រាំបី។ ដូច្នេះឧទាហរណ៍ប្រាំពីរដែលនៅសល់ ត្រូវបោះចោលក្នុង Epoch នោះ។ ដោយសារ shuffle ឧទាហរណ៍ដែលត្រូវបោះចោល អាចប្ដូរទៅតាម Epoch នីមួយៗ។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "matrix"
+    },
+    {
+      "part": "l07",
+      "partTitle": "Same 8 Rows, Different Lengths",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Verify actual paired input and target batch shapes from the author notebook.",
+      "narration": "ពេលយើងបោះពុម្ព Shape នៃ Batch គ្រប់ Batch មានប្រាំបីជួរ ប៉ុន្តែប្រវែងខុសគ្នា ដូចជា ហុកសិបមួយ ចិតសិបប្រាំមួយ ឬចិតសិបបី Token។ នេះជាលទ្ធផលនៃការ Pad តាម Batch នីមួយៗ។",
+      "needsImage": true,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "bar-chart",
+      "image": "images/lesson-7-4-creating-instruction-data-loaders/author-batch-shapes.png",
+      "kind": "screenshot",
+      "showFrom": "l07+245",
+      "seconds": 4,
+      "credit": "github.com/rasbt/LLMs-from-scratch · ch07.ipynb",
+      "purpose": "Verify actual paired input and target batch shapes from the author notebook.",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08",
+      "partTitle": "tail token compare",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "tail token compare",
+      "narration": "ពិនិត្យឧទាហរណ៍ទីមួយ៖ Input បញ្ចប់ដោយ Token ហាសិបពាន់ពីររយហាសិបប្រាំមួយ ច្រើនដង ចំណែក Target មានតែមួយ បន្ទាប់មកសុទ្ធតែដកមួយរយ។ ត្រូវតាមអ្វីដែលយើងរចនាក្នុងមេរៀនមុន។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "compare"
+    },
+    {
+      "part": "h03",
+      "partTitle": "The Author’s Preconfigured Collate Function",
+      "items": [
+        "h03"
+      ],
+      "teachingPoint": "Confirm the real notebook binds device and allowed_max_length through functools.partial.",
+      "narration": "",
+      "needsImage": true,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "image": "images/lesson-7-4-creating-instruction-data-loaders/author-collate-partial.png",
+      "kind": "screenshot",
+      "purpose": "Readable primary-source code confirms the two prefilled arguments taught in the lesson.",
+      "showFrom": "h03+0",
+      "seconds": 5,
+      "credit": "github.com/rasbt/LLMs-from-scratch · ch07.ipynb",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      },
+      "visual": "code"
+    },
+    {
+      "part": "l09",
+      "partTitle": "checklist",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "checklist",
+      "narration": "សូមចាំ៖ partial កំណត់ Device ទុកជាមុន, Batch Size ប្រាំបី ហើយ Train Loader ប្រើ shuffle និង drop_last។ មេរៀនបន្ទាប់ យើងនឹង Load Pretrained LLM។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, batch diagrams or quiz states directly explain this step.",
+      "status": "verified",
+      "visual": "checklist"
+    }
+  ]
+}

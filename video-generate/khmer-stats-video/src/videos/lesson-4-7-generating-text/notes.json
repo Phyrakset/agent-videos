@@ -1,0 +1,105 @@
+{
+ "lesson": "Lesson 4.7",
+ "title": "Generating Text",
+ "comp": "Lesson47GeneratingText",
+ "section": "§4.7 Generating text",
+ "pages": "print pp. 122–127, PDF pp. 144–149",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-4-7-generating-text/calc-l47.py",
+ "calcOut": "batch [[6109, 3626, 6100, 345], [6109, 1110, 6622, 257]]\nin (2, 4) logits (2, 4, 50257)\ntotal 163009536\ntok_emb (50257, 768) out_head (50257, 768)\nweight tying 124412160\nmemory MB 621.83\nencoded [15496, 11, 314, 716]\nshape (1, 4)\noutput [[15496, 11, 314, 716, 27018, 24086, 47843, 30961, 42348, 7267]] len 10\ndecoded 'Hello, I am Featureiman Byeswickattribute argue'\nstep (id, max prob) [(27018, 0.000205), (24086, 0.000249), (47843, 0.000211), (30961, 0.00028), (42348, 0.000139), (7267, 0.000253)]\nuniform prob 1/50257 1.9897725689953638e-05",
+ "identity": "“Typewriter Loop”: an ink-violet desk with a paper motif. “Hello, I am ▍” types out in the title, an amber loop arrow circles input → model → next token, and new token chips append one by one in rose.",
+ "interaction": "Predict what an untrained model writes. Options are “Hello, I am a student and …”, “Hello, I am Featureiman Byeswick…” and “Error: no output”. (3.4 s think ring, cursor press with snap zoom, then the answer.) The real output types out next to the per-step maximum probabilities (~0.0002).",
+ "effects": [
+  "#9 Studio Reveal (typewriter title)",
+  "#8 Growth Curve (loop arrow draws)",
+  "#13 Magazine Cover (argmax badge)",
+  "#18 Digital Zoom (generate loop code)",
+  "#11 Paper Cutout (token chips)",
+  "#4 Snap Zoom (selection)",
+  "#7 Zoom Portal (typed output)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "The earlier short video-01 showed next-word guessing conceptually. This full-section lesson runs the book's actual untrained GPTModel with greedy decoding and shows the real token IDs and gibberish output.",
+ "improved": [
+  "Covers all of §4.7: one-token-at-a-time generation; logits shape and taking the last position; softmax → argmax (greedy decoding); softmax being monotonic so argmax(logits) gives the same token; generate_text_simple with context cropping; encoding \"Hello, I am\" → [15496, 11, 314, 716]; model.eval() to disable dropout; 6 new tokens → 10 IDs; the decoded gibberish; and why (untrained weights, near-uniform probabilities). Chapter 5 preview.",
+  "Output token IDs and text were recomputed and match the notebook exactly."
+ ],
+ "factRows": [
+  [
+   "Text is generated one token at a time, appended to the input",
+   "l02",
+   "§4.7 text + figure",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Take logits of the last position; softmax → argmax (greedy)",
+   "l03–l04",
+   "ch04.ipynb generate_text_simple",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Softmax is monotonic, so argmax on logits gives the same result",
+   "l05",
+   "§4.7 text",
+   "Recollection + standard math",
+   "re-check wording"
+  ],
+  [
+   "Context cropped to context_size",
+   "l06",
+   "ch04.ipynb idx[:, -context_size:]",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "\"Hello, I am\" → [15496, 11, 314, 716]",
+   "l07",
+   "ch04.ipynb output",
+   "Recomputed (repository BPE files)",
+   "Supported"
+  ],
+  [
+   "model.eval() disables dropout; 6 new tokens → 10 IDs",
+   "l08, h01",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Decoded \"Hello, I am Featureiman Byeswickattribute argue\"",
+   "l10",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Max probability per step ≈ 0.0002, close to 1/50,257 ≈ 0.00002",
+   "l11",
+   "—",
+   "Own computation (calc-l47.py)",
+   "Supported (own arithmetic)"
+  ],
+  [
+   "Training follows in chapter 5",
+   "l12",
+   "Book structure",
+   "LESSON-ORDER.md",
+   "Supported"
+  ],
+  [
+   "Logit/probability bars in the step scene",
+   "l03–l05",
+   "—",
+   "Illustrative values, labelled on screen",
+   "Illustrative"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 122–127 is from LESSON-ORDER.md (PDF unavailable).",
+  "The step-scene bars are illustrative (labelled).",
+  "One recollection-based statement marked re-check."
+ ],
+ "fixes": []
+}

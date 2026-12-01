@@ -1,0 +1,88 @@
+[
+  {
+    "file": "images/lesson-3-3-document-to-image/pdftoppm-r.png",
+    "url": "https://manpages.debian.org/testing/poppler-utils/pdftoppm.1.en.html",
+    "phrase": "Specifies the X and Y resolution",
+    "captured": "2026-11-24T23:59:46",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/pdftoppm-desc.png",
+    "url": "https://manpages.debian.org/testing/poppler-utils/pdftoppm.1.en.html",
+    "phrase": "converts Portable Document Format",
+    "captured": "2026-11-24T23:59:53",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/oo-thumb.png",
+    "url": "https://api.onlyoffice.com/docs/docs-api/additional-api/conversion-api/request/",
+    "phrase": "zip archive",
+    "captured": "2026-11-25T00:03:32",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/graph-2mb.png",
+    "url": "https://learn.microsoft.com/en-us/graph/api/driveitem-get-content-format",
+    "phrase": "The maximum size limit for files to use format conversion",
+    "captured": "2026-11-25T00:00:13",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/graph-width.png",
+    "url": "https://learn.microsoft.com/en-us/graph/api/driveitem-get-content-format",
+    "phrase": "The desired width of the converted image",
+    "captured": "2026-11-24T23:53:23",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/graph-pdf.png",
+    "url": "https://learn.microsoft.com/en-us/graph/api/driveitem-get-content-format",
+    "phrase": "Converts the item into PDF format.",
+    "captured": "2026-11-25T00:03:41",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/poc-pages.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test, 2026-11-24)",
+    "note": "poc-deck.pptx → LibreOffice 26.8.3 headless PDF → pdftoppm -png -r 150 → slide-1..8.png (grid of the real outputs)",
+    "licence": "own work",
+    "captured": "2026-11-24T23:53:58"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/poc-direct.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test, 2026-11-24)",
+    "note": "soffice --headless --convert-to png poc-deck.pptx (8 slides) → one file poc-deck.png (real output)",
+    "licence": "own work",
+    "captured": "2026-11-24T23:53:58"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/pdftoppm-png.png",
+    "url": "https://manpages.debian.org/testing/poppler-utils/pdftoppm.1.en.html",
+    "phrase": "Generates a PNG file instead a PPM file",
+    "captured": "2026-11-25T00:00:03",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-3-document-to-image/pdftoppm-intro.png",
+    "type": "screenshot",
+    "crop": "crop-stitch",
+    "url": "https://manpages.debian.org/testing/poppler-utils/pdftoppm.1.en.html",
+    "note": "DESCRIPTION paragraph + \"-png\" option line, stitched",
+    "derivedFrom": [
+      "pdftoppm-desc.png",
+      "pdftoppm-png.png"
+    ],
+    "added": "2026-11-24T23:56:18"
+  }
+]

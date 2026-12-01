@@ -1,0 +1,47 @@
+{
+  "id": "lesson-6-5-adding-a-classification-head",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចប្រាំ៖ Adding a Classification Head។ តើយើងប្ដូរ GPT ពីការទាយ Token ទៅការជ្រើស Spam ឬ Not Spam ដូចម្ដេច?"
+    },
+    {
+      "id": "l02",
+      "scene": "freeze",
+      "text": "យើងចាប់ផ្ដើមពី Pretrained GPT-2។ ដំបូង Freeze Parameters ទាំងអស់ ដើម្បីឲ្យ Weights ចាស់មិនត្រូវបានកែពេលបង្វឹក។"
+    },
+    {
+      "id": "l03",
+      "scene": "head",
+      "text": "Output Head ចាស់ផ្ដល់ពិន្ទុសម្រាប់ Token ក្នុង Vocabulary។ យើងប្ដូរវាជា Linear Layer ថ្មី ដែលទទួល Features ដដែល ហើយបញ្ចេញពិន្ទុពីរ សម្រាប់ Not Spam និង Spam។"
+    },
+    {
+      "id": "l04",
+      "scene": "train",
+      "text": "Classification Head ថ្មីអាចបង្វឹកបាន។ សៀវភៅក៏ Unfreeze Transformer Block ចុងក្រោយ និង LayerNorm ចុងក្រោយ ដើម្បីឲ្យផ្នែកជិត Output អាចសម្របខ្លួនបាន។"
+    },
+    {
+      "id": "l05",
+      "scene": "shape",
+      "text": "ពេលបញ្ចូលសារដែលមានបួន Token យើងទទួលពិន្ទុពីរនៅរាល់ទីតាំង។ ដូច្នេះ Output មានបួនជួរ។ ជួរនីមួយៗមានពីរ Logits។"
+    },
+    {
+      "id": "l06",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ក្នុង GPT ដែលប្រើ Causal Attention តើជួរទីមួយ ឬជួរចុងក្រោយ អាចប្រើព័ត៌មានពី Token ទាំងបួន?"
+    },
+    {
+      "id": "l07",
+      "scene": "answer",
+      "text": "ចម្លើយគឺជួរចុងក្រោយ។ Causal Attention អាចមើល Token នៅទីតាំងបច្ចុប្បន្ន និងទីតាំងមុនៗ។ ដូច្នេះជួរចុងក្រោយអាចប្រើព័ត៌មានពីសារទាំងមូល។"
+    },
+    {
+      "id": "l08",
+      "scene": "recap",
+      "text": "សម្រាប់ Classification យើងយក Logits ទាំងពីរពីជួរចុងក្រោយ។ Head ថ្មីនៅតែត្រូវបង្វឹក។ មេរៀនបន្ទាប់នឹងវាស់ Classification Loss និង Accuracy។"
+    }
+  ]
+}

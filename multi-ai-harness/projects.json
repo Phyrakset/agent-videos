@@ -1,0 +1,11 @@
+{
+  "projects": {
+    "video-generate": {
+      "workspace": "D:/My Agent/video-generate",
+      "memory": "D:/My Agent/AI-Shared-Brain/Projects/video-generate",
+      "vault": "D:/My Agent/AI-Shared-Brain",
+      "coordinator": "claude"
+    }
+  }
+}
+

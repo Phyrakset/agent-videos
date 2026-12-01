@@ -1,0 +1,17 @@
+{
+  "id": "lesson-7-8-evaluating-the-fine-tuned-llm",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {"id": "l01", "scene": "title", "text": "មេរៀនប្រាំពីរចុចប្រាំបី៖ Evaluating the Fine-Tuned LLM។ យើងមានចម្លើយមួយរយដប់ ដែលរក្សាទុករួច។ តើយើងដាក់ពិន្ទុវាដោយស្វ័យប្រវត្តិដោយរបៀបណា?"},
+    {"id": "l02", "scene": "judge", "text": "យើងប្រើ LLM ធំជាង ធ្វើជាអ្នកដាក់ពិន្ទុ គឺ Llama 3 ប្រាំបីពាន់លាន Parameter របស់ Meta ដែលបាន Instruction Fine-Tune រួច ហើយ Run នៅលើកុំព្យូទ័រផ្ទាល់ តាមរយៈ Ollama។"},
+    {"id": "l03", "scene": "ollama", "text": "Ollama ជាកម្មវិធី Run LLM ឱ្យមានប្រសិទ្ធភាព ដោយផ្អែកលើ llama.cpp។ វាសម្រាប់ Inference ពោលគឺបង្កើតអត្ថបទ មិនមែនសម្រាប់ Training ឬ Fine-Tuning ទេ។ Model llama3 ត្រូវការ RAM ដប់ប្រាំមួយ Gigabyte ហើយ phi-3 ដែលតូចជាង ត្រូវការប្រាំបី Gigabyte។"},
+    {"id": "l04", "scene": "api", "text": "យើងហៅ Model តាម REST API នៅ localhost ហើយកំណត់ seed, temperature ស្មើសូន្យ និង num_ctx ដើម្បីឱ្យចម្លើយមានលក្ខណៈ Deterministic។"},
+    {"id": "l05", "scene": "prompt", "text": "Prompt ផ្ដល់ Input ចម្លើយត្រឹមត្រូវ និងចម្លើយរបស់ Model ហើយសុំឱ្យដាក់ពិន្ទុពីសូន្យដល់មួយរយ ដែលមួយរយល្អបំផុត។ សម្រាប់ Simile as fast as a bullet, Llama 3 ផ្ដល់ពិន្ទុប៉ែតសិបប្រាំ។"},
+    {"id": "l06", "scene": "quiz", "text": "សាកទាយ។ សម្រាប់ចម្លើយ Cumulus Cloud ដែលជិតត្រូវ តើ Llama 3 ផ្ដល់ពិន្ទុប៉ែតសិបប្រាំ ឬសែសិប?"},
+    {"id": "l07", "scene": "answer", "text": "ចម្លើយគឺសែសិប។ Judge ផ្ដល់ពិន្ទុខ្លះ ព្រោះ Model ដឹងថាសំណួរទាក់ទងនឹងពពក ប៉ុន្តែដកពិន្ទុ ព្រោះប្រភេទពពកមិនត្រឹមត្រូវ។ នេះជាការផ្ដល់ពិន្ទុដោយផ្នែក។"},
+    {"id": "l08", "scene": "average", "text": "ដើម្បីគណនាមធ្យមភាគ យើងសុំឱ្យឆ្លើយតែលេខគត់។ Llama 3 ដាក់ពិន្ទុបានទាំងមួយរយដប់ ហើយពិន្ទុមធ្យមក្នុង Notebook គឺប្រហែលហាសិប ពោលគឺសែសិបប្រាំបួនចុចសែសិបប្រាំ។"},
+    {"id": "l09", "scene": "compare", "text": "ជាឯកសារយោង Llama 3 Base Model ទទួលបានប្រហែលហាសិបប្រាំបួន ហើយ Instruct Model ប្រហែលប៉ែតសិបបី។ ពិន្ទុនេះប្រើសម្រាប់ប្រៀបធៀប Model ឬ Training Setting ផ្សេងៗ ហើយអាចប្រែប្រួលបន្តិច ព្រោះ Ollama មិន Deterministic ពេញលេញលើគ្រប់ប្រព័ន្ធប្រតិបត្តិការ។"},
+    {"id": "l10", "scene": "recap", "text": "សូមចាំ៖ LLM មួយទៀតអាចធ្វើជា Judge, ប្រើ Prompt ច្បាស់ និងការកំណត់ Deterministic ហើយយកពិន្ទុមធ្យមដើម្បីប្រៀបធៀប។ មេរៀនបន្ទាប់ គឺការសន្និដ្ឋាននៃសៀវភៅនេះ។"}
+  ]
+}

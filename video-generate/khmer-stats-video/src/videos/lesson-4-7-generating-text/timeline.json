@@ -1,0 +1,193 @@
+{
+ "id": "lesson-4-7-generating-text",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3090,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 4.7៖ Generating Text។ GPT Model របស់យើងសាកបង្កើតអត្ថបទជាលើកដំបូង។",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal typewriter",
+   "startFrame": 0,
+   "speechFrames": 161,
+   "durationFrames": 167
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "GPT បង្កើតអត្ថបទម្ដងមួយ Token។ រាល់ជំហាន វាទាយ Token បន្ទាប់ រួចបន្ថែមវាទៅក្នុង Input សម្រាប់ជំហានបន្ទាប់។",
+   "scene": "loop",
+   "pose": 2,
+   "effect": "#8 growth-curve loop arrow",
+   "startFrame": 167,
+   "speechFrames": 202,
+   "durationFrames": 208
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ក្នុងមួយជំហាន Model បញ្ចេញ Logits ដែលមាន shape (batch, n_tokens, 50257)។ យើងយកតែ Logits របស់ Token ចុងក្រោយប៉ុណ្ណោះ។",
+   "scene": "step",
+   "pose": 2,
+   "effect": "last row highlight",
+   "startFrame": 375,
+   "speechFrames": 246,
+   "durationFrames": 252
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "Softmax បំប្លែង Logits ទៅជា Probabilities ហើយ argmax ជ្រើសរើស Token ID ដែលមាន Probability ខ្ពស់បំផុត។ នេះហៅថា Greedy Decoding។",
+   "scene": "step",
+   "pose": 3,
+   "effect": "#13 magazine-cover argmax",
+   "startFrame": 627,
+   "speechFrames": 271,
+   "durationFrames": 277
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "តាមពិត Softmax មិនប្ដូរលំដាប់តម្លៃទេ ដូច្នេះ argmax លើ Logits ផ្ទាល់ក៏ផ្ដល់ Token ដូចគ្នាដែរ។",
+   "scene": "step",
+   "pose": 2,
+   "effect": "same winner",
+   "startFrame": 904,
+   "speechFrames": 179,
+   "durationFrames": 185
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "Function generate_text_simple ធ្វើជំហាននេះម្ដងហើយម្ដងទៀត ហើយកាត់ Context ឲ្យនៅត្រឹម context_size Tokens ចុងក្រោយ។",
+   "scene": "code",
+   "pose": 2,
+   "effect": "#18 digital-zoom loop code",
+   "startFrame": 1089,
+   "speechFrames": 239,
+   "durationFrames": 245
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "យើងចាប់ផ្ដើមពីអត្ថបទ Hello, I am ដែលបំប្លែងទៅជា Token IDs 15496, 11, 314 និង 716។",
+   "scene": "demo",
+   "pose": 2,
+   "effect": "#11 paper-cutout tokens",
+   "startFrame": 1334,
+   "speechFrames": 179,
+   "durationFrames": 185
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "យើងហៅ model.eval() ដើម្បីបិទ Dropout រួចបង្កើត Tokens ថ្មីចំនួន 6។ Output មាន Token IDs សរុប 10។",
+   "scene": "demo",
+   "pose": 3,
+   "effect": "tokens append",
+   "startFrame": 1519,
+   "speechFrames": 211,
+   "durationFrames": 217
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "demo",
+   "pose": 4,
+   "effect": "reading: output IDs",
+   "startFrame": 1736,
+   "durationFrames": 108,
+   "text": ""
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "សាកទាយ៖ Model នេះមិនទាន់បាន Training ទេ។ តើអត្ថបទដែលចេញមកនឹងមើលទៅយ៉ាងណា?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1844,
+   "speechFrames": 147,
+   "durationFrames": 153
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think",
+   "startFrame": 1997,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 2099,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ចម្លើយ៖ Hello, I am Featureiman Byeswickattribute argue។ ពាក្យគ្មានន័យ ព្រោះ Weights របស់ Model នៅតែជាតម្លៃ Random។",
+   "scene": "result",
+   "pose": 1,
+   "effect": "#7 zoom-portal typed output",
+   "startFrame": 2141,
+   "speechFrames": 253,
+   "durationFrames": 259
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "Probability ខ្ពស់បំផុតក្នុងជំហាននីមួយៗមានត្រឹមប្រហែល 0.0002 ប៉ុណ្ណោះ ជិតនឹង 1 ចែក 50,257 ដែលស្ទើរតែជាការទាយដោយចៃដន្យ។",
+   "scene": "result",
+   "pose": 3,
+   "effect": "tiny probability bars",
+   "startFrame": 2400,
+   "speechFrames": 218,
+   "durationFrames": 224
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "នៅជំពូកទី 5 យើងនឹង Train Model នេះ ដើម្បីឲ្យវាបង្កើតអត្ថបទដែលមានន័យ។",
+   "scene": "result",
+   "pose": 2,
+   "effect": "chapter 5 chip",
+   "startFrame": 2624,
+   "speechFrames": 138,
+   "durationFrames": 144
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 2768,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 5.1 Evaluating Generative Text Models។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 2906,
+   "speechFrames": 133,
+   "durationFrames": 139
+  }
+ ]
+}

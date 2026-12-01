@@ -1,0 +1,223 @@
+{
+  "id": "what-is-statistics-short02-v2",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 1.5,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "ស្ថិតិមាននៅគ្រប់ទីកន្លែង ចាប់ពីការស្ទង់មតិ រហូតដល់ការស្រាវជ្រាវផ្នែកវេជ្ជសាស្ត្រ។ ប៉ុន្តែ តើស្ថិតិពិតប្រាកដជាអ្វី?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "text": "ស្ថិតិមាននៅគ្រប់ទីកន្លែង ចាប់ពីការស្ទង់មតិ រហូតដល់ការស្រាវជ្រាវផ្នែកវេជ្ជសាស្ត្រ។"
+        },
+        {
+          "start": 4.64,
+          "end": 7.52,
+          "text": "ប៉ុន្តែ តើស្ថិតិពិតប្រាកដជាអ្វី?"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02-v2/s01.wav",
+      "audioHash": "ef7b079cea46731d315d3fa70c35109c27855b778c5a7b59a9674ad99a446638",
+      "durationSeconds": 7.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ស្ថិតិ គឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល ការវិភាគ និងការបង្ហាញទិន្នន័យ ហើយមានពីរផ្នែកសំខាន់ៗ៖",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.28,
+          "text": "ស្ថិតិ គឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល ការវិភាគ និងការបង្ហាញទិន្នន័យ"
+        },
+        {
+          "start": 5.44,
+          "end": 7.52,
+          "text": "ហើយមានពីរផ្នែកសំខាន់ៗ៖"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02-v2/s02.wav",
+      "audioHash": "9d856c3ee57a3d2f6b6bf0eb725557682b32db862a0ee64d75baffccbbda4ce5",
+      "durationSeconds": 7.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ទីមួយ ស្ថិតិពិពណ៌នា (Descriptive Statistics) ជួយសង្ខេបទិន្នន័យគំរូ, ដោយប្រើ មធ្យមភាគ មេដ្យាន និង ម៉ូដ។ ឧទាហរណ៍ មានលេខ ពីរ បី បី បួន និងប្រាំបី។ ផលបូកស្មើម្ភៃ ចែកនឹងប្រាំ បានមធ្យមភាគបួន។ មេដ្យានស្មើបី គឺតម្លៃនៅកណ្ដាល ហើយម៉ូដស្មើបី ព្រោះលេចឡើងញឹកញាប់ជាងគេ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "ទីមួយ ស្ថិតិពិពណ៌នា (Descriptive Statistics) ជួយសង្ខេបទិន្នន័យគំរូ,"
+        },
+        {
+          "start": 5.28,
+          "end": 7.36,
+          "text": "ដោយប្រើ មធ្យមភាគ មេដ្យាន និង ម៉ូដ។"
+        },
+        {
+          "start": 7.52,
+          "end": 10.08,
+          "text": "ឧទាហរណ៍ មានលេខ ពីរ បី បី បួន និងប្រាំបី។"
+        },
+        {
+          "start": 10.24,
+          "end": 13.76,
+          "text": "ផលបូកស្មើម្ភៃ ចែកនឹងប្រាំ បានមធ្យមភាគបួន។"
+        },
+        {
+          "start": 13.92,
+          "end": 21.76,
+          "text": "មេដ្យានស្មើបី គឺតម្លៃនៅកណ្ដាល ហើយម៉ូដស្មើបី ព្រោះលេចឡើងញឹកញាប់ជាងគេ។"
+        }
+      ],
+      "pronunciationReviewed": false,
+      "audio": "audio/what-is-statistics-short02-v2/s03.wav",
+      "audioHash": "7f7cb9e4e5d382a4964555941af136d2e5182ccb7824f3a523271966c52f4a57",
+      "durationSeconds": 21.92
+    },
+    {
+      "id": "s04",
+      "text": "ព្រមទាំង គម្លាតស្តង់ដារ (Standard Deviation) តារាងប្រេកង់ និងក្រាហ្វ។ គម្លាតស្តង់ដារជួយបង្ហាញថា ទិន្នន័យរាយប៉ាយឆ្ងាយពីមធ្យមភាគកម្រិតណា។ តារាងប្រេកង់រាប់ចំនួនដងដែលតម្លៃនីមួយៗលេចឡើង ហើយក្រាហ្វជួយឱ្យមើលលំនាំបានងាយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.36,
+          "text": "ព្រមទាំង គម្លាតស្តង់ដារ (Standard Deviation) តារាងប្រេកង់ និងក្រាហ្វ។"
+        },
+        {
+          "start": 3.52,
+          "end": 8.16,
+          "text": "គម្លាតស្តង់ដារជួយបង្ហាញថា ទិន្នន័យរាយប៉ាយឆ្ងាយពីមធ្យមភាគកម្រិតណា។"
+        },
+        {
+          "start": 8.32,
+          "end": 15.36,
+          "text": "តារាងប្រេកង់រាប់ចំនួនដងដែលតម្លៃនីមួយៗលេចឡើង ហើយក្រាហ្វជួយឱ្យមើលលំនាំបានងាយ។"
+        }
+      ],
+      "pronunciationReviewed": false,
+      "audio": "audio/what-is-statistics-short02-v2/s04.wav",
+      "audioHash": "fe35b6010e426b5298e815a8cc7df5b22edf79e5aecb6085733a435800e7ad5e",
+      "durationSeconds": 15.52
+    },
+    {
+      "id": "s05",
+      "text": "ទីពីរ ស្ថិតិអនុមាន ឬ Inferential Statistics ប្រើទិន្នន័យគំរូ ដើម្បីប៉ាន់ប្រមាណអំពីប្រជាជនគោលដៅ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.44,
+          "text": "ទីពីរ ស្ថិតិអនុមាន ឬ Inferential Statistics ប្រើទិន្នន័យគំរូ"
+        },
+        {
+          "start": 5.6,
+          "end": 8.48,
+          "text": "ដើម្បីប៉ាន់ប្រមាណអំពីប្រជាជនគោលដៅ។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02-v2/s05.wav",
+      "audioHash": "0f03b3b649f8d32030850ab86dad933c56220b5d6bdc6df599309c05698d4254",
+      "durationSeconds": 8.64,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "តាមរយៈ Hypothesis Testing និង P-values និង Confidence Intervals។ Hypothesis Testing ជួយវាយតម្លៃសេចក្តីអះអាងមួយ។ P-value ប្រាប់ថា លទ្ធផលខ្លាំងដូចដែលឃើញ ឬខ្លាំងជាងនេះ កម្រកម្រិតណា បើសម្មតិកម្មដើមពិត។ Confidence Interval ជាចន្លោះប៉ាន់ប្រមាណ ដែលបង្ហាញភាពមិនប្រាកដប្រជា។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "តាមរយៈ Hypothesis Testing និង P-values និង Confidence Intervals។"
+        },
+        {
+          "start": 4.8,
+          "end": 8.16,
+          "text": "Hypothesis Testing ជួយវាយតម្លៃសេចក្តីអះអាងមួយ។"
+        },
+        {
+          "start": 8.32,
+          "end": 15.36,
+          "text": "P-value ប្រាប់ថា លទ្ធផលខ្លាំងដូចដែលឃើញ ឬខ្លាំងជាងនេះ កម្រកម្រិតណា បើសម្មតិកម្មដើមពិត។"
+        },
+        {
+          "start": 15.52,
+          "end": 19.84,
+          "text": "Confidence Interval ជាចន្លោះប៉ាន់ប្រមាណ ដែលបង្ហាញភាពមិនប្រាកដប្រជា។"
+        }
+      ],
+      "pronunciationReviewed": false,
+      "audio": "audio/what-is-statistics-short02-v2/s06.wav",
+      "audioHash": "dcc6c5d0a6206adc085e0f0e2397a6ac60ae4dbdcd8ef0fa3b4b4fab7b6c1def",
+      "durationSeconds": 20.0
+    },
+    {
+      "id": "s07",
+      "text": "ឧទាហរណ៍ យើងស្ទង់មតិមនុស្ស ១០០ នាក់ អំពីប្រភេទកាសែតដែលពួកគេចូលចិត្ត។ ការសង្ខេបចម្លើយទាំងនេះ គឺ Descriptive Statistics។ ក្នុងឧទាហរណ៍សន្មតនេះ ៤៥ នាក់ជ្រើសកាសែតទូទៅ គឺ ៤៥ ភាគរយនៃគំរូ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "ឧទាហរណ៍ យើងស្ទង់មតិមនុស្ស ១០០ នាក់ អំពីប្រភេទកាសែតដែលពួកគេចូលចិត្ត។"
+        },
+        {
+          "start": 4.0,
+          "end": 7.04,
+          "text": "ការសង្ខេបចម្លើយទាំងនេះ គឺ Descriptive Statistics។"
+        },
+        {
+          "start": 7.2,
+          "end": 13.92,
+          "text": "ក្នុងឧទាហរណ៍សន្មតនេះ ៤៥ នាក់ជ្រើសកាសែតទូទៅ គឺ ៤៥ ភាគរយនៃគំរូ។"
+        }
+      ],
+      "pronunciationReviewed": false,
+      "audio": "audio/what-is-statistics-short02-v2/s07.wav",
+      "audioHash": "f3f23c81e283101e8dcdf36dba82fb52843a463088410c0f66cdaef57bf664d7",
+      "durationSeconds": 14.08
+    },
+    {
+      "id": "s08",
+      "text": "ការប្រើលទ្ធផលគំរូនេះ ដើម្បីប៉ាន់ប្រមាណចំណូលចិត្តរបស់ប្រជាជនគោលដៅ គឺ Inferential Statistics។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.88,
+          "text": "ការប្រើលទ្ធផលគំរូនេះ ដើម្បីប៉ាន់ប្រមាណចំណូលចិត្តរបស់ប្រជាជនគោលដៅ គឺ Inferential Statistics។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02-v2/s08.wav",
+      "audioHash": "a5e6b1bee13d4297fe9a3470bbb53b855bb9d49667a4e543ac1e3cf5ad22f18a",
+      "durationSeconds": 7.04,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s09",
+      "text": "ការប៉ាន់ប្រមាណត្រូវគិតពីភាពមិនប្រាកដប្រជា និងរបៀបជ្រើសរើសគំរូឱ្យតំណាងប្រជាជនគោលដៅ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.92,
+          "text": "ការប៉ាន់ប្រមាណត្រូវគិតពីភាពមិនប្រាកដប្រជា និងរបៀបជ្រើសរើសគំរូឱ្យតំណាងប្រជាជនគោលដៅ។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02-v2/s09.wav",
+      "audioHash": "5fcd3f3411b7904e96d412d28b6043c901f4db7bfb04d26aaadf4f5095d64141",
+      "durationSeconds": 6.08,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 3309,
+  "audio": "audio/what-is-statistics-short02-v2/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 3.019184295941939,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

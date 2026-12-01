@@ -1,0 +1,141 @@
+{
+  "videoTitle": "Preparing the Instruction Dataset",
+  "slug": "lesson-7-2-preparing-the-instruction-dataset",
+  "parts": [
+    {
+      "part": "title",
+      "partTitle": "Introduce supervised instruction data",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Introduce supervised instruction data",
+      "narration": "មេរៀនប្រាំពីរចុចពីរ៖ Preparing a Dataset for Supervised Instruction Fine-Tuning។ មុន Fine-Tune យើងត្រូវការឧទាហរណ៍ដែលមាន Instruction និងចម្លើយត្រឹមត្រូវ។ តើទិន្នន័យនោះមានរូបរាងយ៉ាងណា?",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "dataset",
+      "partTitle": "Three keys in each of 1,100 entries",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Three keys in each of 1,100 entries",
+      "narration": "Dataset ក្នុងជំពូកនេះ ជាឯកសារ JSON ដែលមានឧទាហរណ៍មួយពាន់មួយរយ។ ធាតុនីមួយៗជា Dictionary ដែលមាន Key បី៖ Instruction, Input និង Output។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "source",
+      "partTitle": "Get the Author's Instruction Dataset",
+      "items": [
+        "h03"
+      ],
+      "teachingPoint": "Locate the exact JSON dataset in the author repository; download once and load it into a Python list.",
+      "needsImage": true,
+      "image": "images/lesson-7-2-preparing-the-instruction-dataset/instruction-data-source.png",
+      "kind": "screenshot",
+      "purpose": "Shows the real dataset file and repository location. Large supporting text states the workflow; screenshot code is context, not a reading exercise.",
+      "showFrom": "h03+0",
+      "seconds": 6,
+      "credit": "Sebastian Raschka · GitHub screenshot · 2026-11-22",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      },
+      "status": "verified"
+    },
+    {
+      "part": "entries",
+      "partTitle": "Input may be populated or empty",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Input may be populated or empty",
+      "narration": "សូមមើលធាតុលេខហាសិប៖ Instruction សុំកែអក្ខរាវិរុទ្ធ Input គឺពាក្យ Ocassion ហើយ Output គឺ The correct spelling is Occasion។ ប៉ុន្តែធាតុខ្លះមាន Input ទទេ ដូចសំណួររកពាក្យផ្ទុយនៃ complicated។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "formats",
+      "partTitle": "The chapter chooses Alpaca formatting",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "The chapter chooses Alpaca formatting",
+      "narration": "មុនផ្ដល់ទៅ LLM យើងត្រូវបំប្លែងធាតុនីមួយៗជា Prompt។ មាន Prompt Style ច្រើន ដូចជា Alpaca និង Phi-3។ ជំពូកនេះប្រើ Alpaca Style ដែលជា Template ដើមសម្រាប់ Instruction Fine-Tuning។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "template",
+      "partTitle": "format_input creates the prompt; response supplies the training target",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "format_input creates the prompt; response supplies the training target",
+      "narration": "Alpaca Prompt ចាប់ផ្ដើមដោយប្រយោគណែនាំមួយ បន្ទាប់មកមានផ្នែក Instruction, Input និង Response។ Function format_input បង្កើតផ្នែក Instruction និង Input ហើយផ្នែក Response ផ្ទុកចម្លើយដែល Model ត្រូវរៀន។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "quiz",
+      "partTitle": "Predict whether an empty Input section remains",
+      "items": [
+        "l06",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Predict whether an empty Input section remains",
+      "narration": "សាកទាយ។ សម្រាប់ធាតុដែល Input ទទេ តើ format_input បង្ហាញផ្នែក Input ទទេ ឬលុបផ្នែកនោះចោលទាំងស្រុង?",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "answer",
+      "partTitle": "Omit the empty Input section",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Omit the empty Input section",
+      "narration": "ចម្លើយ៖ វាលុបផ្នែក Input ចោល។ Prompt មានតែ Instruction បន្ទាប់មក Response។ ដូច្នេះ Model មិនឃើញផ្នែកទទេ ដែលគ្មានព័ត៌មានអ្វីសោះ។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "split",
+      "partTitle": "Separate training, test and validation data",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Separate training, test and validation data",
+      "narration": "ចុងក្រោយ យើងបែងចែក Dataset៖ ប៉ែតសិបប្រាំភាគរយសម្រាប់ Training ដប់ភាគរយសម្រាប់ Test និងប្រាំភាគរយដែលនៅសល់សម្រាប់ Validation។ លទ្ធផលគឺ ប្រាំបួនរយសាមសិបប្រាំ មួយរយដប់ និងហាសិបប្រាំ។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    },
+    {
+      "part": "recap",
+      "partTitle": "Connect dataset formatting to batching",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Connect dataset formatting to batching",
+      "narration": "សូមចាំ៖ ធាតុនីមួយៗមាន Instruction, Input និង Output។ យើងបំប្លែងវាជា Alpaca Prompt ហើយបែងចែកជាបីផ្នែក។ មេរៀនបន្ទាប់ យើងនឹងរៀបចំទិន្នន័យជា Batch សម្រាប់ Training។",
+      "needsImage": false,
+      "whyNoImage": "Animated code, quantities or interaction teach this step directly; unrelated photos would distract.",
+      "status": "verified"
+    }
+  ]
+}

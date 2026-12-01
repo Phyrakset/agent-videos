@@ -1,0 +1,354 @@
+{
+  "slug": "lesson-3-4-libreoffice-render-limits",
+  "videoTitle": "What Breaks When LibreOffice Renders",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Perfect in PowerPoint, Different on the Server — Why?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Render limits",
+      "narration": "ស្លាយមើលទៅល្អឥតខ្ចោះក្នុង PowerPoint ប៉ុន្តែពេល server បម្លែង វាប្លែកពីមុន។ ហេតុអ្វី? ថ្ងៃនេះ យើងសាកល្បងដោយខ្លួនឯង ហើយមើលភស្តុតាង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: Document → Image",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "PDF first, then pdftoppm; Today: is the PDF right?",
+      "narration": "មេរៀនមុន យើងបម្លែងស្លាយទៅ PDF ហើយទៅជារូបភាព។ ថ្ងៃនេះ យើងសួរថា តើ PDF នោះដូចដើមឬទេ?",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-method",
+      "partTitle": "Our Test: One File, Two Renderers",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "poc-deck.pptx, 11 test slides; PowerPoint 16.0 vs LibreOffice 26.8.3; Windows 11, Khmer fonts installed",
+      "narration": "វិធីសាកល្បងរបស់យើង៖ file តែមួយ មានស្លាយសាកល្បង ដប់មួយ។ យើងបម្លែងវាដោយ PowerPoint និង LibreOffice ហើយប្រៀបធៀបរូបភាពម្តងមួយៗ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-fonts",
+      "partTitle": "Step 1 · Missing Fonts Get Replaced",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Futura PT not installed; Each renderer picks its own substitute; Line breaks move",
+      "narration": "ជំហានទីមួយ fonts។ យើងប្រើ font Futura PT ដែលមិនបានដំឡើង។ កម្មវិធីនីមួយៗ ជ្រើស font ជំនួសផ្សេងគ្នា ហើយបន្ទាត់ក៏ផ្លាស់ទីដែរ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/poc-font.png",
+      "kind": "screenshot",
+      "purpose": "Futura PT not installed; Each renderer picks its own substitute; Line breaks move",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-fonts",
+      "partTitle": "With the Font Installed: Identical",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Calibri (installed): same 3 lines; Install the fonts your decks use",
+      "narration": "ប៉ុន្តែប្រអប់ខាងស្តាំប្រើ Calibri ដែលបានដំឡើង។ លទ្ធផលដូចគ្នាទាំងស្រុង។ ដូច្នេះ ត្រូវដំឡើង fonts ដែលស្លាយរបស់យើងប្រើនៅលើ server។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l06-emoji",
+      "partTitle": "Step 2 · Colour Emoji",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Our test: both drew colour emoji; A Linux server was not tested",
+      "narration": "ជំហានទីពីរ emoji។ ក្នុងការសាកល្បងរបស់យើង ទាំងពីរបង្ហាញ emoji ពណ៌បាន។ ប៉ុន្តែយើងមិនទាន់សាកលើ Linux server ទេ ដូច្នេះត្រូវសាកល្បងលើ server ពិត។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/poc-gradient-emoji.png",
+      "kind": "screenshot",
+      "purpose": "Our test: both drew colour emoji; A Linux server was not tested",
+      "showFrom": "l06+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l07-khmer",
+      "partTitle": "Step 3 · Khmer and Other Complex Scripts",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Shaping: correct in both; Line breaks: PowerPoint split a word",
+      "narration": "ជំហានទីបី អក្សរខ្មែរ។ ជើងអក្សរ និងស្រៈ បង្ហាញត្រឹមត្រូវទាំងពីរ។ ប៉ុន្តែ PowerPoint កាត់ពាក្យ អាគ្នេយ៍ ជាពីរបន្ទាត់ ឯ LibreOffice កាត់នៅចន្លោះពាក្យ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/poc-khmer-break.png",
+      "kind": "screenshot",
+      "purpose": "Shaping: correct in both; Line breaks: PowerPoint split a word",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-smartart",
+      "partTitle": "Step 4 · SmartArt Needs a Fallback Drawing",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "\"only do a good job … when the file has a fallback rendering included\"; FOSDEM 2019 · Miklos Vajna",
+      "narration": "ជំហានទីបួន SmartArt។ នៅ FOSDEM ឆ្នាំពីរពាន់ដប់ប្រាំបួន អ្នកអភិវឌ្ឍ LibreOffice និយាយថា វាបង្ហាញ SmartArt បានល្អ លុះត្រាតែ file មានរូបភាពបម្រុងភ្ជាប់មកជាមួយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/fosdem-smartart.png",
+      "kind": "screenshot",
+      "purpose": "\"only do a good job … when the file has a fallback rendering included\"; FOSDEM 2019 · Miklos Vajna",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "archive.fosdem.org · FOSDEM 2019 · Miklos Vajna",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-gradient",
+      "partTitle": "Step 5 · Gradients",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "2 colours: close, not identical; 3 colours: matched in 26.8.3",
+      "narration": "ជំហានទីប្រាំ gradient។ Gradient ពីរពណ៌ ស្រដៀងគ្នា តែមិនដូចបេះបិទ។ Gradient បីពណ៌ ដូចគ្នាក្នុងកំណែ ម្ភៃប្រាំមួយ ចំណុច ប្រាំបី។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/poc-gradient3.png",
+      "kind": "screenshot",
+      "purpose": "2 colours: close, not identical; 3 colours: matched in 26.8.3",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-chart",
+      "partTitle": "Step 6 · Charts: Same Data, Different Style",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Bars and values match; Gridlines and legend look different",
+      "narration": "ជំហានទីប្រាំមួយ chart។ ទិន្នន័យ និងរបារ ដូចគ្នា។ ប៉ុន្តែបន្ទាត់ grid និងទីតាំង legend ខុសគ្នា។ ដូច្នេះ chart ត្រូវពិនិត្យដោយភ្នែកជានិច្ច។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/poc-chart.png",
+      "kind": "screenshot",
+      "purpose": "Bars and values match; Gridlines and legend look different",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-table",
+      "partTitle": "Step 7 · Tables",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "Merged cells: correct; Header row: bold lost in LibreOffice",
+      "narration": "ជំហានទីប្រាំពីរ តារាង។ ក្រឡាដែលបញ្ចូលគ្នា បង្ហាញត្រឹមត្រូវ។ ប៉ុន្តែជួរក្បាលតារាង បាត់អក្សរដិតនៅក្នុង LibreOffice។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-3-4-libreoffice-render-limits/poc-merged.png",
+      "kind": "screenshot",
+      "purpose": "Merged cells: correct; Header row: bold lost in LibreOffice",
+      "showFrom": "l11+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l12-static",
+      "partTitle": "Step 8 · Animation, Video, Audio",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "PDF and PNG are static; Animations and media do not play",
+      "narration": "ជំហានទីប្រាំបី ចលនា វីដេអូ និងសំឡេង។ PDF និងរូបភាព PNG ជាវត្ថុស្ងៀម ដូច្នេះ animation និង media មិនដំណើរការទេ។ នេះជាលក្ខណៈធម្មជាតិ មិនមែនជា bug ទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-version",
+      "partTitle": "Step 9 · Pin One LibreOffice Version",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Results change between versions; Ours: 26.8.3 only; Linked images → embed them (Chapter 4)",
+      "narration": "ជំហានទីប្រាំបួន ត្រូវកំណត់កំណែ LibreOffice តែមួយ ព្រោះលទ្ធផលអាចប្រែប្រួលតាមកំណែ។ ហើយរូបភាពដែលភ្ជាប់តាម link គួរបញ្ចូលក្នុង file ផ្ទាល់ ដែលយើងនឹងរៀននៅជំពូកទីបួន។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-example",
+      "partTitle": "Worked Example: Our Scorecard",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "OK: shaping, emoji, 3-colour gradient, merged cells; Differs: missing font, chart style, header bold",
+      "narration": "តារាងពិន្ទុរបស់យើង៖ ល្អ គឺអក្សរខ្មែរ emoji gradient បីពណ៌ និងក្រឡាបញ្ចូលគ្នា។ ខុសគ្នា គឺ font ដែលបាត់ រចនាប័ទ្ម chart និងអក្សរដិតក្នុងក្បាលតារាង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-limits",
+      "partTitle": "Limitation · One Machine, One Version",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Windows 11 with Khmer fonts; Linux server without fonts: not tested; SmartArt and WordArt: not in our deck",
+      "narration": "ដែនកំណត់៖ យើងសាកលើម៉ាស៊ីនតែមួយ Windows ដែលមាន font ខ្មែរ និងកំណែតែមួយ។ Linux server ដែលគ្មាន font មិនទាន់បានសាកទេ ហើយ SmartArt និង WordArt មិនមាននៅក្នុងស្លាយរបស់យើងទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-mistakes",
+      "partTitle": "Two Common Mistakes",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "Blaming LibreOffice when a font is missing; Not pinning the LibreOffice version",
+      "narration": "កំហុសទូទៅពីរ។ មួយ បន្ទោស LibreOffice ពេលដែលតាមពិត font បាត់។ ពីរ មិនកំណត់កំណែ LibreOffice ដែលប្រើ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "Fonts first; SmartArt needs a fallback; Charts and tables: check by eye; Test, then pin the version",
+      "narration": "ចងចាំ៖ fonts មុនគេ។ SmartArt ត្រូវការរូបភាពបម្រុង។ Chart និងតារាង ពិនិត្យដោយភ្នែក។ សាកល្បង ហើយកំណត់កំណែ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-quiz",
+      "partTitle": "Line Breaks Moved on the Server. Check First?",
+      "items": [
+        "l18",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · SmartArt; B · Missing fonts; C · PDF version",
+      "narration": "សំណួរ៖ បន្ទាត់អក្សរផ្លាស់ទីពេលបម្លែងលើ server។ តើត្រូវពិនិត្យអ្វីមុនគេ? A SmartArt។ B fonts ដែលបាត់។ C កំណែ PDF។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-answer",
+      "partTitle": "B · Missing Fonts",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "Substitute font → different widths; Our test: lines moved only with the missing font",
+      "narration": "ចម្លើយគឺ B fonts ដែលបាត់។ Font ជំនួសមានទទឹងខុសគ្នា ដូច្នេះបន្ទាត់ផ្លាស់ទី។ ក្នុងការសាកល្បងរបស់យើង បន្ទាត់ផ្លាស់ទីតែពេល font បាត់ប៉ុណ្ណោះ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-next",
+      "partTitle": "Next Chapter: What Is SSRF?",
+      "items": [
+        "l20"
+      ],
+      "teachingPoint": "Lesson 4.1",
+      "narration": "ជំពូកបន្ទាប់ យើងរៀនពីសុវត្ថិភាព៖ SSRF ជាអ្វី ហើយ converter ត្រូវបានវាយប្រហារយ៉ាងដូចម្តេច។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit table, checklist or flow (see SCENE-PLAN.md)"
+    }
+  ]
+}

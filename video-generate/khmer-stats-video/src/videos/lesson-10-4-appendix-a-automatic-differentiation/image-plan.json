@@ -1,0 +1,174 @@
+{
+  "videoTitle": "Automatic Differentiation Made Easy",
+  "slug": "lesson-10-4-appendix-a-automatic-differentiation",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Automatic Differentiation Made Easy",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "PyTorch computes how the loss changes with the weights",
+      "narration": "មេរៀន A ចុចបួន៖ Automatic Differentiation Made Easy។ ដើម្បី Train Model យើងត្រូវដឹងថា Loss ប្ដូរយ៉ាងណា ពេលយើងប្ដូរ Weight។ PyTorch គណនាវាឱ្យយើង។",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "A Gradient Points Uphill on the Loss",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "A gradient is the partial derivatives; the chain rule computes them output → input",
+      "narration": "Gradient គឺ Partial Derivative ដែលប្រាប់ថា Loss ប្ដូរទៅទិសណា និងប៉ុនណា ធៀបនឹង Parameter នីមួយៗ។ Chain Rule អនុញ្ញាតឱ្យយើងគណនាវា ពី Output ថយក្រោយទៅ Input។",
+      "visual": "line-chart",
+      "needsImage": false,
+      "whyNoImage": "Illustrative slope animation (labelled)."
+    },
+    {
+      "part": "l03",
+      "partTitle": "requires_grad=True Starts the Tracking",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "requires_grad on w1 and b makes PyTorch build the graph",
+      "narration": "ក្នុង PyTorch យើងកំណត់ requires_grad ស្មើ True លើ w មួយ និង b។ ពេលនោះ PyTorch តាមដានប្រតិបត្តិការទាំងអស់ ហើយសាងសង់ Computation Graph ដោយស្វ័យប្រវត្តិ។",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l04",
+      "partTitle": "grad(...) or simply loss.backward()",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "grad() or loss.backward() computes gradients and stores them in .grad",
+      "narration": "យើងអាចហៅ Function grad ពី torch.autograd ដោយផ្ទាល់ ប៉ុន្តែងាយជាងនេះ គឺហៅ loss ចុច backward។ PyTorch គណនា Gradient ទាំងអស់ ហើយរក្សាទុកក្នុង Attribute grad។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-4-appendix-a-automatic-differentiation/docs-grad-summary.png",
+          "kind": "screenshot",
+          "purpose": "Docs: torch.autograd.grad computes gradients of outputs w.r.t. inputs",
+          "credit": "docs.pytorch.org · torch.autograd.grad",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-10-4-appendix-a-automatic-differentiation/docs-backward-summary.png",
+          "kind": "screenshot",
+          "purpose": "Docs: Tensor.backward differentiates the graph with the chain rule",
+          "credit": "docs.pytorch.org · Tensor.backward",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-10-4-appendix-a-automatic-differentiation/docs-grad-attribute.png",
+          "kind": "screenshot",
+          "purpose": "Docs: .grad is None until backward() fills it",
+          "credit": "docs.pytorch.org · Tensor.grad",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l05",
+      "partTitle": "Is ∂loss/∂w1 Positive or Negative?",
+      "items": [
+        "l05",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ Gradient របស់ Loss ធៀបនឹង w មួយ ជាលេខវិជ្ជមាន ឬអវិជ្ជមាន?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l06",
+      "partTitle": "Both Gradients Are Negative",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "w1: −0.0898, b: −0.0817 → increasing w1 lowers the loss",
+      "narration": "ចម្លើយ៖ អវិជ្ជមាន។ Notebook បង្ហាញ Gradient សម្រាប់ w មួយ ប្រហែលដកសូន្យចុចសូន្យកៅសិប ហើយសម្រាប់ b ប្រហែលដកសូន្យចុចសូន្យប៉ែតសិបពីរ។ មានន័យថា បង្កើន w បន្តិច នឹងបន្ថយ Loss។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l07",
+      "partTitle": "Chain Rule by Hand (Check)",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "∂L/∂z = a − y ≈ −0.0817; ×1 for b, ×x1 = 1.1 for w1",
+      "narration": "ហេតុអ្វី? Chain Rule ផ្ដល់ Derivative ធៀបនឹង z ស្មើ a ដក y ដែលប្រហែលដកសូន្យចុចសូន្យប៉ែតសិបពីរ។ សម្រាប់ b វាគឺតម្លៃនេះតែម្ដង ហើយសម្រាប់ w មួយ យើងគុណវានឹង x មួយ ដែលស្មើមួយចុចមួយ។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-4-appendix-a-automatic-differentiation/fig-a-8-chain-rule.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.8: the chain rule from right to left through the graph",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.8, p. 263",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 5.066666666666666,
+          "showFrom": "l07+6"
+        }
+      ]
+    },
+    {
+      "part": "l08",
+      "partTitle": "Autograd Does the Calculus",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Recap; next lesson: multilayer neural networks",
+      "narration": "សូមចាំ៖ requires_grad តាមដានប្រតិបត្តិការ, backward គណនា Gradient ហើយ grad រក្សាទុកលទ្ធផល។ យើងមិនចាំបាច់គណនា Derivative ដោយដៃទេ។ មេរៀនបន្ទាប់៖ Multilayer Neural Networks។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

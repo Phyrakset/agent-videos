@@ -1,0 +1,51 @@
+import React from 'react';
+import {C,KHMER} from '../../theme';
+import calculations from './calculations.json';
+const palette=[C.teal,C.sky,C.amber,C.violet,C.coral];
+const chip:React.CSSProperties={padding:'18px 15px',borderRadius:18,background:'#ffffff0a',border:'2px solid #ffffff25',textAlign:'center',fontSize:34,fontWeight:800};
+export const NumberRow:React.FC<{values:number[];active?:number[];suffix?:string}>=({values,active=[],suffix=''})=><div style={{display:'flex',gap:12,justifyContent:'center'}}>{values.map((x,i)=><div key={i} style={{...chip,width:100,minWidth:0,boxSizing:'border-box',padding:'18px 10px',color:active.includes(i)?C.amber:C.text,borderColor:active.includes(i)?C.amber:'#ffffff25'}}>{x}{suffix}</div>)}</div>;
+const Big:React.FC<{children:React.ReactNode;color?:string}>=({children,color=C.teal})=><div style={{fontSize:48,fontWeight:800,textAlign:'center',color,lineHeight:1.6,marginTop:28}}>{children}</div>;
+const Small:React.FC<{children:React.ReactNode}>=({children})=><div style={{fontSize:24,textAlign:'center',color:C.dim,lineHeight:1.55,marginTop:18}}>{children}</div>;
+const Cards:React.FC<{items:string[];active:number}>=({items,active})=><div style={{display:'flex',flexDirection:'column',gap:14}}>{items.map((x,i)=><div key={i} style={{...chip,textAlign:'left',padding:'17px 24px',fontSize:30,color:i===active?C.teal:C.text,borderColor:i===active?C.teal:'#ffffff20',opacity:i<=active?1:.5}}>{x}</div>)}</div>;
+const Axis:React.FC<{children?:React.ReactNode;height?:number}>=({children,height=350})=><svg viewBox="0 0 820 350" width="100%" height={height}>{children}</svg>;
+export const Frequency:React.FC<{survey?:boolean;beat:number}>=({survey=false,beat})=>{
+ const labels=survey?['General','Sports','Business']:['2','3','4','8'],values=survey?[45,30,25]:[1,2,1,1],max=survey?50:2;
+ return <><Small>{survey?'ILLUSTRATIVE SURVEY • people • n = 100':'ILLUSTRATIVE READING TIMES • frequency • n = 5'}</Small>
+ {!survey&&<div style={{display:'grid',gridTemplateColumns:'150px repeat(4,1fr)',fontSize:24,textAlign:'center',marginTop:12,gap:4}}>{['Value (min)',...labels,'Frequency',...values].map((v,i)=><div key={i} style={{padding:5,background:'#ffffff0a',color:i<5?C.text:C.teal}}>{v}</div>)}</div>}
+ <Axis height={survey?350:300}>
+ {Array.from({length:survey?6:3},(_,i)=>i*(survey?10:1)).map(v=><g key={v}><line x1="65" x2="805" y1={285-v/max*220} y2={285-v/max*220} stroke="#ffffff20"/><text x="48" y={291-v/max*220} fill={C.dim} fontSize="20" textAnchor="end">{v}</text></g>)}
+ {values.map((v,i)=>{const w=survey?140:110,x=95+i*(survey?240:180),h=v/max*220;return <g key={i}><rect x={x} y={285-h} width={w} height={h} rx="9" fill={palette[i]} opacity={beat===0?.7:1}/><text x={x+w/2} y={270-h} fill={palette[i]} fontSize="30" fontWeight="800" textAnchor="middle">{v}{survey?` (${v}%)`:''}</text><text x={x+w/2} y="325" fill={C.text} fontSize="24" textAnchor="middle">{labels[i]}</text></g>})}
+ </Axis></>;
+};
+const Interval:React.FC<{beat:number}>=({beat})=><><Big>p̂ = 45%</Big><Axis>
+ <line x1="65" x2="755" y1="210" y2="210" stroke={C.dim} strokeWidth="3"/>
+ {[20,30,40,50,60,70].map(v=><g key={v}><line x1={65+(v-20)*13.8} x2={65+(v-20)*13.8} y1="200" y2="220" stroke={C.dim}/><text x={65+(v-20)*13.8} y="255" textAnchor="middle" fill={C.text} fontSize="25">{v}%</text></g>)}
+ {beat>=1&&<><line x1={65+(calculations.wilson95[0]*100-20)*13.8} x2={65+(calculations.wilson95[1]*100-20)*13.8} y1="145" y2="145" stroke={C.sky} strokeWidth="14" strokeLinecap="round"/><text x="410" y="90" fill={C.sky} textAnchor="middle" fontSize="36" fontWeight="800">35.6% — 54.8%</text></>}
+ <circle cx={65+25*13.8} cy="145" r="15" fill={C.amber}/>
+ <text x="410" y="310" textAnchor="middle" fill={C.dim} fontSize="22">Illustrative 95% Wilson interval • independent random sample</text>
+ </Axis></>;
+export const TeachingVisual:React.FC<{index:number;beat:number}>=({index:i,beat:b})=>{
+ if([0,2].includes(i))return <Cards items={i===0?['Question → collect data','Organize → analyze','Interpret → present']:['1. Same question; check responses','2. Count → percentages → chart','3. Explain findings and limitations']} active={b}/>;
+ if([1,14].includes(i))return <><div style={{display:'flex',gap:25}}><div style={{...chip,flex:1,color:C.sky}}>Population<div style={{fontSize:22,marginTop:15}}>All adult district residents</div><div style={{fontSize:40,letterSpacing:9,marginTop:25,color:C.dim}}>{'● '.repeat(18)}</div></div><div style={{...chip,flex:1,color:b>0?C.amber:C.text}}>Sample<div style={{fontSize:22,marginTop:15}}>100 selected residents</div><div style={{fontSize:40,letterSpacing:9,marginTop:25}}>{'● '.repeat(9)}</div></div></div><Small>{i===14?'A sports-fan-only poll can systematically exclude other residents.':'Dots are a schematic, not literal population counts.'}</Small><Big color={i===14?C.coral:C.teal}>{i===14?'Selection matters':'One person → one category'}</Big></>;
+ if([3,7,19,22,23].includes(i)){
+ const items=i===3?['DESCRIPTIVE: observed respondents','INFERENTIAL: target population','Scope of the conclusion matters']:i===7?['[2, 3, 3, 4, 8] → Mean 4 • Median 3','[2, 3, 3, 4, 28] → Mean 8 • Median 3','Investigate extremes; do not delete automatically']:i===19?['Precision ≠ absence of bias','Report target, method, n, estimate, interval','Estimation → testing a specified claim']:i===22?['0.3682 > 0.05 → do not reject H₀','Do not reject ≠ prove equality','Read uncertainty, effect size and context']:['45% of these 100 respondents: which branch?',b>0?'Answer: DESCRIPTIVE':'Think before the answer…',b>0?'All target residents → INFERENTIAL':'What changes when the target is everyone?'];
+ return <Cards items={items} active={b}/>;
+ }
+ if(i===4)return <><Small>ILLUSTRATIVE DAILY READING TIME • minutes</Small><NumberRow values={[2,3,3,4,8]}/><Big>{b===0?'5 people':b===1?'2 + 3 + 3 + 4 + 8 = 20':'20 ÷ 5 = 4 minutes'}</Big><Small>{b===2?'An average does not say that every person reads 4 minutes.':'Add the observations, then divide by their count.'}</Small></>;
+ if(i===5)return <><Small>SORTED DATA • minutes</Small><NumberRow values={b===2?[2,3,4,8]:[2,3,3,4,8]} active={b===0?[]:b===1?[2]:[1,2]}/><Big>{b===0?'Smallest → largest':b===2?'(3 + 4) ÷ 2 = 3.5':'Median = 3 minutes'}</Big><Small>{b===2?'Even count: average the two middle values.':'Two values on each side of the middle value.'}</Small></>;
+ if([6,11].includes(i))return <Frequency beat={b}/>;
+ if(i===8)return <><Small>ILLUSTRATIVE GROUPS • minutes • equal mean 4</Small><Axis>{[[4,4,4,4,4],[0,2,4,6,8]].map((values,row)=><g key={row}><text x="15" y={80+row*155} fill={palette[row]} fontSize="30">{row?'B':'A'}</text><line x1="100" x2="760" y1={100+row*155} y2={100+row*155} stroke={C.dim}/>{[0,2,4,6,8].map(v=><text key={v} x={100+v*82.5} y={130+row*155} fill={C.dim} fontSize="22" textAnchor="middle">{v}</text>)}{values.map((v,j)=><circle key={j} cx={100+v*82.5} cy={85+row*155-(row===0?j*15:0)} r="8" fill={palette[row]}/>)}</g>)}</Axis><Small>Same center • A: no spread • B: more spread</Small></>;
+ if(i===9)return <><Small>Sample [2, 3, 3, 4, 8] • mean = 4 min</Small><div style={{display:'grid',gridTemplateColumns:'1fr 2fr',gap:15,marginTop:25,fontSize:30}}><span>x</span><NumberRow values={[2,3,3,4,8]}/><span>x − 4</span><NumberRow values={[-2,-1,-1,0,4]}/>{b>=1&&<><span>(x − 4)²</span><NumberRow values={[4,1,1,0,16]}/></>}</div>{b===2&&<Big>4 + 1 + 1 + 0 + 16 = 22</Big>}</>;
+ if(i===10)return <><Small>SAMPLE • n = 5 • sum of squared deviations = 22</Small><Big>{b===0?'s² = 22 ÷ (5 − 1)':'s² = 22 ÷ 4 = 5.5 min²'}</Big>{b>0&&<Big color={C.amber}>s = √5.5 ≈ 2.35 min</Big>}{b===2&&<Small>Population formula uses N: √(22 ÷ 5) ≈ 2.10 min<br/>Different scope → different denominator</Small>}</>;
+ if([12,13].includes(i))return <><Frequency survey beat={b}/>{i===13&&<div style={{fontSize:32,fontWeight:800,textAlign:'center',color:C.amber}}>45 ÷ 100 × 100 = 45%</div>}</>;
+ if(i===15)return <><Small>SCHEMATIC: independent random samples from the same population</Small><div style={{display:'flex',gap:20,marginTop:40}}>{[1,2,3].map((n)=><div key={n} style={{...chip,flex:1,color:palette[n-1]}}>Sample {n}<div style={{fontSize:23,marginTop:18}}>n = 100</div><div style={{marginTop:25,fontSize:38}}>{n===1?'45%':'?%'}</div></div>)}</div><Big color={C.amber}>Sample estimates vary</Big></>;
+ if([16,17].includes(i))return <Interval beat={i===17?Math.max(1,b):b}/>;
+ if(i===18)return <><Small>SCHEMATIC coverage illustration • not simulated survey results</Small><Axis><line x1="410" x2="410" y1="15" y2="300" stroke={C.amber} strokeWidth="3"/>{Array.from({length:20},(_,k)=>{const lo=k===19?490:220+(k%5)*22,hi=k===19?700:520+(k%4)*25;return <line key={k} x1={lo} x2={hi} y1={22+k*14} y2={22+k*14} stroke={k===19?C.coral:C.teal} strokeWidth="6"/>})}<text x="410" y="340" fill={C.amber} fontSize="24" textAnchor="middle">Fixed true population proportion</text></Axis><Small>Long-run coverage approximately 95%, under suitable assumptions.</Small></>;
+ if(i===20)return <><Big color={C.sky}>H₀: p = 0.50</Big><Big color={C.amber}>H₁: p ≠ 0.50</Big><Small>p = population share preferring General<br/>Observed: x = 45, n = 100 • two-sided question</Small><Small>Assume 100 independent random responses.<br/>Specify the test before examining results.</Small></>;
+ if(i===21){
+ const fact=(n:number)=>{let v=1;for(let k=1;k<=n;k++)v*=k;return v;};
+ const probs=Array.from({length:101},(_,x)=>fact(100)/(fact(x)*fact(100-x))*Math.pow(.5,100));
+ return <><Small>Exact binomial test • X ~ Binomial(100, 0.50)</Small><Axis><line x1="45" x2="45" y1="45" y2="270" stroke={C.dim}/>{[0,.04,.08].map(v=><text key={v} x="39" y={276-v*2600} textAnchor="end" fill={C.dim} fontSize="18">{v.toFixed(2)}</text>)}{probs.map((p,x)=><rect key={x} x={50+x*7.2} y={270-p*2600} width="6" height={p*2600} fill={x<=45||x>=55?C.coral:C.dim}/>)}<line x1="50" x2="770" y1="270" y2="270" stroke={C.dim}/>{[0,25,45,55,75,100].map(x=><text key={x} x={50+x*7.2} y={x===45?310:335} textAnchor="middle" fill={C.text} fontSize="21">{x}</text>)}<text x="410" y="35" textAnchor="middle" fill={C.coral} fontSize="29">P(X ≤ 45 or X ≥ 55) ≈ 0.3682</text></Axis><Small>Shaded tails: at least as far from 50 as observed 45.<br/>Not the probability that H₀ is true.</Small></>;
+ }
+ return null;
+};

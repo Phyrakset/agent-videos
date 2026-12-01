@@ -1,0 +1,219 @@
+{
+ "id": "lesson-5-2-feasibility",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6647,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "បន្ទាប់ពីមេរៀនទាំងអស់នេះ សំណួរចុងក្រោយគឺ៖ តើយើងអាចសាងសង់វាបានដែរឬទេ? ចម្លើយ គឺបាទ សម្រាប់ផ្នែកខ្លះ និងទេ សម្រាប់ផ្នែកខ្លះទៀត។",
+   "startFrame": 0,
+   "durationFrames": 341,
+   "speechFrames": 335,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "មេរៀនមុន យើងរៀបចំផែនការ PoC។ ថ្ងៃនេះ យើងផ្តល់សេចក្តីសន្និដ្ឋាន ដោយផ្អែកលើប្រភពដែលបានបោះពុម្ព និងការរចនារបស់យើង។",
+   "startFrame": 341,
+   "durationFrames": 303,
+   "speechFrames": 297,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ទីមួយ ការបង្កើត model speech-to-speech ផ្ទាល់ខ្លួនពីសូន្យ៖ មិនអាចធ្វើបានទេ។ Moshi ប្រើសំឡេងប្រហែល ប្រាំពីរលានម៉ោង និង GPU H100 ច្រើន។",
+   "startFrame": 644,
+   "durationFrames": 363,
+   "speechFrames": 357,
+   "scene": "scratch",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ទីពីរ ការ fine-tune LFM2.5 ឬ LFM3 សម្រាប់ភាសាអង់គ្លេស៖ អាចធ្វើបាន។ Model តូច មាន trainer ផ្លូវការ ហើយសហគមន៍ម្នាក់ fine-tune ប្រហែលម្ភៃមួយនាទី លើ GPU ពីរ។",
+   "startFrame": 1007,
+   "durationFrames": 418,
+   "speechFrames": 412,
+   "scene": "finetune",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ទីបី speech-to-speech ជាភាសាខ្មែរ៖ មិនទាន់អាចក្នុងរយៈពេលខ្លីទេ ព្រោះ model ទាំងនេះមិនគាំទ្រខ្មែរ។ ជម្រើសគឺ cascade ខ្មែរ ឬរង់ចាំ model ពហុភាសា។ ជំពូកទីប្រាំមួយនឹងពន្យល់។",
+   "startFrame": 1425,
+   "durationFrames": 461,
+   "speechFrames": 455,
+   "scene": "khmer",
+   "pose": 1,
+   "effect": "snap-zoom"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ទីបួន ការ render ដោយ LibreOffice៖ អាចធ្វើបាន ហើយឥតគិតថ្លៃ។ ល្អសម្រាប់អក្សរ រូបភាព តារាង និង chart ប៉ុន្តែខ្សោយលើ SmartArt ដែលគ្មានរូបបម្រុង effects និង font ដែលបាត់។",
+   "startFrame": 1886,
+   "durationFrames": 450,
+   "speechFrames": 444,
+   "scene": "render",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ទីប្រាំ បើចង់បានភាពដូចដើម ស្ទើរតែឥតខ្ចោះ៖ ប្រើ Microsoft Graph ដែលកំណត់ត្រឹមពីរ MB ហើយ file ត្រូវនៅក្នុង OneDrive ឬ SharePoint ឬប្រើកម្មវិធីពាណិជ្ជកម្ម។",
+   "startFrame": 2336,
+   "durationFrames": 415,
+   "speechFrames": 409,
+   "scene": "fidelity",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ទីប្រាំមួយ SSRF៖ ជាហានិភ័យពិត។ Gotenberg មាន CVE ពីរ ដែលត្រូវបានរាយការណ៍ និងជួសជុល ហើយការស្រាវជ្រាវបានបង្ហាញ SSRF តាម LLM។ ការពារប្រាំបីជាន់ ត្រូវមានតាំងពីថ្ងៃដំបូង។",
+   "startFrame": 2751,
+   "durationFrames": 450,
+   "speechFrames": 444,
+   "scene": "ssrf",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ទីប្រាំពីរ ហានិភ័យ៖ លក្ខខណ្ឌ LFM Open License សំឡេងមានតែភាសាអង់គ្លេស model តូចអាចឆ្លើយខុស ហើយមិនមានលេខ latency ផ្លូវការសម្រាប់ LFM2.5 ទេ។",
+   "startFrame": 3201,
+   "durationFrames": 374,
+   "speechFrames": 368,
+   "scene": "risks",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ទីប្រាំបី អនាគត៖ renderer ទីពីរជាជម្រើសបម្រុង សេវា font និងកញ្ចប់ font ខ្មែរ ជួរការងារ និង cache តាម hash ហើយមុខងារ AI ពន្យល់ស្លាយដោយសំឡេង។",
+   "startFrame": 3575,
+   "durationFrames": 380,
+   "speechFrames": 374,
+   "scene": "future",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ទីប្រាំបួន សំណួរនៅចំហ៖ ការសាកល្បងរបស់យើង បានឆ្លើយខ្លះហើយ ដូចជា PNG ផ្ទាល់ តារាង និងអក្សរខ្មែរលើ Windows។ នៅសល់ GPU memory សម្រាប់ fine-tune និង licence ONLYOFFICE។",
+   "startFrame": 3955,
+   "durationFrames": 445,
+   "speechFrames": 439,
+   "scene": "open",
+   "pose": 2,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "តារាងសេចក្តីសន្និដ្ឋាន៖ បាទ គឺ fine-tune ភាសាអង់គ្លេស និង LibreOffice។ ត្រូវប្រុងប្រយ័ត្ន គឺ SSRF និងភាពដូចដើម។ មិនទាន់ គឺ model ពីសូន្យ និង speech-to-speech ខ្មែរ។",
+   "startFrame": 4400,
+   "durationFrames": 448,
+   "speechFrames": 442,
+   "scene": "example",
+   "pose": 2,
+   "effect": "paper-cutout"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ សេចក្តីសន្និដ្ឋាននេះ ផ្អែកលើប្រភពដែលបានបោះពុម្ព និងការរចនារបស់យើង មិនទាន់ផ្អែកលើលទ្ធផល PoC ពិតទេ។ យើងនឹងធ្វើបច្ចុប្បន្នភាពក្រោយ PoC។",
+   "startFrame": 4848,
+   "durationFrames": 388,
+   "speechFrames": 382,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "ចងចាំ៖ សំឡេងអង់គ្លេស បាទ។ សំឡេងខ្មែរ មិនទាន់។ ស្លាយ បាទ តែមានដែនកំណត់។ ហើយសុវត្ថិភាព ត្រូវរចនាតាំងពីដំបូង។",
+   "startFrame": 5236,
+   "durationFrames": 290,
+   "speechFrames": 284,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "សំណួរ៖ មួយណាមិនអាចធ្វើបានក្នុងរយៈពេលខ្លី? A fine-tune ភាសាអង់គ្លេស។ B speech-to-speech ខ្មែរ។ C ការ render ដោយ LibreOffice។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5526,
+   "durationFrames": 388,
+   "speechFrames": 382,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5914,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 6016,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "ចម្លើយគឺ B។ Model ទាំងនេះមិនទាន់គាំទ្រភាសាខ្មែរ។ ជំពូកទីប្រាំមួយ យើងនឹងមើលថា សព្វថ្ងៃ AI អាចធ្វើអ្វីបានខ្លះសម្រាប់ភាសាខ្មែរ។",
+   "startFrame": 6058,
+   "durationFrames": 339,
+   "speechFrames": 333,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ជំពូកបន្ទាប់ យើងស្វែងយល់ថា ហេតុអ្វី AI និយាយភាសាអង់គ្លេសបានល្អជាងភាសាខ្មែរ។",
+   "startFrame": 6397,
+   "durationFrames": 205,
+   "speechFrames": 199,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

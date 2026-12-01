@@ -1,0 +1,11 @@
+Use $khmer-presenter-video to create my next video.
+
+Video type: [educational explainer / presentation / promotion]
+Title: [provide a title, or derive a clear topic-specific title from the script]
+Topic or product: [topic, plus verified product details if promotional]
+Narration script: [paste the script, or say to write one from verified sources]
+
+Work in D:/My Agent/video-generate/khmer-stats-video.
+Read D:/My Agent/video-generate/VIDEO-METHOD.md first, then AGENTS.md and .agents/skills/khmer-presenter-video/SKILL.md.
+Reuse my approved presenter poses and local cloned Khmer voice, with no shaded box around the person. Verify factual claims and calculations, make clear animated teaching slides, and align them with measured narration and Khmer captions. Save a separate new composition and local outputs; preserve earlier videos. If I provide only a script and video type, use the saved workflow without asking me to restate these preferences.
+Run npm run tools:check first. Use Node (Remotion), FFmpeg and Playwright as described in the skill's references/tools.md. Every video must have my voiceover plus sound design: SFX on visible actions (mouse clicks, pops, whooshes, ticks, chimes) and a soft music bed ducked under speech (references/sound-design.md, audio_qa.py must not FAIL). Use real, licensed images and web captures, and research facts online from primary sources, when they help teaching (references/real-images.md). Plan images per part in image-plan.json so each image supports that part's content and matches its heading and the video title, and pass npm run image:review. Pass the VIDEO-METHOD.md section 10 quality gate before delivery.

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "images/lesson-13-2-appendix-d-cosine-decay/fig-d-2.png",
+    "part": "r01",
+    "purpose": "Shows linear warmup followed by a half-cosine decline; printed 20-step caption is explicitly qualified",
+    "type": "book-excerpt",
+    "source": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+    "pdfPage": 339,
+    "bookPage": 317,
+    "figure": "Figure D.2",
+    "box": "0.19,0.40,0.91,0.60",
+    "width": 1062,
+    "height": 370,
+    "licence": "Copyrighted book: short cited excerpt",
+    "attributionRequired": true,
+    "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure D.2, p. 317",
+    "sha256": "538bc5989eb051a230f6c53dccd0a732e780a75843ae098b8f9841fc1b899126",
+    "retrieved": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-13-2-appendix-d-cosine-decay/hf-cosine-definition.png",
+    "type": "screenshot",
+    "url": "https://huggingface.co/docs/transformers/main_classes/optimizer_schedules",
+    "pageTitle": "Hugging Face \u00b7 Cosine schedule",
+    "part": "r02",
+    "captured": "2026-11-24T06:42:34.611066",
+    "licence": "Official documentation capture",
+    "attributionRequired": false,
+    "presentation": "Original source paragraph reflowed with CSS for legibility; OLMo reduced to its exact warmup-and-linear-decay sentence; wording unchanged",
+    "paddingPixels": 24
+  },
+  {
+    "file": "images/lesson-13-2-appendix-d-cosine-decay/olmo-linear.png",
+    "type": "screenshot",
+    "url": "https://arxiv.org/html/2402.00838v1",
+    "pageTitle": "OLMo \u00b7 Section 3.2 Optimizer",
+    "part": "r03",
+    "captured": "2026-11-24T06:42:36.456825",
+    "licence": "CC BY 4.0",
+    "attributionRequired": true,
+    "presentation": "Exact linear-decay clause excerpted from rendered paragraph and reflowed; typographic line-end hyphenation removed",
+    "paddingPixels": 24
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "id": "lesson-10-2-appendix-a-understanding-tensors",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន A ចុចពីរ៖ Understanding Tensors។ Tensor ជាទម្រង់ទិន្នន័យសំខាន់បំផុតក្នុង PyTorch។ តើវាទាក់ទងនឹង Scalar, Vector និង Matrix យ៉ាងណា?"
+    },
+    {
+      "id": "l02",
+      "scene": "dims",
+      "text": "Tensor ជា Array ច្រើនវិមាត្រ។ Scalar ជា Tensor សូន្យវិមាត្រ, Vector ជាមួយវិមាត្រ, Matrix ជាពីរវិមាត្រ ហើយលើសពីនេះ យើងហៅជា Tensor បីវិមាត្រ ឬច្រើនជាងនេះ។"
+    },
+    {
+      "id": "l03",
+      "scene": "create",
+      "text": "យើងបង្កើត Tensor ដោយ torch.tensor ពី Python List ឬពី NumPy Array។ ប៉ុន្តែប្រយ័ត្ន៖ torch.tensor ចម្លងទិន្នន័យ ចំណែក torch.from_numpy ចែករំលែក Memory ជាមួយ NumPy Array។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ បើយើងប្ដូរតម្លៃដំបូងក្នុង NumPy Array ទៅជា ប្រាំបួនរយកៅសិបប្រាំបួន តើ Tensor មួយណាប្ដូរតាម?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ Tensor ពី from_numpy ប្ដូរទៅជា ប្រាំបួនរយកៅសិបប្រាំបួន ព្រោះវាប្រើ Memory ដដែល។ Tensor ពី torch.tensor នៅដដែល ព្រោះវាជាច្បាប់ចម្លង។"
+    },
+    {
+      "id": "l06",
+      "scene": "dtype",
+      "text": "អំពី Data Type៖ ចំនួនគត់ពី Python ក្លាយជា int ហុកសិបបួន ហើយចំនួនទសភាគក្លាយជា float សាមសិបពីរ។ float សាមសិបពីរ មានភាពជាក់លាក់គ្រប់គ្រាន់សម្រាប់ Deep Learning និងសន្សំ Memory។ យើងប្ដូរ dtype ដោយ Method to។"
+    },
+    {
+      "id": "l07",
+      "scene": "ops",
+      "text": "ប្រតិបត្តិការញឹកញាប់៖ shape ប្រាប់ទំហំ, reshape ឬ view ប្ដូររាង, T បង្វិល Matrix ហើយ matmul ឬសញ្ញា at គុណ Matrix។"
+    },
+    {
+      "id": "l08",
+      "scene": "matmul",
+      "text": "ឧទាហរណ៍ Matrix ពីរគុណបី មានជួរ មួយពីរបី និង បួនប្រាំប្រាំមួយ។ ពេលគុណជាមួយ Transpose របស់វា យើងបាន Matrix ពីរគុណពីរ៖ ដប់បួន សាមសិបពីរ សាមសិបពីរ និងចិតសិបប្រាំពីរ។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Tensor មានវិមាត្រ និង dtype, from_numpy ចែក Memory ហើយ matmul គុណ Matrix។ មេរៀនបន្ទាប់ យើងមើល Model ជា Computation Graph។"
+    }
+  ]
+}

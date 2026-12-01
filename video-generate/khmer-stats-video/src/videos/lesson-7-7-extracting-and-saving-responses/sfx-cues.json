@@ -1,0 +1,204 @@
+{
+  "status": "code-aligned; two cues raised after encoded audio QA (2026-11-23)",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 107,
+      "sfx": "shutter",
+      "note": "Figure7.18 stage-3 roadmap",
+      "gainDb": -14
+    },
+    {
+      "frame": 332,
+      "sfx": "swipe",
+      "note": "Test prompt 1",
+      "gainDb": -16
+    },
+    {
+      "frame": 348,
+      "sfx": "swipe",
+      "note": "Test prompt 2",
+      "gainDb": -16
+    },
+    {
+      "frame": 364,
+      "sfx": "swipe",
+      "note": "Test prompt 3",
+      "gainDb": -16
+    },
+    {
+      "frame": 392,
+      "sfx": "pop",
+      "note": "Generation setting 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 402,
+      "sfx": "pop",
+      "note": "Generation setting 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 412,
+      "sfx": "pop",
+      "note": "Generation setting 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 611,
+      "sfx": "swipe",
+      "note": "Test 1 pair",
+      "gainDb": -16
+    },
+    {
+      "frame": 641,
+      "sfx": "chime-reveal",
+      "note": "Test 1 correct",
+      "gainDb": -15
+    },
+    {
+      "frame": 944,
+      "sfx": "swipe",
+      "note": "Test 3 pair",
+      "gainDb": -16
+    },
+    {
+      "frame": 974,
+      "sfx": "chime-reveal",
+      "note": "Test 3 correct",
+      "gainDb": -15
+    },
+    {
+      "frame": 1505,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1539,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1573,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1629,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1653,
+      "sfx": "swipe",
+      "note": "Test 2 pair",
+      "gainDb": -16
+    },
+    {
+      "frame": 1665,
+      "sfx": "shutter",
+      "note": "Cumulus photo",
+      "gainDb": -8
+    },
+    {
+      "frame": 1691,
+      "sfx": "shutter",
+      "note": "Cumulonimbus photo",
+      "gainDb": -8
+    },
+    {
+      "frame": 1926,
+      "sfx": "notification",
+      "note": "Classification vs open answers",
+      "gainDb": -14
+    },
+    {
+      "frame": 2108,
+      "sfx": "shutter",
+      "note": "MMLU paper page",
+      "gainDb": -14
+    },
+    {
+      "frame": 2110,
+      "sfx": "pop",
+      "note": "Approach card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2242,
+      "sfx": "pop",
+      "note": "Approach card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2372,
+      "sfx": "shutter",
+      "note": "AlpacaEval leaderboard",
+      "gainDb": -14
+    },
+    {
+      "frame": 2374,
+      "sfx": "pop",
+      "note": "Approach card 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 2628,
+      "sfx": "chime-reveal",
+      "note": "LLM-as-judge chosen for next lesson",
+      "gainDb": -15
+    },
+    {
+      "frame": 2966,
+      "sfx": "whoosh-short",
+      "note": "Progress 110 entries",
+      "gainDb": -16
+    },
+    {
+      "frame": 3064,
+      "sfx": "typing",
+      "note": "model_response key typed",
+      "gainDb": -10
+    },
+    {
+      "frame": 3284,
+      "sfx": "pop",
+      "note": "Model file saved",
+      "gainDb": -14
+    },
+    {
+      "frame": 3629,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3647,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3665,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3683,
+      "sfx": "pop",
+      "note": "Recap 4",
+      "gainDb": -15
+    }
+  ]
+}

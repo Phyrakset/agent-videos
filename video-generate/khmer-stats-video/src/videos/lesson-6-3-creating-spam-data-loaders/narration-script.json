@@ -1,0 +1,52 @@
+{
+  "id": "lesson-6-3-creating-spam-data-loaders",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចបី៖ Creating Data Loaders។ បើសារមានចំនួន Token ខុសគ្នា តើយើងដាក់វាចូល Batch តែមួយបានដូចម្តេច?"
+    },
+    {
+      "id": "l02",
+      "scene": "length",
+      "text": "SpamDataset អានឯកសារ CSV ហើយប្រើ GPT-2 Tokenizer បម្លែងសារនីមួយៗទៅជា Token IDs។ ប្រវែងត្រូវរាប់ជា Token។"
+    },
+    {
+      "id": "l03",
+      "scene": "choice",
+      "text": "បើយើងកាត់តាមសារខ្លីបំផុត យើងអាចបាត់ផ្នែកសំខាន់។ សៀវភៅជ្រើស Padding ដើម្បីឲ្យសារខ្លីមានប្រវែងដូចសារវែងបំផុតក្នុង Training Set។"
+    },
+    {
+      "id": "l04",
+      "scene": "pad",
+      "text": "សាកមើលឧទាហរណ៍។ សារមួយមានបី Token ហើយមួយទៀតមានប្រាំ។ យើងបន្ថែម Padding ពីរទៅចុងសារខ្លី។ សៀវភៅប្រើ Token end of text សម្រាប់ Padding។"
+    },
+    {
+      "id": "l05",
+      "scene": "limits",
+      "text": "ក្នុងលំហាត់ពិត ប្រវែងវែងបំផុតក្នុង Training Set គឺមួយរយម្ភៃ Token។ Validation និង Test ប្រើប្រវែងដដែល។ សារវែងជាងនេះត្រូវកាត់ ហើយសារខ្លីជាងនេះត្រូវបន្ថែម Padding។"
+    },
+    {
+      "id": "l06",
+      "scene": "batch",
+      "text": "Dataset ផ្ដល់ Token IDs និង Label សម្រាប់សារនីមួយៗ។ Data Loader ប្រមូលប្រាំបីសារក្នុងមួយ Batch។ Input មានប្រាំបីជួរ មួយរយម្ភៃ Token ក្នុងមួយជួរ ហើយ Label មានប្រាំបី។"
+    },
+    {
+      "id": "l07",
+      "scene": "quiz",
+      "text": "បើ Training Set មានមួយពាន់សែសិបប្រាំសារ ហើយ Batch មួយមានប្រាំបីសារ តើ Data Loader រក្សា Batch ចុងក្រោយដែលមានតែប្រាំសារដែរឬទេ?"
+    },
+    {
+      "id": "l08",
+      "scene": "answer",
+      "text": "ក្នុងសៀវភៅ Training Loader លាយលំដាប់សារ ហើយដក Batch ដែលមិនពេញ។ Validation និង Test មិនលាយលំដាប់ ហើយរក្សា Batch ដែលមិនពេញ ដើម្បីវាស់លើសារទាំងអស់។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Tokenize សារ កំណត់ប្រវែងដូចគ្នា រួចដាក់ Token IDs និង Label ជា Batch។ ឥឡូវ Data Loaders ទាំងបីរួចរាល់សម្រាប់ Model ក្នុងមេរៀនបន្ទាប់។"
+    }
+  ]
+}

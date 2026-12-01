@@ -1,0 +1,15 @@
+{
+  "addition": [
+    5,
+    7,
+    9
+  ],
+  "idealTimeFractions": {
+    "twoGPUs": 0.5,
+    "eightGPUs": 0.125
+  },
+  "updates": 6,
+  "toyTrainAccuracy": 1.0,
+  "toyTestAccuracy": 1.0,
+  "benchmarkExecuted": false
+}

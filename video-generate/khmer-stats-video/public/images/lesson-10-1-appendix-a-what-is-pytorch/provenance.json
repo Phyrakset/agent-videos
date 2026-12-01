@@ -1,0 +1,110 @@
+[
+ {
+  "file": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-repo.png",
+  "type": "screenshot",
+  "url": "https://github.com/pytorch/pytorch",
+  "pageTitle": "GitHub - pytorch/pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration · GitHub",
+  "viewport": [
+   430,
+   560
+  ],
+  "scale": 3.0,
+  "selector": null,
+  "captured": "2026-11-23T02:58:41",
+  "part": "l02",
+  "purpose": "PyTorch is open source: the official GitHub repository"
+ },
+ {
+  "file": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-install-page.png",
+  "type": "screenshot",
+  "url": "https://pytorch.org/get-started/locally/",
+  "pageTitle": "Get Started Locally - PyTorch",
+  "viewport": [
+   1000,
+   1500
+  ],
+  "scale": 1.0,
+  "selector": null,
+  "captured": "2026-11-23T03:00:14",
+  "part": null,
+  "purpose": "full capture; the video uses the selector crop"
+ },
+ {
+  "file": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-install-page-2x.png",
+  "type": "screenshot",
+  "url": "https://pytorch.org/get-started/locally/",
+  "pageTitle": "Get Started Locally - PyTorch",
+  "viewport": [
+   1000,
+   1500
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T03:00:49",
+  "part": null,
+  "purpose": "full capture; the video uses the selector crop"
+ },
+ {
+  "file": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-install-selector.png",
+  "type": "screenshot",
+  "url": "https://pytorch.org/get-started/locally/",
+  "pageTitle": "Get Started Locally - PyTorch",
+  "viewport": [
+   1000,
+   1500
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T03:00:49",
+  "part": "l08",
+  "purpose": "The live install selector on pytorch.org (pip + Python + compute platform -> command)",
+  "derivedFrom": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-install-page-2x.png",
+  "crop": [
+   590,
+   1760,
+   1870,
+   2390
+  ],
+  "sha256": "6b76ee3406dffb6e0facf0f78ce7c404531c9301f0a6ec0d822001051956c59d"
+ },
+ {
+  "file": "images/lesson-10-1-appendix-a-what-is-pytorch/fig-a-1-three-components.png",
+  "part": "l03",
+  "purpose": "PyTorch's three core components: tensor library, autograd, deep learning library",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 274,
+  "bookPage": 252,
+  "figure": "Figure A.1",
+  "box": "0.16,0.215,0.70,0.415",
+  "width": 796,
+  "height": 370,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure A.1, p. 252",
+  "sha256": "1da5224429e4ae46d7b2ff20efa07c1fcb45d14b2cb97c6fa13ff9e5adb74844",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-10-1-appendix-a-what-is-pytorch/fig-a-2-ai-ml-dl.png",
+  "part": "l07",
+  "purpose": "AI contains machine learning, which contains deep learning",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 275,
+  "bookPage": 253,
+  "figure": "Figure A.2",
+  "box": "0.17,0.22,0.605,0.415",
+  "width": 641,
+  "height": 361,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure A.2, p. 253",
+  "sha256": "c727fbd56b47d195becd350874ffea5ee17d8fa2495336c42b25a6a1a49ef44f",
+  "retrieved": "2026-11-23"
+ }
+]

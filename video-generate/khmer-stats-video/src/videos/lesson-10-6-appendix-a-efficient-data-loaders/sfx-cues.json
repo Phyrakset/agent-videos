@@ -1,0 +1,120 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 359,
+      "sfx": "pop",
+      "note": "Toy points",
+      "gainDb": -15
+    },
+    {
+      "frame": 645,
+      "sfx": "swipe",
+      "note": "Figure A.10",
+      "gainDb": -12
+    },
+    {
+      "frame": 783,
+      "sfx": "typing",
+      "note": "ToyDataset code",
+      "gainDb": -4
+    },
+    {
+      "frame": 902,
+      "sfx": "shutter",
+      "note": "Docs: map-style dataset",
+      "gainDb": -10
+    },
+    {
+      "frame": 1009,
+      "sfx": "pop",
+      "note": "Loader setting 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1091,
+      "sfx": "pop",
+      "note": "Loader setting 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1173,
+      "sfx": "pop",
+      "note": "Loader setting 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 1576,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1610,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1644,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1700,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1726,
+      "sfx": "chime-reveal",
+      "note": "Three batches",
+      "gainDb": -13
+    },
+    {
+      "frame": 1960,
+      "sfx": "whoosh-short",
+      "note": "drop_last removes the last batch",
+      "gainDb": -14
+    },
+    {
+      "frame": 2163,
+      "sfx": "swipe",
+      "note": "Figure A.11",
+      "gainDb": -12
+    },
+    {
+      "frame": 2397,
+      "sfx": "whoosh-short",
+      "note": "Workers comparison",
+      "gainDb": -15
+    },
+    {
+      "frame": 2652,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2670,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2688,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

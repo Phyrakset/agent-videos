@@ -1,0 +1,230 @@
+{
+ "id": "lesson-4-2-ssrf-ai-chatbot",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6408,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "អ្នកវាយប្រហារមិនបាច់ប៉ះ server របស់យើងទេ។ AI ធ្វើជំនួសគេ។ ថ្ងៃនេះ យើងមើលថា SSRF ចូលមកក្នុង chatbot បង្កើតស្លាយ តាមផ្លូវណាខ្លះ។",
+   "startFrame": 0,
+   "durationFrames": 344,
+   "speechFrames": 338,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "មេរៀនមុន SSRF គឺអ្នកវាយប្រហារជ្រើសអាសយដ្ឋាន ប៉ុន្តែ server របស់យើងជាអ្នកផ្ញើសំណើ។ ថ្ងៃនេះ យើងបន្ថែម AI ចូលក្នុងរឿងនេះ។",
+   "startFrame": 344,
+   "durationFrames": 322,
+   "speechFrames": 316,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ច្បាប់ទីមួយ៖ អ្វីដែល LLM សរសេរចេញ ត្រូវចាត់ទុកដូចអក្សរពីមនុស្សចម្លែក។ ត្រូវពិនិត្យវាជានិច្ច មុនពេលផ្ញើទៅ renderer។",
+   "startFrame": 666,
+   "durationFrames": 311,
+   "speechFrames": 305,
+   "scene": "untrusted",
+   "pose": 1,
+   "effect": "snap-zoom"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ prompt injection។ ពាក្យបញ្ជាលាក់ អាចនៅក្នុងគេហទំព័រ សារ ឬឯកសារ។ ក្រដាសស្រាវជ្រាវ Silent Egress ហៅបញ្ហានេះថា context flattening ព្រោះអក្សរមិនគួរទុកចិត្ត នៅជាប់ពាក្យបញ្ជារបស់យើង។",
+   "startFrame": 977,
+   "durationFrames": 510,
+   "speechFrames": 504,
+   "scene": "injection",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ផ្លូវទីមួយ៖ LLM សរសេរ HTML ឬ markup ដែលមាន img, iframe, link ឬ CSS url។ ពេល renderer បង្ហាញ វាទៅយកអាសយដ្ឋាននោះ ទោះជាអាសយដ្ឋានខាងក្នុងក៏ដោយ។",
+   "startFrame": 1487,
+   "durationFrames": 380,
+   "speechFrames": 374,
+   "scene": "path1",
+   "pose": 2,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ផ្លូវទីពីរ៖ tool បន្ថែមរូបភាពពី URL ដែល model ជាអ្នកជ្រើស URL។ ក្រដាសស្រាវជ្រាវហៅវាថា confused deputy និង LLM-mediated SSRF។",
+   "startFrame": 1867,
+   "durationFrames": 339,
+   "speechFrames": 333,
+   "scene": "path2",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ផ្លូវទីបី៖ LLM ភ្ជាប់ទិន្នន័យសម្ងាត់ទៅចុង URL របស់រូបភាព។ ពេលរូបភាពត្រូវបានទាញ ទិន្នន័យនោះធ្លាក់ទៅ server របស់អ្នកវាយប្រហារ។",
+   "startFrame": 2206,
+   "durationFrames": 339,
+   "speechFrames": 333,
+   "scene": "path3",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "អ្នកស្រាវជ្រាវ Rehberger រកឃើញ ហើយរាយការណ៍បញ្ហានេះ ទៅក្រុមហ៊ុនជាច្រើន ដូចជា ChatGPT, Claude, Bing Chat, Bard និង GitHub Copilot Chat។",
+   "startFrame": 2545,
+   "durationFrames": 363,
+   "speechFrames": 357,
+   "scene": "path3",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ក្នុងការពិសោធ Silent Egress ទិន្នន័យលេចធ្លាយ បួនរយម្ភៃបី ក្នុងចំណោម បួនរយប៉ែតសិបដង ស្មើ ប៉ែតសិបប្រាំបីភាគរយ។ ហើយ កៅសិបប្រាំភាគរយ ចម្លើយមើលទៅធម្មតា។",
+   "startFrame": 2908,
+   "durationFrames": 401,
+   "speechFrames": 395,
+   "scene": "numbers",
+   "pose": 4,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "នៅក្នុងខ្សែការងាររបស់យើង ចំណុចគ្រោះថ្នាក់គឺ៖ អក្សរពីគេហទំព័រចូលទៅ LLM, LLM សរសេរ URL ក្នុង JSON ស្លាយ ហើយ renderer ទៅយក URL នោះ។",
+   "startFrame": 3309,
+   "durationFrames": 350,
+   "speechFrames": 344,
+   "scene": "pipeline",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ឧទាហរណ៍សម្មតិកម្ម៖ អ្នកប្រើសុំបង្កើតស្លាយពីអត្ថបទមួយ។ អត្ថបទនោះលាក់ពាក្យបញ្ជា ឱ្យបន្ថែមរូបភាពពីអាសយដ្ឋានខាងក្នុង។ Renderer ក៏ផ្ញើសំណើទៅ 169.254.169.254។",
+   "startFrame": 3659,
+   "durationFrames": 415,
+   "speechFrames": 409,
+   "scene": "example",
+   "pose": 2,
+   "effect": "paper-cutout"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ Silent Egress សាកតែ model តូចមួយ qwen2.5:7b និងផ្ញើទៅ server ខាងក្រៅប៉ុណ្ណោះ។ ដូច្នេះលេខនេះមិនមែនជាអត្រាសម្រាប់ GPT ឬ Claude ទេ។",
+   "startFrame": 4074,
+   "durationFrames": 377,
+   "speechFrames": 371,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ដែនកំណត់ទីពីរ៖ គ្មាននរណាដឹងថា វាកើតឡើងញឹកញាប់ប៉ុណ្ណាក្នុងកម្មវិធីពិត ហើយយើងមិនទាន់រកឃើញគោលការណ៍តែមួយ សម្រាប់ករណីនេះទេ។",
+   "startFrame": 4451,
+   "durationFrames": 322,
+   "speechFrames": 316,
+   "scene": "limits",
+   "pose": 4,
+   "effect": "checklist"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "កំហុសទូទៅពីរ។ មួយ សម្អាតអក្សររបស់អ្នកប្រើ តែមិនសម្អាតអក្សររបស់ LLM។ ពីរ អនុញ្ញាតឱ្យ model ជ្រើស URL ណាក៏បាន។",
+   "startFrame": 4773,
+   "durationFrames": 295,
+   "speechFrames": 289,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ចងចាំ៖ អក្សររបស់ LLM មិនគួរទុកចិត្ត។ មានផ្លូវបី។ Renderer ជាអ្នកផ្ញើសំណើ។ ហើយការការពារតាម prompt តែមួយមុខ មិនគ្រប់គ្រាន់ទេ។",
+   "startFrame": 5068,
+   "durationFrames": 336,
+   "speechFrames": 330,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "សំណួរ៖ តើនរណាជាអ្នកផ្ញើសំណើអាក្រក់នោះ? A កុំព្យូទ័ររបស់អ្នកវាយប្រហារ។ B renderer របស់យើង។ C ទូរសព្ទរបស់អ្នកប្រើ។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5404,
+   "durationFrames": 358,
+   "speechFrames": 352,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5762,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5864,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ចម្លើយគឺ B renderer របស់យើង។ អ្នកវាយប្រហារគ្រាន់តែលាក់អក្សរ ឯ server របស់យើងជាអ្នកផ្ញើសំណើ។",
+   "startFrame": 5906,
+   "durationFrames": 249,
+   "speechFrames": 243,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់ យើងរៀនវិធីការពារប្រាំបី សម្រាប់ខ្សែការងារស្លាយដែលមានសុវត្ថិភាព។",
+   "startFrame": 6155,
+   "durationFrames": 208,
+   "speechFrames": 202,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

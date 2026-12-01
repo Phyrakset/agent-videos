@@ -1,0 +1,42 @@
+{
+  "id": "lesson-14-2-appendix-e-preparing-the-dataset",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន E ចុចពីរ៖ Preparing the Dataset។ ដើម្បីសាកល្បង LoRA យើងត្រលប់ទៅកិច្ចការ Spam Classification ពីជំពូកប្រាំមួយ។"
+    },
+    {
+      "id": "l02",
+      "scene": "reuse",
+      "text": "យើងប្រើ Code ដដែលពីជំពូកប្រាំមួយ៖ Download SMS Spam Collection ធ្វើឱ្យ Spam និង Not Spam មានចំនួនស្មើគ្នា ហើយបែងចែកជា Train, Validation និង Test។ Code LoRA ពីមុនជាផ្នែកចុងក្រោយនៃជំពូកប្រាំមួយ ប៉ុន្តែត្រូវបានផ្លាស់មក Appendix ព្រោះជំពូកនោះវែងពេក។"
+    },
+    {
+      "id": "l03",
+      "scene": "length",
+      "text": "SpamDataset Tokenize សារ ហើយ Pad ឱ្យប្រវែងស្មើសារវែងបំផុតក្នុង Training Set ដែលមានមួយរយម្ភៃ Token។ Validation និង Test ប្រើប្រវែងដដែល។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ Batch Size ស្មើប្រាំបី។ តើ Input Batch មួយមាន Shape អ្វី?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ ប្រាំបីគុណមួយរយម្ភៃ៖ សារប្រាំបី ហើយសារនីមួយៗមានមួយរយម្ភៃ Token។ Label Batch មាន Shape ប្រាំបី គឺ Label មួយក្នុងមួយសារ។"
+    },
+    {
+      "id": "l06",
+      "scene": "counts",
+      "text": "សរុបមក មាន Training Batch មួយរយសាមសិប Validation Batch ដប់ប្រាំបួន និង Test Batch សាមសិបប្រាំបី។"
+    },
+    {
+      "id": "l07",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Dataset ដដែលពីជំពូកប្រាំមួយ ប្រវែងមួយរយម្ភៃ Token និង Batch Size ប្រាំបី។ យើងក៏អាចប្រើ LoRA ជាមួយ Instruction Fine-Tuning ក្នុងជំពូកប្រាំពីរដែរ។ មេរៀនបន្ទាប់៖ Initializing the Model។"
+    }
+  ]
+}

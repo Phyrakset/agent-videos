@@ -1,0 +1,190 @@
+[
+ {
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm25-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2.5-Audio-1.5B · Hugging Face",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:01:09"
+ },
+ {
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:02:27"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2.5-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm25-intro.png",
+  "derivedFrom": "lfm25-card.png",
+  "box": [
+   54,
+   1290,
+   1053,
+   1530
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:01:09",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2.5-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm25-voicebench.png",
+  "derivedFrom": "lfm25-card.png",
+  "box": [
+   54,
+   9660,
+   1030,
+   10840
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:01:09",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2.5-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm25-asr.png",
+  "derivedFrom": "lfm25-card.png",
+  "box": [
+   54,
+   10930,
+   1030,
+   11870
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:01:09",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-intro.png",
+  "derivedFrom": "lfm3-card.png",
+  "box": [
+   86,
+   1130,
+   1030,
+   1975
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:02:27",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-limits.png",
+  "derivedFrom": "lfm3-card.png",
+  "box": [
+   86,
+   3290,
+   1030,
+   3890
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:02:27",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-bench.png",
+  "derivedFrom": "lfm3-card.png",
+  "box": [
+   81,
+   8520,
+   1030,
+   9750
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:02:27",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-streaming.png",
+  "derivedFrom": "lfm3-card.png",
+  "box": [
+   81,
+   10030,
+   1030,
+   10505
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:02:27",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-codec.png",
+  "derivedFrom": "lfm3-card.png",
+  "box": [
+   81,
+   11000,
+   1030,
+   11610
+  ],
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:02:27",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm2-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "viewport": [
+   1080,
+   700
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-23T13:15:12",
+  "copiedFrom": "images/lesson-1-1-speech-to-speech-basics/lfm2-card.png"
+ },
+ {
+  "file": "images/lesson-2-2-lfm-audio-generations/lfm3-voicebench-row.png",
+  "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B",
+  "pageTitle": "LiquidAI/LFM3-Audio-2B · Hugging Face",
+  "derivedFrom": "lfm3-card.png",
+  "note": "header row + VoiceBench row of the benchmark table, stitched",
+  "cropScript": "scripts/prepare-avss-l06-crops.py",
+  "captured": "2026-11-24T17:02:27",
+  "added": "2026-11-24T23:35:39",
+  "crop": "crop-stitch",
+  "type": "screenshot"
+ }
+]

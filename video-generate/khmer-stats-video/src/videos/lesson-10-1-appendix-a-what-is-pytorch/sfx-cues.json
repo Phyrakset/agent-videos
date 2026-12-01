@@ -1,0 +1,144 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 318,
+      "sfx": "shutter",
+      "note": "PyTorch GitHub repository",
+      "gainDb": -10
+    },
+    {
+      "frame": 431,
+      "sfx": "whoosh-short",
+      "note": "Popular vs balanced cards",
+      "gainDb": -15
+    },
+    {
+      "frame": 630,
+      "sfx": "pop",
+      "note": "Pillar 1 tensor library",
+      "gainDb": -14
+    },
+    {
+      "frame": 942,
+      "sfx": "pop",
+      "note": "Pillar 2 autograd",
+      "gainDb": -14
+    },
+    {
+      "frame": 1116,
+      "sfx": "pop",
+      "note": "Pillar 3 deep learning library",
+      "gainDb": -14
+    },
+    {
+      "frame": 1176,
+      "sfx": "swipe",
+      "note": "Figure A.1",
+      "gainDb": -12
+    },
+    {
+      "frame": 1537,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1571,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1605,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1661,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1685,
+      "sfx": "chime-reveal",
+      "note": "Autograd answer",
+      "gainDb": -14
+    },
+    {
+      "frame": 1903,
+      "sfx": "pop",
+      "note": "Ring 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2012,
+      "sfx": "pop",
+      "note": "Ring 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2131,
+      "sfx": "pop",
+      "note": "Ring 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 2155,
+      "sfx": "swipe",
+      "note": "Figure A.2",
+      "gainDb": -12
+    },
+    {
+      "frame": 2264,
+      "sfx": "chime-reveal",
+      "note": "LLM badge",
+      "gainDb": -14
+    },
+    {
+      "frame": 2375,
+      "sfx": "shutter",
+      "note": "pytorch.org install selector",
+      "gainDb": -10
+    },
+    {
+      "frame": 2530,
+      "sfx": "typing",
+      "note": "Terminal check lines",
+      "gainDb": -10
+    },
+    {
+      "frame": 2854,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2872,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2890,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 2908,
+      "sfx": "pop",
+      "note": "Recap 4",
+      "gainDb": -15
+    }
+  ]
+}

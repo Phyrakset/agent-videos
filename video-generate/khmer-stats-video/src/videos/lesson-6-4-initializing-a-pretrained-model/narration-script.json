@@ -1,0 +1,42 @@
+{
+  "id": "lesson-6-4-initializing-a-pretrained-model",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចបួន៖ Initializing a Model with Pretrained Weights។ តើ GPT ដែលអាចបន្តប្រយោគបាន អាចឆ្លើយ Spam ឬ Not Spam បានល្អភ្លាមៗទេ?"
+    },
+    {
+      "id": "l02",
+      "scene": "config",
+      "text": "សៀវភៅជ្រើស GPT-2 Small ហើយបង្កើត Model ជាមួយ Configuration ដែលត្រូវនឹង Checkpoint។ Context Length គឺមួយពាន់ម្ភៃបួន Token។ QKV Bias បើក ហើយ Dropout Rate កំណត់ជាសូន្យ។"
+    },
+    {
+      "id": "l03",
+      "scene": "length",
+      "text": "មុន Load យើងពិនិត្យប្រវែង Input។ Data Loader របស់យើងប្រើមួយរយម្ភៃ Token។ វាស្ថិតក្រោម Context Length របស់ Model ដូច្នេះ Batch អាចចូលបាន។"
+    },
+    {
+      "id": "l04",
+      "scene": "load",
+      "text": "យើងយក Pretrained Weights ដូចមេរៀនមុន បញ្ចូលទៅក្នុង GPT Model រួចប្ដូរទៅ Evaluation Mode។ បន្ទាប់មកសាកបន្ត Prompt មួយ ដើម្បីពិនិត្យថាវាបង្កើតអត្ថបទដែលអានបាន។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "សាកទាយ។ បើយើងស្នើឲ្យ GPT ឆ្លើយតែ Yes ឬ No ចំពោះសាររង្វាន់ តើវានឹងឆ្លើយតាមទម្រង់ ឬបន្តអត្ថបទដូច Prompt?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ក្នុងលទ្ធផលរបស់សៀវភៅ GPT ចាប់ផ្ដើមសរសេរសំណួរដដែលម្ដងទៀត។ វាធ្វើ Next-Token Prediction បាន ប៉ុន្តែការបន្តអត្ថបទបាន មិនធានាថាវាធ្វើតាម Instruction នោះទេ។"
+    },
+    {
+      "id": "l07",
+      "scene": "recap",
+      "text": "នេះគឺចំណុចចាប់ផ្តើមសម្រាប់ Fine-Tuning។ យើងបាន Load GPT-2 ហើយពិនិត្យ Generation។ មេរៀនបន្ទាប់នឹងកែ Output Layer ដើម្បីឲ្យវាអាចជ្រើស Class សម្រាប់សារបាន។"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "សោតែមួយមិនគ្រប់គ្រាន់ទេ។ ថ្ងៃនេះ យើងសាងសង់ការការពារប្រាំបីជាន់ សម្រាប់ខ្សែការងារស្លាយ AI ដែលមានសុវត្ថិភាព។",
+    "heading": "One Lock Is Not Enough — We Build Eight",
+    "points": [
+      "Defence in depth"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនពីរមុន យើងឃើញផ្លូវវាយប្រហារពីរ៖ file ធ្វើឱ្យ LibreOffice ទៅយក URL និងអក្សរលាក់ ធ្វើឱ្យ AI ទៅយក URL។ ឥឡូវ យើងបិទផ្លូវទាំងនោះ។",
+    "heading": "Last Two Lessons: Two Attack Paths",
+    "points": [
+      "A file makes LibreOffice fetch",
+      "Text makes the AI fetch"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "d1",
+    "text": "ការពារទីមួយ៖ LLM ឆ្លើយតែជា JSON ដែលមាន title, bullets និងលេខសម្គាល់រូបភាព។ មិនអនុញ្ញាត HTML ឬ URL សេរីទេ។ នេះជាការរចនារបស់យើង។",
+    "heading": "Defence 1 · JSON-Only Output from the LLM",
+    "points": [
+      "Fields: title, bullets, image id",
+      "No raw HTML, no free URLs"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "d2",
+    "text": "ការពារទីពីរ៖ កម្មវិធីទាញរូបភាពមានបញ្ជី host ដែលអនុញ្ញាត។ ពិនិត្យ IP ក្រោយ DNS បិទអាសយដ្ឋានឯកជន និង 169.254 ហើយ OWASP ណែនាំឱ្យបិទការ redirect។",
+    "heading": "Defence 2 · A Careful Image Fetcher",
+    "points": [
+      "Allow-list of hosts · http(s) only",
+      "Resolve DNS, block private + 169.254.x",
+      "No redirects · size and time limits"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "d3",
+    "text": "ការពារទីបី ខ្លាំងបំផុត៖ ដំណើរការ renderer ដោយគ្មានបណ្តាញ។ ឯកសារ Docker និយាយថា network none បង្កើតតែ loopback ប៉ុណ្ណោះ។ គ្មានផ្លូវចេញក្រៅទាល់តែសោះ។",
+    "heading": "Defence 3 · Renderer With No Network",
+    "points": [
+      "docker run --network none",
+      "Only the loopback device exists"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "d4",
+    "text": "ការពារទីបួន៖ sandbox តឹងរ៉ឹង។ មិនប្រើ root, file អានបានតែប៉ុណ្ណោះ, គ្មានពាក្យសម្ងាត់នៅខាងក្នុង និងកំណត់ CPU, memory និងពេលវេលា។",
+    "heading": "Defence 4 · A Tight Sandbox",
+    "points": [
+      "Non-root user · read-only files",
+      "No secrets inside",
+      "CPU, memory and time limits"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "d5",
+    "text": "ការពារទីប្រាំ៖ បិទ macro។ ឯកសារ Gotenberg ព្រមានថា macro ដំណើរការ code ក្នុង container ដូច្នេះបើកតែសម្រាប់ឯកសារដែលទុកចិត្តប៉ុណ្ណោះ។",
+    "heading": "Defence 5 · Macros Off",
+    "points": [
+      "LIBREOFFICE_ENABLE_MACROS: only for trusted documents",
+      "Macros run code inside the container"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "d6",
+    "text": "ការពារទីប្រាំមួយ៖ ប្រើ Gotenberg កំណែ 8.34.0 ឬថ្មីជាង ហើយបើក LIBREOFFICE_DENY_PRIVATE_IPS។ ចំណាំ៖ លំនាំដើមរបស់វាគឺ false ដូច្នេះត្រូវបើកដោយខ្លួនឯង។",
+    "heading": "Defence 6 · Gotenberg Settings",
+    "points": [
+      "Version 8.34.0 or newer",
+      "LIBREOFFICE_DENY_PRIVATE_IPS=true",
+      "Default is false: turn it on"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "d7",
+    "text": "ការពារទីប្រាំពីរ៖ សម្អាត HTML និង Markdown។ Rehberger ណែនាំថា កុំបង្ហាញរូបភាព ឬ link ពី domain មិនគួរទុកចិត្ត ហើយប្រើ Content Security Policy។",
+    "heading": "Defence 7 · Clean HTML and Markdown",
+    "points": [
+      "Do not render images from untrusted domains",
+      "Content Security Policy · output encoding"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "d8",
+    "text": "ការពារទីប្រាំបី៖ កត់ត្រា និងជូនដំណឹងពេលមានការព្យាយាមចេញក្រៅ កំណត់ទំហំ file ដែល upload ហើយលុប file បណ្តោះអាសន្នក្រោយប្រើរួច។",
+    "heading": "Defence 8 · Watch, Limit, Clean Up",
+    "points": [
+      "Log and alert on outbound attempts",
+      "Upload size limits",
+      "Delete temp files after use"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "evidence",
+    "text": "ភស្តុតាងពី Silent Egress៖ ការព្រមានក្នុង system prompt នៅតែលេចធ្លាយ ហុកសិបប្រាំមួយភាគរយ។ ប៉ុន្តែ allow-list និងការពិនិត្យ redirect បិទបានទាំងអស់ គឺសូន្យភាគរយ។",
+    "heading": "Evidence: Prompt Warnings vs Network Checks",
+    "points": [
+      "System prompt: 66.7 % still leaked",
+      "Delimiter tags: 100 % still leaked",
+      "Allow-list, redirect check: 0 %"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "evidence",
+    "text": "ហេតុអ្វី? ព្រោះការពិនិត្យនៅកម្រិតបណ្តាញ ដំណើរការពេល tool ធ្វើការ។ វាមិនពឹងលើការស្តាប់បង្គាប់របស់ model ទេ។",
+    "heading": "Why Network Checks Win",
+    "points": [
+      "Checks run when the tool executes",
+      "They do not depend on the model obeying"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "example",
+    "text": "ឧទាហរណ៍៖ យើងលេងការវាយប្រហារមេរៀនមុនម្តងទៀត។ អក្សរលាក់សុំរូបភាពខាងក្នុង។ JSON មិនអនុញ្ញាត URL សេរី ដូច្នេះត្រូវបញ្ឈប់។ ហើយ renderer គ្មានបណ្តាញ ក៏បញ្ឈប់ម្តងទៀត។",
+    "heading": "Worked Example: Replay the Attack",
+    "points": [
+      "Hidden text asks for an internal image",
+      "D1: no free URL in JSON → stopped",
+      "D3: renderer has no network → stopped"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ ការការពារទាំងនេះ បន្ថែមការងារ និងតម្លៃ។ រូបភាពដែលភ្ជាប់តាម link ក្នុង file អ្នកប្រើនឹងមិនបង្ហាញ ដូច្នេះត្រូវប្រាប់គេឱ្យបញ្ចូលរូបភាពក្នុង file។",
+    "heading": "Limitation · Defences Have a Cost",
+    "points": [
+      "More parts to build and run",
+      "Linked images in user files will not show",
+      "Allow-lists need upkeep"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ Silent Egress សាក allow-list ជាមួយ domain ខាងក្រៅច្បាស់លាស់។ ក្រដាសស្រាវជ្រាវខ្លួនឯងព្រមានថា គេហទំព័រដែលត្រូវគេលួចចូល ឬ open redirect អាចរំលងបាន។",
+    "heading": "Limitation · Allow-Lists Are Not Magic",
+    "points": [
+      "Tested against a clearly outside domain",
+      "Compromised sites, open redirects can slip through",
+      "Test your own setup (Chapter 5)"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅពីរ។ មួយ ពឹងលើការការពារតែមួយជាន់។ ពីរ ភ្លេចពិនិត្យ redirect និងល្បិច DNS ដែលភ្ជាប់ឈ្មោះល្អ ទៅ IP ខាងក្នុង។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "Relying on one layer",
+      "Forgetting redirects and DNS tricks"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ ការពារច្រើនជាន់។ Renderer គ្មានបណ្តាញ។ បើក DENY_PRIVATE_IPS។ ហើយការព្រមានក្នុង prompt តែមួយមុខ មិនគ្រប់គ្រាន់ទេ។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "Many layers, not one",
+      "No network for the renderer",
+      "Turn on DENY_PRIVATE_IPS",
+      "Prompt warnings alone fail"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "quiz",
+    "text": "សំណួរ៖ ការពារណាខ្លាំងបំផុតសម្រាប់ renderer? A ការព្រមានក្នុង prompt។ B គ្មានការចូលបណ្តាញ។ C model ធំជាងមុន។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Strongest Single Defence for the Renderer?",
+    "points": [
+      "A · A warning in the prompt",
+      "B · No network access",
+      "C · A bigger model"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B។ បើគ្មានផ្លូវចេញក្រៅ renderer ក៏មិនអាចផ្ញើសំណើ SSRF បានដែរ។ ឯការព្រមានក្នុង prompt នៅតែលេចធ្លាយ ហុកសិបប្រាំមួយភាគរយ។",
+    "heading": "B · No Network Access",
+    "points": [
+      "No route out = no SSRF from the renderer",
+      "Prompt warning: 66.7 % still leaked"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "next",
+    "text": "ជំពូកបន្ទាប់ យើងរៀបចំគម្រោងសាកល្បងតូចមួយ ដើម្បីភ្ជាប់គ្រប់អ្វីដែលយើងបានរៀន។",
+    "heading": "Next Chapter: Planning a Small Proof of Concept",
+    "points": [
+      "Lesson 5.1"
+    ]
+  }
+]

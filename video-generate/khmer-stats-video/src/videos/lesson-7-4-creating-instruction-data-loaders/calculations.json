@@ -1,0 +1,23 @@
+{
+  "train": {
+    "examples": 935,
+    "batchSize": 8,
+    "fullBatches": 116,
+    "remainder": 7,
+    "deliveredBatches": 116
+  },
+  "validation": {
+    "examples": 55,
+    "batchSize": 8,
+    "fullBatches": 6,
+    "remainder": 7,
+    "deliveredBatches": 7
+  },
+  "test": {
+    "examples": 110,
+    "batchSize": 8,
+    "fullBatches": 13,
+    "remainder": 6,
+    "deliveredBatches": 14
+  }
+}

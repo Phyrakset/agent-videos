@@ -1,0 +1,123 @@
+{
+  "id": "lesson-1-1-ai-guesses-the-next-word",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 3,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើ AI ដូចជា ChatGPT សរសេរចម្លើយមួយទាំងមូលដោយរបៀបណា?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.44,
+          "text": "តើ AI ដូចជា ChatGPT សរសេរចម្លើយមួយទាំងមូលដោយរបៀបណា?"
+        }
+      ],
+      "audio": "audio/lesson-1-1-ai-guesses-the-next-word/s01.wav",
+      "audioHash": "08a8e1ba95a2b5b1ce9a58044eaf28a0c1f3245174a38f470bf0c7ccf423f72b",
+      "durationSeconds": 5.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "គេបង្វឹកគំរូភាសាធំ [LLM] ដូចជា GPT ឱ្យទាយពាក្យបន្ទាប់។ ពេលយើងផ្តល់ឃ្លា «Every effort moves you» វាទាយថាពាក្យអ្វីគួរមកបន្ទាប់។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "គេបង្វឹកគំរូភាសាធំ [LLM] ដូចជា GPT ឱ្យទាយពាក្យបន្ទាប់។"
+        },
+        {
+          "start": 4.16,
+          "end": 8.96,
+          "text": "ពេលយើងផ្តល់ឃ្លា «Every effort moves you» វាទាយថាពាក្យអ្វីគួរមកបន្ទាប់។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-ai-guesses-the-next-word/s02.wav",
+      "audioHash": "412f035120ad2acb1b0877e285193a691fdf00ed704bf4f9f1460fc7bfa2ea7d",
+      "durationSeconds": 9.12,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "វាបន្ថែមពាក្យដែលវាទាយបានទៅចុងឃ្លា។ រួចវាប្រើឃ្លាដែលវែងជាងមុននេះ ដើម្បីទាយពាក្យបន្ទាប់ទៀត។ វាធ្វើបែបនេះម្តងហើយម្តងទៀត រហូតបានជាចម្លើយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.56,
+          "text": "វាបន្ថែមពាក្យដែលវាទាយបានទៅចុងឃ្លា។"
+        },
+        {
+          "start": 2.72,
+          "end": 6.88,
+          "text": "រួចវាប្រើឃ្លាដែលវែងជាងមុននេះ ដើម្បីទាយពាក្យបន្ទាប់ទៀត។"
+        },
+        {
+          "start": 7.04,
+          "end": 10.24,
+          "text": "វាធ្វើបែបនេះម្តងហើយម្តងទៀត រហូតបានជាចម្លើយ។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-ai-guesses-the-next-word/s03.wav",
+      "audioHash": "508380fe35b6f2c147ee3a85756cf22e8b0bfb95f9efb9d7920ceb3a15f6bdaa",
+      "durationSeconds": 10.4,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ពេលហាត់ទាយលើអត្ថបទច្រើន គំរូនេះរៀនពីបរិបទ របៀបរៀបពាក្យ និងទំនាក់ទំនងក្នុងអត្ថបទ។ វាអាចបកប្រែបាន ទោះគេមិនបានបង្វឹកវាជាពិសេសឱ្យបកប្រែក៏ដោយ។ នេះហៅថាសមត្ថភាពលេចឡើង [emergent behavior]។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.28,
+          "text": "ពេលហាត់ទាយលើអត្ថបទច្រើន គំរូនេះរៀនពីបរិបទ របៀបរៀបពាក្យ និងទំនាក់ទំនងក្នុងអត្ថបទ។"
+        },
+        {
+          "start": 5.44,
+          "end": 10.56,
+          "text": "វាអាចបកប្រែបាន ទោះគេមិនបានបង្វឹកវាជាពិសេសឱ្យបកប្រែក៏ដោយ។"
+        },
+        {
+          "start": 10.72,
+          "end": 15.68,
+          "text": "នេះហៅថាសមត្ថភាពលេចឡើង [emergent behavior]។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-ai-guesses-the-next-word/s04.wav",
+      "audioHash": "5350f791df3dd190e49c58e1237891a6f5a3aad3d247963a30f62cb0b09d8dc4",
+      "durationSeconds": 15.84,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "GPT សរសេរដោយទាយពាក្យបន្ទាប់ម្តងហើយម្តងទៀត។ ចុះអ្នកវិញ នឹងដាក់ពាក្យអ្វីបន្ទាប់ពីឃ្លានេះ?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "GPT សរសេរដោយទាយពាក្យបន្ទាប់ម្តងហើយម្តងទៀត។"
+        },
+        {
+          "start": 3.2,
+          "end": 5.28,
+          "text": "ចុះអ្នកវិញ នឹងដាក់ពាក្យអ្វីបន្ទាប់ពីឃ្លានេះ?"
+        }
+      ],
+      "audio": "audio/lesson-1-1-ai-guesses-the-next-word/s05.wav",
+      "audioHash": "d6d0ee5fcf931ce6259ebe0a7542371c623343e0879be138b10a66a236cdca6b",
+      "durationSeconds": 5.44,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 1484,
+  "audio": "audio/lesson-1-1-ai-guesses-the-next-word/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.9786926390419675,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

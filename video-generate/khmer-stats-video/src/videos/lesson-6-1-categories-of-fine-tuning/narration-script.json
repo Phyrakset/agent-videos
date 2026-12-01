@@ -1,0 +1,42 @@
+{
+  "id": "lesson-6-1-categories-of-fine-tuning",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចមួយ៖ Different Categories of Fine-Tuning។ សារដដែល តែហេតុអ្វី Model មួយឆ្លើយត្រឹម Label ខណៈ Model មួយទៀតអាចពន្យល់បាន?"
+    },
+    {
+      "id": "l02",
+      "scene": "base",
+      "text": "យើងចាប់ផ្តើមពី Pretrained Model។ ក្នុង Fine-Tuning យើងបន្តបង្វឹកវាលើឧទាហរណ៍ដែលត្រូវនឹងគោលដៅ។ សាកមើលសារដែលសន្យាថាអ្នកបានឈ្នះរង្វាន់។"
+    },
+    {
+      "id": "l03",
+      "scene": "classify",
+      "text": "ក្នុង Classification Fine-Tuning យើងបង្វឹកលើសារដែលមាន Label។ ពេលទទួលសារថ្មី Model ជ្រើសពី Class ដែលបានកំណត់ ដូចជា Spam ឬ Not Spam។"
+    },
+    {
+      "id": "l04",
+      "scene": "instruct",
+      "text": "ក្នុង Instruction Fine-Tuning យើងបង្វឹកលើ Instruction និងចម្លើយគំរូ។ វាអាចសង្ខេប ពន្យល់ ឬធ្វើកិច្ចការផ្សេងទៀត តាមអ្វីដែល Instruction ស្នើ។"
+    },
+    {
+      "id": "l05",
+      "scene": "quiz",
+      "text": "បើ App ត្រូវការតែ Label Spam ឬ Not Spam ដើម្បីចម្រោះសារ តើ Fine-Tuning ប្រភេទណាត្រូវនឹងគោលដៅនេះ?"
+    },
+    {
+      "id": "l06",
+      "scene": "answer",
+      "text": "ចម្លើយគឺ Classification Fine-Tuning។ វាមានគោលដៅច្បាស់ និងជម្រើសតិច។ ការធ្វើ Model ឯកទេសឲ្យល្អលើកិច្ចការមួយ ជាទូទៅងាយជាងការធ្វើ Model ឲ្យល្អលើកិច្ចការច្រើន។"
+    },
+    {
+      "id": "l07",
+      "scene": "recap",
+      "text": "ចាំពីរផ្លូវនេះ។ Classification ជ្រើស Label ពីបញ្ជីកំណត់។ Instruction បង្កើតចម្លើយតាមសំណើ។ បន្ទាប់ យើងនឹងរៀបចំ Dataset សម្រាប់ Spam Classification។"
+    }
+  ]
+}

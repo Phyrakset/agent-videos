@@ -1,0 +1,15 @@
+---
+description: Use the user-approved live highlighted speech captions for all new video lessons.
+alwaysApply: true
+---
+
+# Live highlighted speech captions
+
+- Apply to the current unfinished video and all future videos, including prepared queued lessons when claimed.
+- Reference: `knowledge/references/live-captions-2026-11-24.png`.
+- Use `<K.Shell live captionBudget={46} />` with the existing `LiveCaption` component.
+- At most two readable Khmer caption lines per page; yellow/gold active word with dark text, bright completed text, dim upcoming words, accent English terms, and page dots.
+- Assemble actual narration first. Check highlighted-word progression, pauses and page turns at early/middle/late points in encoded output.
+- Existing energy/weighted-text timings are estimates, not forced-alignment word timestamps. Do not claim exact boundaries without verification.
+- Preserve Khmer graphemes and original English technical terms. Keep the presenter and teaching panels unobstructed.
+- Preserve completed videos and their compositions; do not bulk change old lessons.

@@ -1,0 +1,213 @@
+{
+  "id": "lesson-1-5-gpt-3-training-data",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "ហេតុអ្វី GPT-3 ត្រូវការអត្ថបទពីប្រភពច្រើន? គេហទំព័រ សៀវភៅ និងសព្វវចនាធិប្បាយ មានប្រធានបទ និងរបៀបសរសេរខុសៗគ្នា។ ទិន្នន័យច្រើន និងចម្រុះ ជួយឱ្យគំរូហាត់រៀនពីរចនាសម្ព័ន្ធភាសា អត្ថន័យ និងបរិបទ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.68,
+          "text": "ហេតុអ្វី GPT-3 ត្រូវការអត្ថបទពីប្រភពច្រើន?"
+        },
+        {
+          "start": 3.84,
+          "end": 9.6,
+          "text": "គេហទំព័រ សៀវភៅ និងសព្វវចនាធិប្បាយ មានប្រធានបទ និងរបៀបសរសេរខុសៗគ្នា។"
+        },
+        {
+          "start": 9.76,
+          "end": 15.84,
+          "text": "ទិន្នន័យច្រើន និងចម្រុះ ជួយឱ្យគំរូហាត់រៀនពីរចនាសម្ព័ន្ធភាសា អត្ថន័យ និងបរិបទ។"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s01.wav",
+      "audioHash": "26e483c13681fbb77ac0793559e9a97d3c876e963faf803a8e90f651aab7fd42",
+      "durationSeconds": 16.0,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "Token ជាឯកតាអត្ថបទដែលគំរូអាន។ វាអាចជាពាក្យពេញ ផ្នែកនៃពាក្យ ឬសញ្ញាវណ្ណយុត្តិ។ លេខក្នុងតារាងរាប់ជា Token។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.56,
+          "text": "Token ជាឯកតាអត្ថបទដែលគំរូអាន។"
+        },
+        {
+          "start": 2.72,
+          "end": 6.08,
+          "text": "វាអាចជាពាក្យពេញ ផ្នែកនៃពាក្យ ឬសញ្ញាវណ្ណយុត្តិ។"
+        },
+        {
+          "start": 6.24,
+          "end": 8.64,
+          "text": "លេខក្នុងតារាងរាប់ជា Token។"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s02.wav",
+      "audioHash": "cc1be4129f19f8bc08f609bdc48c7f825c592070e028369b2fdf8d17f5b2b581",
+      "durationSeconds": 8.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ប្រភពទាំងប្រាំរបស់ GPT-3 គឺ Common Crawl ដែលបានចម្រោះ WebText2 Books1 Books2 និង Wikipedia ជាភាសាអង់គ្លេស។ ទាំងអស់មានប្រហែល បួនរយកៅសិបប្រាំបួនពាន់លាន Token។ Common Crawl ដែលបានចម្រោះ មានប្រហែល បួនរយដប់ពាន់លាន Token តែឯង។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 8.48,
+          "text": "ប្រភពទាំងប្រាំរបស់ GPT-3 គឺ Common Crawl ដែលបានចម្រោះ WebText2 Books1 Books2 និង"
+        },
+        {
+          "start": 8.64,
+          "end": 10.88,
+          "text": "Wikipedia ជាភាសាអង់គ្លេស។"
+        },
+        {
+          "start": 11.04,
+          "end": 14.72,
+          "text": "ទាំងអស់មានប្រហែល បួនរយកៅសិបប្រាំបួនពាន់លាន Token។"
+        },
+        {
+          "start": 14.88,
+          "end": 19.04,
+          "text": "Common Crawl ដែលបានចម្រោះ មានប្រហែល បួនរយដប់ពាន់លាន Token តែឯង។"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s03.wav",
+      "audioHash": "5b1cbc0c0cf975926b15a347fef04d5ca350f2bc8f86c9437e0ecadd5d9ad51f",
+      "durationSeconds": 19.2,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ពេលបង្វឹក គំរូបានឃើញសរុប បីរយពាន់លាន Token។ ក្រុមការងារជ្រើសទិន្នន័យពីប្រភពទាំងប្រាំ ក្នុងសមាមាត្រខុសគ្នា។ ប្រភពខ្លះត្រូវបានប្រើច្រើនដង ហើយប្រភពខ្លះត្រូវបានប្រើតែមួយផ្នែក។ ឧទាហរណ៍ Common Crawl ផ្ដល់ប្រហែល ហុកសិបភាគរយ នៃគំរូបង្វឹក។ ភាគរយនេះសំដៅលើ Training Mix។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "ពេលបង្វឹក គំរូបានឃើញសរុប បីរយពាន់លាន Token។"
+        },
+        {
+          "start": 4.8,
+          "end": 8.96,
+          "text": "ក្រុមការងារជ្រើសទិន្នន័យពីប្រភពទាំងប្រាំ ក្នុងសមាមាត្រខុសគ្នា។"
+        },
+        {
+          "start": 9.12,
+          "end": 12.96,
+          "text": "ប្រភពខ្លះត្រូវបានប្រើច្រើនដង ហើយប្រភពខ្លះត្រូវបានប្រើតែមួយផ្នែក។"
+        },
+        {
+          "start": 13.12,
+          "end": 16.8,
+          "text": "ឧទាហរណ៍ Common Crawl ផ្ដល់ប្រហែល ហុកសិបភាគរយ នៃគំរូបង្វឹក។"
+        },
+        {
+          "start": 16.96,
+          "end": 19.04,
+          "text": "ភាគរយនេះសំដៅលើ Training Mix។"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s04.wav",
+      "audioHash": "9b055d45fb4cdf69a06c6882d55b7cd045f7e57d78a9643a0419527dfa1e3991",
+      "durationSeconds": 19.2,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "Common Crawl ដែលបានចម្រោះ ប្រើទំហំផ្ទុកប្រហែល ប្រាំរយចិតសិប Gigabytes។ សៀវភៅលើក The Pile ជាសំណុំទិន្នន័យសាធារណៈសម្រាប់ប្រៀបធៀប។ សំណុំទិន្នន័យក្រោយៗក៏អាចមានអត្ថបទស្រាវជ្រាវ និងសំណួរអំពីការសរសេរកូដ។ លក្ខខណ្ឌប្រើប្រាស់អាចខុសគ្នាតាមសំណុំទិន្នន័យ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "Common Crawl ដែលបានចម្រោះ ប្រើទំហំផ្ទុកប្រហែល ប្រាំរយចិតសិប Gigabytes។"
+        },
+        {
+          "start": 4.8,
+          "end": 9.12,
+          "text": "សៀវភៅលើក The Pile ជាសំណុំទិន្នន័យសាធារណៈសម្រាប់ប្រៀបធៀប។"
+        },
+        {
+          "start": 9.28,
+          "end": 14.56,
+          "text": "សំណុំទិន្នន័យក្រោយៗក៏អាចមានអត្ថបទស្រាវជ្រាវ និងសំណួរអំពីការសរសេរកូដ។"
+        },
+        {
+          "start": 14.72,
+          "end": 17.44,
+          "text": "លក្ខខណ្ឌប្រើប្រាស់អាចខុសគ្នាតាមសំណុំទិន្នន័យ។"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s05.wav",
+      "audioHash": "57dbf1cc4d209a889cbcd5c91c6b596bcbf4be395a2a46c8fe0c3ccb1e12c6d5",
+      "durationSeconds": 17.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "Pretraining ក្នុងទំហំបែបនេះ ត្រូវការធនធានកុំព្យូទ័រច្រើន។ ក្នុងសៀវភៅ យើងបង្វឹកគំរូតូចមួយដើម្បីសិក្សា រួចផ្ទុក Model Weights ដែលមានស្រាប់ សម្រាប់ Fine-Tuning ពេលក្រោយ។ ដូច្នេះ យើងអាចចាប់ផ្ដើមពី Base Model ហើយប្រើទិន្នន័យតូចជាង សម្រាប់ការងារជាក់លាក់។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.68,
+          "text": "Pretraining ក្នុងទំហំបែបនេះ ត្រូវការធនធានកុំព្យូទ័រច្រើន។"
+        },
+        {
+          "start": 3.84,
+          "end": 10.56,
+          "text": "ក្នុងសៀវភៅ យើងបង្វឹកគំរូតូចមួយដើម្បីសិក្សា រួចផ្ទុក Model Weights ដែលមានស្រាប់ សម្រាប់"
+        },
+        {
+          "start": 10.72,
+          "end": 12.0,
+          "text": "Fine-Tuning ពេលក្រោយ។"
+        },
+        {
+          "start": 12.16,
+          "end": 17.44,
+          "text": "ដូច្នេះ យើងអាចចាប់ផ្ដើមពី Base Model ហើយប្រើទិន្នន័យតូចជាង សម្រាប់ការងារជាក់លាក់។"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s06.wav",
+      "audioHash": "0bd1804a45a1e51520c6b7f5a87bf7367642db727094505a6c928ce998753f73",
+      "durationSeconds": 17.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "សាកឆ្លើយមើល។ តើលេខមួយណាបង្ហាញចំនួន Token ដែល GPT-3 បានឃើញពេលបង្វឹក?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 6.56,
+          "text": "តើលេខមួយណាបង្ហាញចំនួន Token ដែល GPT-3 បានឃើញពេលបង្វឹក?"
+        }
+      ],
+      "audio": "audio/lesson-1-5-gpt-3-training-data/s07.wav",
+      "audioHash": "7e0d1669e547bdd5c311a2c84c3fa16c78456cd98e76db94a982ea0472b0d0f8",
+      "durationSeconds": 6.72,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 3274,
+  "audio": "audio/lesson-1-5-gpt-3-training-data/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 0.4390618142055083,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

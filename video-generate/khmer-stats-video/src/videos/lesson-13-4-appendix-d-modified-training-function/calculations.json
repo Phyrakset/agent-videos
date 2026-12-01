@@ -1,0 +1,28 @@
+{
+  "totalSteps": 135,
+  "warmupSteps": 27,
+  "peakLr": 0.001,
+  "initialLr": 1e-05,
+  "minLr": 1e-05,
+  "midpoint": 0.000505,
+  "notebookValidationGap": 4.846,
+  "printValidationGap": 6.874,
+  "sourceLogTrainFirst6": [
+    10.969,
+    9.337,
+    7.823,
+    6.343,
+    6.083,
+    5.677
+  ],
+  "sourceLogFinal": {
+    "train": 1.312,
+    "validation": 6.158
+  },
+  "firstClippedStep": {
+    "currentNotebook": 27,
+    "print": 28
+  },
+  "note": "Numeric source logs transcribed, not a fresh training run. Arithmetic recomputed independently.",
+  "lrIncrement": 3.6666666666666666e-05
+}

@@ -1,0 +1,55 @@
+[
+ {
+  "file": "images/lesson-1-1-speech-to-speech-basics/lfm2-card.png",
+  "type": "screenshot",
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "viewport": [
+   1080,
+   700
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-23T13:15:12"
+ },
+ {
+  "file": "images/lesson-1-1-speech-to-speech-basics/microphone.jpg",
+  "part": "definition",
+  "purpose": "Shows physical speech input to the S2S system",
+  "width": 3782,
+  "height": 8799,
+  "type": "photo-or-illustration",
+  "source": "Wikimedia Commons",
+  "title": "File:AKG C214 Condenser microphone.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:AKG_C214_Condenser_microphone.jpg",
+  "author": "Lucasbosch",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attributionRequired": true,
+  "description": "Studio photograph of an AKG C214 condenser studio microphone. The image was stitched together from 6 different shots which themselves were focus stacked from 3 images each. The studio lighting was ach",
+  "attribution": "Lucasbosch, CC BY-SA 3.0, via Wikimedia Commons",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/AKG_C214_Condenser_microphone.jpg/1920px-AKG_C214_Condenser_microphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "sha256": "0fe4b87efe6b64f13229c88ef96954645d3a6c0e44cc540b993567cba9874049",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-1-1-speech-to-speech-basics/speaker.jpg",
+  "part": "output",
+  "purpose": "Shows physical spoken audio output, contrasted with text output",
+  "width": 3000,
+  "height": 4226,
+  "type": "photo-or-illustration",
+  "source": "Wikimedia Commons",
+  "title": "File:2016 Kolumna głośnikowa Altus 110.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:2016_Kolumna_g%C5%82o%C5%9Bnikowa_Altus_110.jpg",
+  "author": "Jacek Halicki",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attributionRequired": true,
+  "description": "Hi-Fi loudspeaker ZgB 70-8-61 \"Altus 110\"",
+  "attribution": "Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2016_Kolumna_g%C5%82o%C5%9Bnikowa_Altus_110.jpg/1920px-2016_Kolumna_g%C5%82o%C5%9Bnikowa_Altus_110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "sha256": "11497534e4ef95953a0eabe538c00a9945c7a036c8dfc9693f67f455518c2ad8",
+  "retrieved": "2026-11-23"
+ }
+]

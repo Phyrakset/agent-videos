@@ -1,0 +1,179 @@
+{
+  "videoTitle": "What Is PyTorch?",
+  "slug": "lesson-10-1-appendix-a-what-is-pytorch",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "What Is PyTorch?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Appendix A introduces PyTorch, the library used throughout the book",
+      "narration": "មេរៀន A ចុចមួយ៖ What is PyTorch? Appendix A ណែនាំ PyTorch ដែលជា Library ដែលយើងប្រើពេញសៀវភៅនេះ។ តើ PyTorch ជាអ្វី ហើយហេតុអ្វីបានជាវាពេញនិយម?",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "An Open-Source Deep Learning Library",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "PyTorch is a popular open-source deep learning library, easy for beginners and flexible for experts",
+      "narration": "PyTorch ជា Open-Source Deep Learning Library ដែលពេញនិយមខ្លាំង ជាពិសេសក្នុងការស្រាវជ្រាវ។ វាងាយប្រើសម្រាប់អ្នកចាប់ផ្ដើម តែនៅតែបត់បែនបានសម្រាប់អ្នកជំនាញ។",
+      "visual": "compare",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-repo.png",
+          "kind": "screenshot",
+          "purpose": "The official PyTorch GitHub repository (open source)",
+          "credit": "github.com/pytorch/pytorch",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "PyTorch’s Three Core Components",
+      "items": [
+        "l03",
+        "l04"
+      ],
+      "teachingPoint": "Tensor library (NumPy-like, on GPU), autograd, deep learning library",
+      "narration": "PyTorch មានផ្នែកសំខាន់បី។ ទីមួយ Tensor Library ដែលស្រដៀង NumPy ប៉ុន្តែអាចគណនាលើ GPU ឱ្យលឿនជាងមុន។ ទីពីរ Automatic Differentiation Engine ឬ Autograd ដែលគណនា Gradient ដោយស្វ័យប្រវត្តិ។ ទីបី Deep Learning Library ដែលមាន Module, Loss Function និង Optimizer រួចជាស្រេច។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-1-appendix-a-what-is-pytorch/fig-a-1-three-components.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.1: the three core components",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.1, p. 252",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 5.466666666666667,
+          "showFrom": "l04+244"
+        }
+      ]
+    },
+    {
+      "part": "l05",
+      "partTitle": "Which Component Computes Gradients?",
+      "items": [
+        "l05",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ ផ្នែកមួយណារបស់ PyTorch ដែលគណនា Gradient ពេល Training ដោយយើងមិនចាំបាច់គណនាដោយដៃ?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l06",
+      "partTitle": "Autograd: Automatic Differentiation",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Autograd makes backpropagation easy (lesson A.4)",
+      "narration": "ចម្លើយគឺ Autograd។ វាធ្វើឱ្យ Backpropagation ងាយស្រួល ហើយយើងនឹងឃើញវាធ្វើការ នៅមេរៀន A ចុចបួន។",
+      "visual": "keypoint",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l07",
+      "partTitle": "AI ⊃ Machine Learning ⊃ Deep Learning",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Deep learning is machine learning with many-layer neural networks; LLMs are deep learning",
+      "narration": "តើ Deep Learning ជាអ្វី? AI ជាវិស័យធំ។ Machine Learning ជាផ្នែកមួយនៃ AI ដែលរៀនពីទិន្នន័យ។ ហើយ Deep Learning ជាផ្នែកមួយនៃ Machine Learning ដែលប្រើ Neural Network មានស្រទាប់ច្រើន។ LLM ក៏ជា Deep Learning ដែរ។",
+      "visual": "tree",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-1-appendix-a-what-is-pytorch/fig-a-2-ai-ml-dl.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.2: AI contains machine learning, which contains deep learning",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.2, p. 253",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 3.6333333333333333,
+          "showFrom": "l07+262"
+        }
+      ]
+    },
+    {
+      "part": "l08",
+      "partTitle": "Install PyTorch and Check Your Hardware",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "pip install torch, check torch.__version__, CUDA or MPS",
+      "narration": "ដើម្បីដំឡើង យើងប្រើ pip install torch។ បន្ទាប់មក បោះពុម្ព torch ចុច version ដើម្បីពិនិត្យ ហើយ torch ចុច cuda ចុច is_available ប្រាប់ថាមាន NVIDIA GPU ឬអត់។ នៅលើ Mac ដែលប្រើ Apple Silicon អាចប្រើ MPS។",
+      "visual": "code",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-1-appendix-a-what-is-pytorch/pytorch-install-selector.png",
+          "kind": "screenshot",
+          "purpose": "The live pytorch.org install selector (book Figure A.4 shows the same tool)",
+          "credit": "pytorch.org/get-started/locally",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l09",
+      "partTitle": "PyTorch in One Picture",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Recap; next lesson: tensors",
+      "narration": "សូមចាំ៖ PyTorch មាន Tensor Library, Autograd និង Deep Learning Library។ មេរៀនបន្ទាប់ យើងនឹងស្វែងយល់ពី Tensor។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+[
+ {
+  "file": "images/lesson-1-4-moshi-inner-monologue/moshi-arch.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/html/2410.00037v2#S3.SS4",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T13:56:57"
+ },
+ {
+  "file": "images/lesson-1-4-moshi-inner-monologue/moshi-latency.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/html/2410.00037v2#S5.SS3",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T13:57:43"
+ },
+ {
+  "file": "images/lesson-1-4-moshi-inner-monologue/moshi-quant.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/html/2410.00037v2#S5.SS8",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T13:59:09"
+ },
+ {
+  "file": "images/lesson-1-4-moshi-inner-monologue/moshi-watermark.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/html/2410.00037v2#S6.SS4",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T14:00:41"
+ },
+ {
+  "url": "https://arxiv.org/html/2410.00037v2#S3.SS4",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "file": "images/lesson-1-4-moshi-inner-monologue/rq-transformer-fig3.png",
+  "derivedFrom": "moshi-arch.png",
+  "box": [
+   55,
+   222,
+   485,
+   532
+  ],
+  "cropScript": "scripts/prepare-avss-l04-crops.py",
+  "captured": "2026-11-24T13:56:57",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://arxiv.org/html/2410.00037v2#S5.SS3",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "file": "images/lesson-1-4-moshi-inner-monologue/latency-ablation.png",
+  "derivedFrom": "moshi-latency.png",
+  "box": [
+   55,
+   335,
+   530,
+   475
+  ],
+  "cropScript": "scripts/prepare-avss-l04-crops.py",
+  "captured": "2026-11-24T13:57:43",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://arxiv.org/html/2410.00037v2#S5.SS3",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "file": "images/lesson-1-4-moshi-inner-monologue/latency-discussion.png",
+  "derivedFrom": "moshi-latency.png",
+  "box": [
+   55,
+   520,
+   530,
+   607
+  ],
+  "cropScript": "scripts/prepare-avss-l04-crops.py",
+  "captured": "2026-11-24T13:57:43",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://arxiv.org/html/2410.00037v2#S5.SS8",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "file": "images/lesson-1-4-moshi-inner-monologue/quant-moshi.png",
+  "derivedFrom": "moshi-quant.png",
+  "box": [
+   55,
+   330,
+   530,
+   468
+  ],
+  "cropScript": "scripts/prepare-avss-l04-crops.py",
+  "captured": "2026-11-24T13:59:09",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://arxiv.org/html/2410.00037v2#S6.SS4",
+  "pageTitle": "Moshi: a speech-text foundation model for real-time dialogue",
+  "file": "images/lesson-1-4-moshi-inner-monologue/watermark-table15.png",
+  "derivedFrom": "moshi-watermark.png",
+  "box": [
+   55,
+   490,
+   485,
+   602
+  ],
+  "cropScript": "scripts/prepare-avss-l04-crops.py",
+  "captured": "2026-11-24T14:00:41",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://huggingface.co/kyutai/moshiko-pytorch-bf16",
+  "pageTitle": "kyutai/moshiko-pytorch-bf16 · Hugging Face",
+  "file": "images/lesson-1-4-moshi-inner-monologue/moshiko-card-crop.png",
+  "derivedFrom": "moshiko-card.png",
+  "box": [
+   50,
+   860,
+   770,
+   1420
+  ],
+  "cropScript": "scripts/prepare-avss-l03-crops.py",
+  "captured": "2026-11-24T10:02:01",
+  "added": "2026-11-24T23:35:15",
+  "copiedFrom": "images/lesson-1-3-moshi-training-stages/moshiko-card-crop.png",
+  "crop": "crop",
+  "type": "screenshot"
+ }
+]

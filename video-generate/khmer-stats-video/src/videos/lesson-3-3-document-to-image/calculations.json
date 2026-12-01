@@ -1,0 +1,21 @@
+{
+  "slide_inches": [
+    13.333,
+    7.5
+  ],
+  "dpi": 150,
+  "pixels": [
+    2000,
+    1125
+  ],
+  "measured_png_size": [
+    2000,
+    1125
+  ],
+  "poc_slides": 8,
+  "poc_pngs_via_pdf": 8,
+  "poc_files_direct_png": 1,
+  "graph_conversion_max_MB": 2,
+  "onlyoffice_thumbnail_first_default": true,
+  "pdftoppm_default_dpi": 150
+}

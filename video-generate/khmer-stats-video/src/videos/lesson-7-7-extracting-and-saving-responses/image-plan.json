@@ -1,0 +1,204 @@
+{
+  "videoTitle": "Extracting and Saving Responses",
+  "slug": "lesson-7-7-extracting-and-saving-responses",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Stage 3, Step 7: Extracting Responses",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "The model is fine-tuned; now it answers the test set (stage 3, step 7)",
+      "narration": "មេរៀនប្រាំពីរចុចប្រាំពីរ៖ Extracting and Saving Responses។ Model បាន Fine-Tune រួចហើយ។ ឥឡូវយើងឱ្យវាឆ្លើយ Test Set ហើយរក្សាទុកចម្លើយសម្រាប់វាយតម្លៃ។",
+      "visual": "title",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-7-extracting-and-saving-responses/fig-7-18-stage-3.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure 7.18: stage 3 with steps 7-8 highlighted",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. 7.18, p. 234",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 7.166666666666667,
+          "showFrom": "l01+107"
+        }
+      ]
+    },
+    {
+      "part": "l02",
+      "partTitle": "Generate Answers for the First 3 Test Prompts",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Generate up to 256 new tokens and keep only the Response part",
+      "narration": "ដំបូង យើងមើលឧទាហរណ៍បីដំបូងក្នុង Test Set។ យើងបង្កើតយ៉ាងច្រើនពីររយហាសិបប្រាំមួយ Token ហើយកាត់យកតែ Response ដូចមេរៀនមុន។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l03",
+      "partTitle": "Test 1 and Test 3: Correct Answers",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Answers 1 (simile) and 3 (Jane Austen) are correct",
+      "narration": "សំណួរទីមួយ សុំសរសេរ The car is very fast ជា Simile។ ចម្លើយគំរូគឺ as fast as lightning ចំណែក Model ឆ្លើយ as fast as a bullet ដែលក៏ត្រឹមត្រូវដែរ។ សំណួរទីបី សួររកអ្នកនិពន្ធ Pride and Prejudice ហើយ Model ឆ្លើយ Jane Austen ត្រឹមត្រូវ។",
+      "visual": "compare",
+      "needsImage": false,
+      "whyNoImage": "Dataset vs model answers quoted from the book p. 235-236."
+    },
+    {
+      "part": "l04",
+      "partTitle": "Is \"Cumulus Cloud\" Correct?",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz on answer 2",
+      "narration": "សាកទាយ។ សំណួរទីពីរ សួរថាពពកប្រភេទណា ដែលជាប់ទាក់ទងនឹងព្យុះផ្គររន្ទះ។ Model ឆ្លើយ Cumulus Cloud។ តើចម្លើយនេះត្រឹមត្រូវ ឬគ្រាន់តែជិតត្រូវ?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l05",
+      "partTitle": "Test 2: Close, but Not Exact",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Cumulus is close but not cumulonimbus; open answers are harder to grade than spam labels",
+      "narration": "ចម្លើយ៖ គ្រាន់តែជិតត្រូវ។ ចម្លើយគំរូគឺ Cumulonimbus ប៉ុន្តែ Cumulus អាចវិវត្តទៅជា Cumulonimbus បាន។ ដូច្នេះការវាយតម្លៃ មិនងាយដូចការរាប់ Spam ត្រូវ ឬខុស ក្នុងជំពូកមុនទេ។",
+      "visual": "compare",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-7-extracting-and-saving-responses/cumulus-cloud.jpg",
+          "kind": "photo",
+          "purpose": "What a cumulus cloud looks like: the model's answer",
+          "credit": "Glg, CC BY-SA 2.0 DE, Wikimedia Commons",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-7-7-extracting-and-saving-responses/cumulonimbus-cloud.jpg",
+          "kind": "photo",
+          "purpose": "What a cumulonimbus (thunderstorm) cloud looks like: the correct answer",
+          "credit": "Kingshuk Mondal, CC BY 4.0, Wikimedia Commons",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l06",
+      "partTitle": "How Are Chatbots Evaluated?",
+      "items": [
+        "l06",
+        "l07"
+      ],
+      "teachingPoint": "Three approaches: benchmarks (MMLU), human preference (Chatbot Arena), LLM judge (AlpacaEval); next lesson uses an AlpacaEval-like judge on our own test set",
+      "narration": "ក្នុងការអនុវត្ត គេវាយតម្លៃ Chatbot តាមវិធីច្រើន៖ Benchmark ចម្លើយខ្លី ឬ Multiple Choice ដូចជា MMLU, ការប្រៀបធៀបតាមចំណូលចិត្តមនុស្ស ដូចជា Chatbot Arena និង Benchmark ស្វ័យប្រវត្តិ ដែល LLM មួយទៀតដាក់ពិន្ទុ ដូចជា AlpacaEval។ ក្នុងមេរៀនបន្ទាប់ យើងប្រើវិធីស្រដៀង AlpacaEval គឺឱ្យ LLM មួយទៀតដាក់ពិន្ទុ ប៉ុន្តែប្រើ Test Set ផ្ទាល់ខ្លួនរបស់យើង ជំនួសឱ្យ Benchmark សាធារណៈ។",
+      "visual": "keypoint",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-7-extracting-and-saving-responses/mmlu-arxiv-abstract.png",
+          "kind": "screenshot",
+          "purpose": "The MMLU paper page (benchmark example named in the narration)",
+          "credit": "arxiv.org/abs/2009.03300",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-7-7-extracting-and-saving-responses/alpacaeval-top.png",
+          "kind": "screenshot",
+          "purpose": "AlpacaEval leaderboard: GPT-4 auto-annotator scores responses",
+          "credit": "tatsu-lab.github.io/alpaca_eval",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l08",
+      "partTitle": "Add model_response to All 110 Test Entries",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Responses for all 110 test entries go into a model_response key and a JSON file",
+      "narration": "ដូច្នេះ យើងបង្កើតចម្លើយសម្រាប់ឧទាហរណ៍ទាំងមួយរយដប់ក្នុង Test Set បន្ថែម Key ថ្មីឈ្មោះ model_response ទៅ Dictionary នីមួយៗ ហើយរក្សាទុកជាឯកសារ JSON។",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l09",
+      "partTitle": "Save the Fine-Tuned Model",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "torch.save(state_dict) as gpt2-medium355M-sft.pth to reuse without retraining",
+      "narration": "ចុងក្រោយ យើង Save State Dict របស់ Model ជាឯកសារ gpt2-medium355M-sft.pth ដើម្បីប្រើម្ដងទៀតពេលក្រោយ ដោយមិនចាំបាច់ Train ឡើងវិញ។",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l10",
+      "partTitle": "Responses Saved for Scoring",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Recap; next lesson scores with another LLM",
+      "narration": "សូមចាំ៖ បង្កើតចម្លើយលើ Test Set ទាំងមូល ការវាយតម្លៃ Chatbot ពិបាកជាង Classification ហើយរក្សាទុកទាំងចម្លើយ និង Model។ មេរៀនបន្ទាប់ យើងនឹងឱ្យ LLM មួយទៀតដាក់ពិន្ទុ។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Checklist recap."
+    }
+  ]
+}

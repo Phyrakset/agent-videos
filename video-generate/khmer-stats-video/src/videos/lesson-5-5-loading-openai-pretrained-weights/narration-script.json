@@ -1,0 +1,52 @@
+{
+  "id": "lesson-5-5-loading-openai-pretrained-weights",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំចុចប្រាំ៖ Loading OpenAI Pretrained GPT-2 Weights។ តើយើងអាចឲ្យ GPT ដែលយើងសរសេរ ប្រើ Weights ដែលបាន Train រួចហើយដូចម្ដេច?"
+    },
+    {
+      "id": "l02",
+      "scene": "reuse",
+      "text": "មុននេះយើង Train GPT លើរឿងខ្លី ដើម្បីសិក្សា Training Loop។ ឥឡូវយើងយក Pretrained Weights របស់ OpenAI មកបញ្ចូលក្នុង GPT Model ដែលយើងបានបង្កើត។"
+    },
+    {
+      "id": "l03",
+      "scene": "formats",
+      "text": "Checkpoint ដើមរបស់ OpenAI ប្រើ TensorFlow។ សៀវភៅអាន Tensor ទាំងនោះ រួចផ្គូផ្គងវាទៅ PyTorch។ Notebook ក៏បង្ហាញជម្រើស Weights ដែលបានបម្លែងរួចផងដែរ។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ តើ Configuration ពីការហាត់លើរឿងខ្លី អាចប្រើផ្ទាល់ជាមួយ Checkpoint ដើម ឬត្រូវប្រើ Configuration ដែលត្រូវនឹង GPT-2 ដើម?"
+    },
+    {
+      "id": "l05",
+      "scene": "config",
+      "text": "យើងត្រូវផ្គូផ្គង Configuration ដើម។ GPT-2 Small ប្រើ Context Length មួយពាន់ម្ភៃបួន Token ហើយបើក QKV Bias ដើម្បីទទួល Bias ដែលមានក្នុង Checkpoint។"
+    },
+    {
+      "id": "l06",
+      "scene": "qkv",
+      "text": "Checkpoint រក្សាទុក Query, Key និង Value រួមក្នុង Tensor មួយ។ យើងបំបែកវាជាបីផ្នែក ហើយប្ដូរជួរដេកនិងជួរឈររបស់ Weight មុនបញ្ចូលទៅកន្លែងត្រូវគ្នា។"
+    },
+    {
+      "id": "l07",
+      "scene": "map",
+      "text": "យើងផ្គូផ្គង Token Embedding, Position Embedding, Attention, Feed Forward និង Layer Normalization តាមផ្នែក។ មុនផ្ទេរ Tensor នីមួយៗ យើងពិនិត្យថា Shape ត្រូវគ្នា។"
+    },
+    {
+      "id": "l08",
+      "scene": "test",
+      "text": "បន្ទាប់ពី Load យើងប្ដូរទៅ Evaluation Mode ហើយសាកបង្កើតអត្ថបទពី Prompt មួយ។ លទ្ធផលដែលអានបានជាសញ្ញាដំបូងថាការផ្ទេរដំណើរការ។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "ចាំលំដាប់នេះ៖ ផ្គូផ្គង Configuration ដើម បំបែកនិងផ្គូផ្គង Tensor រួចសាក Generation។ វាអនុញ្ញាតឲ្យយើងចាប់ផ្ដើមពី Model ដែលបាន Pretrain រួច។"
+    }
+  ]
+}

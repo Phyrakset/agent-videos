@@ -1,0 +1,52 @@
+{
+  "id": "lesson-7-5-loading-a-pretrained-llm",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំពីរចុចប្រាំ៖ Loading a Pretrained LLM។ មុន Fine-Tune យើងត្រូវការ Model ដែលបាន Pretrain រួច។ លើកនេះ យើងនឹងជ្រើស GPT-2 ទំហំណា?"
+    },
+    {
+      "id": "l02",
+      "scene": "reuse",
+      "text": "យើងប្រើ Code ដដែលពីមេរៀនប្រាំចុចប្រាំ និងប្រាំមួយចុចបួន៖ Download Weights របស់ OpenAI បង្កើត GPTModel ហើយ Load Weights ចូល រួចដាក់ Model ក្នុង Evaluation Mode។"
+    },
+    {
+      "id": "l03",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ជំពូកមុនប្រើ GPT-2 Small មួយរយម្ភៃបួនលាន Parameter។ ហេតុអ្វីបានជាជំពូកនេះប្ដូរទៅ GPT-2 Medium បីរយហាសិបប្រាំលាន?"
+    },
+    {
+      "id": "l04",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ សម្រាប់ការសាកល្បងក្នុងសៀវភៅនេះ Model មួយរយម្ភៃបួនលាន តូចពេក ដើម្បីទទួលបានលទ្ធផលល្អសមរម្យ ពេល Instruction Fine-Tuning។ ដូច្នេះអ្នកនិពន្ធប្រើ Model ធំជាងនេះ។"
+    },
+    {
+      "id": "l05",
+      "scene": "config",
+      "text": "GPT-2 Medium រក្សា Vocabulary ហាសិបពាន់ពីររយហាសិបប្រាំពីរ និង Context មួយពាន់ម្ភៃបួនដដែល។ ប៉ុន្តែ Embedding Dimension កើនពីប្រាំពីររយហុកសិបប្រាំបី ទៅមួយពាន់ម្ភៃបួន, Layer ពីដប់ពីរ ទៅម្ភៃបួន ហើយ Attention Head ពីដប់ពីរ ទៅដប់ប្រាំមួយ។"
+    },
+    {
+      "id": "l06",
+      "scene": "test",
+      "text": "មុន Fine-Tune យើងសាកល្បងលើ Validation Example ទីមួយ ដែលសុំបំប្លែងប្រយោគ The chef cooks the meal every day ជា Passive។ យើងបង្កើតយ៉ាងច្រើនសាមសិបប្រាំ Token ថ្មី ហើយឈប់ពេលជួប endoftext។"
+    },
+    {
+      "id": "l07",
+      "scene": "isolate",
+      "text": "Function generate ត្រឡប់ Input និង Output រួមគ្នា។ ដើម្បីយកតែចម្លើយ យើងកាត់តួអក្សរចោលប៉ុនប្រវែង Input ពីខាងដើម លុបស្លាក Response ហើយលុបចន្លោះទទេ។"
+    },
+    {
+      "id": "l08",
+      "scene": "result",
+      "text": "លទ្ធផល៖ Model គ្រាន់តែនិយាយប្រយោគដើមឡើងវិញ ហើយចាប់ផ្ដើមសរសេរ Instruction ម្ដងទៀត។ វាមិនទាន់ធ្វើតាមការណែនាំទេ ហើយនេះជាហេតុផលដែលយើងត្រូវ Fine-Tune។"
+    },
+    {
+      "id": "l09",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Load GPT-2 Medium បីរយហាសិបប្រាំលាន Parameter សាកល្បងមុន Fine-Tune ហើយកាត់យកតែ Response។ មេរៀនបន្ទាប់ យើងនឹង Fine-Tune Model លើ Instruction Data។"
+    }
+  ]
+}

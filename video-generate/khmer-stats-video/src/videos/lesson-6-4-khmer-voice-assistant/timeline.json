@@ -1,0 +1,219 @@
+{
+ "id": "lesson-6-4-khmer-voice-assistant",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6210,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "គ្មាន model ណាមួយនិយាយខ្មែរពីដើមដល់ចប់ទេ។ តើយើងនៅតែអាចបង្កើតជំនួយការសំឡេងខ្មែរ ក្នុងខែនេះបានដែរឬទេ? ចម្លើយគឺ បាទ តាមរយៈ cascade។",
+   "startFrame": 0,
+   "durationFrames": 350,
+   "speechFrames": 344,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "រំលឹកមេរៀនទីមួយ៖ cascade ភ្ជាប់បីផ្នែក ASR, LLM និង TTS។ ឯ end-to-end ប្រើ model តែមួយ។ សម្រាប់ខ្មែរ ថ្ងៃនេះ យើងប្រើ cascade។",
+   "startFrame": 350,
+   "durationFrames": 341,
+   "speechFrames": 335,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ជំហានទីមួយ ត្រចៀក៖ ប្រើ model ASR ខ្មែរដែល fine-tune រួច ឬ MMS adapter ខ្មែរ។ កំណត់ភាសាខ្មែរ ហើយវាស់ដោយ CER ដូចមេរៀនមុន។",
+   "startFrame": 691,
+   "durationFrames": 328,
+   "speechFrames": 322,
+   "scene": "ears",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ ខួរក្បាល៖ ជ្រើស LLM ដែល card របស់វាមានភាសាខ្មែរ ដូចជា SeaLLMs, Sailor2, SEA-LION ឬ Qwen3។ ប៉ុន្តែគ្មាន card ណាផ្តល់ពិន្ទុសំណួរចម្លើយខ្មែរទេ ត្រូវសាកល្បងខ្លួនឯង។",
+   "startFrame": 1019,
+   "durationFrames": 467,
+   "speechFrames": 461,
+   "scene": "brain",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "ជំហានទីបី សំឡេង៖ ប្រើ VoxCPM2 ដែលគាំទ្រខ្មែរ។ ចាប់ផ្តើមដោយ zero-shot ហើយបន្ទាប់មក LoRA ជាមួយសំឡេងពីរបីម៉ោង ពីអ្នកនិយាយម្នាក់។",
+   "startFrame": 1486,
+   "durationFrames": 341,
+   "speechFrames": 335,
+   "scene": "voice",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "ជំហានទីបួន កាវភ្ជាប់អត្ថបទ៖ រវាងផ្នែកនីមួយៗ ត្រូវសម្អាតអក្សរ បម្លែងលេខទៅជាពាក្យ និងកាត់ពាក្យខ្មែរនៅពេលចាំបាច់។",
+   "startFrame": 1827,
+   "durationFrames": 300,
+   "speechFrames": 294,
+   "scene": "glue",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ឧទាហរណ៍៖ សំណួរមួយដើរតាមខ្សែការងារ។ សំឡេងចូល ASR ក្លាយជាអក្សរ។ LLM សរសេរចម្លើយខ្មែរ។ TTS អានចម្លើយ។ ពេលវេលានីមួយៗ យើងនឹងវាស់ក្នុង PoC។",
+   "startFrame": 2127,
+   "durationFrames": 363,
+   "speechFrames": 357,
+   "scene": "example",
+   "pose": 2,
+   "effect": "paper-cutout"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំ និយាយត្រង់ពីភាពយឺត៖ ផ្នែកនីមួយៗ បន្ថែមពេលរង់ចាំ។ ក្រដាសស្រាវជ្រាវ KAME វាស់ cascade មួយ បានមធ្យមពីរក្បៀសមួយវិនាទី។ Cascade ខ្មែររបស់យើង មិនទាន់វាស់ទេ។",
+   "startFrame": 2490,
+   "durationFrames": 445,
+   "speechFrames": 439,
+   "scene": "latency",
+   "pose": 1,
+   "effect": "snap-zoom"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំមួយ ផ្លូវកាត់ cloud៖ Azure គាំទ្រ km-KH ទាំងស្តាប់ និងនិយាយ ហើយ Gemini Live API ក៏មានខ្មែរដែរ។ ប៉ុន្តែត្រូវបង់ប្រាក់ ហើយសំឡេងត្រូវផ្ញើចេញពីឧបករណ៍។",
+   "startFrame": 2935,
+   "durationFrames": 431,
+   "speechFrames": 425,
+   "scene": "cloud",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំពីរ អនាគត end-to-end៖ ភាសាជប៉ុនប្រើ ហុកសិបប្រាំបួនពាន់ម៉ោង។ ភាសាថៃ និងវៀតណាម ប្រើប្រយោគសំយោគរាប់សែន។ ដូច្នេះ ត្រូវសាង cascade មុន ហើយរក្សាវាជា baseline។",
+   "startFrame": 3366,
+   "durationFrames": 448,
+   "speechFrames": 442,
+   "scene": "future",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ មិនទាន់មាន benchmark សំណួរចម្លើយខ្មែរ សម្រាប់ LLM ទាំងនេះទេ។ កំហុសពីផ្នែកមួយ ហូរទៅផ្នែកបន្ទាប់ ហើយទឹកដមសំឡេងបាត់ពេលប្តូរជាអក្សរ។",
+   "startFrame": 3814,
+   "durationFrames": 377,
+   "speechFrames": 371,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ដែនកំណត់ទីពីរ៖ licence ខុសគ្នា ដូចជា MMS មិនអាចប្រើពាណិជ្ជកម្ម។ សេវា cloud ត្រូវចំណាយ ហើយសំឡេងអ្នកប្រើចេញទៅក្រៅ។",
+   "startFrame": 4191,
+   "durationFrames": 306,
+   "speechFrames": 300,
+   "scene": "limits",
+   "pose": 4,
+   "effect": "checklist"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "កំហុសទូទៅបី។ មួយ ជ្រើស LLM ដែលមិនគាំទ្រខ្មែរ។ ពីរ រំលងការសម្អាតអក្សរ។ បី សន្យាថាលឿនភ្លាមៗ ដោយមិនបានវាស់។",
+   "startFrame": 4497,
+   "durationFrames": 284,
+   "speechFrames": 278,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "ចងចាំ៖ cascade ខ្មែរ អាចធ្វើបានថ្ងៃនេះ។ ជ្រើស LLM ដែលគាំទ្រខ្មែរ។ ប្រើ VoxCPM2 សម្រាប់សំឡេង។ ហើយវាស់ភាពយឺតជានិច្ច។",
+   "startFrame": 4781,
+   "durationFrames": 311,
+   "speechFrames": 305,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "សំណួរ៖ ថ្ងៃនេះ ជាមួយផ្នែកបើកចំហ យើងអាចសាងអ្វីសម្រាប់ខ្មែរ? A model end-to-end ខ្មែរ។ B cascade ASR, LLM និង TTS។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5092,
+   "durationFrames": 358,
+   "speechFrames": 352,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5450,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5552,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "ចម្លើយគឺ B cascade។ ផ្នែកនីមួយៗមានសម្រាប់ខ្មែររួចហើយ ឯ end-to-end ត្រូវការទិន្នន័យច្រើនជាងនេះឆ្ងាយណាស់។",
+   "startFrame": 5594,
+   "durationFrames": 281,
+   "speechFrames": 275,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "ជំនួយការនេះ ក៏អាចបង្កើតស្លាយជាភាសាខ្មែរបានដែរ។ មេរៀនបន្ទាប់ យើងមើលថា អ្វីខ្លះអាចខូច ហើយជួសជុលយ៉ាងដូចម្តេច។",
+   "startFrame": 5875,
+   "durationFrames": 290,
+   "speechFrames": 284,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

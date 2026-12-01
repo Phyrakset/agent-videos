@@ -1,0 +1,215 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "អ្នកវាយក្នុង chatbot ថា បង្កើតស្លាយប្រាំសន្លឹកអំពីការលក់របស់យើង។ តើមានអ្វីកើតឡើងនៅខាងក្នុង? ថ្ងៃនេះ យើងចាប់ផ្តើមជំពូកទីបី៖ smart slides។",
+    "heading": "Type \"Make Me 5 Slides\" — What Happens Inside?",
+    "points": [
+      "Chat → slides"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "ជំពូកមុនៗ យើងរៀនពី voice AI៖ S2S, Moshi និង LFM2-Audio។ ឥឡូវ យើងមើលផ្នែកទីពីរនៃកម្មវិធីរបស់យើង គឺ AI ដែលបង្កើតស្លាយ។",
+    "heading": "Chapters 1–2 → Chapter 3",
+    "points": [
+      "Voice AI: S2S, Moshi, LFM2-Audio",
+      "Now: an AI that makes slides"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "pipeline",
+    "text": "នេះជាខ្សែការងារទាំងមូល៖ អ្នកប្រើជជែក LLM រៀបផែនការ server បង្កើត file PPTX ឧបករណ៍ render បម្លែងទៅជារូបភាព ហើយរូបបង្ហាញក្នុង chat ជាមួយ file សម្រាប់ download។ នេះជាការរចនារបស់យើង។",
+    "heading": "Step 1 · The Whole Pipeline",
+    "points": [
+      "Chat → LLM plans → server builds PPTX",
+      "→ renderer → images in chat + download"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "json",
+    "text": "ចំណុចសំខាន់៖ LLM សរសេរតែខ្លឹមសារ មិនមែន file ទេ។ វាត្រូវបញ្ចេញ JSON តាម schema តឹងរ៉ឹង មាន title, bullets, ជួរតារាង, ទិន្នន័យ chart និង image id។",
+    "heading": "Step 2 · The LLM Writes Content, Not Files",
+    "points": [
+      "Strict JSON slide schema",
+      "title · bullets · table rows · chart data · image_id"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "json",
+    "text": "នេះជាឧទាហរណ៍របស់យើង៖ ស្លាយមួយជា JSON មាន title និង bullets បី។ មុនបង្កើតស្លាយ code របស់យើងពិនិត្យថា JSON ត្រឹមត្រូវ និងមិនវែងពេក។",
+    "heading": "Our Example: One Slide as JSON",
+    "points": [
+      "{\"title\": \"Sales 2026\", \"bullets\": [...]}",
+      "Our code validates it first"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "pptx",
+    "text": "បន្ទាប់មក code របស់យើងប្រើ python-pptx ដែលជា library Python សម្រាប់បង្កើត file PowerPoint។ ឯកសាររបស់វានិយាយថា វាអាចបង្កើតពី JSON payload ហើយមិនត្រូវការកម្មវិធី PowerPoint ទេ។",
+    "heading": "Step 3 · python-pptx Builds the File",
+    "points": [
+      "Python library for .pptx files",
+      "From a JSON payload",
+      "No PowerPoint needed"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "pptx",
+    "text": "Python-pptx អាចបន្ថែមស្លាយ placeholder រូបភាព text box តារាង រូបរាងផ្សេងៗ និង chart ប្រភេទ column, bar, line និង pie។",
+    "heading": "What python-pptx Can Add",
+    "points": [
+      "Slides, placeholders, images, text boxes",
+      "Tables, auto shapes",
+      "Column, bar, line and pie charts"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "pptx",
+    "text": "ឧទាហរណ៍ Hello World ក្នុងឯកសារ៖ បង្កើត Presentation បន្ថែមស្លាយ ដាក់ title និង subtitle ហើយរក្សាទុកជា test.pptx។ តែប៉ុន្មានបន្ទាត់ប៉ុណ្ណោះ។",
+    "heading": "Hello World in python-pptx",
+    "points": [
+      "Presentation() → add_slide → title.text",
+      "prs.save(\"test.pptx\")"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "template",
+    "text": "ដើម្បីឱ្យស្លាយស្អាត និងស្របតាមម៉ាករបស់ក្រុមហ៊ុន យើងចាប់ផ្តើមពី template PPTX។ LLM គ្រាន់តែបំពេញ placeholder ប៉ុណ្ណោះ។",
+    "heading": "Step 4 · Start from a Company Template",
+    "points": [
+      "Template .pptx with layouts",
+      "LLM only fills placeholders"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "render",
+    "text": "ប៉ុន្តែ python-pptx មិនអាចបង្កើតរូបភាពនៃស្លាយបានទេ វាសរសេរតែ file PPTX។ ដើម្បីបង្ហាញក្នុង chat យើងត្រូវការ renderer ដូចជា LibreOffice ដែលយើងរៀននៅមេរៀនបន្ទាប់។",
+    "heading": "Step 5 · python-pptx Cannot Make Images",
+    "points": [
+      "It writes .pptx files only",
+      "A renderer (LibreOffice) makes the pictures"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "uploads",
+    "text": "អ្នកប្រើក៏អាច upload file DOCX, PPTX ឬ XLSX ផ្ទាល់ខ្លួនដែរ។ File ទាំងនោះ ក៏ឆ្លងកាត់ renderer ដូចគ្នា។",
+    "heading": "Step 6 · Users Upload Files Too",
+    "points": [
+      "DOCX · PPTX · XLSX from users",
+      "Same renderer path"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "security",
+    "text": "ចំណាំសុវត្ថិភាព៖ ព្រួញណាដែល server បើក file ឬទាញយកអ្វីមួយ គឺជាចំណុចហានិភ័យ SSRF។ យើងនឹងរៀនលម្អិតក្នុងជំពូកទីបួន។",
+    "heading": "Step 7 · Security Starts Here",
+    "points": [
+      "Every arrow where the server opens or fetches something",
+      "= a possible SSRF risk (chapter 4)"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "example",
+    "text": "តោះមើលពី JSON ទៅស្លាយ៖ JSON ឆ្លងការពិនិត្យ python-pptx បំពេញ title និង bullets ក្នុង template ហើយស្លាយរួចរាល់សម្រាប់ render។ នេះជាឧទាហរណ៍របស់យើង។",
+    "heading": "Worked Example: JSON → Slide",
+    "points": [
+      "JSON validated",
+      "python-pptx fills the template",
+      "Slide ready to render"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីមួយ៖ python-pptx មិន render ទេ ដូច្នេះយើងត្រូវការកម្មវិធីមួយទៀត ហើយប្រព័ន្ធកាន់តែមានផ្នែកច្រើន។",
+    "heading": "Limitation · No Rendering in python-pptx",
+    "points": [
+      "Needs a separate renderer",
+      "More moving parts"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ LLM អាចសរសេរព័ត៌មានខុស ឬដាក់អក្សរច្រើនពេកក្នុងស្លាយមួយ។ ដូច្នេះត្រូវពិនិត្យប្រវែង និងខ្លឹមសារ។",
+    "heading": "Limitation · The LLM Can Be Wrong",
+    "points": [
+      "Wrong facts",
+      "Too much text per slide → validate length"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីបី៖ chart មានតែប្រភេទដែល python-pptx គាំទ្រ ហើយភាពស្អាតនៃស្លាយ អាស្រ័យលើ template។",
+    "heading": "Limitation · Charts and Design",
+    "points": [
+      "Only supported chart types",
+      "Design quality depends on the template"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅពីរ។ មួយ ឱ្យ LLM សរសេរ HTML ឬផ្លូវ file ដោយផ្ទាល់។ ពីរ មិនពិនិត្យ JSON តាម schema។ ទាំងពីរនាំឱ្យមានកំហុស និងហានិភ័យសុវត្ថិភាព។",
+    "heading": "Two Common Mistakes",
+    "points": [
+      "LLM writes raw HTML or file paths",
+      "No schema validation"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ LLM ទៅ JSON ទៅ python-pptx ទៅ renderer ទៅរូបភាព។ ប្រើ template។ ពិនិត្យ JSON។ ហើយសុវត្ថិភាពចាប់ផ្តើមពីទីនេះ។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "LLM → JSON → python-pptx → renderer → images",
+      "Template-driven",
+      "Validate",
+      "Security starts here"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "quiz",
+    "text": "សំណួរ៖ តើអ្នកណាគួរបង្កើត file PPTX? A LLM ដោយផ្ទាល់។ B code របស់យើង ពី JSON ដែលបានពិនិត្យ។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Who Should Build the PPTX File?",
+    "points": [
+      "A · The LLM, directly",
+      "B · Our code, from validated JSON"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B។ លទ្ធផលរបស់ LLM មិនគួរទុកចិត្តពេញលេញទេ។ ពេល code របស់យើងបង្កើត file ពី JSON ដែលបានពិនិត្យ យើងគ្រប់គ្រងបាន។",
+    "heading": "B · Our Code from Validated JSON",
+    "points": [
+      "LLM output is untrusted",
+      "Code + schema = control"
+    ]
+  },
+  {
+    "id": "l21",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងរៀនពីរបៀបប្រើ LibreOffice ដោយគ្មានអេក្រង់ នៅលើ server ដើម្បីបម្លែង file Office។",
+    "heading": "Next: LibreOffice Headless on a Server",
+    "points": [
+      "Lesson 3.2"
+    ]
+  }
+]

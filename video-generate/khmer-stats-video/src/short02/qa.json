@@ -1,0 +1,8 @@
+{
+  "khmerShaping": true,
+  "mobileSafeAreas": true,
+  "statistics": true,
+  "previewFrames": true,
+  "speechSync": false,
+  "notes": "Inspected six 1080x1920 scene stills plus inference state. Corrected panel/subtitle overlaps. Font shaping visually checked; Khmer pronunciation and device-specific platform overlays remain unreviewed. Narration is absent."
+}

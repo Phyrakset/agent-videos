@@ -1,0 +1,191 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "សំឡេងដែលអ្នកកំពុងស្តាប់ឥឡូវនេះ ជាសំឡេងខ្មែរដែល AI បង្កើត ពីសំឡេងដែលបានអនុញ្ញាត។ តើវាធ្វើយ៉ាងដូចម្តេច? ថ្ងៃនេះ យើងរៀនពី Khmer text-to-speech។",
+    "heading": "The Voice You Hear Now Is Khmer Made by AI. How?",
+    "points": [
+      "Khmer text-to-speech"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន AI ស្តាប់ខ្មែរ ហើយសរសេរជាអក្សរ។ ថ្ងៃនេះ យើងធ្វើផ្ទុយវិញ៖ ពីអក្សរខ្មែរ ទៅជាសំឡេងខ្មែរ។",
+    "heading": "Last Lesson: AI Can Hear Khmer",
+    "points": [
+      "Speech → text, measured with CER",
+      "Today: text → Khmer speech"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "options",
+    "text": "ជំហានទីមួយ ជម្រើសសំឡេងខ្មែរ៖ VoxCPM2 មានខ្មែរក្នុងចំណោមសាមសិបភាសា។ MMS-TTS តូច តែមិនអាចប្រើពាណិជ្ជកម្ម។ Azure មានសំឡេងខ្មែរពីរ ឯ Google Cloud TTS មិនទាន់មានទេ។",
+    "heading": "Step 1 · Khmer Voice Options",
+    "points": [
+      "VoxCPM2: Khmer among 30 languages",
+      "MMS-TTS-khm: small, non-commercial",
+      "Azure: two km-KH voices · Google Cloud TTS: none"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "vox",
+    "text": "ជំហានទីពីរ៖ VoxCPM2 មានប៉ារ៉ាម៉ែត្រពីរពាន់លាន ហើយរៀនពីសំឡេងពហុភាសា ច្រើនជាងពីរលានម៉ោង។ វាបង្កើតសំឡេងគុណភាព សែសិបប្រាំបីគីឡូហឺត។",
+    "heading": "Step 2 · How VoxCPM2 Learned Many Languages",
+    "points": [
+      "2B parameters",
+      "Over 2 million hours of speech",
+      "48 kHz output"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "vox",
+    "text": "ក្នុងការតេស្តផ្ទៃក្នុងរបស់ពួកគេ VoxCPM2 មាន CER ខ្មែរ ពីរក្បៀសសូន្យប្រាំភាគរយ ធៀបនឹង model ផ្សេង ចិតសិបប្រាំភាគរយ។ នេះជាការរាយការណ៍ខ្លួនឯង។",
+    "heading": "Their Own Test: Khmer CER 2.05 %",
+    "points": [
+      "Internal benchmark, scored by Gemini ASR",
+      "Fish S2-Pro on Khmer: 75.15 %",
+      "Self-reported"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "lora",
+    "text": "ជំហានទីបី៖ zero-shot គឺប្រើ model ដើមដោយផ្ទាល់។ LoRA គឺហ្វឹកហាត់ផ្នែកបន្ថែមតូចមួយ។ README និយាយថា អាចប្រើសំឡេងត្រឹមតែប្រាំ ទៅដប់នាទី។",
+    "heading": "Step 3 · Zero-Shot vs Fine-Tuned",
+    "points": [
+      "Zero-shot: use the base model as it is",
+      "LoRA: train a small add-on",
+      "\"as little as 5–10 minutes\" of audio"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "paper",
+    "text": "ជំហានទីបួន៖ ក្រដាសស្រាវជ្រាវមួយ បាន fine-tune VoxCPM2 ជាភាសាខ្មែរ ដោយ LoRA។ ក្រោយសម្អាត ពួកគេមានប្រយោគខ្មែរ បីពាន់ប្រាំពីររយដប់ប្រាំពីរ ស្មើបីក្បៀសបីម៉ោង។",
+    "heading": "Step 4 · A Khmer LoRA Paper: 3.30 Hours",
+    "points": [
+      "3,717 Khmer utterances after cleaning",
+      "3.30 hours of audio"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "paper",
+    "text": "លទ្ធផល៖ ពិន្ទុស្តាប់ MOS ឡើងពីបីក្បៀសប៉ែតសិបប្រាំ ទៅបួនក្បៀសម្ភៃបី។ ការបញ្ចេញសំឡេងក៏ប្រសើរឡើងដែរ។ ការហ្វឹកហាត់ចំណាយប្រហែលពីរម៉ោងកន្លះ លើ GPU មួយ។",
+    "heading": "Result: MOS 3.85 → 4.23",
+    "points": [
+      "+0.38 points, p < 0.001",
+      "Pronunciation 3.78 → 4.07",
+      "10k steps, about 2.6 h on one H200"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "record",
+    "text": "ជំហានទីប្រាំ ការថតសំឡេង៖ Microsoft ណែនាំសំឡេងច្រើនជាងសាមសិបនាទី ឬប្រយោគបីរយ។ ប្រយោគនីមួយៗពីរ ទៅដប់ប្រាំវិនាទី ក្នុងបន្ទប់ស្ងាត់។",
+    "heading": "Step 5 · Recording a Custom Voice",
+    "points": [
+      "More than 30 min of audio or 300 utterances",
+      "2–15 s each, 24 kHz, SNR > 35 dB"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "script",
+    "text": "ជំហានទីប្រាំមួយ ច្បាប់សរសេរអត្ថបទ៖ សរសេរលេខជាពាក្យ ហើយសម្អាតអក្សរខ្មែរជាមុន ឧទាហរណ៍ដោយឧបករណ៍ tha។",
+    "heading": "Step 6 · Script Rules",
+    "points": [
+      "Write numbers as words",
+      "Normalize Khmer text first (e.g. seanghay/tha)"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "ethics",
+    "text": "ជំហានទីប្រាំពីរ សីលធម៌៖ ចម្លងសំឡេងបាន លុះត្រាតែម្ចាស់សំឡេងអនុញ្ញាត។ ឆានែលនេះប្រើសំឡេងដែលបានអនុញ្ញាតតែប៉ុណ្ណោះ។",
+    "heading": "Step 7 · Ethics: Only Authorized Voices",
+    "points": [
+      "Clone a voice only with permission",
+      "This channel uses an authorized voice"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "example",
+    "text": "តោះគណនា៖ បីក្បៀសបីម៉ោង ស្មើមួយម៉ឺនមួយពាន់ប្រាំបីរយប៉ែតសិបវិនាទី ចែកនឹងប្រយោគ បានប្រហែលបីវិនាទីក្នុងមួយប្រយោគ។ ហើយប្រយោគបីរយ គុណប្រាំវិនាទី ប្រហែលម្ភៃប្រាំនាទី។",
+    "heading": "Worked Example: Check the Numbers",
+    "points": [
+      "3.30 h × 3600 = 11,880 s ÷ 3,717 ≈ 3.2 s each",
+      "4.23 − 3.85 = 0.38",
+      "Ours: 300 × ~5 s ≈ 25 minutes"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ ទិន្នន័យខ្មែររបស់ក្រដាសនោះ ជាទិន្នន័យឯកជន។ MOS ជាពិន្ទុស្តាប់ មិនមែនតេស្តពាក្យទេ។ ហើយសំឡេងខ្មែររបស់យើង នៅតែត្រូវការការពិនិត្យដោយមនុស្ស។",
+    "heading": "Limitation · What the Numbers Do Not Tell",
+    "points": [
+      "The paper's Khmer data is private (IDRI, Cambodia)",
+      "MOS is a listening score, not a word test",
+      "Our Khmer voice still needs human review"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅបី។ មួយ ថតក្នុងបន្ទប់មានសំឡេងរំខាន។ ពីរ ដាក់លេខជំនួសពាក្យ។ បី ចម្លងសំឡេងដោយគ្មានការអនុញ្ញាត។",
+    "heading": "Three Common Mistakes",
+    "points": [
+      "Recording in a noisy room",
+      "Feeding digits instead of words",
+      "Cloning without permission"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ VoxCPM2 គាំទ្រខ្មែរ។ LoRA ជាមួយសំឡេងប្រហែលបីម៉ោង ជួយបាន។ ត្រូវការប្រយោគស្អាតបីរយឡើង។ សម្អាតអក្សរ ហើយសុំការអនុញ្ញាត។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "VoxCPM2 lists Khmer",
+      "LoRA with ~3 h of Khmer helped",
+      "300+ clean utterances",
+      "Normalize text · get consent"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "quiz",
+    "text": "សំណួរ៖ ក្រដាសស្រាវជ្រាវ LoRA ប្រើសំឡេងខ្មែរប៉ុន្មាន? A ប្រហែលបីក្បៀសបីម៉ោង។ B ប្រហែលបីរយម៉ោង។ C ប្រហែលបីពាន់ម៉ោង។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "How Much Khmer Audio Did the LoRA Paper Use?",
+    "points": [
+      "A · About 3.3 hours",
+      "B · About 300 hours",
+      "C · About 3,000 hours"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ A ប្រហែលបីក្បៀសបីម៉ោង ពីប្រយោគបីពាន់ប្រាំពីររយដប់ប្រាំពីរ។ ទិន្នន័យតិច តែលទ្ធផលល្អប្រសើរច្បាស់។",
+    "heading": "A · About 3.3 Hours",
+    "points": [
+      "3,717 utterances after cleaning",
+      "Small data, clear gain"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "next",
+    "text": "AI មានត្រចៀក និងសំឡេងហើយ។ មេរៀនបន្ទាប់ យើងភ្ជាប់វាទាំងអស់ ទៅជាជំនួយការសំឡេងខ្មែរពេញលេញ។",
+    "heading": "Next: Building a Khmer Voice Assistant Today",
+    "points": [
+      "Lesson 6.4"
+    ]
+  }
+]

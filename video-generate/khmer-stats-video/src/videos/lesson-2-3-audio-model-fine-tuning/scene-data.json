@@ -1,0 +1,230 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "Model និយាយបានហើយ ប៉ុន្តែវាមិនស្គាល់ផលិតផលរបស់យើងទេ។ តើយើងបង្រៀនវាដោយរបៀបណា? ថ្ងៃនេះ យើងរៀនពី fine-tuning audio model តូចមួយ។",
+    "heading": "The Model Speaks, but Not About Our Product",
+    "points": [
+      "How do we teach it?"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន យើងប្រៀបធៀប LFM2, LFM2.5 និង LFM3 ហើយរៀនអានលេខ benchmark ដោយស្មោះត្រង់។ ថ្ងៃនេះ យើងកែ model ឱ្យសមនឹងការងាររបស់យើង។",
+    "heading": "Last Lesson: Three Generations",
+    "points": [
+      "LFM2 → LFM2.5 → LFM3",
+      "Always name the card"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "what",
+    "text": "Fine-tuning គឺបន្តបង្ហាត់ model ដែលមានស្រាប់ លើទិន្នន័យតូច និងជាក់លាក់។ Full fine-tune កែ weights ទាំងអស់ ឯ LoRA បង្ហាត់តែផ្នែកបន្ថែមតូចមួយ។",
+    "heading": "Step 1 · What Fine-Tuning Is",
+    "points": [
+      "Keep training on a small, focused dataset",
+      "Full fine-tune: all weights · LoRA: small add-on"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "prompt",
+    "text": "មុននឹង fine-tune សូមសាក system prompt សិន។ ការជ្រើសសំឡេង ឬការងារ តាម prompt មិនចំណាយអ្វីទេ។ Fine-tune តែពេល prompt មិនគ្រប់គ្រាន់។",
+    "heading": "Step 2 · Try a System Prompt First",
+    "points": [
+      "Voice and task by prompt: free",
+      "\"Perform TTS. Use the UK female voice.\""
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "data",
+    "text": "ទិន្នន័យត្រូវរៀបជា ChatMessage។ សារនីមួយៗមាន segment អត្ថបទ segment សំឡេង ឬ segment លាយទាំងពីរ។ README ពន្យល់ជំហានបី៖ map ទៅ ChatMessage, ប្រើ ChatMapper និងបង្ហាត់។",
+    "heading": "Step 3 · Data Format: ChatMessage",
+    "points": [
+      "TextSegment · AudioSegment · InterleavedSegment",
+      "Rows → list[ChatMessage] → LFM2AudioChatMapper"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "jenny",
+    "text": "ឧទាហរណ៍ក្នុង repo ប្រើ Jenny TTS dataset៖ system prompt សុំសំឡេងស្ត្រីអៀរឡង់ user ផ្តល់អត្ថបទ ហើយ assistant ជាសំឡេង។ ជួរដែលវែងជាង ពីររយហាសិបប្រាំមួយ tokens ត្រូវរំលង មួយរយហុកសិបបីជួរ។",
+    "heading": "Step 4 · The Repo Example: Jenny TTS",
+    "points": [
+      "system: \"Perform TTS. Use the Irish female voice.\"",
+      "user: transcript · assistant: audio",
+      "rows > 256 tokens skipped (163)"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "commands",
+    "text": "ដំណើរការមានតែពីរ command៖ ទីមួយ preprocess_jenny_tts ដើម្បីរៀបចំទិន្នន័យ ទីពីរ train ដើម្បីបង្ហាត់។",
+    "heading": "Step 5 · Two Commands",
+    "points": [
+      "python examples/preprocess_jenny_tts.py",
+      "python examples/train.py"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "settings",
+    "text": "នេះជា settings លំនាំដើមក្នុង train.py៖ context ពីររយហាសិបប្រាំមួយ, batch ហុកសិបបួន, ប្រាំពាន់ steps, warmup ពីររយហាសិប និង learning rate មួយ គុណដប់ស្វ័យគុណដកបួន។",
+    "heading": "Step 6 · train.py Defaults",
+    "points": [
+      "context 256 · batch 64 · 5000 steps",
+      "warmup 250 · lr 1e-4",
+      "model: LFM2.5-Audio-1.5B"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "settings",
+    "text": "នៅក្នុង trainer ប្រើ optimizer AdamW, learning rate ឡើងបន្តិចម្តងៗ ហើយធ្លាក់តាម cosine, គណនាជា bf16 និងអាចប្រើ GPU ច្រើនជាមួយ DDP។",
+    "heading": "Inside the Trainer",
+    "points": [
+      "AdamW (0.9, 0.95), weight decay 0.1",
+      "Warmup + cosine schedule",
+      "bf16 · multi-GPU (DDP)"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "full",
+    "text": "ចំណុចសំខាន់៖ trainer ផ្លូវការនេះ ជា full fine-tune គឺកែ weights ទាំងអស់។ វាមិនមាន LoRA ទេ។",
+    "heading": "Step 7 · It Is a Full Fine-Tune",
+    "points": [
+      "All weights are trained",
+      "No LoRA in the official trainer"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "community",
+    "text": "ឧទាហរណ៍ពិតមួយពីសហគមន៍ មិនមែនពី Liquid AI ទេ៖ គេប្រើឧទាហរណ៍ បីពាន់សម្រាប់បង្ហាត់ និងបួនរយសម្រាប់វាយតម្លៃ លើ GPU RTX 4090 ពីរ ប្រហែលម្ភៃមួយនាទី ជាមួយ trainer ផ្លូវការ។",
+    "heading": "Step 8 · A Real Example (Community, Not Official)",
+    "points": [
+      "3,000 train + 400 eval examples",
+      "2× RTX 4090 · ~21 minutes",
+      "Official liquid_audio Trainer, full fine-tune"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "community",
+    "text": "លទ្ធផល៖ ប្រហែលកៅសិបប្រាំពីរភាគរយ លើថ្នាក់ទាំងប្រាំ ក្នុង eval set របស់អ្នកនិពន្ធផ្ទាល់។ នេះបង្ហាញថា fine-tune តូចមួយ អាចធ្វើបាន ក្នុងពេលខ្លី។",
+    "heading": "Result: ~97 % on Its Own Eval",
+    "points": [
+      "Overall ~97 % across 5 classes",
+      "Measured on the author's own eval set"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "khmer",
+    "text": "ប៉ុន្តែការបង្រៀនភាសាថ្មី ដូចជាខ្មែរ ជាគម្រោងធំ។ វាត្រូវការទិន្នន័យច្រើនជាងនេះឆ្ងាយ ហើយត្រូវពិនិត្យ tokenizer, encoder និង codec ជាមុនសិន។ យើងនឹងរៀនរឿងនេះក្នុងជំពូកទីប្រាំមួយ។",
+    "heading": "Step 9 · A New Language Is a Big Project",
+    "points": [
+      "Khmer: far more data needed",
+      "Check tokenizer, encoder and codec first"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "example",
+    "text": "តោះគណនាពិនិត្យ card។ ប្រាំពីររយ steps គុណ batch ប្រាំបី ស្មើ ប្រាំពាន់ប្រាំមួយរយ ឧទាហរណ៍។ ចែកនឹងបីពាន់ ប្រហែល មួយក្បៀសប្រាំបួនជុំ ប៉ុន្តែ card សរសេរថា ប្រហែលបីក្បៀសប្រាំ epochs។ លេខនេះមិនស៊ីគ្នាទេ។",
+    "heading": "Worked Example: Check the Card's Math",
+    "points": [
+      "700 steps × 8 = 5,600 examples seen",
+      "5,600 ÷ 3,000 ≈ 1.9 passes",
+      "Card says \"~3.5 epochs\" → inconsistent"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីមួយ៖ ឯកសារមិនបានប្រាប់ថា ត្រូវការ GPU memory ប៉ុន្មានទេ។ ហើយ full fine-tune ត្រូវការ memory ច្រើនជាង LoRA។",
+    "heading": "Limitation · Memory Needs Not Documented",
+    "points": [
+      "GPU memory for training: not stated",
+      "Full fine-tune needs more memory than LoRA"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ ក្នុងឧទាហរណ៍សហគមន៍ សំឡេងបង្ហាត់ទាំងអស់ ជាសំឡេងសំយោគ ហើយមិនទាន់សាកលើសំឡេងមនុស្សពិត។ វាជាភាសាអង់គ្លេសតែប៉ុណ្ណោះ។",
+    "heading": "Limitation · Synthetic, English-Only Result",
+    "points": [
+      "All training audio synthetic (Kokoro)",
+      "Real human speech untested · English only"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីបី៖ settings អាចត្រូវកែសម្រាប់ទិន្នន័យរបស់យើង ហើយ model ដែល fine-tune ទទួលអាជ្ញាប័ណ្ណ LFM Open License ពី model ដើម។",
+    "heading": "Limitation · Tuning and License",
+    "points": [
+      "Hyper-parameters may need tuning",
+      "License inherited: LFM Open License v1.0"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅបី។ មួយ fine-tune មុនសាក prompt។ ពីរ ដាក់ឧទាហរណ៍វែងពេក ដែលត្រូវរំលង។ បី ជឿលើលេខវាយតម្លៃតែមួយ ដោយមិនពិនិត្យ។",
+    "heading": "Three Common Mistakes",
+    "points": [
+      "Fine-tuning before trying prompts",
+      "Examples longer than 256 tokens (skipped)",
+      "Trusting one eval number"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ សាក prompt មុន។ ទិន្នន័យជា ChatMessage។ Command ពីរ។ Full fine-tune។ ឧទាហរណ៍ម្ភៃមួយនាទី។ ហើយភាសាខ្មែរជាគម្រោងធំ។",
+    "heading": "Six Ideas to Remember",
+    "points": [
+      "Prompt first",
+      "ChatMessage data",
+      "Two commands",
+      "Full fine-tune",
+      "21-minute example",
+      "Khmer = big project"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "quiz",
+    "text": "សំណួរ៖ តើ trainer ផ្លូវការរបស់ liquid-audio ប្រើ LoRA ឬទេ? A ប្រើ។ B មិនប្រើទេ វាជា full fine-tune។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Does the Official Trainer Use LoRA?",
+    "points": [
+      "A · Yes",
+      "B · No, full fine-tune"
+    ]
+  },
+  {
+    "id": "l21",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B។ Trainer ផ្លូវការ បង្ហាត់ weights ទាំងអស់ ដូច្នេះវាត្រូវការ memory ច្រើនជាង LoRA។",
+    "heading": "B · Full Fine-Tune",
+    "points": [
+      "All weights are trained",
+      "More memory than LoRA"
+    ]
+  },
+  {
+    "id": "l22",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងចូលជំពូកទីបី៖ chatbot AI បង្កើតស្លាយ PowerPoint ដោយរបៀបណា។",
+    "heading": "Next: How an AI Chatbot Makes Slides",
+    "points": [
+      "Chapter 3 · Smart slides"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "file": "images/lesson-14-2-appendix-e-preparing-the-dataset/listing-e1.png",
+    "type": "book-excerpt",
+    "source": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+    "pdfPage": 346,
+    "bookPage": 324,
+    "figure": "Listing E.1",
+    "box": "0.10,0.40,0.90,0.96",
+    "width": 1180,
+    "height": 1036,
+    "licence": "Copyrighted book: short cited excerpt",
+    "attributionRequired": true,
+    "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Listing E.1, p. 324",
+    "sha256": "a02a6673bf6218d8b37ba0e4e7911fbd31ad8f662cfb40792f2cec56bd7fd94b",
+    "retrieved": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-14-2-appendix-e-preparing-the-dataset/listing-e2-e3.png",
+    "type": "book-excerpt",
+    "source": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+    "pdfPage": 347,
+    "bookPage": 325,
+    "figure": "Listings E.2 & E.3",
+    "box": "0.10,0.11,0.90,0.88",
+    "width": 1180,
+    "height": 1424,
+    "licence": "Copyrighted book: short cited excerpt",
+    "attributionRequired": true,
+    "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Listings E.2 & E.3, p. 325",
+    "sha256": "a1323c7e3e2eed6e57b1bd6794f06640147f032f2ed25bfd07d98e16a9a3db74",
+    "retrieved": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-14-2-appendix-e-preparing-the-dataset/pytorch-dataloader.png",
+    "type": "screenshot",
+    "url": "https://pytorch.org/docs/stable/data.html",
+    "pageTitle": "PyTorch · torch.utils.data.DataLoader",
+    "captureMethod": "Playwright capture of official documentation signature, parameters, and description; unchanged wording",
+    "rightsBasis": "Official documentation excerpt with source credit; PyTorch BSD-style licence",
+    "licenceUrl": "https://github.com/pytorch/pytorch/blob/main/LICENSE",
+    "date": "2026-11-24"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "presenter": {
+    "sheet": "public/presenter/presenter-poses-v2.png",
+    "sheetSHA256": "87ef9f2ddb732ca32cc1819e57d9cb1677902d639d8cd0a8d5b520a0780853b2",
+    "columns": 3,
+    "rows": 2,
+    "poses": [
+      "curious",
+      "explaining",
+      "pointing-right",
+      "pointing-left",
+      "thoughtful",
+      "welcoming"
+    ],
+    "backgroundCard": false,
+    "shadow": false,
+    "lipSyncRequired": false
+  },
+  "voiceProfile": "private/voice/profile.json",
+  "mix": {
+    "voiceTargetRMSDBFS": -20,
+    "voicePeakLimitDBFS": -1.5,
+    "normalization": "common linear gain; no pitch or speed change",
+    "musicVolume": 0.07,
+    "phrasePauseSeconds": 0.16,
+    "audioSampleRate": 48000,
+    "finalAACEncodeCount": 1
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": "measured narration"
+  },
+  "factualQA": {
+    "authoritativeSources": true,
+    "independentCalculations": true,
+    "labelIllustrativeData": true,
+    "alignSpokenVisualCaptionValues": true
+  },
+  "skill": ".agents/skills/khmer-presenter-video/SKILL.md"
+}

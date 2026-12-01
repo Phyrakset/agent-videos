@@ -1,0 +1,241 @@
+{
+ "id": "lesson-5-1-planning-poc",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 6277,
+ "draft": true,
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "យើងមានពេលពីរសប្តាហ៍ ដើម្បីបង្ហាញថាគម្រោងនេះអាចធ្វើបាន។ តើត្រូវសាកល្បងអ្វីខ្លះឱ្យច្បាស់? ថ្ងៃនេះ យើងរៀបចំផែនការ PoC តូចមួយ។",
+   "startFrame": 0,
+   "durationFrames": 333,
+   "speechFrames": 327,
+   "scene": "title",
+   "pose": 0,
+   "effect": "studio-reveal"
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "ជំពូកមួយដល់បួន យើងរៀនពី model សំឡេង ខ្សែការងារស្លាយ ការ render និងសុវត្ថិភាព។ ឥឡូវ ដល់ពេលសាកល្បងពិតប្រាកដហើយ។",
+   "startFrame": 333,
+   "durationFrames": 298,
+   "speechFrames": 292,
+   "scene": "recap",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ជំហានទីមួយ គោលដៅ៖ បង្ហាញថាអាចធ្វើបាន ក្នុងរយៈពេលប្រហែលមួយទៅពីរសប្តាហ៍ មិនមែនបង្កើតផលិតផលពេញលេញទេ។ នេះជាផែនការរបស់យើង។",
+   "startFrame": 631,
+   "durationFrames": 320,
+   "speechFrames": 314,
+   "scene": "goal",
+   "pose": 1,
+   "effect": "snap-zoom"
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ជំហានទីពីរ ផ្លូវសំឡេង។ ដំឡើង liquid-audio ហើយដំណើរការ demo របស់ LFM2.5-Audio នៅលើ GPU មួយ ដូចដែល README បង្ហាញ។",
+   "startFrame": 951,
+   "durationFrames": 303,
+   "speechFrames": 297,
+   "scene": "speech",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "បន្ទាប់មក វាស់លើឃ្លីបរបស់យើងម្ភៃ៖ ពេលវេលារហូតដល់សំឡេងដំបូង អត្រាពាក្យខុស WER និងគុណភាពសំឡេងពីមួយដល់ប្រាំ ដោយអ្នកស្តាប់បីនាក់។",
+   "startFrame": 1254,
+   "durationFrames": 341,
+   "speechFrames": 335,
+   "scene": "speech",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "សាក fine-tune តូចមួយ ដោយ script train.py ក្នុង examples លើ dataset ស្អាត ហើយប្រៀបធៀបលទ្ធផល មុន និងក្រោយ។",
+   "startFrame": 1595,
+   "durationFrames": 284,
+   "speechFrames": 278,
+   "scene": "speech",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "សំខាន់៖ ត្រូវមាន baseline គឺ cascade Whisper, LLM និង TTS វាស់លើឃ្លីបដដែល។ ហើយកត់ត្រា GPU memory ពេលវេលា និង licence។",
+   "startFrame": 1879,
+   "durationFrames": 320,
+   "speechFrames": 314,
+   "scene": "speech",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ជំហានទីបី ផ្លូវស្លាយ៖ LLM ទៅ JSON ទៅ python-pptx បន្ទាប់មក renderer ក្នុង Docker គ្មានបណ្តាញ មាន font ខ្មែរ ហើយ PDF ទៅ PNG បង្ហាញលើគេហទំព័រ។ យើងបានសាកផ្នែកមួយរួចហើយ។",
+   "startFrame": 2199,
+   "durationFrames": 450,
+   "speechFrames": 444,
+   "scene": "slides",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ជំហានទីបួន សាកលើស្លាយពិតដប់ ហើយដាក់ពិន្ទុតាមលក្ខណៈនីមួយៗ៖ ល្អ បញ្ហាតូច ឬខូច។ ការសាកល្បងដំបូងរបស់យើង បានឃើញភាពខុសគ្នាខ្លះហើយ។",
+   "startFrame": 2649,
+   "durationFrames": 339,
+   "speechFrames": 333,
+   "scene": "fidelity",
+   "pose": 2,
+   "effect": "b-roll-overlay"
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំ វាស់ពេលវេលា៖ soffice ចាប់ផ្តើមថ្មី ធៀបនឹង unoserver ដែលបើកជានិច្ច។ ក្នុងការសាកល្បងរបស់យើង លើកដំបូង ចិតសិបប្រាំមួយវិនាទី លើកទីពីរ ដប់ពីរវិនាទី។",
+   "startFrame": 2988,
+   "durationFrames": 423,
+   "speechFrames": 417,
+   "scene": "timing",
+   "pose": 3,
+   "effect": "zoom-portal"
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំមួយ តេស្តសុវត្ថិភាពបី៖ prompt សុំរូបភាពខាងក្នុង គេហទំព័រលាក់ពាក្យបញ្ជា និង file ដែលភ្ជាប់រូបភាពខាងក្រៅ។ ជាប់ លុះត្រាតែគ្មានសំណើចេញក្រៅទាល់តែសោះ។",
+   "startFrame": 3411,
+   "durationFrames": 426,
+   "speechFrames": 420,
+   "scene": "security",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "ជំហានទីប្រាំពីរ របាយការណ៍ស្មោះត្រង់៖ អ្វីដំណើរការ អ្វីខូច តម្លៃ ហានិភ័យ និងជំហានបន្ទាប់។",
+   "startFrame": 3837,
+   "durationFrames": 240,
+   "speechFrames": 234,
+   "scene": "report",
+   "pose": 3,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ឧទាហរណ៍៖ តារាងវាស់វែងនេះ ជាគំរូទទេ។ តម្លៃនឹងបានមកពី PoC ពិត ដោយប្រៀបធៀប LFM2.5-Audio ជាមួយ cascade។",
+   "startFrame": 4077,
+   "durationFrames": 270,
+   "speechFrames": 264,
+   "scene": "example",
+   "pose": 2,
+   "effect": "paper-cutout"
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "ដែនកំណត់៖ ឃ្លីបម្ភៃ និងស្លាយដប់ បង្ហាញតែទិសដៅ មិនមែនភស្តុតាងពេញលេញទេ។ លទ្ធផលអាស្រ័យលើ hardware និងកំណែ ហើយផែនការនេះជាការរចនារបស់យើង។",
+   "startFrame": 4347,
+   "durationFrames": 360,
+   "speechFrames": 354,
+   "scene": "limits",
+   "pose": 5,
+   "effect": "checklist"
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "កំហុសទូទៅបី។ មួយ គ្មាន baseline សម្រាប់ប្រៀបធៀប។ ពីរ រំលងតេស្តសុវត្ថិភាព។ បី សាកតែ file ងាយៗ។",
+   "startFrame": 4707,
+   "durationFrames": 254,
+   "speechFrames": 248,
+   "scene": "mistakes",
+   "pose": 1,
+   "effect": "headline-story-provisional"
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "ចងចាំ៖ ផ្លូវពីរ សំឡេង និងស្លាយ។ វាស់ ហើយប្រៀបធៀបជាមួយ baseline។ តេស្តសុវត្ថិភាពត្រូវតែជាប់។ ហើយរាយការណ៍ដោយស្មោះត្រង់។",
+   "startFrame": 4961,
+   "durationFrames": 320,
+   "speechFrames": 314,
+   "scene": "recap2",
+   "pose": 5,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "សំណួរ៖ ហេតុអ្វីត្រូវប្រៀបធៀបជាមួយ cascade? A ដើម្បីមាន baseline។ B ដើម្បីសន្សំ GPU។ C ដើម្បីបានសំឡេងស្អាតជាង។ សូមគិតមុនជ្រើសរើស។",
+   "startFrame": 5281,
+   "durationFrames": 350,
+   "speechFrames": 344,
+   "scene": "quiz",
+   "pose": 3,
+   "effect": "phone-mockup"
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5631,
+   "durationFrames": 102,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 4,
+   "effect": "think"
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "text": "",
+   "startFrame": 5733,
+   "durationFrames": 42,
+   "speechFrames": 0,
+   "scene": "quiz",
+   "pose": 2,
+   "effect": "simulated selection + snap-zoom"
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "ចម្លើយគឺ A។ បើគ្មាន baseline ទេ លេខដែលយើងវាស់ មិនសូវមានន័យ។ ត្រូវប្រើឃ្លីបដដែល និងវិធីវាស់ដដែល។",
+   "startFrame": 5775,
+   "durationFrames": 260,
+   "speechFrames": 254,
+   "scene": "answer",
+   "pose": 4,
+   "effect": "checklist-pop"
+  },
+  {
+   "id": "l19",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់ យើងសន្និដ្ឋានថា តើអាចសាងសង់បានដែរឬទេ ហើយជំហានបន្ទាប់ជាអ្វី។",
+   "startFrame": 6035,
+   "durationFrames": 197,
+   "speechFrames": 191,
+   "scene": "next",
+   "pose": 5,
+   "effect": "headline-story-provisional"
+  }
+ ]
+}

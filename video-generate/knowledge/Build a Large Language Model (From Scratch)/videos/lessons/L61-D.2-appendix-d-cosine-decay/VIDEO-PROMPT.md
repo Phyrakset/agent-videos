@@ -1,0 +1,7 @@
+# Build a Large Language Model (From Scratch) · D.2 · Cosine Decay
+Printed316–317 / PDF338–339. Cambodian students15–18, Khmer with English technical terms. Original approved seven-line narration retained.
+Hook: after Warmup, should Learning Rate stay at Peak or glide down?
+Three steps: explain half-cosine decline; build the positive-floor formula; compute midpoint and compare with linear decay. Closing: Gradient Clipping is next.
+English master: (1) Introduce Cosine Decay after warmup. (2) A half-cosine lowers LR toward a small floor and aims to reduce overshooting. (3) Normalize decay progress; use min_lr plus half the peak-floor gap times1+cos(pi*progress). The example floor is.1*initial_lr. (4) Predict LR halfway through decay. (5) cos(pi/2)=0 gives.005005, approximately.005. (6) Cosine has smooth transitions; linear also appears in practice, including OLMo. (7) Recap linear warmup then cosine decline; next Gradient Clipping.
+Scenes: l01headline/open hand; l02curve/open explanation; r01book source; l03mathematical cards/pointing; r02HF definition; r04progress cards/thoughtful; l04h01h02l05prediction/thinking/cursor/answer; r05endpoint qualification; l06pink illustrative comparison overlay; r03OLMo primary evidence; l07closing checklist. Actual durations derive from narration plus reading holds.
+Facts: FACT-CHECK.md; arithmetic: calculations.json. Illustrative overlay is not an OLMo experiment. Before/peak/settled effect inspection and full audio/format/sync QA required.

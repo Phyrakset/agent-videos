@@ -1,0 +1,537 @@
+{
+  "edition": "narrated",
+  "status": "user-approved-voice-profile-audio-timeline-ready",
+  "fps": 30,
+  "tailSeconds": 1.5,
+  "segments": [
+    {
+      "id": "s01",
+      "scene": "intro",
+      "text": "តើ Data Science ជាអ្វី?",
+      "durationSeconds": 1.92,
+      "audio": "audio/short03voiced/s01.wav",
+      "pronunciationApproved": true,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 1.76,
+          "text": "តើ Data Science ជាអ្វី?"
+        }
+      ],
+      "audioHash": "6788fdaaea67ab169a7444050a358001e026b7a29997043f957507ac3d0bd55c"
+    },
+    {
+      "id": "s02",
+      "scene": "intro",
+      "text": "ហើយហេតុអ្វីបានជាវាសំខាន់?",
+      "durationSeconds": 2.24,
+      "audio": "audio/short03voiced/s02.wav",
+      "pronunciationApproved": true,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.08,
+          "text": "ហើយហេតុអ្វីបានជាវាសំខាន់?"
+        }
+      ],
+      "audioHash": "82d91e9a4c010463c362eaecd9d59e1d1253cc6f2f77f044cae715cdf0e5dd24"
+    },
+    {
+      "id": "s03",
+      "scene": "problem",
+      "text": "សព្វថ្ងៃ អង្គភាព និងអាជីវកម្មប្រមូល Data យ៉ាងច្រើន ពីសកម្មភាពរបស់អ្នកប្រើប្រាស់ ប្រតិបត្តិការ Sensor និង Social Media។",
+      "durationSeconds": 8.16,
+      "audio": "audio/short03voiced/s03.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.44,
+          "text": "សព្វថ្ងៃ អង្គភាព និងអាជីវកម្មប្រមូល Data យ៉ាងច្រើន ពីសកម្មភាពរបស់អ្នកប្រើប្រាស់"
+        },
+        {
+          "start": 5.6,
+          "end": 8.0,
+          "text": "ប្រតិបត្តិការ Sensor និង Social Media។"
+        }
+      ],
+      "audioHash": "c795ec58fda5daced57c9b53529594333c2c829710136e438aed3dfc36f3d227"
+    },
+    {
+      "id": "s04",
+      "scene": "problem",
+      "text": "ប៉ុន្តែការមាន Data ច្រើន មិនមានន័យថាយើងយល់ពីវានោះទេ។ យើងត្រូវចេះវិភាគ ដើម្បីទាញយកចំណេះដឹង ឬ Insight ដែលអាចជួយដល់ការសម្រេចចិត្ត។",
+      "durationSeconds": 9.44,
+      "audio": "audio/short03voiced/s04.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "ប៉ុន្តែការមាន Data ច្រើន មិនមានន័យថាយើងយល់ពីវានោះទេ។"
+        },
+        {
+          "start": 4.0,
+          "end": 9.28,
+          "text": "យើងត្រូវចេះវិភាគ ដើម្បីទាញយកចំណេះដឹង ឬ Insight ដែលអាចជួយដល់ការសម្រេចចិត្ត។"
+        }
+      ],
+      "audioHash": "7925edd0ae1a774c8c18423caba9db74761c7b563a872a5d1fa6e589b575c963"
+    },
+    {
+      "id": "s05",
+      "scene": "definition",
+      "text": "Data Science គឺជាផ្នែកមួយដែលរួមបញ្ចូល Statistics, Programming និង Domain Knowledge។",
+      "durationSeconds": 6.88,
+      "audio": "audio/short03voiced/s05.wav",
+      "pronunciationApproved": true,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "Data Science គឺជាផ្នែកមួយដែលរួមបញ្ចូល Statistics,"
+        },
+        {
+          "start": 4.8,
+          "end": 6.72,
+          "text": "Programming និង Domain Knowledge។"
+        }
+      ],
+      "audioHash": "040fb9a52208994dde85c7e5317fbb60fb9f36efcfdc7b812f78e6ef2827a538"
+    },
+    {
+      "id": "s06",
+      "scene": "definition",
+      "text": "គោលបំណងគឺស្វែងរក Pattern បង្កើត Insight និងធ្វើ Prediction ពីទិន្នន័យ។ និយាយឱ្យងាយយល់ គឺបម្លែង Data ទៅជាចំណេះដឹងដែលមានប្រយោជន៍។",
+      "durationSeconds": 8.64,
+      "audio": "audio/short03voiced/s06.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.16,
+          "text": "គោលបំណងគឺស្វែងរក Pattern បង្កើត Insight និងធ្វើ Prediction ពីទិន្នន័យ។"
+        },
+        {
+          "start": 4.32,
+          "end": 8.48,
+          "text": "និយាយឱ្យងាយយល់ គឺបម្លែង Data ទៅជាចំណេះដឹងដែលមានប្រយោជន៍។"
+        }
+      ],
+      "audioHash": "4e453289fc677b6c2f64172679fe1fe1b2f90dea83c59830732064a726ab26dd"
+    },
+    {
+      "id": "s07",
+      "scene": "skills",
+      "text": "តើ Data Scientist ត្រូវការជំនាញអ្វីខ្លះ?",
+      "durationSeconds": 2.72,
+      "audio": "audio/short03voiced/s07.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.56,
+          "text": "តើ Data Scientist ត្រូវការជំនាញអ្វីខ្លះ?"
+        }
+      ],
+      "audioHash": "8968ed2c18722f080be2a9b1debe5db0c1fafa2daeed922095297110bdc23155"
+    },
+    {
+      "id": "s08",
+      "scene": "skills",
+      "text": "ទីមួយ គឺ Statistics និង Math។ ចំណេះដឹងអំពី Probability, Distribution និង Hypothesis Testing ជួយឱ្យយើងយល់ពីភាពមិនប្រាកដប្រជា និងវាយតម្លៃលទ្ធផលបានត្រឹមត្រូវ។",
+      "durationSeconds": 13.6,
+      "audio": "audio/short03voiced/s08.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "ទីមួយ គឺ Statistics និង Math។"
+        },
+        {
+          "start": 4.0,
+          "end": 6.08,
+          "text": "ចំណេះដឹងអំពី Probability,"
+        },
+        {
+          "start": 6.24,
+          "end": 11.2,
+          "text": "Distribution និង Hypothesis Testing ជួយឱ្យយើងយល់ពីភាពមិនប្រាកដប្រជា"
+        },
+        {
+          "start": 11.36,
+          "end": 13.44,
+          "text": "និងវាយតម្លៃលទ្ធផលបានត្រឹមត្រូវ។"
+        }
+      ],
+      "audioHash": "94be95ca3bec449c239609defa936792517c22598406766b76fd6ff1445e9781"
+    },
+    {
+      "id": "s09",
+      "scene": "skills",
+      "text": "សូមចងចាំថា Code ដែល Run បាន មិនមានន័យថា Model ត្រឹមត្រូវជានិច្ចនោះទេ។",
+      "durationSeconds": 5.44,
+      "audio": "audio/short03voiced/s09.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.28,
+          "text": "សូមចងចាំថា Code ដែល Run បាន មិនមានន័យថា Model ត្រឹមត្រូវជានិច្ចនោះទេ។"
+        }
+      ],
+      "audioHash": "c6d74fd8738ed794cdb939ae0376e4e3a7755683ed5c865d306ab67744bab075"
+    },
+    {
+      "id": "s10",
+      "scene": "skills",
+      "text": "ទីពីរ គឺ Programming។ ភាសាដែលគេប្រើញឹកញាប់មាន Python និង R។ វាជួយក្នុងការសម្អាតទិន្នន័យ បង្កើត Model និងធ្វើឱ្យការងារដដែលៗដំណើរការដោយស្វ័យប្រវត្តិ។",
+      "durationSeconds": 10.88,
+      "audio": "audio/short03voiced/s10.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "text": "ទីពីរ គឺ Programming។"
+        },
+        {
+          "start": 1.76,
+          "end": 4.64,
+          "text": "ភាសាដែលគេប្រើញឹកញាប់មាន Python និង R។"
+        },
+        {
+          "start": 4.8,
+          "end": 10.72,
+          "text": "វាជួយក្នុងការសម្អាតទិន្នន័យ បង្កើត Model និងធ្វើឱ្យការងារដដែលៗដំណើរការដោយស្វ័យប្រវត្តិ។"
+        }
+      ],
+      "audioHash": "cec340945b800b9d6e269405f462b0696d1cefb17c3324bfb8d8f1c0b1ddc647"
+    },
+    {
+      "id": "s11",
+      "scene": "skills",
+      "text": "ទីបី គឺ Domain Knowledge ឬចំណេះដឹងអំពីវិស័យដែលយើងកំពុងធ្វើការ។ ទោះបីការវិភាគត្រឹមត្រូវតាមគណិតវិទ្យាក៏ដោយ បើយើងមិនយល់ពីបរិបទ និងបញ្ហាជាក់ស្ដែង លទ្ធផលនោះក៏អាចពិបាកយកទៅប្រើប្រាស់បានដែរ។",
+      "durationSeconds": 13.6,
+      "audio": "audio/short03voiced/s11.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "ទីបី គឺ Domain Knowledge ឬចំណេះដឹងអំពីវិស័យដែលយើងកំពុងធ្វើការ។"
+        },
+        {
+          "start": 4.48,
+          "end": 10.08,
+          "text": "ទោះបីការវិភាគត្រឹមត្រូវតាមគណិតវិទ្យាក៏ដោយ បើយើងមិនយល់ពីបរិបទ និងបញ្ហាជាក់ស្ដែង"
+        },
+        {
+          "start": 10.24,
+          "end": 13.44,
+          "text": "លទ្ធផលនោះក៏អាចពិបាកយកទៅប្រើប្រាស់បានដែរ។"
+        }
+      ],
+      "audioHash": "d656a6cd1f07de614cf16f241261502bc003076ddea0b19723409de0e9284fee"
+    },
+    {
+      "id": "s12",
+      "scene": "prepare",
+      "text": "ចុះ Flow ការងាររបស់ Data Scientist មានអ្វីខ្លះ?",
+      "durationSeconds": 3.04,
+      "audio": "audio/short03voiced/s12.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "ចុះ Flow ការងាររបស់ Data Scientist មានអ្វីខ្លះ?"
+        }
+      ],
+      "audioHash": "72ac674888804183876078acf06133bedadefba3a57384e1e242dd5269284568"
+    },
+    {
+      "id": "s13",
+      "scene": "prepare",
+      "text": "ដំបូង គឺ Collect Data ឬប្រមូលទិន្នន័យពីប្រភពផ្សេងៗ។",
+      "durationSeconds": 4.16,
+      "audio": "audio/short03voiced/s13.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "ដំបូង គឺ Collect Data ឬប្រមូលទិន្នន័យពីប្រភពផ្សេងៗ។"
+        }
+      ],
+      "audioHash": "7ac6b155ad92e6581e32f865af25ef25947f4d94dcc1130e2872584fbb5286af"
+    },
+    {
+      "id": "s14",
+      "scene": "prepare",
+      "text": "បន្ទាប់មក គឺ Clean Data ដូចជាពិនិត្យទិន្នន័យដែលបាត់ ទិន្នន័យស្ទួន និងតម្លៃដែលមិនសមហេតុផល។ ការងារនេះអាចចំណាយពេលច្រើន អាស្រ័យលើគុណភាពទិន្នន័យ និងគម្រោង។",
+      "durationSeconds": 12.0,
+      "audio": "audio/short03voiced/s14.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "បន្ទាប់មក គឺ Clean Data ដូចជាពិនិត្យទិន្នន័យដែលបាត់ ទិន្នន័យស្ទួន"
+        },
+        {
+          "start": 5.28,
+          "end": 6.88,
+          "text": "និងតម្លៃដែលមិនសមហេតុផល។"
+        },
+        {
+          "start": 7.04,
+          "end": 11.84,
+          "text": "ការងារនេះអាចចំណាយពេលច្រើន អាស្រ័យលើគុណភាពទិន្នន័យ និងគម្រោង។"
+        }
+      ],
+      "audioHash": "8a4cf09b91e3c4057ccc7ad9dad04aee1730fe7cc2773c9f7e92c5da8b01834a"
+    },
+    {
+      "id": "s15",
+      "scene": "model",
+      "text": "បន្ទាប់ គឺ Explore Data ដែលហៅថា EDA ឬ Exploratory Data Analysis។ យើងប្រើតារាង ក្រាហ្វ និងស្ថិតិ ដើម្បីយល់ពីលក្ខណៈ និងទំនាក់ទំនងក្នុងទិន្នន័យ។",
+      "durationSeconds": 10.88,
+      "audio": "audio/short03voiced/s15.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.6,
+          "text": "បន្ទាប់ គឺ Explore Data ដែលហៅថា EDA ឬ Exploratory Data Analysis។"
+        },
+        {
+          "start": 5.76,
+          "end": 10.72,
+          "text": "យើងប្រើតារាង ក្រាហ្វ និងស្ថិតិ ដើម្បីយល់ពីលក្ខណៈ និងទំនាក់ទំនងក្នុងទិន្នន័យ។"
+        }
+      ],
+      "audioHash": "0e1873aa5474ba50e244e4b01b98abf18835b3c7572ae761a2b158475e42c598"
+    },
+    {
+      "id": "s16",
+      "scene": "model",
+      "text": "បើបញ្ហាត្រូវការ យើងបន្តទៅ Build Model ដោយប្រើវិធីសាស្ត្រដូចជា Regression, Classification ឬ Clustering។ ប៉ុន្តែមុននឹងយក Model ទៅប្រើ យើងត្រូវវាយតម្លៃវាលើទិន្នន័យដែលមិនបានប្រើសម្រាប់បង្រៀន Model។",
+      "durationSeconds": 13.12,
+      "audio": "audio/short03voiced/s16.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "text": "បើបញ្ហាត្រូវការ យើងបន្តទៅ Build Model ដោយប្រើវិធីសាស្ត្រដូចជា Regression,"
+        },
+        {
+          "start": 4.64,
+          "end": 7.04,
+          "text": "Classification ឬ Clustering។"
+        },
+        {
+          "start": 7.2,
+          "end": 12.96,
+          "text": "ប៉ុន្តែមុននឹងយក Model ទៅប្រើ យើងត្រូវវាយតម្លៃវាលើទិន្នន័យដែលមិនបានប្រើសម្រាប់បង្រៀន Model។"
+        }
+      ],
+      "audioHash": "cce38b30cc63e02b37748d517995c7a889bd300cb686d7efa5cb8b60ea2bc06f"
+    },
+    {
+      "id": "s17",
+      "scene": "model",
+      "text": "ចុងក្រោយ គឺ Communicate Results។ យើងបង្ហាញលទ្ធផលតាម Visualization ឬ Dashboard ដើម្បីឱ្យ Stakeholder យល់ថា យើងរកឃើញអ្វី មានដែនកំណត់អ្វី និងអាចធ្វើសកម្មភាពអ្វីបន្ទាប់។",
+      "durationSeconds": 12.0,
+      "audio": "audio/short03voiced/s17.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.56,
+          "text": "ចុងក្រោយ គឺ Communicate Results។"
+        },
+        {
+          "start": 2.72,
+          "end": 8.8,
+          "text": "យើងបង្ហាញលទ្ធផលតាម Visualization ឬ Dashboard ដើម្បីឱ្យ Stakeholder យល់ថា យើងរកឃើញអ្វី"
+        },
+        {
+          "start": 8.96,
+          "end": 11.84,
+          "text": "មានដែនកំណត់អ្វី និងអាចធ្វើសកម្មភាពអ្វីបន្ទាប់។"
+        }
+      ],
+      "audioHash": "f0289fcd34b3afffd6c6229aa43f6d9e3f311de53f5b615f294e1d728b21c799"
+    },
+    {
+      "id": "s18",
+      "scene": "roles",
+      "text": "តើ Data Scientist ខុសពី Data Engineer និង Data Analyst ដូចម្ដេច?",
+      "durationSeconds": 5.76,
+      "audio": "audio/short03voiced/s18.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.6,
+          "text": "តើ Data Scientist ខុសពី Data Engineer និង Data Analyst ដូចម្ដេច?"
+        }
+      ],
+      "audioHash": "eb18034fd1eaf5015a912092fa4f2a7c2f3a53ddaafcb13a1da4eb991135a4cc"
+    },
+    {
+      "id": "s19",
+      "scene": "roles",
+      "text": "ជាទូទៅ Data Engineer ផ្ដោតលើការសាងសង់ Data Pipeline និងប្រព័ន្ធរក្សាទុកទិន្នន័យឱ្យអាចប្រើប្រាស់បានទុកចិត្ត។",
+      "durationSeconds": 8.32,
+      "audio": "audio/short03voiced/s19.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.16,
+          "text": "ជាទូទៅ Data Engineer ផ្ដោតលើការសាងសង់ Data Pipeline"
+        },
+        {
+          "start": 4.32,
+          "end": 8.16,
+          "text": "និងប្រព័ន្ធរក្សាទុកទិន្នន័យឱ្យអាចប្រើប្រាស់បានទុកចិត្ត។"
+        }
+      ],
+      "audioHash": "68bdc21b73daa10f6adb1b1c47138e04b900ef08d4eebe814a69edc319f7e7ab"
+    },
+    {
+      "id": "s20",
+      "scene": "roles",
+      "text": "Data Analyst ផ្ដោតលើការវិភាគ និងឆ្លើយសំណួរ ដោយប្រើឧបករណ៍ដូចជា SQL និង Dashboard។",
+      "durationSeconds": 6.08,
+      "audio": "audio/short03voiced/s20.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.92,
+          "text": "Data Analyst ផ្ដោតលើការវិភាគ និងឆ្លើយសំណួរ ដោយប្រើឧបករណ៍ដូចជា SQL និង Dashboard។"
+        }
+      ],
+      "audioHash": "de9db5bf2cd8fbc14bd7421fb77dcc551f8412c7fa048e52e3cffb71d1528eaf"
+    },
+    {
+      "id": "s21",
+      "scene": "roles",
+      "text": "ចំណែក Data Scientist ប្រើ Statistics ការពិសោធន៍ និង Machine Learning ដើម្បីពន្យល់លទ្ធផល ឬបង្កើតការព្យាករ។ ទោះយ៉ាងណា តួនាទីទាំងនេះអាចមានការងារត្រួតគ្នា ហើយខុសគ្នាតាមអង្គភាព។",
+      "durationSeconds": 11.36,
+      "audio": "audio/short03voiced/s21.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.72,
+          "text": "ចំណែក Data Scientist ប្រើ Statistics ការពិសោធន៍ និង Machine Learning ដើម្បីពន្យល់លទ្ធផល ឬបង្កើតការព្យាករ។"
+        },
+        {
+          "start": 6.88,
+          "end": 11.2,
+          "text": "ទោះយ៉ាងណា តួនាទីទាំងនេះអាចមានការងារត្រួតគ្នា ហើយខុសគ្នាតាមអង្គភាព។"
+        }
+      ],
+      "audioHash": "f38525507702e89092a991403328d80fd73f0b4679b2eb861ad6ca1c4413b170"
+    },
+    {
+      "id": "s22",
+      "scene": "cases",
+      "text": "តើយើងឃើញ Data Science នៅទីណាខ្លះ?",
+      "durationSeconds": 2.4,
+      "audio": "audio/short03voiced/s22.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "តើយើងឃើញ Data Science នៅទីណាខ្លះ?"
+        }
+      ],
+      "audioHash": "bf7394e98bb5e2d42b62d0405190fbfa872fb1e8e5c8d9fe2f22b31dd864773b"
+    },
+    {
+      "id": "s23",
+      "scene": "cases",
+      "text": "ឧទាហរណ៍មាន Recommendation System សម្រាប់ណែនាំមាតិកាដែលអ្នកអាចចូលចិត្ត។ Fraud Detection សម្រាប់សម្គាល់ប្រតិបត្តិការគួរឱ្យសង្ស័យ។",
+      "durationSeconds": 7.2,
+      "audio": "audio/short03voiced/s23.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "ឧទាហរណ៍មាន Recommendation System សម្រាប់ណែនាំមាតិកាដែលអ្នកអាចចូលចិត្ត។"
+        },
+        {
+          "start": 4.16,
+          "end": 7.04,
+          "text": "Fraud Detection សម្រាប់សម្គាល់ប្រតិបត្តិការគួរឱ្យសង្ស័យ។"
+        }
+      ],
+      "audioHash": "6d33df0ba35016c31d425ca3496cfec42e03270a5c855656d65f42b2b028f9de"
+    },
+    {
+      "id": "s24",
+      "scene": "cases",
+      "text": "Demand Forecasting សម្រាប់ព្យាករតម្រូវការទំនិញ។ និង Medical Decision Support សម្រាប់ជួយអ្នកជំនាញសុខាភិបាលពិនិត្យព័ត៌មាន និងធ្វើការសម្រេចចិត្ត។",
+      "durationSeconds": 9.6,
+      "audio": "audio/short03voiced/s24.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "text": "Demand Forecasting សម្រាប់ព្យាករតម្រូវការទំនិញ។"
+        },
+        {
+          "start": 3.36,
+          "end": 7.84,
+          "text": "និង Medical Decision Support សម្រាប់ជួយអ្នកជំនាញសុខាភិបាលពិនិត្យព័ត៌មាន"
+        },
+        {
+          "start": 8.0,
+          "end": 9.44,
+          "text": "និងធ្វើការសម្រេចចិត្ត។"
+        }
+      ],
+      "audioHash": "9bcfa17c554f81fdaa97f78e6ea235658f6e08cbe2799e0919d9a98d7d440e66"
+    },
+    {
+      "id": "s25",
+      "scene": "cases",
+      "text": "ដូច្នេះ Data Science មិនមែនគ្រាន់តែជាការសរសេរ Code ឬបង្កើត Model ប៉ុណ្ណោះទេ។ វាចាប់ផ្ដើមពីសំណួរដែលមានប្រយោជន៍ ប្រើទិន្នន័យ និងវិធីសាស្ត្រសមស្រប ហើយបញ្ចប់ដោយការប្រាស្រ័យលទ្ធផលឱ្យអ្នកដទៃយល់ និងអាចយកទៅប្រើបាន។",
+      "durationSeconds": 16.64,
+      "audio": "audio/short03voiced/s25.wav",
+      "pronunciationApproved": false,
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.08,
+          "text": "ដូច្នេះ Data Science មិនមែនគ្រាន់តែជាការសរសេរ Code ឬបង្កើត Model ប៉ុណ្ណោះទេ។"
+        },
+        {
+          "start": 6.24,
+          "end": 12.0,
+          "text": "វាចាប់ផ្ដើមពីសំណួរដែលមានប្រយោជន៍ ប្រើទិន្នន័យ និងវិធីសាស្ត្រសមស្រប"
+        },
+        {
+          "start": 12.16,
+          "end": 16.48,
+          "text": "ហើយបញ្ចប់ដោយការប្រាស្រ័យលទ្ធផលឱ្យអ្នកដទៃយល់ និងអាចយកទៅប្រើបាន។"
+        }
+      ],
+      "audioHash": "36a8e5bb35abbcdd3348ea167bd25bbea5b4dc12abc4576e1a0aa774cd61862d"
+    }
+  ],
+  "normalizationGainDB": 2.0197047967051676,
+  "voiceModel": "VoxCPM2-Q8_0+Acoustic-F16",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "alignment": "Measured boundaries of individually synthesized semantic phrases"
+}

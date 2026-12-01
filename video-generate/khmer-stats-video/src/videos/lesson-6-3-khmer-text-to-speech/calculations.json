@@ -1,0 +1,31 @@
+{
+  "lora_paper": {
+    "utterances": 3717,
+    "hours": 3.3,
+    "seconds": 11880,
+    "sec_per_utt": 3.2,
+    "mos": [
+      3.85,
+      4.23
+    ],
+    "mos_gain": 0.38,
+    "pronunciation": [
+      3.78,
+      4.07
+    ],
+    "steps": 10000,
+    "hours_on_h200": 2.6
+  },
+  "voxcpm_readme": {
+    "params": "2B",
+    "hours": "over 2 million",
+    "languages": 30,
+    "khmer_cer_internal": 2.05,
+    "fish_s2_pro_khmer_cer": 75.15
+  },
+  "our_example": {
+    "utterances": 300,
+    "seconds_each": 5,
+    "minutes": 25.0
+  }
+}

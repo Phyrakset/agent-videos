@@ -1,0 +1,236 @@
+{
+  "id": "lesson-1-1-what-is-a-large-language-model-full-section",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 3,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "ហេតុអ្វីបានជាគេហៅវាថា គំរូភាសា «ធំ»? ចម្លើយទាក់ទងនឹងទំហំគំរូ និងអត្ថបទដែលវាប្រើសម្រាប់រៀន។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "ហេតុអ្វីបានជាគេហៅវាថា គំរូភាសា «ធំ»?"
+        },
+        {
+          "start": 4.0,
+          "end": 7.84,
+          "text": "ចម្លើយទាក់ទងនឹងទំហំគំរូ និងអត្ថបទដែលវាប្រើសម្រាប់រៀន។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s01.wav",
+      "audioHash": "10e42f84e21d95dc023e66f2b1e913b7b817f6232e90fb10dfa51ed176b147ea",
+      "durationSeconds": 8.0,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "គំរូភាសាធំ [LLM] ជាបណ្ដាញសរសៃប្រសាទជ្រៅ [Deep neural network] ដែលគេបង្វឹកដោយប្រើអត្ថបទយ៉ាងច្រើន។ វាអាចដំណើរការភាសា បង្កើតអត្ថបទថ្មី និងឆ្លើយតបនឹងអត្ថបទដែលអ្នកផ្ញើឱ្យវា។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "គំរូភាសាធំ [LLM] ជាបណ្ដាញសរសៃប្រសាទជ្រៅ [Deep neural network]"
+        },
+        {
+          "start": 4.48,
+          "end": 6.72,
+          "text": "ដែលគេបង្វឹកដោយប្រើអត្ថបទយ៉ាងច្រើន។"
+        },
+        {
+          "start": 6.88,
+          "end": 11.52,
+          "text": "វាអាចដំណើរការភាសា បង្កើតអត្ថបទថ្មី និងឆ្លើយតបនឹងអត្ថបទដែលអ្នកផ្ញើឱ្យវា។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s02.wav",
+      "audioHash": "f132e8a112cabb39fa367768ef58389b10afc48a483571faa25fb825ce29af9a",
+      "durationSeconds": 11.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ពាក្យ «ធំ» នៅទីនេះមានន័យពីរយ៉ាង។ ទីមួយ បណ្ដាញមានប៉ារ៉ាម៉ែត្រ [Parameters] ច្រើន។ វាជាទម្ងន់ក្នុងបណ្ដាញដែលត្រូវបានកែសម្រួលពេលបង្វឹក។ ទីពីរ សំណុំទិន្នន័យបង្វឹក [Training dataset] ក៏ធំដែរ។ វាផ្ដល់អត្ថបទជាឧទាហរណ៍ឱ្យគំរូរៀន។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.08,
+          "text": "ពាក្យ «ធំ» នៅទីនេះមានន័យពីរយ៉ាង។"
+        },
+        {
+          "start": 2.24,
+          "end": 4.48,
+          "text": "ទីមួយ បណ្ដាញមានប៉ារ៉ាម៉ែត្រ [Parameters] ច្រើន។"
+        },
+        {
+          "start": 4.64,
+          "end": 7.84,
+          "text": "វាជាទម្ងន់ក្នុងបណ្ដាញដែលត្រូវបានកែសម្រួលពេលបង្វឹក។"
+        },
+        {
+          "start": 8.0,
+          "end": 10.56,
+          "text": "ទីពីរ សំណុំទិន្នន័យបង្វឹក [Training dataset] ក៏ធំដែរ។"
+        },
+        {
+          "start": 10.72,
+          "end": 13.44,
+          "text": "វាផ្ដល់អត្ថបទជាឧទាហរណ៍ឱ្យគំរូរៀន។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s03.wav",
+      "audioHash": "054b3d1b78089685ddda461cb62f5b85806f926ec615bea53a52f212cef9225a",
+      "durationSeconds": 13.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "សាកមើលឧទាហរណ៍មួយ៖ «សិស្សខ្ចីសៀវភៅពី…»។ តើពាក្យអ្វីអាចមកបន្ទាប់? «បណ្ណាល័យ» សមនឹងឃ្លាខាងដើម។ ពេលបង្វឹក ពាក្យបន្ទាប់ដែលមានស្រាប់ក្នុងអត្ថបទជាចម្លើយគោលសម្រាប់គំរូ។ ការហាត់ទាយលើអត្ថបទច្រើន ជួយឱ្យវារៀនពីបរិបទ រចនាសម្ព័ន្ធប្រយោគ និងទំនាក់ទំនងរវាងពាក្យ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "សាកមើលឧទាហរណ៍មួយ៖ «សិស្សខ្ចីសៀវភៅពី…»។"
+        },
+        {
+          "start": 3.2,
+          "end": 5.12,
+          "text": "តើពាក្យអ្វីអាចមកបន្ទាប់?"
+        },
+        {
+          "start": 6.92,
+          "end": 8.68,
+          "text": "«បណ្ណាល័យ» សមនឹងឃ្លាខាងដើម។"
+        },
+        {
+          "start": 8.84,
+          "end": 13.64,
+          "text": "ពេលបង្វឹក ពាក្យបន្ទាប់ដែលមានស្រាប់ក្នុងអត្ថបទជាចម្លើយគោលសម្រាប់គំរូ។"
+        },
+        {
+          "start": 13.8,
+          "end": 20.04,
+          "text": "ការហាត់ទាយលើអត្ថបទច្រើន ជួយឱ្យវារៀនពីបរិបទ រចនាសម្ព័ន្ធប្រយោគ និងទំនាក់ទំនងរវាងពាក្យ។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s04.wav",
+      "audioHash": "ec742984c672319268e2b480426d7cddecee5b1cfe00b9337a523eb0fe015bae",
+      "durationSeconds": 20.2,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "គំរូភាសាធំជាច្រើនប្រើស្ថាបត្យកម្ម [Transformer]។ យន្តការផ្ដោតអារម្មណ៍ [Attention] អនុញ្ញាតឱ្យគំរូផ្ដល់ទម្ងន់កាន់តែច្រើនដល់ផ្នែកដែលពាក់ព័ន្ធក្នុងអត្ថបទបញ្ចូល។ ក្នុងឧទាហរណ៍នេះ ពាក្យ «ខ្ចី» និង «សៀវភៅ» ជាតម្រុយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.68,
+          "text": "គំរូភាសាធំជាច្រើនប្រើស្ថាបត្យកម្ម [Transformer]។"
+        },
+        {
+          "start": 3.84,
+          "end": 8.0,
+          "text": "យន្តការផ្ដោតអារម្មណ៍ [Attention]"
+        },
+        {
+          "start": 8.16,
+          "end": 13.44,
+          "text": "អនុញ្ញាតឱ្យគំរូផ្ដល់ទម្ងន់កាន់តែច្រើនដល់ផ្នែកដែលពាក់ព័ន្ធក្នុងអត្ថបទបញ្ចូល។"
+        },
+        {
+          "start": 13.6,
+          "end": 16.32,
+          "text": "ក្នុងឧទាហរណ៍នេះ ពាក្យ «ខ្ចី» និង «សៀវភៅ» ជាតម្រុយ។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s05.wav",
+      "audioHash": "7e0cc8f6e75589ff7fcd274a0c0a43257a4e938179b1b7bce48277ef188f1fef",
+      "durationSeconds": 16.48,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "តើគំរូភាសាធំស្ថិតនៅត្រង់ណាក្នុងបញ្ញាសិប្បនិម្មិត [AI]? ការរៀនរបស់ម៉ាស៊ីន [Machine learning] ជាផ្នែកមួយនៃ AI។ វារៀនពីឧទាហរណ៍។ ដូចជាតម្រងអ៊ីមែល ដែលរៀនពីសារមានស្លាកថា «សាររំខាន» ឬ «សារធម្មតា»។ ការរៀនស៊ីជម្រៅ [Deep learning] ជាផ្នែកមួយនៃការរៀនរបស់ម៉ាស៊ីន ហើយប្រើបណ្ដាញសរសៃប្រសាទច្រើនស្រទាប់។ គំរូភាសាធំជាការប្រើប្រាស់មួយនៃការរៀនស៊ីជម្រៅ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.52,
+          "text": "តើគំរូភាសាធំស្ថិតនៅត្រង់ណាក្នុងបញ្ញាសិប្បនិម្មិត [AI]?"
+        },
+        {
+          "start": 3.68,
+          "end": 8.64,
+          "text": "ការរៀនរបស់ម៉ាស៊ីន [Machine learning] ជាផ្នែកមួយនៃ AI។ វារៀនពីឧទាហរណ៍។"
+        },
+        {
+          "start": 8.8,
+          "end": 14.56,
+          "text": "ដូចជាតម្រងអ៊ីមែល ដែលរៀនពីសារមានស្លាកថា «សាររំខាន» ឬ «សារធម្មតា»។"
+        },
+        {
+          "start": 14.72,
+          "end": 18.24,
+          "text": "ការរៀនស៊ីជម្រៅ [Deep learning] ជាផ្នែកមួយនៃការរៀនរបស់ម៉ាស៊ីន"
+        },
+        {
+          "start": 18.4,
+          "end": 21.12,
+          "text": "ហើយប្រើបណ្ដាញសរសៃប្រសាទច្រើនស្រទាប់។"
+        },
+        {
+          "start": 21.28,
+          "end": 25.12,
+          "text": "គំរូភាសាធំជាការប្រើប្រាស់មួយនៃការរៀនស៊ីជម្រៅ។"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s06.wav",
+      "audioHash": "a8298a08edb52dac25729a0867487f194f10c70ec4b1d5f57633f39fdc6cc62d",
+      "durationSeconds": 25.28,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "ដោយសារគំរូភាសាធំអាចបង្កើតអត្ថបទ វាជាប្រភេទបញ្ញាសិប្បនិម្មិតបង្កើតមាតិកា [Generative AI]។ ប្រព័ន្ធ AI ខ្លះប្រើច្បាប់។ ចំណែកឧទាហរណ៍នៃការរៀនរបស់ម៉ាស៊ីនដែលយើងបានឃើញ វារៀនលំនាំពីទិន្នន័យ។ សំណួរខ្លី៖ ក្នុងពាក្យ «គំរូភាសាធំ» តើអ្វីខ្លះដែលមានទំហំធំ?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.92,
+          "text": "ដោយសារគំរូភាសាធំអាចបង្កើតអត្ថបទ វាជាប្រភេទបញ្ញាសិប្បនិម្មិតបង្កើតមាតិកា [Generative AI]។"
+        },
+        {
+          "start": 6.08,
+          "end": 8.0,
+          "text": "ប្រព័ន្ធ AI ខ្លះប្រើច្បាប់។"
+        },
+        {
+          "start": 8.16,
+          "end": 12.64,
+          "text": "ចំណែកឧទាហរណ៍នៃការរៀនរបស់ម៉ាស៊ីនដែលយើងបានឃើញ វារៀនលំនាំពីទិន្នន័យ។"
+        },
+        {
+          "start": 12.8,
+          "end": 17.6,
+          "text": "សំណួរខ្លី៖ ក្នុងពាក្យ «គំរូភាសាធំ» តើអ្វីខ្លះដែលមានទំហំធំ?"
+        }
+      ],
+      "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/s07.wav",
+      "audioHash": "1b429acae81c50306030553731f35471e5e8c9a99690e220f5c7d3ef096713a1",
+      "durationSeconds": 17.76,
+      "pronunciationReviewed": false
+    }
+  ],
+  "pauseAfterPhraseSeconds": {
+    "s04-02": 1.8
+  },
+  "durationInFrames": 3482,
+  "audio": "audio/lesson-1-1-what-is-a-large-language-model-full-section/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.350296231172175,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

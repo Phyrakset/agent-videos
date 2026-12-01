@@ -1,0 +1,178 @@
+{
+  "id": "lesson-2-1-word-embeddings",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើគំរូធ្វើគណិតវិទ្យាជាមួយពាក្យដោយរបៀបណា? វាបម្លែងពាក្យ ឬ Token ទៅជា Vector ដែលជាបញ្ជីលេខ។ ការផ្គូផ្គងនេះហៅថា Embedding។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "តើគំរូធ្វើគណិតវិទ្យាជាមួយពាក្យដោយរបៀបណា?"
+        },
+        {
+          "start": 4.0,
+          "end": 8.0,
+          "text": "វាបម្លែងពាក្យ ឬ Token ទៅជា Vector ដែលជាបញ្ជីលេខ។"
+        },
+        {
+          "start": 8.16,
+          "end": 10.08,
+          "text": "ការផ្គូផ្គងនេះហៅថា Embedding។"
+        }
+      ],
+      "audio": "audio/lesson-2-1-word-embeddings/s01.wav",
+      "audioHash": "8017f4f4e342c8828645eb47c2367795dddc0f74349049a2658926f1a6012fb0",
+      "durationSeconds": 10.24,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ទិន្នន័យប្រភេទផ្សេងគ្នា ត្រូវការគំរូ Embedding ដែលសមស្រប។ យើងអាចធ្វើ Embedding សម្រាប់រូបភាព សំឡេង ប្រយោគទាំងមូល ឬឯកសារ។ Sentence Embedding អាចជួយរកអត្ថបទពាក់ព័ន្ធមុនពេលបង្កើតចម្លើយ ដូចក្នុង Retrieval-Augmented Generation។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.16,
+          "text": "ទិន្នន័យប្រភេទផ្សេងគ្នា ត្រូវការគំរូ Embedding ដែលសមស្រប។"
+        },
+        {
+          "start": 4.32,
+          "end": 7.84,
+          "text": "យើងអាចធ្វើ Embedding សម្រាប់រូបភាព សំឡេង ប្រយោគទាំងមូល ឬឯកសារ។"
+        },
+        {
+          "start": 8.0,
+          "end": 13.44,
+          "text": "Sentence Embedding អាចជួយរកអត្ថបទពាក់ព័ន្ធមុនពេលបង្កើតចម្លើយ ដូចក្នុង"
+        },
+        {
+          "start": 13.6,
+          "end": 16.0,
+          "text": "Retrieval-Augmented Generation។"
+        }
+      ],
+      "audio": "audio/lesson-2-1-word-embeddings/s02.wav",
+      "audioHash": "a2d9e874f2b44ff17324f26aed9d480be6f486664d765fa03d8b3ce6de7f7575",
+      "durationSeconds": 16.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "Word2Vec រៀនតំណាងពាក្យ ដោយទាយពាក្យពីពាក្យជុំវិញ ឬទាយពាក្យជុំវិញពីពាក្យគោល។ ពាក្យដែលប្រើក្នុងបរិបទស្រដៀងគ្នា ច្រើនស្ថិតនៅជិតគ្នា។ ក្នុងផែនទីបង្ហាញនេះ sparrow និង eagle នៅជិតគ្នា ចំណែក Paris នៅឆ្ងាយជាង។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.92,
+          "text": "Word2Vec រៀនតំណាងពាក្យ ដោយទាយពាក្យពីពាក្យជុំវិញ ឬទាយពាក្យជុំវិញពីពាក្យគោល។"
+        },
+        {
+          "start": 6.08,
+          "end": 9.44,
+          "text": "ពាក្យដែលប្រើក្នុងបរិបទស្រដៀងគ្នា ច្រើនស្ថិតនៅជិតគ្នា។"
+        },
+        {
+          "start": 9.6,
+          "end": 16.16,
+          "text": "ក្នុងផែនទីបង្ហាញនេះ sparrow និង eagle នៅជិតគ្នា ចំណែក Paris នៅឆ្ងាយជាង។"
+        }
+      ],
+      "audio": "audio/lesson-2-1-word-embeddings/s03.wav",
+      "audioHash": "4ef3a20f2373e55c2faa1057a9eadb2c0c37973108b3bde4ac3e6747b2f48855",
+      "durationSeconds": 16.32,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ផែនទីពីរវិមាត្រងាយបង្ហាញលើអេក្រង់។ គំរូពិតប្រើលេខច្រើនជាងនេះក្នុង Vector នីមួយៗ។ GPT-2 ទំហំតូច ប្រើប្រាំពីររយហុកសិបប្រាំបី Dimensions។ GPT-3 ទំហំធំបំផុត ប្រើមួយម៉ឺនពីរពាន់ពីររយប៉ែតសិបប្រាំបី Dimensions។ Dimensions កាន់តែច្រើន អាចតំណាងព័ត៌មានកាន់តែលម្អិត ហើយត្រូវការការគណនាច្រើនជាង។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.56,
+          "text": "ផែនទីពីរវិមាត្រងាយបង្ហាញលើអេក្រង់។"
+        },
+        {
+          "start": 2.72,
+          "end": 6.24,
+          "text": "គំរូពិតប្រើលេខច្រើនជាងនេះក្នុង Vector នីមួយៗ។"
+        },
+        {
+          "start": 6.4,
+          "end": 11.04,
+          "text": "GPT-2 ទំហំតូច ប្រើប្រាំពីររយហុកសិបប្រាំបី Dimensions។"
+        },
+        {
+          "start": 11.2,
+          "end": 16.16,
+          "text": "GPT-3 ទំហំធំបំផុត ប្រើមួយម៉ឺនពីរពាន់ពីររយប៉ែតសិបប្រាំបី Dimensions។"
+        },
+        {
+          "start": 16.32,
+          "end": 22.4,
+          "text": "Dimensions កាន់តែច្រើន អាចតំណាងព័ត៌មានកាន់តែលម្អិត ហើយត្រូវការការគណនាច្រើនជាង។"
+        }
+      ],
+      "audio": "audio/lesson-2-1-word-embeddings/s04.wav",
+      "audioHash": "4c681098d38a9f9da560cb95d494ff6b25cf834ba681b5c0daa98c65d29ce89a",
+      "durationSeconds": 22.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "ជាទូទៅ LLM រៀន Input Embeddings ផ្ទាល់ខ្លួនពេលបង្វឹក។ ស្រទាប់ខាងក្រោយអាចបង្កើតតំណាងដែលអាស្រ័យលើបរិបទ។ មេរៀនបន្ទាប់នឹងបំបែកអត្ថបទជា Tokens ផ្ដល់ Token IDs រួចបម្លែងវាទៅជា Vectors។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "ជាទូទៅ LLM រៀន Input Embeddings ផ្ទាល់ខ្លួនពេលបង្វឹក។"
+        },
+        {
+          "start": 4.8,
+          "end": 8.0,
+          "text": "ស្រទាប់ខាងក្រោយអាចបង្កើតតំណាងដែលអាស្រ័យលើបរិបទ។"
+        },
+        {
+          "start": 8.16,
+          "end": 13.28,
+          "text": "មេរៀនបន្ទាប់នឹងបំបែកអត្ថបទជា Tokens ផ្ដល់ Token IDs រួចបម្លែងវាទៅជា Vectors។"
+        }
+      ],
+      "audio": "audio/lesson-2-1-word-embeddings/s05.wav",
+      "audioHash": "efac64dc3067c18de44941f992f9256fb93613f67771e010ff0213de6794048a",
+      "durationSeconds": 13.44,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "សាកឆ្លើយមើល។ ក្នុងផែនទីឧទាហរណ៍របស់យើង តើពាក្យពីរណានៅជិតគ្នា ហើយហេតុអ្វី?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 6.56,
+          "text": "ក្នុងផែនទីឧទាហរណ៍របស់យើង តើពាក្យពីរណានៅជិតគ្នា ហើយហេតុអ្វី?"
+        }
+      ],
+      "audio": "audio/lesson-2-1-word-embeddings/s06.wav",
+      "audioHash": "2b33dc7419cec974132e74be9320142697c49213f013d2e63d1a8a91b1a811dc",
+      "durationSeconds": 6.72,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2686,
+  "audio": "audio/lesson-2-1-word-embeddings/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 1.794859284341196,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

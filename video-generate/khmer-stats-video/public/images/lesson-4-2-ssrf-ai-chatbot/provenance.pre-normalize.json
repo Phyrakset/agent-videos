@@ -1,0 +1,91 @@
+[
+ {
+  "file": "se-mediated.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "We formalize silent egress as a confused deputy",
+  "captured": "2026-11-25T00:24:27",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "se-flattening.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "creates a security problem that we call context flattening",
+  "captured": "2026-11-25T00:24:35",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "se-table3.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "Silent attack rate",
+  "captured": "2026-11-25T00:24:43",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "se-single.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "Our experiments also focus on a single model",
+  "captured": "2026-11-25T00:24:51",
+  "tool": "capture-text.py"
+ },
+ {
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "We formalize silent egress as a confused deputy",
+  "file": "images/lesson-4-2-ssrf-ai-chatbot/se-mediated-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "se-mediated.png",
+  "box": [
+   0,
+   0,
+   1410,
+   430
+  ],
+  "cropScript": "scripts/prepare-avss-l13-crops.py",
+  "captured": "2026-11-25T00:24:27",
+  "added": "2026-11-25T00:25:15"
+ },
+ {
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "creates a security problem that we call context flattening",
+  "file": "images/lesson-4-2-ssrf-ai-chatbot/se-flattening-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "se-flattening.png",
+  "box": [
+   0,
+   0,
+   1410,
+   418
+  ],
+  "cropScript": "scripts/prepare-avss-l13-crops.py",
+  "captured": "2026-11-25T00:24:35",
+  "added": "2026-11-25T00:25:15"
+ },
+ {
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "Our experiments also focus on a single model",
+  "file": "images/lesson-4-2-ssrf-ai-chatbot/se-single-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "se-single.png",
+  "box": [
+   0,
+   0,
+   1410,
+   408
+  ],
+  "cropScript": "scripts/prepare-avss-l13-crops.py",
+  "captured": "2026-11-25T00:24:51",
+  "added": "2026-11-25T00:25:15"
+ },
+ {
+  "file": "images/lesson-4-2-ssrf-ai-chatbot/tnai-images.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/pdf/2412.06090",
+  "pageTitle": "Trust No AI: Prompt Injection Along The CIA Security Triad (Rehberger)",
+  "note": "PDF page 2, §III.B \"Automatic Image Rendering and Image Markdown Data Exfiltration\", rendered with pdftoppm -r 200 and cropped",
+  "licence": "CC BY 4.0",
+  "attributionRequired": true,
+  "captured": "2026-11-25T00:26:02"
+ }
+]

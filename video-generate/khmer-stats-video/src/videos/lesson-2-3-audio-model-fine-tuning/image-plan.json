@@ -1,0 +1,363 @@
+{
+  "slug": "lesson-2-3-audio-model-fine-tuning",
+  "videoTitle": "Fine-Tuning a Small Audio Model",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "The Model Speaks, but Not About Our Product",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "How do we teach it?",
+      "narration": "Model និយាយបានហើយ ប៉ុន្តែវាមិនស្គាល់ផលិតផលរបស់យើងទេ។ តើយើងបង្រៀនវាដោយរបៀបណា? ថ្ងៃនេះ យើងរៀនពី fine-tuning audio model តូចមួយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: Three Generations",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "LFM2 → LFM2.5 → LFM3; Always name the card",
+      "narration": "មេរៀនមុន យើងប្រៀបធៀប LFM2, LFM2.5 និង LFM3 ហើយរៀនអានលេខ benchmark ដោយស្មោះត្រង់។ ថ្ងៃនេះ យើងកែ model ឱ្យសមនឹងការងាររបស់យើង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-what",
+      "partTitle": "Step 1 · What Fine-Tuning Is",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Keep training on a small, focused dataset; Full fine-tune: all weights · LoRA: small add-on",
+      "narration": "Fine-tuning គឺបន្តបង្ហាត់ model ដែលមានស្រាប់ លើទិន្នន័យតូច និងជាក់លាក់។ Full fine-tune កែ weights ទាំងអស់ ឯ LoRA បង្ហាត់តែផ្នែកបន្ថែមតូចមួយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-prompt",
+      "partTitle": "Step 2 · Try a System Prompt First",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Voice and task by prompt: free; \"Perform TTS. Use the UK female voice.\"",
+      "narration": "មុននឹង fine-tune សូមសាក system prompt សិន។ ការជ្រើសសំឡេង ឬការងារ តាម prompt មិនចំណាយអ្វីទេ។ Fine-tune តែពេល prompt មិនគ្រប់គ្រាន់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l05-data",
+      "partTitle": "Step 3 · Data Format: ChatMessage",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "TextSegment · AudioSegment · InterleavedSegment; Rows → list[ChatMessage] → LFM2AudioChatMapper",
+      "narration": "ទិន្នន័យត្រូវរៀបជា ChatMessage។ សារនីមួយៗមាន segment អត្ថបទ segment សំឡេង ឬ segment លាយទាំងពីរ។ README ពន្យល់ជំហានបី៖ map ទៅ ChatMessage, ប្រើ ChatMapper និងបង្ហាត់។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-3-audio-model-fine-tuning/repo-finetune.png",
+      "kind": "screenshot",
+      "purpose": "TextSegment · AudioSegment · InterleavedSegment; Rows → list[ChatMessage] → LFM2AudioChatMapper",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-jenny",
+      "partTitle": "Step 4 · The Repo Example: Jenny TTS",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "system: \"Perform TTS. Use the Irish female voice.\"; user: transcript · assistant: audio; rows > 256 tokens skipped (163)",
+      "narration": "ឧទាហរណ៍ក្នុង repo ប្រើ Jenny TTS dataset៖ system prompt សុំសំឡេងស្ត្រីអៀរឡង់ user ផ្តល់អត្ថបទ ហើយ assistant ជាសំឡេង។ ជួរដែលវែងជាង ពីររយហាសិបប្រាំមួយ tokens ត្រូវរំលង មួយរយហុកសិបបីជួរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-commands",
+      "partTitle": "Step 5 · Two Commands",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "python examples/preprocess_jenny_tts.py; python examples/train.py",
+      "narration": "ដំណើរការមានតែពីរ command៖ ទីមួយ preprocess_jenny_tts ដើម្បីរៀបចំទិន្នន័យ ទីពីរ train ដើម្បីបង្ហាត់។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-3-audio-model-fine-tuning/repo-commands.png",
+      "kind": "screenshot",
+      "purpose": "python examples/preprocess_jenny_tts.py; python examples/train.py",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-settings",
+      "partTitle": "Step 6 · train.py Defaults",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "context 256 · batch 64 · 5000 steps; warmup 250 · lr 1e-4; model: LFM2.5-Audio-1.5B",
+      "narration": "នេះជា settings លំនាំដើមក្នុង train.py៖ context ពីររយហាសិបប្រាំមួយ, batch ហុកសិបបួន, ប្រាំពាន់ steps, warmup ពីររយហាសិប និង learning rate មួយ គុណដប់ស្វ័យគុណដកបួន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-3-audio-model-fine-tuning/train-args.png",
+      "kind": "screenshot",
+      "purpose": "context 256 · batch 64 · 5000 steps; warmup 250 · lr 1e-4; model: LFM2.5-Audio-1.5B",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-settings",
+      "partTitle": "Inside the Trainer",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "AdamW (0.9, 0.95), weight decay 0.1; Warmup + cosine schedule; bf16 · multi-GPU (DDP)",
+      "narration": "នៅក្នុង trainer ប្រើ optimizer AdamW, learning rate ឡើងបន្តិចម្តងៗ ហើយធ្លាក់តាម cosine, គណនាជា bf16 និងអាចប្រើ GPU ច្រើនជាមួយ DDP។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l10-full",
+      "partTitle": "Step 7 · It Is a Full Fine-Tune",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "All weights are trained; No LoRA in the official trainer",
+      "narration": "ចំណុចសំខាន់៖ trainer ផ្លូវការនេះ ជា full fine-tune គឺកែ weights ទាំងអស់។ វាមិនមាន LoRA ទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-3-audio-model-fine-tuning/train-call.png",
+      "kind": "screenshot",
+      "purpose": "All weights are trained; No LoRA in the official trainer",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · Liquid AI",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-community",
+      "partTitle": "Step 8 · A Real Example (Community, Not Official)",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "3,000 train + 400 eval examples; 2× RTX 4090 · ~21 minutes; Official liquid_audio Trainer, full fine-tune",
+      "narration": "ឧទាហរណ៍ពិតមួយពីសហគមន៍ មិនមែនពី Liquid AI ទេ៖ គេប្រើឧទាហរណ៍ បីពាន់សម្រាប់បង្ហាត់ និងបួនរយសម្រាប់វាយតម្លៃ លើ GPU RTX 4090 ពីរ ប្រហែលម្ភៃមួយនាទី ជាមួយ trainer ផ្លូវការ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-3-audio-model-fine-tuning/matbee-training-lines.png",
+      "kind": "screenshot",
+      "purpose": "3,000 train + 400 eval examples; 2× RTX 4090 · ~21 minutes; Official liquid_audio Trainer, full fine-tune",
+      "showFrom": "l11+6",
+      "seconds": 6,
+      "credit": "huggingface.co/matbee/lfm2.5-audio-tool-aware-v2 · community (not official)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l12-community",
+      "partTitle": "Result: ~97 % on Its Own Eval",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Overall ~97 % across 5 classes; Measured on the author's own eval set",
+      "narration": "លទ្ធផល៖ ប្រហែលកៅសិបប្រាំពីរភាគរយ លើថ្នាក់ទាំងប្រាំ ក្នុង eval set របស់អ្នកនិពន្ធផ្ទាល់។ នេះបង្ហាញថា fine-tune តូចមួយ អាចធ្វើបាន ក្នុងពេលខ្លី។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-khmer",
+      "partTitle": "Step 9 · A New Language Is a Big Project",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Khmer: far more data needed; Check tokenizer, encoder and codec first",
+      "narration": "ប៉ុន្តែការបង្រៀនភាសាថ្មី ដូចជាខ្មែរ ជាគម្រោងធំ។ វាត្រូវការទិន្នន័យច្រើនជាងនេះឆ្ងាយ ហើយត្រូវពិនិត្យ tokenizer, encoder និង codec ជាមុនសិន។ យើងនឹងរៀនរឿងនេះក្នុងជំពូកទីប្រាំមួយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-example",
+      "partTitle": "Worked Example: Check the Card's Math",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "700 steps × 8 = 5,600 examples seen; 5,600 ÷ 3,000 ≈ 1.9 passes; Card says \"~3.5 epochs\" → inconsistent",
+      "narration": "តោះគណនាពិនិត្យ card។ ប្រាំពីររយ steps គុណ batch ប្រាំបី ស្មើ ប្រាំពាន់ប្រាំមួយរយ ឧទាហរណ៍។ ចែកនឹងបីពាន់ ប្រហែល មួយក្បៀសប្រាំបួនជុំ ប៉ុន្តែ card សរសេរថា ប្រហែលបីក្បៀសប្រាំ epochs។ លេខនេះមិនស៊ីគ្នាទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-limits",
+      "partTitle": "Limitation · Memory Needs Not Documented",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "GPU memory for training: not stated; Full fine-tune needs more memory than LoRA",
+      "narration": "ដែនកំណត់ទីមួយ៖ ឯកសារមិនបានប្រាប់ថា ត្រូវការ GPU memory ប៉ុន្មានទេ។ ហើយ full fine-tune ត្រូវការ memory ច្រើនជាង LoRA។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-limits",
+      "partTitle": "Limitation · Synthetic, English-Only Result",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "All training audio synthetic (Kokoro); Real human speech untested · English only",
+      "narration": "ដែនកំណត់ទីពីរ៖ ក្នុងឧទាហរណ៍សហគមន៍ សំឡេងបង្ហាត់ទាំងអស់ ជាសំឡេងសំយោគ ហើយមិនទាន់សាកលើសំឡេងមនុស្សពិត។ វាជាភាសាអង់គ្លេសតែប៉ុណ្ណោះ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-2-3-audio-model-fine-tuning/matbee-limits.png",
+      "kind": "screenshot",
+      "purpose": "All training audio synthetic (Kokoro); Real human speech untested · English only",
+      "showFrom": "l16+6",
+      "seconds": 6,
+      "credit": "huggingface.co/matbee/lfm2.5-audio-tool-aware-v2 · community (not official)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l17-limits",
+      "partTitle": "Limitation · Tuning and License",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "Hyper-parameters may need tuning; License inherited: LFM Open License v1.0",
+      "narration": "ដែនកំណត់ទីបី៖ settings អាចត្រូវកែសម្រាប់ទិន្នន័យរបស់យើង ហើយ model ដែល fine-tune ទទួលអាជ្ញាប័ណ្ណ LFM Open License ពី model ដើម។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-mistakes",
+      "partTitle": "Three Common Mistakes",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Fine-tuning before trying prompts; Examples longer than 256 tokens (skipped); Trusting one eval number",
+      "narration": "កំហុសទូទៅបី។ មួយ fine-tune មុនសាក prompt។ ពីរ ដាក់ឧទាហរណ៍វែងពេក ដែលត្រូវរំលង។ បី ជឿលើលេខវាយតម្លៃតែមួយ ដោយមិនពិនិត្យ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-recap2",
+      "partTitle": "Six Ideas to Remember",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "Prompt first; ChatMessage data; Two commands; Full fine-tune; 21-minute example; Khmer = big project",
+      "narration": "ចងចាំ៖ សាក prompt មុន។ ទិន្នន័យជា ChatMessage។ Command ពីរ។ Full fine-tune។ ឧទាហរណ៍ម្ភៃមួយនាទី។ ហើយភាសាខ្មែរជាគម្រោងធំ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l20-quiz",
+      "partTitle": "Does the Official Trainer Use LoRA?",
+      "items": [
+        "l20",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · Yes; B · No, full fine-tune",
+      "narration": "សំណួរ៖ តើ trainer ផ្លូវការរបស់ liquid-audio ប្រើ LoRA ឬទេ? A ប្រើ។ B មិនប្រើទេ វាជា full fine-tune។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l21-answer",
+      "partTitle": "B · Full Fine-Tune",
+      "items": [
+        "l21"
+      ],
+      "teachingPoint": "All weights are trained; More memory than LoRA",
+      "narration": "ចម្លើយគឺ B។ Trainer ផ្លូវការ បង្ហាត់ weights ទាំងអស់ ដូច្នេះវាត្រូវការ memory ច្រើនជាង LoRA។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l22-next",
+      "partTitle": "Next: How an AI Chatbot Makes Slides",
+      "items": [
+        "l22"
+      ],
+      "teachingPoint": "Chapter 3 · Smart slides",
+      "narration": "មេរៀនបន្ទាប់ យើងចូលជំពូកទីបី៖ chatbot AI បង្កើតស្លាយ PowerPoint ដោយរបៀបណា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit card, code card or flow (see SCENE-PLAN.md)"
+    }
+  ]
+}

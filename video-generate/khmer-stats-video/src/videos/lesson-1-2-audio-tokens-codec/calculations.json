@@ -1,0 +1,19 @@
+{
+  "source": "Moshi paper arXiv 2410.00037v2 §3.3 (Quantization rate, Causality and streaming, split RVQ) and Table 4; opened 2026-11-24",
+  "frames_per_second": 12.5,
+  "samples_per_frame": 1920.0,
+  "stride_product_check": 1920,
+  "bits_per_token": 11,
+  "bitrate_bps": 1100.0,
+  "example_2s": {
+    "frames": 25.0,
+    "tokens": 200.0,
+    "samples": 48000
+  },
+  "quiz_1s_tokens": 100.0,
+  "MUSHRA_table4": {
+    "ground_truth": 90.6,
+    "mimi_adv_loss_only": 81.0,
+    "mimi_non_adv_only (reconstruction + adversarial, Encodec-style)": 58.8
+  }
+}

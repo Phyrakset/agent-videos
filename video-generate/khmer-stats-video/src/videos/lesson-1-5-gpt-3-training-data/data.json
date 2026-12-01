@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "label": "Common Crawl (filtered)",
+      "tokens": 410
+    },
+    {
+      "label": "WebText2",
+      "tokens": 19
+    },
+    {
+      "label": "Books1",
+      "tokens": 12
+    },
+    {
+      "label": "Books2",
+      "tokens": 55
+    },
+    {
+      "label": "English Wikipedia",
+      "tokens": 3
+    }
+  ],
+  "seen": 300,
+  "crawlShare": 60,
+  "storageGB": 570
+}

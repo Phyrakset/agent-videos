@@ -1,0 +1,228 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "Server គ្មានអេក្រង់ គ្មាន mouse។ តើវាអាចបើក file PowerPoint ហើយបម្លែងវាបានដែរឬទេ? ថ្ងៃនេះ យើងរៀនប្រើ LibreOffice ដោយគ្មានអេក្រង់។",
+    "heading": "No Screen, No Mouse — Can a Server Open PowerPoint?",
+    "points": [
+      "LibreOffice headless"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន យើងឃើញខ្សែការងារ LLM ទៅ JSON ទៅ python-pptx។ ប៉ុន្តែ python-pptx មិនបង្កើតរូបភាពទេ។ ថ្ងៃនេះ យើងរៀនពី renderer គឺ LibreOffice។",
+    "heading": "Last Lesson: The Slide Pipeline",
+    "points": [
+      "LLM → JSON → python-pptx → renderer",
+      "Today: the renderer"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "headless",
+    "text": "ឯកសារជំនួយ LibreOffice ពន្យល់ថា headless mode ដំណើរការកម្មវិធី ដោយគ្មាន user interface។ វាសមសម្រាប់ពេលកម្មវិធីផ្សេង បញ្ជាវា ដូចជា server របស់យើង។",
+    "heading": "Step 1 · Headless Mode",
+    "points": [
+      "\"without user interface\"",
+      "Controlled by other programs"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "command",
+    "text": "Command សំខាន់មានតែមួយ៖ soffice dash dash headless dash dash convert-to pdf បន្ទាប់មកដាក់ dash dash outdir និងឈ្មោះ file។ LibreOffice បើក file បម្លែងជា PDF ហើយបិទវិញ។",
+    "heading": "Step 2 · One Command",
+    "points": [
+      "soffice --headless --convert-to pdf",
+      "--outdir /out deck.pptx"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "command",
+    "text": "ទម្រង់ពេញគឺ convert-to បន្តដោយ extension ហើយអាចបន្ថែម filter និង parameters ក្រោយសញ្ញា colon។ បើគ្មាន outdir ទេ file ចេញនឹងនៅក្នុង folder ដែលយើងកំពុងនៅ។",
+    "heading": "Step 3 · The Syntax",
+    "points": [
+      "--convert-to Extension[:Filter[:Params]]",
+      "No --outdir → current folder"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "options",
+    "text": "សម្រាប់ស្លាយ filter គឺ impress_pdf_Export។ យើងអាចផ្ញើ options ជា JSON ដូចជា PageRange ពីរដល់ប្រាំ គុណភាពរូបភាព resolution អតិបរមា ការនាំ notes ចេញ និង PDF/A។",
+    "heading": "Step 4 · Filter + JSON Options for PDF",
+    "points": [
+      "impress_pdf_Export",
+      "PageRange \"2-5\" · Quality · MaxImageResolution",
+      "ExportNotes · PDF/A"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "profile",
+    "text": "ពេលដំណើរការការងារច្រើនព្រមគ្នា worker នីមួយៗគួរមាន profile ផ្ទាល់ខ្លួន តាម option UserInstallation។ នេះជាការអនុវត្តទូទៅ មិនមែនក្នុងឯកសារផ្លូវការទេ។",
+    "heading": "Step 5 · Many Jobs at Once: One Profile Each",
+    "points": [
+      "-env:UserInstallation=file:///tmp/lo-1",
+      "Common practice, not in the official docs"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "optA",
+    "text": "ជម្រើសទីមួយ៖ ហៅ soffice សម្រាប់ file នីមួយៗ។ ងាយស្រួលបំផុត ប៉ុន្តែយឺត ព្រោះ LibreOffice ត្រូវបើកឡើងវិញរាល់ដង។",
+    "heading": "Option a · soffice per File",
+    "points": [
+      "Simplest: one command per file",
+      "Slow: LibreOffice starts every time"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "optB",
+    "text": "ជម្រើសទីពីរ៖ unoserver រក្សា LibreOffice ឱ្យបើកជានិច្ច ហើយទទួលការងារតាម port។ README របស់វានិយាយថា វាបន្ថយ CPU ពីហាសិប ទៅចិតសិបប្រាំភាគរយ ពោលគឺបម្លែងបានពីរ ទៅបួនដងច្រើនជាង។",
+    "heading": "Option b · unoserver: Keep LibreOffice Warm",
+    "points": [
+      "Listener mode, no reload",
+      "CPU load lower by 50–75 %",
+      "2–4× as many documents"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "optB",
+    "text": "តាមលំនាំដើម unoserver ស្តាប់លើ 127.0.0.1 ប៉ោត ពីរពាន់បី និង LibreOffice ប៉ោត ពីរពាន់ពីរ។ ដំបូន្មានរបស់យើង៖ រក្សាវានៅលើ localhost កុំបើកឱ្យ internet ចូលបាន។",
+    "heading": "unoserver Listens on Local Ports",
+    "points": [
+      "XML-RPC: 127.0.0.1 port 2003",
+      "LibreOffice: 127.0.0.1 port 2002",
+      "Our advice: keep it on localhost"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "optC",
+    "text": "ជម្រើសទីបី៖ Gotenberg ជា service ក្នុង Docker ដែលមាន HTTP API។ យើងផ្ញើ file ទៅ forms libreoffice convert ដោយ POST ហើយទទួល PDF មកវិញ។",
+    "heading": "Option c · Gotenberg: An HTTP API in Docker",
+    "points": [
+      "POST /forms/libreoffice/convert",
+      "Send the file, get a PDF back"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "optC",
+    "text": "Gotenberg ចាប់ផ្តើម LibreOffice ឡើងវិញ បន្ទាប់ពីការបម្លែងដប់ដង តាមលំនាំដើម ដើម្បីកុំឱ្យ memory កើនឡើង។ វាក៏មាន settings សម្រាប់ queue និង timeout ផងដែរ។",
+    "heading": "Gotenberg Restarts LibreOffice Every 10 Conversions",
+    "points": [
+      "libreoffice-restart-after: default 10",
+      "Plus queue, timeout and memory settings"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "optC",
+    "text": "ចំណាំ៖ Gotenberg ធ្លាប់មានចំណុចខ្សោយ SSRF ពីរ នៅលើ route LibreOffice។ ត្រូវប្រើកំណែ ប្រាំបីក្បៀសសាមសិបបួន ឬថ្មីជាង។ យើងនឹងរៀនលម្អិតក្នុងជំពូកទីបួន។",
+    "heading": "Use a Patched Gotenberg (≥ 8.34.0)",
+    "points": [
+      "Two SSRF CVEs on the LibreOffice route",
+      "Chapter 4"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "deps",
+    "text": "អ្វីដែល server ត្រូវការ៖ LibreOffice, poppler-utils សម្រាប់បម្លែង PDF ទៅរូបភាព, Python និង fonts ដូចជា Carlito, Caladea, Noto, emoji និង font ខ្មែរ។ Font ក៏ជា dependency ដែរ។",
+    "heading": "Step 6 · Dependencies",
+    "points": [
+      "LibreOffice · poppler-utils · Python",
+      "Fonts: Carlito, Caladea, Noto, emoji, Khmer"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "example",
+    "text": "តោះប្រៀបធៀប៖ ជម្រើស a ងាយ តែយឺត។ ជម្រើស b លឿន តែយើងត្រូវថែទាំ listener ខ្លួនឯង។ ជម្រើស c ជា HTTP API ក្នុង Docker ស្រួលដាក់ក្នុងប្រព័ន្ធធំ។ នេះជាការវាយតម្លៃរបស់យើង។",
+    "heading": "Worked Example: Choose a, b or c",
+    "points": [
+      "a: simple, slow start",
+      "b: fast, you run it",
+      "c: HTTP API, Docker"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីមួយ៖ ការបើក soffice ម្តងៗ យឺត។ ចំណែក listener ដែលបើកជានិច្ច ត្រូវការការតាមដាន និងចាប់ផ្តើមឡើងវិញពេលខ្លះ។",
+    "heading": "Limitation · Cold Start and Upkeep",
+    "points": [
+      "soffice per file starts slowly",
+      "A warm listener must be watched and restarted"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "limits",
+    "text": "ដែនកំណត់ទីពីរ៖ ច្បាប់ profile មួយក្នុង worker មួយ ជាការអនុវត្ត មិនមែនឯកសារផ្លូវការទេ ហើយឈ្មោះ package ខុសគ្នាតាម Linux នីមួយៗ។",
+    "heading": "Limitation · Gaps in the Docs",
+    "points": [
+      "One-profile-per-worker: practice, not official",
+      "Package names differ per Linux distro"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅបី។ មួយ ប្រើ profile តែមួយសម្រាប់ការងារព្រមគ្នា។ ពីរ បើក port របស់ listener ឱ្យ network ចូលបាន។ បី ភ្លេចដំឡើង fonts។",
+    "heading": "Three Common Mistakes",
+    "points": [
+      "Sharing one profile across parallel jobs",
+      "Exposing listener ports to the network",
+      "Forgetting fonts"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ command តែមួយ headless និង convert-to។ Options ជា JSON សម្រាប់ PDF។ ជម្រើសបី a, b, c។ ហើយ fonts ក៏ជា dependency ដែរ។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "One command: --headless --convert-to",
+      "JSON options for PDF",
+      "Three integrations: a · b · c",
+      "Fonts are dependencies too"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "quiz",
+    "text": "សំណួរ៖ ជម្រើសណា រក្សា LibreOffice ឱ្យបើកជានិច្ច? A soffice ម្តងមួយ file។ B unoserver។ C pdftoppm។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Which Option Keeps LibreOffice Warm?",
+    "points": [
+      "A · soffice per file",
+      "B · unoserver",
+      "C · pdftoppm"
+    ]
+  },
+  {
+    "id": "l21",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ B unoserver។ វាប្រើ listener mode មិនបាច់បើក LibreOffice ឡើងវិញរាល់ file។ ឯ pdftoppm គ្រាន់តែបម្លែង PDF ទៅជារូបភាព ដែលយើងនឹងរៀនមេរៀនបន្ទាប់។",
+    "heading": "B · unoserver",
+    "points": [
+      "Listener mode: no reload per file",
+      "pdftoppm only turns PDF into images"
+    ]
+  },
+  {
+    "id": "l22",
+    "scene": "next",
+    "text": "មេរៀនបន្ទាប់ យើងបម្លែងឯកសារ ទៅជារូបភាពសម្រាប់បង្ហាញក្នុង chat។",
+    "heading": "Next: From Document to Image",
+    "points": [
+      "Lesson 3.3"
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/cumulus-cloud.jpg",
+  "part": "l05",
+  "purpose": "What a cumulus cloud looks like: the model's answer, beside the correct cumulonimbus",
+  "width": 1600,
+  "height": 1200,
+  "type": "photo-or-illustration",
+  "source": "Wikimedia Commons",
+  "title": "File:Cumulus cloud above Lechtaler Alps at tannheim, Austria.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Cumulus_cloud_above_Lechtaler_Alps_at_tannheim,_Austria.jpg",
+  "author": "Glg",
+  "licence": "CC BY-SA 2.0 de",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "attributionRequired": true,
+  "description": "Cumulus cloud above Lechtaler Alps, Austria.",
+  "attribution": "Glg, CC BY-SA 2.0 de, via Wikimedia Commons",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cumulus_cloud_above_Lechtaler_Alps_at_tannheim%2C_Austria.jpg/1280px-Cumulus_cloud_above_Lechtaler_Alps_at_tannheim%2C_Austria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "sha256": "d9692e5a13a1563ee93d6ba18ae6199d9dc45e4176b5e6ac0c85004977466e4b",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/cumulonimbus-cloud.jpg",
+  "part": "l05",
+  "purpose": "What a cumulonimbus (thunderstorm) cloud looks like: the correct answer",
+  "width": 6000,
+  "height": 4000,
+  "type": "photo-or-illustration",
+  "source": "Wikimedia Commons",
+  "title": "File:Cumulonimbus cloud over the Sundarbans, West Bengal, India 02.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_over_the_Sundarbans,_West_Bengal,_India_02.jpg",
+  "author": "Kingshuk Mondal",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "attributionRequired": true,
+  "description": "The dramatic cloudscape captured here features a large Cumulonimbus cloud, an extremely dense, vertical cloud associated with thunderstorms, with its anvil-shaped top suggesting a fully developed Cumu",
+  "attribution": "Kingshuk Mondal, CC BY 4.0, via Wikimedia Commons",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Cumulonimbus_cloud_over_the_Sundarbans%2C_West_Bengal%2C_India_02.jpg/1920px-Cumulonimbus_cloud_over_the_Sundarbans%2C_West_Bengal%2C_India_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "sha256": "0d91f6b11efdb87e222bf989aa724ae822beb3d55a6f0cc0743311f9394d5cb8",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/mmlu-arxiv.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/abs/2009.03300",
+  "pageTitle": "[2009.03300] Measuring Massive Multitask Language Understanding",
+  "viewport": [
+   1280,
+   900
+  ],
+  "scale": 1.0,
+  "selector": null,
+  "captured": "2026-11-23T00:50:33",
+  "part": null,
+  "purpose": "superseded by the tighter capture (not used in the video)"
+ },
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/alpacaeval-leaderboard.png",
+  "type": "screenshot",
+  "url": "https://tatsu-lab.github.io/alpaca_eval/",
+  "pageTitle": "AlpacaEval Leaderboard",
+  "viewport": [
+   1280,
+   900
+  ],
+  "scale": 1.0,
+  "selector": null,
+  "captured": "2026-11-23T00:50:43",
+  "part": null,
+  "purpose": "superseded by the tighter capture (not used in the video)"
+ },
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/fig-7-18-stage-3.png",
+  "part": "l01",
+  "purpose": "Where this lesson sits: stage 3, step 7 extracting responses (then step 8)",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 256,
+  "bookPage": 234,
+  "figure": "Figure 7.18",
+  "box": "0.16,0.08,0.80,0.45",
+  "width": 944,
+  "height": 684,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure 7.18, p. 234",
+  "sha256": "669d4c960c93ffcf2eda1ea2cdf98c4186d5b4c496ddd08d1dcf64727163c0d6",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/mmlu-arxiv-abstract.png",
+  "type": "screenshot",
+  "url": "https://arxiv.org/abs/2009.03300",
+  "pageTitle": "[2009.03300] Measuring Massive Multitask Language Understanding",
+  "viewport": [
+   900,
+   700
+  ],
+  "scale": 2.0,
+  "selector": "#abs",
+  "captured": "2026-11-23T00:55:15",
+  "part": "l06",
+  "purpose": "Readable capture of the source page named in the narration (MMLU abstract / AlpacaEval GPT-4 auto-annotator)"
+ },
+ {
+  "file": "images/lesson-7-7-extracting-and-saving-responses/alpacaeval-top.png",
+  "type": "screenshot",
+  "url": "https://tatsu-lab.github.io/alpaca_eval/",
+  "pageTitle": "AlpacaEval Leaderboard",
+  "viewport": [
+   720,
+   520
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T00:55:23",
+  "part": "l06",
+  "purpose": "Readable capture of the source page named in the narration (MMLU abstract / AlpacaEval GPT-4 auto-annotator)"
+ }
+]

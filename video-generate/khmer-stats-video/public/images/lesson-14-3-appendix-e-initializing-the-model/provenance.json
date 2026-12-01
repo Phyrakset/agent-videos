@@ -1,0 +1,46 @@
+[
+  {
+    "file": "images/lesson-14-3-appendix-e-initializing-the-model/listing-e4.png",
+    "type": "book-excerpt",
+    "source": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+    "pdfPage": 348,
+    "bookPage": 326,
+    "figure": "Listing E.4",
+    "width": 1310,
+    "height": 1180,
+    "licence": "Copyrighted book: short cited excerpt",
+    "attributionRequired": true,
+    "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Listing E.4, p. 326",
+    "sha256": "3cb07aaee83863a34a9497d51ee2bc3d7a8d56b06e93eb2e5352c385fffc4b81",
+    "retrieved": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-14-3-appendix-e-initializing-the-model/listing-e5.png",
+    "type": "book-excerpt",
+    "source": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+    "pdfPage": 349,
+    "bookPage": 327,
+    "figure": "Listing E.5",
+    "width": 1310,
+    "height": 1100,
+    "licence": "Copyrighted book: short cited excerpt",
+    "attributionRequired": true,
+    "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Listing E.5, p. 327",
+    "sha256": "4733e8b15d2a2123d46cb6c97a2245e35e9c0c163351ecae11fa17c75a34e004",
+    "retrieved": "2026-11-24"
+  },
+  {
+    "file": "images/lesson-14-3-appendix-e-initializing-the-model/pytorch-linear-head.png",
+    "type": "screenshot",
+    "url": "https://pytorch.org/docs/stable/generated/torch.nn.Linear.html",
+    "pageTitle": "PyTorch · torch.nn.Linear",
+    "captureMethod": "Playwright capture of official documentation signature, parameters, and description; unchanged wording",
+    "rightsBasis": "Official documentation excerpt with source credit; PyTorch BSD-style licence",
+    "licenceUrl": "https://github.com/pytorch/pytorch/blob/main/LICENSE",
+    "date": "2026-11-24"
+  }
+]

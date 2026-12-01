@@ -1,0 +1,43 @@
+[
+ {
+  "file": "images/visual-kit-gallery/gpu.jpg",
+  "part": "gallery",
+  "purpose": "visual-kit gallery sample",
+  "width": 1024,
+  "height": 683,
+  "type": "photo-or-illustration",
+  "source": "Openverse / flickr",
+  "openverseId": "37eb153a-df58-430c-83d0-1d06dceb6780",
+  "title": "Sapphire ATI Radeon HD 4550 GPU",
+  "pageUrl": "https://www.flickr.com/photos/83542829@N00/3570060270",
+  "author": "William Hook",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "attributionRequired": true,
+  "description": "\"Sapphire ATI Radeon HD 4550 GPU\" by William Hook is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+  "downloadedFrom": "https://live.staticflickr.com/3558/3570060270_c3006717c3_b.jpg",
+  "attribution": "William Hook, CC BY-SA 2.0, via Flickr (Openverse)",
+  "sha256": "1e753a50004b335bea2dd4fffe214b79db86a6a4bad101edaf7b3c9f1c9a6442",
+  "retrieved": "2026-11-22"
+ },
+ {
+  "file": "images/visual-kit-gallery/fig-7-4.png",
+  "part": "gallery",
+  "purpose": "visual-kit gallery sample",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 230,
+  "bookPage": 208,
+  "figure": "Figure 7.4",
+  "box": "0.06,0.46,0.90,0.92",
+  "width": 1240,
+  "height": 851,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure 7.4, p. 208",
+  "sha256": "d6999b9172a9f6735cfdeb2a17311b25ebe3871479ab18224fb7dc7d5dd2edf5",
+  "retrieved": "2026-11-22"
+ }
+]

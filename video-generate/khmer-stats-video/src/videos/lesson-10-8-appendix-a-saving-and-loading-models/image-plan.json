@@ -1,0 +1,132 @@
+{
+  "videoTitle": "Saving and Loading Models",
+  "slug": "lesson-10-8-appendix-a-saving-and-loading-models",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Saving and Loading Models",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Save the trained model to reuse it without retraining",
+      "narration": "មេរៀន A ចុចប្រាំបី៖ Saving and Loading Models។ ក្រោយ Train រួច យើងចង់រក្សាទុក Model ដើម្បីប្រើម្ដងទៀត ដោយមិនចាំបាច់ Train ឡើងវិញ។",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "torch.save(model.state_dict(), \"model.pth\")",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "state_dict maps each layer to its parameters; save it as model.pth",
+      "narration": "យើងប្រើ torch.save ជាមួយ model ចុច state_dict។ State Dict ជា Dictionary ដែលភ្ជាប់ Layer នីមួយៗទៅនឹង Parameter របស់វា ហើយយើងរក្សាទុកវាជាឯកសារ model.pth។",
+      "visual": "code",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-save-summary.png",
+          "kind": "screenshot",
+          "purpose": "Docs: torch.save saves an object to a disk file",
+          "credit": "docs.pytorch.org · torch.save",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-10-8-appendix-a-saving-and-loading-models/tutorial-what-is-state-dict.png",
+          "kind": "screenshot",
+          "purpose": "Official tutorial: a state_dict maps each layer to its parameter tensor",
+          "credit": "pytorch.org tutorial · What is a state_dict?",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "Must the New Model Match the Original?",
+      "items": [
+        "l03",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ ពេល Load យើងត្រូវបង្កើត Model ថ្មីជាមុនសិន។ តើ Model ថ្មីនោះត្រូវមាន Architecture ដូចដើមបេះបិទ ឬខុសបន្តិចក៏បាន?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l04",
+      "partTitle": "Same Architecture → All Keys Match",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Rebuild NeuralNetwork(2, 2), then load_state_dict: all keys match",
+      "narration": "ចម្លើយ៖ ត្រូវដូចដើមបេះបិទ។ ឧទាហរណ៍ NeuralNetwork Input ពីរ Output ពីរ។ បន្ទាប់មក load_state_dict ចម្លង Weight ចូល ហើយ PyTorch ប្រាប់ថា Key ទាំងអស់ត្រូវគ្នា។",
+      "visual": "code",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l05",
+      "partTitle": "weights_only=True: Restrict Loaded Types",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "torch.load with weights_only=True loads only tensors and simple data; same pattern as chapters 5–7",
+      "narration": "ពេល Load យើងប្រើ torch.load ជាមួយ weights_only ស្មើ True ដែលកំណត់ឱ្យ Load តែ Tensor និងទិន្នន័យសាមញ្ញ ដើម្បីសុវត្ថិភាព។ នេះជាវិធីដដែល ដែលយើងប្រើក្នុងជំពូកប្រាំ ប្រាំមួយ និងប្រាំពីរ។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-8-appendix-a-saving-and-loading-models/docs-load-weights-only.png",
+          "kind": "screenshot",
+          "purpose": "Docs: torch.load(weights_only=True); never load data from an untrusted source",
+          "credit": "docs.pytorch.org · torch.load",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l06",
+      "partTitle": "Save · Rebuild · Load",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Recap; next: training with GPUs",
+      "narration": "សូមចាំ៖ Save State Dict, បង្កើត Model ដែលមាន Architecture ដូចគ្នា ហើយ load_state_dict។ មេរៀនបន្ទាប់៖ ការ Train ឱ្យលឿនជាងមុនដោយប្រើ GPU។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

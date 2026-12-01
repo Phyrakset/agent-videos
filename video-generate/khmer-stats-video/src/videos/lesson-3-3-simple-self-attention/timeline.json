@@ -1,0 +1,302 @@
+{
+ "id": "lesson-3-3-simple-self-attention",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 4824,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 3.3៖ Attending to Different Parts of the Input with Self-Attention។ លើកនេះ យើងគណនា Attention ពិតៗជាលើកដំបូង។",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal mixing desk",
+   "startFrame": 0,
+   "speechFrames": 260,
+   "durationFrames": 266
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "ពាក្យ Self មានន័យថា Attention Weights ត្រូវគណនាដោយភ្ជាប់ទីតាំងផ្សេងៗ ក្នុង Input Sequence តែមួយ។",
+   "scene": "title",
+   "pose": 1,
+   "effect": "#13 magazine-cover term Self",
+   "startFrame": 266,
+   "speechFrames": 198,
+   "durationFrames": 204
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "វាខុសពី Attention បែបចាស់ ដែលផ្ដោតលើទំនាក់ទំនងរវាង Sequence ពីរ ដូចជា Input និង Output។",
+   "scene": "title",
+   "pose": 2,
+   "effect": "two sequences vs one",
+   "startFrame": 470,
+   "speechFrames": 181,
+   "durationFrames": 187
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "ផ្នែក 3.3.1៖ ចាប់ផ្ដើមពី Self-Attention សាមញ្ញ ដែលគ្មាន Trainable Weights។ វាសម្រាប់ពន្យល់គំនិតប៉ុណ្ណោះ មិនមែនកំណែដែល Transformer ប្រើទេ។",
+   "scene": "inputs",
+   "pose": 1,
+   "effect": "section badge",
+   "startFrame": 657,
+   "speechFrames": 264,
+   "durationFrames": 270
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "Input គឺប្រយោគ Your journey starts with one step ដែលបម្លែងជា Embedding Vectors 3 Dimensions រួចហើយ។",
+   "scene": "inputs",
+   "pose": 2,
+   "effect": "#11 paper-cutout rows",
+   "startFrame": 927,
+   "speechFrames": 232,
+   "durationFrames": 238
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "គោលដៅ៖ គណនា Context Vector z សម្រាប់ Input នីមួយៗ។ Context Vector គឺជា Weighted Sum នៃ Inputs ទាំងអស់។",
+   "scene": "inputs",
+   "pose": 2,
+   "effect": "z placeholder",
+   "startFrame": 1165,
+   "speechFrames": 228,
+   "durationFrames": 234
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "វាធ្វើឲ្យតំណាងនៃពាក្យនីមួយៗ មានព័ត៌មានពីពាក្យផ្សេងទៀតក្នុងប្រយោគ។",
+   "scene": "inputs",
+   "pose": 3,
+   "effect": "info flows into z",
+   "startFrame": 1399,
+   "speechFrames": 117,
+   "durationFrames": 123
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "ជំហានទី 1៖ យក journey ជា Query x2 ហើយគណនា Dot Product ជាមួយ Input នីមួយៗ ដើម្បីបាន Attention Scores ω។",
+   "scene": "step1",
+   "pose": 2,
+   "effect": "query beam",
+   "startFrame": 1522,
+   "speechFrames": 228,
+   "durationFrames": 234
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "Dot Product គឺគុណធាតុតាមទីតាំង រួចបូកបញ្ចូលគ្នា។ Your ជាមួយ journey ទទួលបាន 0.9544។",
+   "scene": "step1",
+   "pose": 2,
+   "effect": "#18 digital-zoom on the products",
+   "startFrame": 1756,
+   "speechFrames": 174,
+   "durationFrames": 180
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "Dot Product ធំ មានន័យថា Vectors ទាំងពីរស្រដៀងគ្នាខ្លាំង ដូច្នេះ Attend គ្នាខ្លាំង។",
+   "scene": "step1",
+   "pose": 3,
+   "effect": "score bars",
+   "startFrame": 1936,
+   "speechFrames": 161,
+   "durationFrames": 167
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "step1",
+   "pose": 4,
+   "effect": "reading: six real scores",
+   "startFrame": 2103,
+   "durationFrames": 132,
+   "text": ""
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "ជំហានទី 2៖ Normalize Scores ឲ្យបូកស្មើ 1 ដើម្បីបាន Attention Weights។",
+   "scene": "step2",
+   "pose": 2,
+   "effect": "faders",
+   "startFrame": 2235,
+   "speechFrames": 158,
+   "durationFrames": 164
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "វិធីសាមញ្ញគឺចែកនឹងផលបូក ប៉ុន្តែក្នុងការអនុវត្ត គេប្រើ Softmax ព្រោះវាដោះស្រាយតម្លៃខ្លាំងៗបានល្អ និងមាន Gradient ល្អពេល Training។",
+   "scene": "step2",
+   "pose": 2,
+   "effect": "sum vs softmax",
+   "startFrame": 2399,
+   "speechFrames": 230,
+   "durationFrames": 236
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "គួរប្រើ torch.softmax ជាជាង Softmax ដែលសរសេរខ្លួនឯង ព្រោះវាជៀសវាង Overflow និង Underflow។",
+   "scene": "step2",
+   "pose": 3,
+   "effect": "code chip",
+   "startFrame": 2635,
+   "speechFrames": 193,
+   "durationFrames": 199
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "សាកទាយ៖ សម្រាប់ Query journey តើពាក្យណាទទួល Attention Weight ខ្ពស់ជាងគេ?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 2834,
+   "speechFrames": 158,
+   "durationFrames": 164
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think: highest weight",
+   "startFrame": 2998,
+   "durationFrames": 102,
+   "text": ""
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 3100,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "ចម្លើយ៖ journey ខ្លួនឯង 0.2379 ហើយជិតបំផុតគឺ starts 0.2333។ Weights ទាំងប្រាំមួយបូកស្មើ 1។",
+   "scene": "predict",
+   "pose": 1,
+   "effect": "answer + faders",
+   "startFrame": 3142,
+   "speechFrames": 191,
+   "durationFrames": 197
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "ជំហានទី 3៖ គុណ Input នីមួយៗនឹង Attention Weight របស់វា រួចបូកទាំងអស់ ដើម្បីបាន Context Vector z2។",
+   "scene": "step3",
+   "pose": 2,
+   "effect": "#11 weighted rows slide into sum",
+   "startFrame": 3339,
+   "speechFrames": 207,
+   "durationFrames": 213
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "លទ្ធផល z2 គឺ 0.4419, 0.6515, 0.5683។",
+   "scene": "step3",
+   "pose": 3,
+   "effect": "#4 snap-zoom z2",
+   "startFrame": 3552,
+   "speechFrames": 103,
+   "durationFrames": 109
+  },
+  {
+   "id": "l18",
+   "kind": "line",
+   "text": "ផ្នែក 3.3.2៖ ឥឡូវគណនាសម្រាប់ Input ទាំងអស់ក្នុងពេលតែមួយ។",
+   "scene": "all",
+   "pose": 1,
+   "effect": "#7 zoom-portal to 6x6",
+   "startFrame": 3661,
+   "speechFrames": 119,
+   "durationFrames": 125
+  },
+  {
+   "id": "l19",
+   "kind": "line",
+   "text": "Attention Scores ទាំងអស់ គឺ inputs @ inputs.T ដែលផ្ដល់ Matrix 6 × 6។",
+   "scene": "all",
+   "pose": 2,
+   "effect": "#12 grid build heatmap",
+   "startFrame": 3786,
+   "speechFrames": 165,
+   "durationFrames": 171
+  },
+  {
+   "id": "l20",
+   "kind": "line",
+   "text": "torch.softmax ដោយ dim=-1 Normalize ជួរដេកនីមួយៗ ឲ្យបូកស្មើ 1។",
+   "scene": "all",
+   "pose": 2,
+   "effect": "rows sum to 1",
+   "startFrame": 3957,
+   "speechFrames": 144,
+   "durationFrames": 150
+  },
+  {
+   "id": "l21",
+   "kind": "line",
+   "text": "បន្ទាប់មក attn_weights @ inputs ផ្ដល់ Context Vectors ទាំង 6។ ជួរដេកទី 2 ដូចគ្នានឹង z2 ដែលយើងគណនាមុននេះ។",
+   "scene": "all",
+   "pose": 3,
+   "effect": "row 2 match",
+   "startFrame": 4107,
+   "speechFrames": 218,
+   "durationFrames": 224
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "all",
+   "pose": 4,
+   "effect": "reading: matmul replaces for-loops",
+   "startFrame": 4331,
+   "durationFrames": 132,
+   "text": ""
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 4463,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l22",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 3.4 Implementing Self-Attention with Trainable Weights។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 4601,
+   "speechFrames": 172,
+   "durationFrames": 178
+  }
+ ]
+}

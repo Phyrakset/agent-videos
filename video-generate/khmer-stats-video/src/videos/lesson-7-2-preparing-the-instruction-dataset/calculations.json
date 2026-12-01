@@ -1,0 +1,22 @@
+{
+  "source": "https://raw.githubusercontent.com/rasbt/LLMs-from-scratch/main/ch07/01_main-chapter-code/instruction-data.json",
+  "sha256": "7e09a9af353722ca15c18bc580f093f9c39d3178335a75177319cb1e1d163944",
+  "count": 1100,
+  "split": [
+    935,
+    110,
+    55
+  ],
+  "examples": {
+    "50": {
+      "instruction": "Identify the correct spelling of the following word.",
+      "input": "Ocassion",
+      "output": "The correct spelling is 'Occasion.'"
+    },
+    "999": {
+      "instruction": "What is an antonym of 'complicated'?",
+      "input": "",
+      "output": "An antonym of 'complicated' is 'simple'."
+    }
+  }
+}

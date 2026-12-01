@@ -1,0 +1,178 @@
+{
+  "id": "lesson-2-2-tokenizing-text",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "ពេល LLM អានប្រយោគ តើសញ្ញាក្បៀសទៅណា? Tokenization បំបែក Raw Text ជាផ្នែកតូចៗ។ ក្នុង Tokenizer សាមញ្ញនេះ ពាក្យ និងសញ្ញាវណ្ណយុត្តិ អាចក្លាយជា Token ដាច់ពីគ្នា។ ក្រោយមក Token ទាំងនេះនឹងក្លាយជា Token IDs និង Embeddings។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "ពេល LLM អានប្រយោគ តើសញ្ញាក្បៀសទៅណា?"
+        },
+        {
+          "start": 5.28,
+          "end": 8.48,
+          "text": "Tokenization បំបែក Raw Text ជាផ្នែកតូចៗ។"
+        },
+        {
+          "start": 8.64,
+          "end": 13.92,
+          "text": "ក្នុង Tokenizer សាមញ្ញនេះ ពាក្យ និងសញ្ញាវណ្ណយុត្តិ អាចក្លាយជា Token ដាច់ពីគ្នា។"
+        },
+        {
+          "start": 14.08,
+          "end": 18.4,
+          "text": "ក្រោយមក Token ទាំងនេះនឹងក្លាយជា Token IDs និង Embeddings។"
+        }
+      ],
+      "audio": "audio/lesson-2-2-tokenizing-text/s01.wav",
+      "audioHash": "ddbb1d5a51128a54e7f6e43fa112f8bf22bcb6ce3283f089b6842eb235c5b393",
+      "durationSeconds": 18.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "សៀវភៅប្រើរឿង The Verdict របស់ Edith Wharton ដែលស្ថិតក្នុង Public Domain ជាអត្ថបទគំរូ។ ដើម្បីមើលច្បាប់ឱ្យច្បាស់ សាកប្រើ «Hello, Dara.»។ បើបំបែកត្រង់ចន្លោះទទេ សញ្ញាក្បៀសនៅជាប់ Hello ហើយសញ្ញាចុចនៅជាប់ Dara។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.6,
+          "text": "សៀវភៅប្រើរឿង The Verdict របស់ Edith Wharton ដែលស្ថិតក្នុង Public Domain ជាអត្ថបទគំរូ។"
+        },
+        {
+          "start": 5.76,
+          "end": 8.8,
+          "text": "ដើម្បីមើលច្បាប់ឱ្យច្បាស់ សាកប្រើ «Hello, Dara.»។"
+        },
+        {
+          "start": 8.96,
+          "end": 14.08,
+          "text": "បើបំបែកត្រង់ចន្លោះទទេ សញ្ញាក្បៀសនៅជាប់ Hello ហើយសញ្ញាចុចនៅជាប់ Dara។"
+        }
+      ],
+      "audio": "audio/lesson-2-2-tokenizing-text/s02.wav",
+      "audioHash": "40f3ef0bb1b9e781e12851f703691fcbba9de8b6407c6103ce4364fe5f4864d9",
+      "durationSeconds": 14.24,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ឥឡូវយើងកែច្បាប់ ដោយបំបែកសញ្ញាក្បៀស និងសញ្ញាចុចចេញពីពាក្យ។ សៀវភៅប្រើ Regular Expression ដើម្បីគ្រប់គ្រងសញ្ញាដូចជា សញ្ញាសួរ សញ្ញាសម្រង់ និងសញ្ញាដកពីរជាប់គ្នា។ ក្នុងឧទាហរណ៍នេះ Hello សញ្ញាក្បៀស Dara និងសញ្ញាចុច ក្លាយជាផ្នែកដាច់ពីគ្នា។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "ឥឡូវយើងកែច្បាប់ ដោយបំបែកសញ្ញាក្បៀស និងសញ្ញាចុចចេញពីពាក្យ។"
+        },
+        {
+          "start": 4.8,
+          "end": 10.24,
+          "text": "សៀវភៅប្រើ Regular Expression ដើម្បីគ្រប់គ្រងសញ្ញាដូចជា សញ្ញាសួរ សញ្ញាសម្រង់"
+        },
+        {
+          "start": 10.4,
+          "end": 12.32,
+          "text": "និងសញ្ញាដកពីរជាប់គ្នា។"
+        },
+        {
+          "start": 12.48,
+          "end": 19.84,
+          "text": "ក្នុងឧទាហរណ៍នេះ Hello សញ្ញាក្បៀស Dara និងសញ្ញាចុច ក្លាយជាផ្នែកដាច់ពីគ្នា។"
+        }
+      ],
+      "audio": "audio/lesson-2-2-tokenizing-text/s03.wav",
+      "audioHash": "a8c6ac3f2a850610fad060b299a9ffe05ec4e3a72956eafc1ffb43fed8663537",
+      "durationSeconds": 20.0,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "សៀវភៅរក្សា Capitalization។ អក្សរធំអាចបង្ហាញឈ្មោះ ឬការចាប់ផ្ដើមប្រយោគ។ បើប្ដូរទាំងអស់ទៅអក្សរតូច Tokenizer នឹងបាត់ភាពខុសគ្នាដែលមើលឃើញនោះ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.56,
+          "text": "សៀវភៅរក្សា Capitalization។"
+        },
+        {
+          "start": 2.72,
+          "end": 5.28,
+          "text": "អក្សរធំអាចបង្ហាញឈ្មោះ ឬការចាប់ផ្ដើមប្រយោគ។"
+        },
+        {
+          "start": 5.44,
+          "end": 11.36,
+          "text": "បើប្ដូរទាំងអស់ទៅអក្សរតូច Tokenizer នឹងបាត់ភាពខុសគ្នាដែលមើលឃើញនោះ។"
+        }
+      ],
+      "audio": "audio/lesson-2-2-tokenizing-text/s04.wav",
+      "audioHash": "6c90fd503b034251e3006a1f7b411bdc6193d758c28fd25a0bdc76a8c371b54d",
+      "durationSeconds": 11.52,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "ឧទាហរណ៍សាមញ្ញនេះដក Whitespace Tokens ចេញ ដើម្បីឱ្យលំដាប់ខ្លីជាងមុន។ ពេលចន្លោះទទេមានសារៈសំខាន់ ដូចជា Indentation ក្នុង Python នោះ Tokenizer អាចរក្សាព័ត៌មាននេះ។ នៅផ្នែកបន្ទាប់ សៀវភៅនឹងប្រើ Tokenizer ដែលអាចរក្សាចន្លោះទទេ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "text": "ឧទាហរណ៍សាមញ្ញនេះដក Whitespace Tokens ចេញ ដើម្បីឱ្យលំដាប់ខ្លីជាងមុន។"
+        },
+        {
+          "start": 4.64,
+          "end": 10.08,
+          "text": "ពេលចន្លោះទទេមានសារៈសំខាន់ ដូចជា Indentation ក្នុង Python នោះ Tokenizer"
+        },
+        {
+          "start": 10.24,
+          "end": 11.68,
+          "text": "អាចរក្សាព័ត៌មាននេះ។"
+        },
+        {
+          "start": 11.84,
+          "end": 15.68,
+          "text": "នៅផ្នែកបន្ទាប់ សៀវភៅនឹងប្រើ Tokenizer ដែលអាចរក្សាចន្លោះទទេ។"
+        }
+      ],
+      "audio": "audio/lesson-2-2-tokenizing-text/s05.wav",
+      "audioHash": "a1f431563d67b351e05d140aceb91a4b24e22da5a40ced36a10d90c9f978eb39",
+      "durationSeconds": 15.84,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "សាកឆ្លើយមើល។ ពេល Tokenizer សាមញ្ញនេះបំបែកសញ្ញាវណ្ណយុត្តិ តើសញ្ញាក្បៀសនៅជាប់ Hello ឬក្លាយជា Token ដាច់ដោយឡែក?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 8.8,
+          "text": "ពេល Tokenizer សាមញ្ញនេះបំបែកសញ្ញាវណ្ណយុត្តិ តើសញ្ញាក្បៀសនៅជាប់ Hello ឬក្លាយជា Token ដាច់ដោយឡែក?"
+        }
+      ],
+      "audio": "audio/lesson-2-2-tokenizing-text/s06.wav",
+      "audioHash": "2dfc2fcf2a0f7a297075bd1d6c1f59fdc508cc8c8e8d1b1454c0f2f21ce046b5",
+      "durationSeconds": 8.96,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2796,
+  "audio": "audio/lesson-2-2-tokenizing-text/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.1915333233411847,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

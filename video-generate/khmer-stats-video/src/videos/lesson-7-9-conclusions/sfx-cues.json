@@ -1,0 +1,126 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 386,
+      "sfx": "swipe",
+      "note": "Figure7.21 three stages",
+      "gainDb": -12
+    },
+    {
+      "frame": 557,
+      "sfx": "whoosh-short",
+      "note": "Journey path draws",
+      "gainDb": -14
+    },
+    {
+      "frame": 712,
+      "sfx": "pop",
+      "note": "Chapter move 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 776,
+      "sfx": "pop",
+      "note": "Chapter move 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 840,
+      "sfx": "pop",
+      "note": "Chapter move 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 904,
+      "sfx": "pop",
+      "note": "Chapter move 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 1361,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1395,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1429,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1485,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1519,
+      "sfx": "chime-reveal",
+      "note": "Preference fine-tuning branch",
+      "gainDb": -14
+    },
+    {
+      "frame": 1702,
+      "sfx": "shutter",
+      "note": "DPO folder in the book repository",
+      "gainDb": -10
+    },
+    {
+      "frame": 2006,
+      "sfx": "swipe",
+      "note": "Stay-current card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2010,
+      "sfx": "shutter",
+      "note": "arXiv cs.LG list",
+      "gainDb": -10
+    },
+    {
+      "frame": 2095,
+      "sfx": "swipe",
+      "note": "Stay-current card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2265,
+      "sfx": "pop",
+      "note": "Author quote",
+      "gainDb": -14
+    },
+    {
+      "frame": 2485,
+      "sfx": "shutter",
+      "note": "Tool repository 1",
+      "gainDb": -10
+    },
+    {
+      "frame": 2497,
+      "sfx": "shutter",
+      "note": "Tool repository 2",
+      "gainDb": -10
+    },
+    {
+      "frame": 2677,
+      "sfx": "chime-reveal",
+      "note": "Congratulations",
+      "gainDb": -13
+    }
+  ]
+}

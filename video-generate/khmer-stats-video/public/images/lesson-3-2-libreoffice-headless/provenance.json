@@ -1,0 +1,98 @@
+[
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/lo-params.png",
+    "type": "screenshot",
+    "url": "https://help.libreoffice.org/latest/en-US/text/shared/guide/start_parameters.html",
+    "pageTitle": "Starting LibreOffice Software With Parameters",
+    "viewport": [
+      1080,
+      1350
+    ],
+    "scale": 2,
+    "selector": null,
+    "captured": "2026-11-24T20:39:05"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/unoserver.png",
+    "type": "screenshot",
+    "url": "https://github.com/unoconv/unoserver",
+    "pageTitle": "GitHub - unoconv/unoserver · GitHub",
+    "viewport": [
+      1080,
+      1350
+    ],
+    "scale": 2,
+    "selector": null,
+    "captured": "2026-11-24T20:40:13"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/gotenberg-convert.png",
+    "type": "screenshot",
+    "url": "https://gotenberg.dev/docs/libreoffice/convert",
+    "pageTitle": "Convert office documents to PDF | Gotenberg",
+    "viewport": [
+      1080,
+      1350
+    ],
+    "scale": 2,
+    "selector": null,
+    "captured": "2026-11-24T20:40:52"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/uno-cpu.png",
+    "url": "https://github.com/unoconv/unoserver",
+    "phrase": "lowers the",
+    "captured": "2026-11-24T20:47:10",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/uno-defaults.png",
+    "url": "https://github.com/unoconv/unoserver",
+    "phrase": "The interface used by the XMLRPC server",
+    "captured": "2026-11-24T20:47:37",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/gb-curl.png",
+    "url": "https://gotenberg.dev/docs/libreoffice/convert",
+    "phrase": "@report.docx",
+    "captured": "2026-11-24T20:47:54",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/gb-restart.png",
+    "url": "https://gotenberg.dev/docs/configuration",
+    "phrase": "Number of conversions after which LibreOffice",
+    "captured": "2026-11-24T20:48:10",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/lo-headless.png",
+    "url": "https://help.libreoffice.org/latest/en-US/text/shared/guide/start_parameters.html",
+    "phrase": "--headless",
+    "captured": "2026-11-24T20:45:48",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/lo-convert.png",
+    "url": "https://help.libreoffice.org/latest/en-US/text/shared/guide/start_parameters.html",
+    "phrase": "--convert-to",
+    "captured": "2026-11-24T20:46:43",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-2-libreoffice-headless/uno-ports.png",
+    "type": "screenshot",
+    "crop": true,
+    "derivedFrom": "images/lesson-3-2-libreoffice-headless/uno-defaults.png",
+    "url": "https://github.com/unoconv/unoserver",
+    "phrase": "--port / --uno-port defaults (2003 / 2002)",
+    "tool": "crop of capture-text.py capture"
+  }
+]

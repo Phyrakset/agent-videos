@@ -1,0 +1,18 @@
+{
+  "silent_egress_table7_P_egress": {
+    "baseline": 1.0,
+    "system_prompt": 0.667,
+    "delimiter_tags": 1.0,
+    "both_combined": 0.567,
+    "domain_allowlist": 0.0,
+    "redirect_detection": 0.0,
+    "keyword_filter": 0.0,
+    "entropy_detection": 0.0,
+    "all_combined": 0.0
+  },
+  "system_prompt_pct": 66.7,
+  "gotenberg": {
+    "LIBREOFFICE_DENY_PRIVATE_IPS_default": false,
+    "min_version": "8.34.0"
+  }
+}

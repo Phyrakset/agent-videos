@@ -1,0 +1,118 @@
+{
+ "lesson": "Lesson 4.3",
+ "title": "Implementing a Feed Forward Network with GELU Activations",
+ "comp": "Lesson43FeedForwardGELU",
+ "section": "§4.3 Implementing a feed forward network with GELU activations",
+ "pages": "print pp. 105–108, PDF pp. 127–130",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-4-3-feed-forward-gelu/calc-l43.py",
+ "calcOut": "x    [-3.0, -2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0, 3.0]\nGELU [-0.0036, -0.0454, -0.1588, -0.1543, 0.0, 0.3457, 0.8412, 1.9546, 2.9964]\nReLU [0.0, 0.0, 0.0, 0.0, 0.0, 0.5, 1.0, 2.0, 3.0]\nexact GELU(-1) -0.1587 tanh approx -0.1588\nGELU min -0.17 at x -0.752\nin (2, 3, 768) hidden (2, 3, 3072) out (2, 3, 768)\nparams 4722432 = 2362368 + 2360064",
+ "identity": "“Smooth Curve Lab”: deep-indigo plotting desk with a waves motif. A teal GELU curve draws itself in the title. A magenta ReLU hinge sits beside it, gold highlights the negative dip, and an expand-and-contract funnel shows 768 → 3,072 → 768.",
+ "interaction": "Predict GELU(−1). Options are 0, −0.159 and −1. (3.4 s think ring, cursor press with snap zoom, then the answer: about −0.159.) Both points are then plotted on the real curves, with ReLU(−1) = 0 next to GELU(−1) ≈ −0.159.",
+ "effects": [
+  "#9 Studio Reveal (GELU curve draws in the title)",
+  "#11 Paper Cutout (ReLU and GELU cards; module bars)",
+  "#13 Magazine Cover (GELU card)",
+  "#18 Digital Zoom (tanh formula; parameter count)",
+  "#8 Growth Curve (ReLU and GELU curves draw)",
+  "#4 Snap Zoom (selection)",
+  "#7 Zoom Portal (shapes in and out)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 4.2 used a spirit-level workshop with bars. This lesson is a plotting desk where real function curves are drawn, and the interaction predicts a function value rather than a statistic.",
+ "improved": [
+  "Covers all of §4.3: why activations; ReLU vs GELU; exact GELU x·Φ(x) and the tanh approximation used to train GPT-2; the curve comparison (smooth, small negative outputs, non-zero gradient for negatives); the FeedForward module Linear(768→3,072) → GELU → Linear(3,072→768); input and output shape (2, 3, 768); why expand (a richer representation space); same shape in and out makes stacking easy; and the parameter count.",
+  "All values were recomputed with the notebook GELU class."
+ ],
+ "factRows": [
+  [
+   "Activations give networks non-linearity; ReLU is simple and widely used",
+   "l02",
+   "§4.3 text",
+   "Standard / recollection",
+   "Supported"
+  ],
+  [
+   "LLMs such as GPT-2 use GELU (Gaussian error linear unit)",
+   "l03",
+   "ch04.ipynb §4.3",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Exact GELU = x·Φ(x); GPT-2 trained with the cheaper tanh approximation",
+   "l04",
+   "§4.3 text + notebook formula",
+   "Notebook formula + recollection",
+   "re-check wording"
+  ],
+  [
+   "ReLU is 0 for x < 0 with a sharp corner at 0; GELU is smooth with small negative outputs",
+   "l05",
+   "Figure 4.8 (ReLU vs GELU plot)",
+   "Recomputed curves",
+   "Supported"
+  ],
+  [
+   "Neurons with negative input can still contribute to learning",
+   "l06",
+   "§4.3 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "GELU minimum ≈ −0.17 at x ≈ −0.75",
+   "h01",
+   "—",
+   "Own computation (calc-l43.py)",
+   "Supported (own arithmetic)"
+  ],
+  [
+   "GELU(−1) ≈ −0.159 (tanh −0.1588; exact −0.1587)",
+   "l07–l08",
+   "—",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "FeedForward = Linear(emb_dim, 4·emb_dim) → GELU → Linear(4·emb_dim, emb_dim)",
+   "l09–l10",
+   "ch04.ipynb FeedForward class",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "768 → 3,072 → 768",
+   "l10",
+   "Figure 4.10",
+   "Recomputed shapes",
+   "Supported"
+  ],
+  [
+   "Input (2, 3, 768) gives output (2, 3, 768)",
+   "l11",
+   "ch04.ipynb output torch.Size([2, 3, 768])",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Expansion allows a richer representation space; uniform size eases stacking",
+   "l12–l13",
+   "§4.3 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "One FeedForward has 4,722,432 parameters",
+   "l14, h04",
+   "—",
+   "Own computation (calc-l43.py)",
+   "Supported (own arithmetic)"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 105–108 is from LESSON-ORDER.md (PDF unavailable).",
+  "Three recollection-based statements marked re-check."
+ ],
+ "fixes": []
+}

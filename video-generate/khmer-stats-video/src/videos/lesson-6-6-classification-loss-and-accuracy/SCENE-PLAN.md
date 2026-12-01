@@ -1,0 +1,1 @@
+Use a slate scorecard with a four-row accuracy tally. Spotlight the last-position scores, quiz Argmax, then show loss moving while accuracy stays fixed. Label notebook metrics and keep their batch scope visible during the reading hold.

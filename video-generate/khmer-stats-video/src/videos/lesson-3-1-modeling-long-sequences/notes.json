@@ -1,0 +1,115 @@
+{
+ "lesson": "Lesson 3.1",
+ "title": "The Problem with Modeling Long Sequences",
+ "comp": "Lesson31ModelingLongSequences",
+ "section": "§3.1 The problem with modeling long sequences",
+ "pages": "print pp. 52–53, PDF pp. 74–75",
+ "depth": 5,
+ "calc": "no numbers in this section (the notebook says “No code in this section”)",
+ "calcOut": "No numerical results. The 'context kept' curve is an illustrative shape, labelled on screen.",
+ "identity": "“Telegraph Relay”: teal-black background with a wave motif. Brass relay cells (h1…h5) pass one glowing state orb along the chain, and signal red marks lost context.",
+ "interaction": "Predict: does word-by-word translation of “Kannst du mir helfen diesen Satz zu übersetzen” give correct English? (3.4 s think ring, cursor press with snap zoom, then the answer: No.) The word-by-word line is shown struck through, then the correct English words escape the frame and drop into the right order.",
+ "effects": [
+  "#9 Studio Reveal (title)",
+  "#13 Magazine Cover (Chapter 3 and RNN terms)",
+  "#11 Paper Cutout (German word tiles)",
+  "#4 Snap Zoom (selection)",
+  "#3 Frame Escape (word reorder)",
+  "#1 Orbit (state orb relayed through h1…h5)",
+  "#7 Zoom Portal (locked encoder states)",
+  "#8 Growth Curve (illustrative context-loss curve)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 2.8 used a plum ticket look with a grid motif, a two-door contrast and a shape quiz. This lesson uses a teal telegraph-relay look with a wave motif. Its interaction is a translation prediction followed by a frame-escape reorder, and it shows the bottleneck as locked states feeding one wire.",
+ "improved": [
+  "Covers all of §3.1: why word-by-word translation fails (Figure 3.3), encoder-decoder roles, how an RNN feeds each step's output into the next step, the hidden state, the decoder starting from the final state, the key limitation (no access to earlier encoder states, so context is lost over long dependencies), and the motivation for attention.",
+  "A dashed preview of attention (the decoder reaching every state) bridges to §3.2.",
+  "The illustrative curve is labelled on screen as not from the book."
+ ],
+ "factRows": [
+  [
+   "Word-by-word translation fails because grammatical structures differ",
+   "l03–l06",
+   "ch03.ipynb §3.1 (Fig 3.3)",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "German example sentence and its word-by-word / correct English lines",
+   "l04–l06",
+   "Figure 3.3",
+   "Recollection of the figure",
+   "re-check (exact wording)"
+  ],
+  [
+   "Encoder reads the whole text; decoder produces the translation",
+   "l07–l08",
+   "§3.1 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Encoder-decoder RNNs were common for translation before transformers",
+   "l09",
+   "ch03.ipynb §3.1",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "RNN: previous step's output is fed as the current input",
+   "l10",
+   "§3.1 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Encoder updates its hidden state per token; hidden state = intermediate layer, condensed representation",
+   "l11–l12",
+   "ch03.ipynb §3.1",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Decoder takes the final hidden state and generates one word at a time",
+   "l13",
+   "§3.1 text (Fig 3.4)",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "No need to know RNN internals for this book",
+   "h03",
+   "§3.1 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Decoder can't access earlier encoder hidden states; relies on the current one; context loss for long dependencies",
+   "l14–l16",
+   "§3.1 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Context-loss curve",
+   "l16, h04",
+   "not from the book",
+   "Illustration (labelled)",
+   "Illustration"
+  ],
+  [
+   "This limitation motivated attention mechanisms",
+   "l17",
+   "§3.1–3.2 text",
+   "Recollection",
+   "re-check"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 52–53 is from LESSON-ORDER.md (PDF unavailable).",
+  "Recollection-based statements marked re-check in FACT-CHECK.md (the author notebook has only short bullets for §3.1)."
+ ],
+ "fixes": [
+  "Lock glyph replaced with a drawn ✕ (no emoji font in the renderer)"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "jmoshi_hours": 69000,
+  "open_khmer_hours": [
+    100,
+    750
+  ],
+  "lfm2_token_ratio_our_test": 12.66,
+  "lfm3_token_ratio_our_test": 3.02,
+  "common_voice_27_khmer_validated_h": 0.28,
+  "verdict_date": "2026-11-25 (key note \u00a7K9: 2026-11-24)"
+}

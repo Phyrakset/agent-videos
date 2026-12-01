@@ -1,0 +1,180 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 107,
+      "sfx": "shutter",
+      "note": "Figure7.19 scoring step",
+      "gainDb": -14
+    },
+    {
+      "frame": 311,
+      "sfx": "shutter",
+      "note": "Ollama llama3 page",
+      "gainDb": -14
+    },
+    {
+      "frame": 323,
+      "sfx": "pop",
+      "note": "Llama 3 judge card",
+      "gainDb": -15
+    },
+    {
+      "frame": 439,
+      "sfx": "swipe",
+      "note": "Responses slide to judge",
+      "gainDb": -16
+    },
+    {
+      "frame": 654,
+      "sfx": "shutter",
+      "note": "Ollama app page",
+      "gainDb": -14
+    },
+    {
+      "frame": 668,
+      "sfx": "shutter",
+      "note": "llama.cpp repository",
+      "gainDb": -14
+    },
+    {
+      "frame": 851,
+      "sfx": "pop",
+      "note": "Inference tag",
+      "gainDb": -15
+    },
+    {
+      "frame": 861,
+      "sfx": "error-soft",
+      "note": "Not for training",
+      "gainDb": -16
+    },
+    {
+      "frame": 1028,
+      "sfx": "pop",
+      "note": "RAM card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1040,
+      "sfx": "pop",
+      "note": "RAM card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1241,
+      "sfx": "whoosh-short",
+      "note": "REST API panel",
+      "gainDb": -16
+    },
+    {
+      "frame": 1341,
+      "sfx": "pop",
+      "note": "Deterministic options",
+      "gainDb": -15
+    },
+    {
+      "frame": 1505,
+      "sfx": "swipe",
+      "note": "Scoring prompt",
+      "gainDb": -16
+    },
+    {
+      "frame": 1818,
+      "sfx": "impact",
+      "note": "Score 85 stamp",
+      "gainDb": -14
+    },
+    {
+      "frame": 2171,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 2205,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 2239,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 2295,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 2325,
+      "sfx": "chime-reveal",
+      "note": "40 / 100 partial credit",
+      "gainDb": -14
+    },
+    {
+      "frame": 2628,
+      "sfx": "whoosh-short",
+      "note": "Scoring 110 entries",
+      "gainDb": -16
+    },
+    {
+      "frame": 2813,
+      "sfx": "chime-reveal",
+      "note": "Average score",
+      "gainDb": -14
+    },
+    {
+      "frame": 2961,
+      "sfx": "pop",
+      "note": "Reference bar 1",
+      "gainDb": -16
+    },
+    {
+      "frame": 3026,
+      "sfx": "pop",
+      "note": "Reference bar 2",
+      "gainDb": -16
+    },
+    {
+      "frame": 3091,
+      "sfx": "pop",
+      "note": "Reference bar 3",
+      "gainDb": -16
+    },
+    {
+      "frame": 3487,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3505,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3523,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 3541,
+      "sfx": "pop",
+      "note": "Recap 4",
+      "gainDb": -15
+    }
+  ]
+}

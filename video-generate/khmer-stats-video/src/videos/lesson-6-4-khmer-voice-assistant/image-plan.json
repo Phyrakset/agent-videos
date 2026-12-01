@@ -1,0 +1,273 @@
+{
+  "slug": "lesson-6-4-khmer-voice-assistant",
+  "videoTitle": "Building a Khmer Voice Assistant Today",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "No Model Speaks Khmer End to End. Can We Still Build One?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Khmer voice assistant",
+      "narration": "គ្មាន model ណាមួយនិយាយខ្មែរពីដើមដល់ចប់ទេ។ តើយើងនៅតែអាចបង្កើតជំនួយការសំឡេងខ្មែរ ក្នុងខែនេះបានដែរឬទេ? ចម្លើយគឺ បាទ តាមរយៈ cascade។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Recap Lesson 1.1: Two Designs",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Cascade: ASR → LLM → TTS; End-to-end: one model",
+      "narration": "រំលឹកមេរៀនទីមួយ៖ cascade ភ្ជាប់បីផ្នែក ASR, LLM និង TTS។ ឯ end-to-end ប្រើ model តែមួយ។ សម្រាប់ខ្មែរ ថ្ងៃនេះ យើងប្រើ cascade។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-ears",
+      "partTitle": "Step 1 · Ears: Khmer Speech Recognition",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "A Khmer ASR fine-tune or the MMS Khmer adapter; Force the Khmer token; Measure CER",
+      "narration": "ជំហានទីមួយ ត្រចៀក៖ ប្រើ model ASR ខ្មែរដែល fine-tune រួច ឬ MMS adapter ខ្មែរ។ កំណត់ភាសាខ្មែរ ហើយវាស់ដោយ CER ដូចមេរៀនមុន។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-brain",
+      "partTitle": "Step 2 · Brain: An LLM That Lists Khmer",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "SeaLLMs-v3 · Sailor2 · SEA-LION v4 · Qwen3; SeaLLMs-v3: Khmer translation chrF 27.3; No card gives a Khmer QA score: test it",
+      "narration": "ជំហានទីពីរ ខួរក្បាល៖ ជ្រើស LLM ដែល card របស់វាមានភាសាខ្មែរ ដូចជា SeaLLMs, Sailor2, SEA-LION ឬ Qwen3។ ប៉ុន្តែគ្មាន card ណាផ្តល់ពិន្ទុសំណួរចម្លើយខ្មែរទេ ត្រូវសាកល្បងខ្លួនឯង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-4-khmer-voice-assistant/sea-langs.png",
+      "kind": "screenshot",
+      "purpose": "SeaLLMs-v3 · Sailor2 · SEA-LION v4 · Qwen3; SeaLLMs-v3: Khmer translation chrF 27.3; No card gives a Khmer QA score: test it",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "huggingface.co/SeaLLMs/SeaLLMs-v3-7B-Chat · model card",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-voice",
+      "partTitle": "Step 3 · Voice: VoxCPM2 in Khmer",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Zero-shot first; Then LoRA on a few hours of one speaker",
+      "narration": "ជំហានទីបី សំឡេង៖ ប្រើ VoxCPM2 ដែលគាំទ្រខ្មែរ។ ចាប់ផ្តើមដោយ zero-shot ហើយបន្ទាប់មក LoRA ជាមួយសំឡេងពីរបីម៉ោង ពីអ្នកនិយាយម្នាក់។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-4-khmer-voice-assistant/vox-langs.png",
+      "kind": "screenshot",
+      "purpose": "Zero-shot first; Then LoRA on a few hours of one speaker",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "github.com/OpenBMB/VoxCPM · README",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-glue",
+      "partTitle": "Step 4 · Text Glue Between the Parts",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Normalize: numbers → words; Segment Khmer words where needed",
+      "narration": "ជំហានទីបួន កាវភ្ជាប់អត្ថបទ៖ រវាងផ្នែកនីមួយៗ ត្រូវសម្អាតអក្សរ បម្លែងលេខទៅជាពាក្យ និងកាត់ពាក្យខ្មែរនៅពេលចាំបាច់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-example",
+      "partTitle": "Worked Example: One Question Through the Pipeline",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Voice in → Khmer text (ASR); Khmer answer (LLM); Khmer voice out (TTS); Timings: to measure in our PoC",
+      "narration": "ឧទាហរណ៍៖ សំណួរមួយដើរតាមខ្សែការងារ។ សំឡេងចូល ASR ក្លាយជាអក្សរ។ LLM សរសេរចម្លើយខ្មែរ។ TTS អានចម្លើយ។ ពេលវេលានីមួយៗ យើងនឹងវាស់ក្នុង PoC។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l08-latency",
+      "partTitle": "Step 5 · Be Honest About Delay",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Each part adds waiting time; KAME measured a cascade at a median 2.1 s; Our Khmer cascade: not measured yet",
+      "narration": "ជំហានទីប្រាំ និយាយត្រង់ពីភាពយឺត៖ ផ្នែកនីមួយៗ បន្ថែមពេលរង់ចាំ។ ក្រដាសស្រាវជ្រាវ KAME វាស់ cascade មួយ បានមធ្យមពីរក្បៀសមួយវិនាទី។ Cascade ខ្មែររបស់យើង មិនទាន់វាស់ទេ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l09-cloud",
+      "partTitle": "Step 6 · The Cloud Shortcut",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Azure: km-KH speech-to-text and voices; Gemini Live API lists Khmer; Paid · voice data leaves the device",
+      "narration": "ជំហានទីប្រាំមួយ ផ្លូវកាត់ cloud៖ Azure គាំទ្រ km-KH ទាំងស្តាប់ និងនិយាយ ហើយ Gemini Live API ក៏មានខ្មែរដែរ។ ប៉ុន្តែត្រូវបង់ប្រាក់ ហើយសំឡេងត្រូវផ្ញើចេញពីឧបករណ៍។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-4-khmer-voice-assistant/az-km-table.png",
+      "kind": "screenshot",
+      "purpose": "Azure: km-KH speech-to-text and voices; Gemini Live API lists Khmer; Paid · voice data leaves the device",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "learn.microsoft.com · Azure Speech language support",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-future",
+      "partTitle": "Step 7 · The End-to-End Future Needs Much More Data",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Japanese J-Moshi: 69,000 h; Thai Typhoon2-Audio: ~404K synthetic utterances; Vietnamese Speechless: ~880K utterances",
+      "narration": "ជំហានទីប្រាំពីរ អនាគត end-to-end៖ ភាសាជប៉ុនប្រើ ហុកសិបប្រាំបួនពាន់ម៉ោង។ ភាសាថៃ និងវៀតណាម ប្រើប្រយោគសំយោគរាប់សែន។ ដូច្នេះ ត្រូវសាង cascade មុន ហើយរក្សាវាជា baseline។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-4-khmer-voice-assistant/jmoshi-69k.png",
+      "kind": "screenshot",
+      "purpose": "Japanese J-Moshi: 69,000 h; Thai Typhoon2-Audio: ~404K synthetic utterances; Vietnamese Speechless: ~880K utterances",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "arXiv 2506.02979 · J-Moshi",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-limits",
+      "partTitle": "Limitation · Weak Links in the Chain",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "No Khmer QA benchmark for these LLMs; Errors pass from one part to the next; Tone of voice is lost in text",
+      "narration": "ដែនកំណត់៖ មិនទាន់មាន benchmark សំណួរចម្លើយខ្មែរ សម្រាប់ LLM ទាំងនេះទេ។ កំហុសពីផ្នែកមួយ ហូរទៅផ្នែកបន្ទាប់ ហើយទឹកដមសំឡេងបាត់ពេលប្តូរជាអក្សរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-limits",
+      "partTitle": "Limitation · Licences and Privacy",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "MMS weights: non-commercial; Cloud: cost + voice data off-device",
+      "narration": "ដែនកំណត់ទីពីរ៖ licence ខុសគ្នា ដូចជា MMS មិនអាចប្រើពាណិជ្ជកម្ម។ សេវា cloud ត្រូវចំណាយ ហើយសំឡេងអ្នកប្រើចេញទៅក្រៅ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-mistakes",
+      "partTitle": "Three Common Mistakes",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "An LLM that does not list Khmer; Skipping text normalization; Promising \"real-time\" without measuring",
+      "narration": "កំហុសទូទៅបី។ មួយ ជ្រើស LLM ដែលមិនគាំទ្រខ្មែរ។ ពីរ រំលងការសម្អាតអក្សរ។ បី សន្យាថាលឿនភ្លាមៗ ដោយមិនបានវាស់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "A Khmer cascade works today; Pick an LLM that lists Khmer; VoxCPM2 for the voice; Measure the delay",
+      "narration": "ចងចាំ៖ cascade ខ្មែរ អាចធ្វើបានថ្ងៃនេះ។ ជ្រើស LLM ដែលគាំទ្រខ្មែរ។ ប្រើ VoxCPM2 សម្រាប់សំឡេង។ ហើយវាស់ភាពយឺតជានិច្ច។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-quiz",
+      "partTitle": "What Can We Build for Khmer Today With Open Parts?",
+      "items": [
+        "l15",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · An end-to-end Khmer speech model; B · A cascade ASR → LLM → TTS",
+      "narration": "សំណួរ៖ ថ្ងៃនេះ ជាមួយផ្នែកបើកចំហ យើងអាចសាងអ្វីសម្រាប់ខ្មែរ? A model end-to-end ខ្មែរ។ B cascade ASR, LLM និង TTS។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-answer",
+      "partTitle": "B · A Cascade",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "Every part exists for Khmer today; End-to-end needs far more data",
+      "narration": "ចម្លើយគឺ B cascade។ ផ្នែកនីមួយៗមានសម្រាប់ខ្មែររួចហើយ ឯ end-to-end ត្រូវការទិន្នន័យច្រើនជាងនេះឆ្ងាយណាស់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-next",
+      "partTitle": "Next: Khmer Slides That Render Correctly",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "Lesson 6.5",
+      "narration": "ជំនួយការនេះ ក៏អាចបង្កើតស្លាយជាភាសាខ្មែរបានដែរ។ មេរៀនបន្ទាប់ យើងមើលថា អ្វីខ្លះអាចខូច ហើយជួសជុលយ៉ាងដូចម្តេច។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Pipeline explained with visual-kit flow, layers or checklist (see SCENE-PLAN.md)"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/pptx-docs.png",
+  "type": "screenshot",
+  "url": "https://python-pptx.readthedocs.io/en/latest/",
+  "pageTitle": "python-pptx — python-pptx 1.0.0 documentation",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:20:55"
+ },
+ {
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/pptx-quickstart.png",
+  "type": "screenshot",
+  "url": "https://python-pptx.readthedocs.io/en/latest/user/quickstart.html",
+  "pageTitle": "Getting Started — python-pptx 1.0.0 documentation",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:21:06"
+ },
+ {
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/lo-impress.png",
+  "type": "screenshot",
+  "url": "https://help.libreoffice.org/latest/en-US/text/simpress/main0000.html",
+  "pageTitle": "Welcome to the LibreOffice Impress Help",
+  "viewport": [
+   1080,
+   1350
+  ],
+  "scale": 2,
+  "selector": null,
+  "captured": "2026-11-24T17:22:56"
+ },
+ {
+  "url": "https://python-pptx.readthedocs.io/en/latest/",
+  "pageTitle": "python-pptx — python-pptx 1.0.0 documentation",
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/pptx-intro.png",
+  "derivedFrom": "pptx-docs.png",
+  "box": [
+   540,
+   210,
+   2130,
+   560
+  ],
+  "cropScript": "scripts/prepare-avss-l08-crops.py",
+  "captured": "2026-11-24T17:20:55",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://python-pptx.readthedocs.io/en/latest/",
+  "pageTitle": "python-pptx — python-pptx 1.0.0 documentation",
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/pptx-features.png",
+  "derivedFrom": "pptx-docs.png",
+  "box": [
+   540,
+   1460,
+   2130,
+   2100
+  ],
+  "cropScript": "scripts/prepare-avss-l08-crops.py",
+  "captured": "2026-11-24T17:20:55",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "url": "https://python-pptx.readthedocs.io/en/latest/user/quickstart.html",
+  "pageTitle": "Getting Started — python-pptx 1.0.0 documentation",
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/pptx-hello.png",
+  "derivedFrom": "pptx-quickstart.png",
+  "box": [
+   540,
+   560,
+   2080,
+   1640
+  ],
+  "cropScript": "scripts/prepare-avss-l08-crops.py",
+  "captured": "2026-11-24T17:21:06",
+  "added": "2026-11-24T23:35:15",
+  "crop": "crop",
+  "type": "screenshot"
+ },
+ {
+  "file": "images/lesson-3-1-ai-chatbot-makes-slides/lo-impress-crop.png",
+  "url": "https://help.libreoffice.org/latest/en-US/text/simpress/main0000.html",
+  "pageTitle": "Welcome to the LibreOffice Impress Help",
+  "derivedFrom": "lo-impress.png",
+  "captured": "2026-11-24T17:22:56",
+  "added": "2026-11-24T23:35:48",
+  "crop": "crop",
+  "type": "screenshot"
+ }
+]

@@ -1,0 +1,82 @@
+{
+  "video": "What is Statistics? (Descriptive vs Inferential) (Short 02)",
+  "id": "what-is-statistics-short02",
+  "verifiedWith": "Python 3 (.voice-venv) math & decimal standard libraries",
+  "calculations": [
+    {
+      "id": "descriptive-sample-metrics",
+      "segment": "s03-s04",
+      "description": "Illustrative 5-observation sample for Descriptive Statistics",
+      "dataset": [2, 3, 3, 4, 8],
+      "units": "observations (illustrative)",
+      "n": 5,
+      "sum": {
+        "formula": "2 + 3 + 3 + 4 + 8",
+        "exactValue": 20
+      },
+      "mean": {
+        "formula": "20 / 5",
+        "exactValue": 4.0,
+        "displayed": "4.0"
+      },
+      "median": {
+        "formula": "middle element of sorted [2, 3, 3, 4, 8] at index 2 (0-based)",
+        "exactValue": 3,
+        "displayed": "3"
+      },
+      "mode": {
+        "formula": "most frequent value in [2, 3, 3, 4, 8] (3 appears twice)",
+        "exactValue": 3,
+        "displayed": "3"
+      },
+      "sampleVariance": {
+        "formula": "((2-4)^2 + (3-4)^2 + (3-4)^2 + (4-4)^2 + (8-4)^2) / (5 - 1) = (4 + 1 + 1 + 0 + 16) / 4 = 22 / 4",
+        "exactValue": 5.5
+      },
+      "sampleStandardDeviation": {
+        "formula": "sqrt(5.5)",
+        "computedValue": 2.345207879911715,
+        "displayed": "2.35",
+        "rounding": "2 decimal places"
+      },
+      "frequencyTable": [
+        {"value": 2, "frequency": 1},
+        {"value": 3, "frequency": 2},
+        {"value": 4, "frequency": 1},
+        {"value": 8, "frequency": 1}
+      ],
+      "frequencyTotalCheck": "1 + 2 + 1 + 1 = 5"
+    },
+    {
+      "id": "newspaper-survey-sample-and-inference",
+      "segment": "s07",
+      "description": "Illustrative newspaper preference survey of n = 100 people (Descriptive summary vs Inferential 95% Wilson score confidence interval)",
+      "units": "people (n = 100 respondents, one choice per respondent)",
+      "counts": {
+        "General": 45,
+        "Sports": 30,
+        "Business": 25
+      },
+      "totalSampleSize": {
+        "formula": "45 + 30 + 25",
+        "exactValue": 100,
+        "displayed": "n = 100"
+      },
+      "sampleProportionGeneral": {
+        "formula": "45 / 100",
+        "exactValue": 0.45,
+        "displayed": "45%"
+      },
+      "wilson95ConfidenceInterval": {
+        "formula": "(p + z^2/(2n) +- z*sqrt(p(1-p)/n + z^2/(4n^2))) / (1 + z^2/n) with p = 0.45, n = 100, z = 1.959963984540054",
+        "exactLow": 0.3561354502057256,
+        "exactHigh": 0.5475605163644618,
+        "displayedLow": "35.6%",
+        "displayedHigh": "54.8%",
+        "rounding": "1 decimal place in percent",
+        "assumptions": "Independent, representative random sample from the target population"
+      }
+    }
+  ]
+}
+

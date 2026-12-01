@@ -1,0 +1,1 @@
+Use a deep teal inbox, distinct from Lesson 6.7’s amber training chart. Show the preprocessing path before the learner predicts the prize-message label. Reveal the two observed labels as inbox stamps, followed by the checkpoint steps and checklist. Keep model outputs explicitly labeled as notebook observations.

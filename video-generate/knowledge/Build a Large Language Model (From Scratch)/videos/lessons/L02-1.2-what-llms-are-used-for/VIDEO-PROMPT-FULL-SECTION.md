@@ -1,0 +1,17 @@
+# Lesson 1.2 — What Can You Use an LLM For?
+
+**Applications of LLMs** · print p. 4 / PDF p. 26 per tracker · roughly 1 minute 48 seconds before narration measurement.
+
+A paper notice moves from a desk into a simulated phone and then back into a document stack. This uses a warm editorial desk palette, paper layers, and a chat exchange. Lesson 1.1 used a dark prediction lab and a word-choice tap. The main interaction here follows an information request and shows where its answer comes from.
+
+| Est. time | English master | On-screen visual | Presenter pose and catalog effect |
+|---|---|---|---|
+| 0–6 s | What can an LLM do with a school notice, an invitation, and a pile of documents? | Lesson 1.2 · តើ LLM អាចជួយធ្វើអ្វីខ្លះ? | Curious · #11 Paper Cutout. Pull a notice, message and folder from a desk stack. |
+| 6–25 s | Suppose an English notice says the reading club meets on Friday in the library. Machine Translation puts the notice in Khmer. Summarization keeps the main details so you can see when and where the club meets. | Machine Translation · English → Khmer / Summarization · ថ្ងៃសុក្រ · បណ្ណាល័យ | Point right · #7 Zoom Portal into the notice. Flip to Khmer, then compress to two detail chips. |
+| 25–40 s | With Text Generation, you can ask for a new invitation to send to classmates. The book also gives fiction, articles, and computer code as examples. | Text Generation · មកចូលរួមក្លឹបអានសៀវភៅជាមួយយើង! | Open hands · #11 Paper Cutout. Slide a new invitation out from behind the notice. Reveal the other examples as icons. |
+| 40–54 s | Sentiment Analysis helps identify the attitude expressed in a message. If someone writes “I really enjoyed the reading club,” that message expresses a positive opinion. | Sentiment Analysis · ខ្ញុំពិតជាចូលចិត្តក្លឹបអានសៀវភៅនេះ → Positive | Thoughtful · Highlight ចូលចិត្ត, then stamp the sample label Positive. |
+| 54–73 s | An LLM can power a Chatbot or Virtual Assistant that answers questions. Ask where the club meets. With the notice as context, it can answer “at the library.” Assistants can also add conversational answers to a search experience. | Chatbot · Virtual Assistant · ជួបគ្នានៅឯណា? → នៅបណ្ណាល័យ | Point toward reply · #19 Phone Mockup and #2 Chat Takeover. Simulate Send, reveal the reply, and highlight the source phrase. |
+| 73–94 s | With many documents, an LLM can help find relevant information. This is Knowledge Retrieval. The book gives medicine and law as examples of fields with large text collections. In our school example, look through several notices to find the one that names the meeting place. | Knowledge Retrieval · សំណួរ → ស្វែងរកក្នុងឯកសារ → រកឃើញសេចក្ដីជូនដំណឹង | Thoughtful, then point right · #7 Zoom Portal. Filter a document stack, surface the matching notice, and highlight the supporting line. |
+| 94–108 s | Quick check. If you need the main points of one notice, which task fits? If you need to find the right notice in a folder, which task fits? | ឯកសារមួយ → Summarization · ថតឯកសារ → Knowledge Retrieval | Friendly · #20 Checklist. Hold the two questions, then reveal the answers in order. |
+
+Teach three moves: process existing text, generate or analyze a message, then use conversation and retrieval to access information. The closing check distinguishes a summary of a known notice from finding the right notice in a folder. The notice and outputs are fictional, not from the book. Use an icon for code. Give the quiz thinking time and inspect the chosen effects before, during, and after each cue.

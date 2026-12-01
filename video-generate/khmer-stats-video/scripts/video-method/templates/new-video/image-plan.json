@@ -1,0 +1,28 @@
+{
+  "videoTitle": "__TITLE__",
+  "slug": "__SLUG__",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {"part": "part-1", "partTitle": "TODO: on-screen heading of the title part", "items": ["l01"], "teachingPoint": "TODO",
+     "needsImage": false, "visual": "title", "whyNoImage": "Title card uses the studio reveal"},
+    {"part": "part-2", "partTitle": "TODO", "items": ["l02"], "teachingPoint": "TODO", "narration": "TODO",
+     "needsImage": true, "visual": "flow",
+     "images": [
+       {"image": "", "kind": "photo", "purpose": "TODO: the real thing this step is about (find-image.py: Commons + Openverse)",
+        "credit": "", "fitCheck": {}, "status": "planned"}
+     ]},
+    {"part": "part-3", "partTitle": "TODO", "items": ["l03"], "teachingPoint": "TODO", "narration": "TODO",
+     "needsImage": true,
+     "images": [
+       {"image": "", "kind": "screenshot", "purpose": "TODO: official source, docs, repo or paper page that proves the point (capture-web.py)",
+        "credit": "TODO: short source only, e.g. github.com/<owner>/<repo>", "fitCheck": {}, "status": "planned"},
+       {"image": "", "kind": "book-excerpt", "purpose": "TODO: the book figure this part teaches (book-figure.py --excerpt), or use visual book-redraw",
+        "seconds": 6, "credit": "TODO: Author, Book, Fig. X.Y, p. N", "fitCheck": {}, "status": "planned"}
+     ]},
+    {"part": "part-4", "partTitle": "TODO", "items": ["l04", "h01", "h02", "l05"], "teachingPoint": "TODO",
+     "needsImage": false, "visual": "quiz", "whyNoImage": "Quiz interaction"},
+    {"part": "part-5", "partTitle": "TODO", "items": ["l06"], "teachingPoint": "TODO",
+     "needsImage": false, "visual": "checklist", "whyNoImage": "Checklist recap"}
+  ]
+}

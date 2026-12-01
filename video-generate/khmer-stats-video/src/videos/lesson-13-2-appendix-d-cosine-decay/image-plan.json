@@ -1,0 +1,207 @@
+{
+  "slug": "lesson-13-2-appendix-d-cosine-decay",
+  "videoTitle": "Cosine Decay",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Cosine Decay",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Cosine Decay",
+      "narration": "មេរៀន D ចុចពីរ៖ Cosine Decay។ ក្រោយ Warmup តើ Learning Rate គួរនៅត្រឹម Peak ជារៀងរហូត ឬបន្ថយចុះវិញ?",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "Warmup Up, Half-Cosine Down",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Warmup Up, Half-Cosine Down",
+      "narration": "Cosine Decay បន្ថយ Learning Rate តាមខ្សែកោង Cosine ពាក់កណ្ដាលវដ្ត ពី Peak ចុះទៅជិតសូន្យ។ វាធ្វើឱ្យការរៀនយឺតបន្តិចម្ដងៗ ពេល Model កាន់តែល្អ ដើម្បីកុំឱ្យរំលង Minimum។",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "line-chart"
+    },
+    {
+      "part": "r01",
+      "partTitle": "The Book: Warmup, Then Cosine Decay",
+      "items": [
+        "r01"
+      ],
+      "teachingPoint": "The Book: Warmup, Then Cosine Decay",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-2-appendix-d-cosine-decay/fig-d-2.png",
+          "kind": "book-excerpt",
+          "purpose": "Shows source ramp and cosine; 20-step caption is explicitly qualified",
+          "showFrom": "r01+0",
+          "seconds": 6,
+          "credit": "Raschka · Build a Large Language Model (From Scratch) · Fig. D.2 · p. 317",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "The Cosine Formula",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "The Cosine Formula",
+      "narration": "ក្នុង Code ក្រោយ Warmup យើងគណនា progress ពីសូន្យទៅមួយ។ Learning Rate ស្មើ min_lr បូកចន្លោះរវាង peak_lr និង min_lr គុណពាក់កណ្ដាល គុណមួយបូក Cosine នៃ pi គុណ progress។ min_lr ស្មើដប់ភាគរយនៃ initial_lr។",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r02",
+      "partTitle": "Cosine Scheduling in Transformers",
+      "items": [
+        "r02"
+      ],
+      "teachingPoint": "Cosine Scheduling in Transformers",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-2-appendix-d-cosine-decay/hf-cosine-definition.png",
+          "kind": "screenshot",
+          "purpose": "Official cosine schedule definition; zero endpoints distinguished from book positive floor",
+          "showFrom": "r02+0",
+          "seconds": 6,
+          "credit": "Hugging Face · Transformers · cosine schedule with warmup",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "r04",
+      "partTitle": "Progress Measures the Decay Phase",
+      "items": [
+        "r04"
+      ],
+      "teachingPoint": "Progress Measures the Decay Phase",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l04",
+      "partTitle": "Learning Rate at progress = 0.5?",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Learning Rate at progress = 0.5?",
+      "narration": "សាកទាយ។ នៅពាក់កណ្ដាលដំណាក់កាល Cosine ពោលគឺ progress ស្មើពាក់កណ្ដាល តើ Learning Rate ប្រហែលប៉ុន្មាន?",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "quiz"
+    },
+    {
+      "part": "l05",
+      "partTitle": "Midway: About Half the Peak (0.005005)",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Midway: About Half the Peak (0.005005)",
+      "narration": "ចម្លើយ៖ ប្រហែលពាក់កណ្ដាលនៃ Peak។ Cosine នៃ pi គុណពាក់កណ្ដាល ស្មើសូន្យ ដូច្នេះ Learning Rate ស្មើ min_lr បូកពាក់កណ្ដាលនៃចន្លោះ ពោលគឺប្រហែលសូន្យចុចសូន្យសូន្យប្រាំ។",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "line-chart"
+    },
+    {
+      "part": "r05",
+      "partTitle": "Near the Floor Is Not Exactly Zero",
+      "items": [
+        "r05"
+      ],
+      "teachingPoint": "Near the Floor Is Not Exactly Zero",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l06",
+      "partTitle": "Cosine vs Linear Decay",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Cosine vs Linear Decay",
+      "narration": "Cosine Decay ពេញនិយមជាង Linear Decay ព្រោះការផ្លាស់ប្ដូររលូនជាង ប៉ុន្តែ Linear Decay ក៏នៅតែប្រើក្នុងការអនុវត្ត ឧទាហរណ៍ក្នុង Model OLMo។",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "line-chart"
+    },
+    {
+      "part": "r03",
+      "partTitle": "Linear Decay Is Used: OLMo (2024)",
+      "items": [
+        "r03"
+      ],
+      "teachingPoint": "Linear Decay Is Used: OLMo (2024)",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-2-appendix-d-cosine-decay/olmo-linear.png",
+          "kind": "screenshot",
+          "purpose": "Primary paper confirms linear LR decay is actually used; different settings",
+          "showFrom": "r03+0",
+          "seconds": 6,
+          "credit": "Groeneveld et al. · OLMo · Section 3.2 · CC BY 4.0",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l07",
+      "partTitle": "A Full Learning-Rate Schedule",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "A Full Learning-Rate Schedule",
+      "narration": "សូមចាំ៖ Warmup ឡើងជាបន្ទាត់ត្រង់ បន្ទាប់មក Cosine ចុះរលូនទៅ min_lr។ មេរៀនបន្ទាប់៖ Gradient Clipping។",
+      "needsImage": false,
+      "whyNoImage": "Exact computed visual or concept card teaches this point more clearly",
+      "visual": "checklist"
+    }
+  ],
+  "minRealImages": 3
+}

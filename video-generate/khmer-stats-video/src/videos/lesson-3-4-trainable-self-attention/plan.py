@@ -1,0 +1,33 @@
+# Lesson 3.4 — Implementing Self-Attention with Trainable Weights (3.4.1 + 3.4.2). Full-section lesson, NEEDS NARRATION draft (no original, no clips).
+SRC = None
+PLAN = [
+ ('l01','line','មេរៀន 3.4៖ Implementing Self-Attention with Trainable Weights។ ឥឡូវ Self-Attention អាចរៀនពី Data បាន។','title',0,'#9 studio-reveal card index'),
+ ('l02','line','នេះជា Self-Attention ដែលប្រើក្នុង Transformer ដើម GPT Models និង LLM ពេញនិយមភាគច្រើន។ គេហៅវាថា Scaled Dot-Product Attention។','title',1,'#13 magazine-cover term'),
+ ('l03','line','គំនិតនៅដដែល៖ Context Vector ជា Weighted Sum។ ភាពខុសគ្នាធំ គឺមាន Weight Matrices ដែលត្រូវកែប្រែពេល Training។','title',2,'before/after chip'),
+ ('l04','line','ផ្នែក 3.4.1៖ យើងមាន Trainable Weight Matrices បី៖ W_q, W_k និង W_v។','qkv',2,'#11 paper-cutout three matrices'),
+ ('l05','line','គុណ Input x នីមួយៗជាមួយពួកវា ដើម្បីបាន Query q, Key k និង Value v។','qkv',2,'x splits into q k v'),
+ ('l06','line','ឧទាហរណ៍នេះ d_in = 3 និង d_out = 2។ ក្នុង GPT ជាធម្មតាវាស្មើគ្នា តែទីនេះដាក់ខុសគ្នា ដើម្បីងាយតាមដាន។','qkv',3,'3D to 2D'),
+ ('l07','line','ជាមួយ torch.manual_seed(123) Query របស់ journey គឺ q2 = [0.4306, 1.4551]។ Keys និង Values ទាំងអស់មាន Shape 6 × 2។','qkv',3,'#18 digital-zoom q2'),
+ ('h01','hold',4.2,'qkv',4,'reading: requires_grad'),
+ ('l08','line','ឈ្មោះ Query, Key, Value មកពី Information Retrieval និង Database។','names',1,'#7 zoom-portal card catalog'),
+ ('l09','line','Query ដូចពាក្យស្វែងរក។ Key ដូចស្លាកសម្រាប់ផ្គូផ្គង និងរក។ Value គឺខ្លឹមសារពិត ដែលយើងយកមកប្រើ។','names',2,'search slip matches drawer'),
+ ('l10','line','Attention Score គឺ Dot Product រវាង Query និង Key នីមួយៗ។ ω22 = q2 · k2 = 1.8524។','scores',2,'q meets keys'),
+ ('l11','line','សម្រាប់ Query journey Scores ទាំងប្រាំមួយគឺ 1.2705, 1.8524, 1.8111, 1.0795, 0.5577 និង 1.5440។','scores',3,'#8 growth-curve score bars'),
+ ('l12','line','មុន Softmax យើងចែក Scores នឹងឫសការេនៃ Dimension របស់ Keys៖ √d_k = √2 ≈ 1.4142។','scale',2,'divide by sqrt'),
+ ('l13','line','សាកទាយ៖ ក្រោយចែកនឹង √2 តើ Weight ខ្ពស់ជាងគេរបស់ journey កើនឡើង ថយចុះ ឬនៅដដែល?','predict',0,'question'),
+ ('h02','hold',3.4,'predict',4,'think: up, down, same'),
+ ('h03','hold',1.4,'predict',2,'simulated selection + #4 snap-zoom'),
+ ('l14','line','ចម្លើយ៖ ថយចុះ ពី 0.2507 មក 0.2264។ Scaling ធ្វើឲ្យ Weights រាបស្មើជាងមុន។','predict',1,'bars flatten'),
+ ('l15','line','ហេតុអ្វី? ពេល Dimension ធំ Dot Products ធំខ្លាំង ហើយ Softmax ប្រែដូច Step Function ដែលធ្វើឲ្យ Gradients តូចពេក និងរៀនយឺត។','predict',3,'step function warning'),
+ ('l16','line','ជំហានចុងក្រោយ៖ z2 ជា Weighted Sum នៃ Values ដែលស្មើ [0.3061, 0.8210]។','context',2,'values pour into z2'),
+ ('h04','hold',5.0,'context',4,'reading: weight parameters vs attention weights'),
+ ('l17','line','ផ្នែក 3.4.2៖ យើងដាក់ជំហានទាំងអស់ក្នុង Class SelfAttention_v1 ដែលជា nn.Module។','code',2,'#15 zoom-through-cut into class'),
+ ('l18','line','forward គណនា Keys, Queries, Values រួច Scores, Softmax ដែលបាន Scale និង Context Vectors។ Output មាន Shape 6 × 2 ហើយជួរដេកទី 2 គឺ z2។','code',2,'lines highlight'),
+ ('l19','line','SelfAttention_v2 ប្រើ nn.Linear ដោយបិទ Bias។ វាស្មើ Matrix Multiplication តែមាន Weight Initialization ល្អជាង ធ្វើឲ្យ Training មានស្ថេរភាព។','code',3,'swap Parameter to Linear'),
+ ('l20','line','v1 និង v2 ផ្ដល់លទ្ធផលខុសគ្នា ព្រោះ Weights ដំបូងខុសគ្នា មិនមែនព្រោះការគណនាខុសទេ។','code',3,'two outputs side by side'),
+ ('h05','hold',4.6,'recap',5,'#5 checklist-pop recap'),
+ ('l21','line','មេរៀនបន្ទាប់៖ 3.5 Hiding Future Words with Causal Attention។','recap',0,'next chip'),
+]
+EFFECT_CHECKS = [('studio reveal','l01',[0,25,90]),('paper cutout matrices','l04',[0,30,90]),('split qkv','l05',[0,40,110]),('digital zoom q2','l07',[0,30,100]),
+ ('zoom portal','l08',[0,30,90]),('score bars','l11',[0,50,130]),('snap select','h03',[0,22,40]),('bars flatten','l14',[0,40,110]),('values pour','l16',[0,50,120]),
+ ('zoom through class','l17',[0,30,100]),('checklist','h05',[0,40,130])]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Khmer Presenter Videos"
+  short_description: "Create narrated Khmer videos with your presenter"
+  default_prompt: "Use $khmer-presenter-video to create a video from my script and video type using my saved presenter and voice."

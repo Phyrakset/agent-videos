@@ -1,0 +1,49 @@
+Data Science ជាអ្វី?
+
+Data Science ជាអ្វី?
+
+Data Science កើតឡើងដើម្បីដោះស្រាយបញ្ហាមួយ៖ Organization សព្វថ្ងៃមាន Data ចំនួនច្រើនណាស់ (ពី User Behavior, Transaction, Sensor, Social Media)
+
+តែ Data ទាំងនោះមិនមានតម្លៃអ្វីទាល់តែសោះ បើគ្មាននរណាម្នាក់ចេះទាញយក Insight ចេញពីវា។
+
+Data Science ជា Field ដែលផ្គុំ Statistics, Programming, និង Domain Knowledge ចូលគ្នា
+
+ដើម្បីស្រង់យក Pattern, Insight, ឬ Prediction ដែលមានប្រយោជន៍ពី Data ធំៗនិងច្របូកច្របល់។
+
+Skill សំខាន់ៗដែល Data Scientist ត្រូវការ
+
+Statistics និង Math ជា Foundation សំខាន់បំផុត — ព្រោះមិនចេះ Probability, Distribution, ឬ Hypothesis Testing
+
+នោះ Model ដែលបង្កើតឡើងអាចខុសទាំងស្រុងដោយមិនដឹងខ្លួន ទោះបី Code Run បានក៏ដោយ។
+
+Programming (ភាគច្រើនប្រើ Python ឬ R) ត្រូវការសម្រាប់ Clean Data, Build Model, និង Automate Workflow។
+
+Domain Knowledge ក៏សំខាន់ដូចគ្នា ព្រោះ Model ដែលត្រឹមត្រូវតាម Math តែមិនយល់ពី Business Context អាចផ្ដល់ Insight ដែលមិនអាច Action បានជាក់ស្ដែង។
+
+Flow ការងារជាទូទៅ
+
+Data Scientist ចាប់ផ្ដើមពី Collect Data ពី Source ខុសៗគ្នា
+
+រួច Clean Data (Handle Missing Value, Duplicate) ដែលជាធម្មតាចំណាយពេលច្រើនបំផុតក្នុង Process ទាំងមូល។
+
+បន្ទាប់មក Explore Data (EDA - Exploratory Data Analysis) ដើម្បីយល់ពី Pattern ដំបូង
+
+មុននឹង Build Model ដូចជា Regression, Classification, ឬ Clustering អាស្រ័យលើ Problem។
+
+ចុងក្រោយ Communicate Result ទៅ Stakeholder ដោយប្រើ Visualization ឬ Dashboard ដែលអ្នកមិនចេះ Technical ក៏អាចយល់បាន។
+
+ខុសពី Data Analyst និង Data Engineer
+
+Data Engineer ដោះស្រាយបញ្ហា Infrastructure — សាងសង់ Pipeline ដើម្បីនាំ Data ចេញ ចូល Store ត្រឹមត្រូវ។
+
+Data Analyst ដោះស្រាយបញ្ហា "អ្វីបានកើតឡើងកន្លងមក" ដោយប្រើ SQL និង Dashboard។
+
+ចំណែក Data Scientist ដោះស្រាយបញ្ហា "អ្វីនឹងកើតឡើងបន្ទាប់" ដោយប្រើ Machine Learning ដើម្បី Predict ចំណេះដឹងអនាគត ដែលទាមទារ Skill ស្មុគស្មាញជាង។
+
+Use Case ជាក់ស្ដែង
+
+Recommendation System (ដូចជា Netflix ណែនាំរឿង), Fraud Detection ក្នុង Banking,
+
+Demand Forecasting សម្រាប់ Retail, ឬ Medical Diagnosis Support ក្នុង Healthcare
+
+សុទ្ធតែជា Application របស់ Data Science ដែលប្រើប្រចាំថ្ងៃដោយមិនដឹងខ្លួន។

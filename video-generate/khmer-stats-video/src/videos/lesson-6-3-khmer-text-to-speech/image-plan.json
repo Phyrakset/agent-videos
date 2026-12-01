@@ -1,0 +1,345 @@
+{
+  "slug": "lesson-6-3-khmer-text-to-speech",
+  "videoTitle": "Giving AI a Khmer Voice",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "The Voice You Hear Now Is Khmer Made by AI. How?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Khmer text-to-speech",
+      "narration": "សំឡេងដែលអ្នកកំពុងស្តាប់ឥឡូវនេះ ជាសំឡេងខ្មែរដែល AI បង្កើត ពីសំឡេងដែលបានអនុញ្ញាត។ តើវាធ្វើយ៉ាងដូចម្តេច? ថ្ងៃនេះ យើងរៀនពី Khmer text-to-speech។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: AI Can Hear Khmer",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Speech → text, measured with CER; Today: text → Khmer speech",
+      "narration": "មេរៀនមុន AI ស្តាប់ខ្មែរ ហើយសរសេរជាអក្សរ។ ថ្ងៃនេះ យើងធ្វើផ្ទុយវិញ៖ ពីអក្សរខ្មែរ ទៅជាសំឡេងខ្មែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-options",
+      "partTitle": "Step 1 · Khmer Voice Options",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "VoxCPM2: Khmer among 30 languages; MMS-TTS-khm: small, non-commercial; Azure: two km-KH voices · Google Cloud TTS: none",
+      "narration": "ជំហានទីមួយ ជម្រើសសំឡេងខ្មែរ៖ VoxCPM2 មានខ្មែរក្នុងចំណោមសាមសិបភាសា។ MMS-TTS តូច តែមិនអាចប្រើពាណិជ្ជកម្ម។ Azure មានសំឡេងខ្មែរពីរ ឯ Google Cloud TTS មិនទាន់មានទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/vox-langs.png",
+      "kind": "screenshot",
+      "purpose": "VoxCPM2: Khmer among 30 languages; MMS-TTS-khm: small, non-commercial; Azure: two km-KH voices · Google Cloud TTS: none",
+      "showFrom": "l03+6",
+      "seconds": 6,
+      "credit": "github.com/OpenBMB/VoxCPM · README",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l04-vox",
+      "partTitle": "Step 2 · How VoxCPM2 Learned Many Languages",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "2B parameters; Over 2 million hours of speech; 48 kHz output",
+      "narration": "ជំហានទីពីរ៖ VoxCPM2 មានប៉ារ៉ាម៉ែត្រពីរពាន់លាន ហើយរៀនពីសំឡេងពហុភាសា ច្រើនជាងពីរលានម៉ោង។ វាបង្កើតសំឡេងគុណភាព សែសិបប្រាំបីគីឡូហឺត។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/vox-intro.png",
+      "kind": "screenshot",
+      "purpose": "2B parameters; Over 2 million hours of speech; 48 kHz output",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "github.com/OpenBMB/VoxCPM · README",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-vox",
+      "partTitle": "Their Own Test: Khmer CER 2.05 %",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Internal benchmark, scored by Gemini ASR; Fish S2-Pro on Khmer: 75.15 %; Self-reported",
+      "narration": "ក្នុងការតេស្តផ្ទៃក្នុងរបស់ពួកគេ VoxCPM2 មាន CER ខ្មែរ ពីរក្បៀសសូន្យប្រាំភាគរយ ធៀបនឹង model ផ្សេង ចិតសិបប្រាំភាគរយ។ នេះជាការរាយការណ៍ខ្លួនឯង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/vox-km-cer-table.png",
+      "kind": "screenshot",
+      "purpose": "Internal benchmark, scored by Gemini ASR; Fish S2-Pro on Khmer: 75.15 %; Self-reported",
+      "showFrom": "l05+6",
+      "seconds": 6,
+      "credit": "github.com/OpenBMB/VoxCPM · README (self-reported)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l06-lora",
+      "partTitle": "Step 3 · Zero-Shot vs Fine-Tuned",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Zero-shot: use the base model as it is; LoRA: train a small add-on; \"as little as 5–10 minutes\" of audio",
+      "narration": "ជំហានទីបី៖ zero-shot គឺប្រើ model ដើមដោយផ្ទាល់។ LoRA គឺហ្វឹកហាត់ផ្នែកបន្ថែមតូចមួយ។ README និយាយថា អាចប្រើសំឡេងត្រឹមតែប្រាំ ទៅដប់នាទី។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/vox-lora.png",
+      "kind": "screenshot",
+      "purpose": "Zero-shot: use the base model as it is; LoRA: train a small add-on; \"as little as 5–10 minutes\" of audio",
+      "showFrom": "l06+6",
+      "seconds": 6,
+      "credit": "github.com/OpenBMB/VoxCPM · README",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l07-paper",
+      "partTitle": "Step 4 · A Khmer LoRA Paper: 3.30 Hours",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "3,717 Khmer utterances after cleaning; 3.30 hours of audio",
+      "narration": "ជំហានទីបួន៖ ក្រដាសស្រាវជ្រាវមួយ បាន fine-tune VoxCPM2 ជាភាសាខ្មែរ ដោយ LoRA។ ក្រោយសម្អាត ពួកគេមានប្រយោគខ្មែរ បីពាន់ប្រាំពីររយដប់ប្រាំពីរ ស្មើបីក្បៀសបីម៉ោង។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/lora-table.png",
+      "kind": "screenshot",
+      "purpose": "3,717 Khmer utterances after cleaning; 3.30 hours of audio",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "arXiv 2606.26618 · Khmer/Korean LoRA for VoxCPM2",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-paper",
+      "partTitle": "Result: MOS 3.85 → 4.23",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "+0.38 points, p < 0.001; Pronunciation 3.78 → 4.07; 10k steps, about 2.6 h on one H200",
+      "narration": "លទ្ធផល៖ ពិន្ទុស្តាប់ MOS ឡើងពីបីក្បៀសប៉ែតសិបប្រាំ ទៅបួនក្បៀសម្ភៃបី។ ការបញ្ចេញសំឡេងក៏ប្រសើរឡើងដែរ។ ការហ្វឹកហាត់ចំណាយប្រហែលពីរម៉ោងកន្លះ លើ GPU មួយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/lora-mos-crop.png",
+      "kind": "screenshot",
+      "purpose": "+0.38 points, p < 0.001; Pronunciation 3.78 → 4.07; 10k steps, about 2.6 h on one H200",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "arXiv 2606.26618 · Khmer/Korean LoRA for VoxCPM2",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-record",
+      "partTitle": "Step 5 · Recording a Custom Voice",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "More than 30 min of audio or 300 utterances; 2–15 s each, 24 kHz, SNR > 35 dB",
+      "narration": "ជំហានទីប្រាំ ការថតសំឡេង៖ Microsoft ណែនាំសំឡេងច្រើនជាងសាមសិបនាទី ឬប្រយោគបីរយ។ ប្រយោគនីមួយៗពីរ ទៅដប់ប្រាំវិនាទី ក្នុងបន្ទប់ស្ងាត់។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/ms-300.png",
+      "kind": "screenshot",
+      "purpose": "More than 30 min of audio or 300 utterances; 2–15 s each, 24 kHz, SNR > 35 dB",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "learn.microsoft.com · Azure custom voice recording",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-script",
+      "partTitle": "Step 6 · Script Rules",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Write numbers as words; Normalize Khmer text first (e.g. seanghay/tha)",
+      "narration": "ជំហានទីប្រាំមួយ ច្បាប់សរសេរអត្ថបទ៖ សរសេរលេខជាពាក្យ ហើយសម្អាតអក្សរខ្មែរជាមុន ឧទាហរណ៍ដោយឧបករណ៍ tha។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-ethics",
+      "partTitle": "Step 7 · Ethics: Only Authorized Voices",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "Clone a voice only with permission; This channel uses an authorized voice",
+      "narration": "ជំហានទីប្រាំពីរ សីលធម៌៖ ចម្លងសំឡេងបាន លុះត្រាតែម្ចាស់សំឡេងអនុញ្ញាត។ ឆានែលនេះប្រើសំឡេងដែលបានអនុញ្ញាតតែប៉ុណ្ណោះ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-example",
+      "partTitle": "Worked Example: Check the Numbers",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "3.30 h × 3600 = 11,880 s ÷ 3,717 ≈ 3.2 s each; 4.23 − 3.85 = 0.38; Ours: 300 × ~5 s ≈ 25 minutes",
+      "narration": "តោះគណនា៖ បីក្បៀសបីម៉ោង ស្មើមួយម៉ឺនមួយពាន់ប្រាំបីរយប៉ែតសិបវិនាទី ចែកនឹងប្រយោគ បានប្រហែលបីវិនាទីក្នុងមួយប្រយោគ។ ហើយប្រយោគបីរយ គុណប្រាំវិនាទី ប្រហែលម្ភៃប្រាំនាទី។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-limits",
+      "partTitle": "Limitation · What the Numbers Do Not Tell",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "The paper's Khmer data is private (IDRI, Cambodia); MOS is a listening score, not a word test; Our Khmer voice still needs human review",
+      "narration": "ដែនកំណត់៖ ទិន្នន័យខ្មែររបស់ក្រដាសនោះ ជាទិន្នន័យឯកជន។ MOS ជាពិន្ទុស្តាប់ មិនមែនតេស្តពាក្យទេ។ ហើយសំឡេងខ្មែររបស់យើង នៅតែត្រូវការការពិនិត្យដោយមនុស្ស។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-3-khmer-text-to-speech/lora-idri-crop.png",
+      "kind": "screenshot",
+      "purpose": "The paper's Khmer data is private (IDRI, Cambodia); MOS is a listening score, not a word test; Our Khmer voice still needs human review",
+      "showFrom": "l13+6",
+      "seconds": 6,
+      "credit": "arXiv 2606.26618 · Khmer/Korean LoRA for VoxCPM2",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l14-mistakes",
+      "partTitle": "Three Common Mistakes",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "Recording in a noisy room; Feeding digits instead of words; Cloning without permission",
+      "narration": "កំហុសទូទៅបី។ មួយ ថតក្នុងបន្ទប់មានសំឡេងរំខាន។ ពីរ ដាក់លេខជំនួសពាក្យ។ បី ចម្លងសំឡេងដោយគ្មានការអនុញ្ញាត។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "VoxCPM2 lists Khmer; LoRA with ~3 h of Khmer helped; 300+ clean utterances; Normalize text · get consent",
+      "narration": "ចងចាំ៖ VoxCPM2 គាំទ្រខ្មែរ។ LoRA ជាមួយសំឡេងប្រហែលបីម៉ោង ជួយបាន។ ត្រូវការប្រយោគស្អាតបីរយឡើង។ សម្អាតអក្សរ ហើយសុំការអនុញ្ញាត។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-quiz",
+      "partTitle": "How Much Khmer Audio Did the LoRA Paper Use?",
+      "items": [
+        "l16",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · About 3.3 hours; B · About 300 hours; C · About 3,000 hours",
+      "narration": "សំណួរ៖ ក្រដាសស្រាវជ្រាវ LoRA ប្រើសំឡេងខ្មែរប៉ុន្មាន? A ប្រហែលបីក្បៀសបីម៉ោង។ B ប្រហែលបីរយម៉ោង។ C ប្រហែលបីពាន់ម៉ោង។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-answer",
+      "partTitle": "A · About 3.3 Hours",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "3,717 utterances after cleaning; Small data, clear gain",
+      "narration": "ចម្លើយគឺ A ប្រហែលបីក្បៀសបីម៉ោង ពីប្រយោគបីពាន់ប្រាំពីររយដប់ប្រាំពីរ។ ទិន្នន័យតិច តែលទ្ធផលល្អប្រសើរច្បាស់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-next",
+      "partTitle": "Next: Building a Khmer Voice Assistant Today",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Lesson 6.4",
+      "narration": "AI មានត្រចៀក និងសំឡេងហើយ។ មេរៀនបន្ទាប់ យើងភ្ជាប់វាទាំងអស់ ទៅជាជំនួយការសំឡេងខ្មែរពេញលេញ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit checklist, comparison or calculation card (see SCENE-PLAN.md)"
+    }
+  ]
+}

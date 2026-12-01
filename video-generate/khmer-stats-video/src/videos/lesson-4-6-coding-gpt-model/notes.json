@@ -1,0 +1,97 @@
+{
+ "lesson": "Lesson 4.6",
+ "title": "Coding the GPT Model",
+ "comp": "Lesson46CodingGPTModel",
+ "section": "§4.6 Coding the GPT model",
+ "pages": "print pp. 117–121, PDF pp. 139–143",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-4-6-coding-gpt-model/calc-l46.py",
+ "calcOut": "batch [[6109, 3626, 6100, 345], [6109, 1110, 6622, 257]]\nin (2, 4) logits (2, 4, 50257)\ntotal 163009536\ntok_emb (50257, 768) out_head (50257, 768)\nweight tying 124412160\nmemory MB 621.83",
+ "identity": "“Observatory Tower”: a deep-teal night with a dots motif. A layered tower rises from lavender embeddings through 12 mint transformer floors that fill one by one, up to a gold final norm and a coral output head. Parameter and memory counters roll on large mono numerals.",
+ "interaction": "Predict the total parameter count. Options are 85 million, 124 million and 163 million. (3.4 s think ring, cursor press with snap zoom, then the answer: 163,009,536.) Weight tying then explains the “124M” name as the counter rolls down by 38,597,376 to 124,412,160.",
+ "effects": [
+  "#9 Studio Reveal (tower floors)",
+  "#8 Growth Curve (tower builds, 12 blocks fill)",
+  "#13 Magazine Cover (50,257 logits badge)",
+  "#11 Paper Cutout (token chips)",
+  "#4 Snap Zoom (selection)",
+  "#18 Digital Zoom (parameter counter)",
+  "#7 Zoom Portal (memory)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 4.5 assembled a single block. This lesson stacks twelve of them into a full tower and turns the parameter puzzle (163M vs 124M) into the interaction.",
+ "improved": [
+  "Covers all of §4.6: the GPTModel layers (tok_emb + pos_emb → drop_emb → 12 transformer blocks → final_norm → out_head to 50,257 logits); the two-text batch with real token IDs; input (2, 4) to logits (2, 4, 50257); the total of 163,009,536 parameters; weight tying with shape (50257, 768) and 38,597,376 parameters, leaving 124,412,160; the book keeping separate layers; and memory of 621.83 MB at float32.",
+  "All values were recomputed with notebook-equivalent classes and the repository GPT-2 BPE files."
+ ],
+ "factRows": [
+  [
+   "GPTModel: tok_emb + pos_emb, drop_emb, 12 TransformerBlocks, final_norm, out_head",
+   "l02–l04",
+   "ch04.ipynb GPTModel",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "out_head maps 768 → 50,257 logits",
+   "l04",
+   "ch04.ipynb",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Batch \"Every effort moves you\" / \"Every day holds a\" → IDs 6109 3626 6100 345 / 6109 1110 6622 257",
+   "l05, h01",
+   "ch04.ipynb output",
+   "Recomputed (repository BPE files)",
+   "Supported"
+  ],
+  [
+   "Input (2, 4) → logits (2, 4, 50257)",
+   "l06",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Total parameters 163,009,536",
+   "l08",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Weight tying in original GPT-2; both shapes (50257, 768)",
+   "l09–l10",
+   "§4.6 text + notebook output",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "163,009,536 − 38,597,376 = 124,412,160",
+   "l10",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ],
+  [
+   "Book keeps separate layers for better training and performance",
+   "l11",
+   "§4.6 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Memory 621.83 MB at 4 bytes per float32 parameter",
+   "l12, h04",
+   "ch04.ipynb output",
+   "Recomputed",
+   "Supported"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 117–121 is from LESSON-ORDER.md (PDF unavailable).",
+  "One recollection-based statement marked re-check."
+ ],
+ "fixes": []
+}

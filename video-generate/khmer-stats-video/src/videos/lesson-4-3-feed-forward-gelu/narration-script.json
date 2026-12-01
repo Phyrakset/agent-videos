@@ -1,0 +1,83 @@
+{
+ "id": "lesson-4-3-feed-forward-gelu",
+ "status": "needs-authorized-voice-synthesis",
+ "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+ "note": "Synthesize each line as one phrase WAV (48 kHz mono) into public/audio/<slug>/chunks/<id>.wav, then switch plan kinds to say and re-run assemble_generic.py. Numbers may need spelling out in Khmer for synthesis.",
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "title",
+   "text": "មេរៀន 4.3៖ Implementing a Feed Forward Network with GELU Activations។ ស្រទាប់តូចមួយក្នុង Transformer Block ដែលធ្វើការងារធំ។"
+  },
+  {
+   "id": "l02",
+   "scene": "why",
+   "text": "Activation Functions ជួយឲ្យ Neural Network រៀនទំនាក់ទំនងដែលមិនមែនជាបន្ទាត់ត្រង់។ ReLU គឺជាជម្រើសសាមញ្ញ និងពេញនិយម។"
+  },
+  {
+   "id": "l03",
+   "scene": "why",
+   "text": "ប៉ុន្តែក្នុង LLMs ដូចជា GPT-2 គេប្រើ GELU ឬ Gaussian Error Linear Unit វិញ។"
+  },
+  {
+   "id": "l04",
+   "scene": "formula",
+   "text": "GELU ពិតប្រាកដគឺ x គុណនឹង Φ(x) ដែល Φ ជា Cumulative Distribution Function នៃ Standard Gaussian។ GPT-2 ប្រើរូបមន្ត tanh ប្រហាក់ប្រហែល ដែលគណនាលឿនជាង។"
+  },
+  {
+   "id": "l05",
+   "scene": "curve",
+   "text": "មើលក្រាហ្វ៖ ReLU ស្មើ 0 ពេល x អវិជ្ជមាន ហើយបត់កែងនៅ 0។ GELU រលូនគ្រប់ទីកន្លែង ហើយមានតម្លៃអវិជ្ជមានតូចៗ។"
+  },
+  {
+   "id": "l06",
+   "scene": "curve",
+   "text": "ដោយសារ GELU មិនស្មើ 0 សម្រាប់ x អវិជ្ជមាន Neurons ដែលទទួល Input អវិជ្ជមាន នៅតែអាចចូលរួមក្នុង Training បាន។"
+  },
+  {
+   "id": "l07",
+   "scene": "predict",
+   "text": "សាកទាយ៖ បើ x ស្មើ −1 តើ GELU ផ្ដល់តម្លៃប៉ុន្មាន?"
+  },
+  {
+   "id": "l08",
+   "scene": "predict",
+   "text": "ចម្លើយ៖ ប្រហែល −0.159។ ReLU នៃ −1 ស្មើ 0 ប៉ុន្តែ GELU រក្សាតម្លៃអវិជ្ជមានតូចមួយ។"
+  },
+  {
+   "id": "l09",
+   "scene": "ffn",
+   "text": "ឥឡូវយើងដាក់ GELU ក្នុង FeedForward Module។ វាមាន Linear Layers ពីរ ហើយ GELU នៅចន្លោះកណ្ដាល។"
+  },
+  {
+   "id": "l10",
+   "scene": "ffn",
+   "text": "Linear ទីមួយពង្រីក emb_dim ពី 768 ទៅ 3,072 គឺបួនដង។ Linear ទីពីរបង្រួមវាត្រឡប់មក 768 វិញ។"
+  },
+  {
+   "id": "l11",
+   "scene": "shape",
+   "text": "ឧទាហរណ៍៖ Input មាន shape (2, 3, 768) គឺ Batch 2 និង 3 Tokens។ Output ក៏មាន shape (2, 3, 768) ដូចគ្នា។"
+  },
+  {
+   "id": "l12",
+   "scene": "shape",
+   "text": "ការពង្រីកទៅ Space ធំជាងមុន ជួយឲ្យ Model ស្វែងរក Representations ដែលសម្បូរបែបជាង។"
+  },
+  {
+   "id": "l13",
+   "scene": "shape",
+   "text": "ហើយដោយសារ Input និង Output មានទំហំដូចគ្នា យើងអាច Stack Layers ជាច្រើនបន្តគ្នាបានយ៉ាងងាយ។"
+  },
+  {
+   "id": "l14",
+   "scene": "params",
+   "text": "FeedForward មួយនេះមាន Parameters ចំនួន 4,722,432 ឬប្រហែល 4.7 លាន។"
+  },
+  {
+   "id": "l15",
+   "scene": "recap",
+   "text": "មេរៀនបន្ទាប់៖ 4.4 Adding Shortcut Connections។"
+  }
+ ]
+}

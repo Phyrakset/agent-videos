@@ -1,0 +1,132 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 328,
+      "sfx": "shutter",
+      "note": "Docs: nn.Module",
+      "gainDb": -10
+    },
+    {
+      "frame": 452,
+      "sfx": "typing",
+      "note": "Module code",
+      "gainDb": -10
+    },
+    {
+      "frame": 702,
+      "sfx": "pop",
+      "note": "Layer bar 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 740,
+      "sfx": "pop",
+      "note": "Layer bar 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 777,
+      "sfx": "pop",
+      "note": "Layer bar 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 815,
+      "sfx": "pop",
+      "note": "Layer bar 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 927,
+      "sfx": "swipe",
+      "note": "Figure A.9",
+      "gainDb": -12
+    },
+    {
+      "frame": 1375,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1409,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1443,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1499,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1523,
+      "sfx": "chime-reveal",
+      "note": "2,213 parameters",
+      "gainDb": -13
+    },
+    {
+      "frame": 1789,
+      "sfx": "typing",
+      "note": "Seed and shape code",
+      "gainDb": -8
+    },
+    {
+      "frame": 1937,
+      "sfx": "shutter",
+      "note": "Docs: nn.Linear weight shape",
+      "gainDb": -10
+    },
+    {
+      "frame": 2236,
+      "sfx": "whoosh-short",
+      "note": "Softmax bars",
+      "gainDb": -15
+    },
+    {
+      "frame": 2510,
+      "sfx": "shutter",
+      "note": "Docs: CrossEntropyLoss logits",
+      "gainDb": -10
+    },
+    {
+      "frame": 2642,
+      "sfx": "whoosh-short",
+      "note": "Logits vs softmax cards",
+      "gainDb": -15
+    },
+    {
+      "frame": 2850,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2868,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2886,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lesson-13-2-appendix-d-cosine-decay",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន D ចុចពីរ៖ Cosine Decay។ ក្រោយ Warmup តើ Learning Rate គួរនៅត្រឹម Peak ជារៀងរហូត ឬបន្ថយចុះវិញ?"
+    },
+    {
+      "id": "l02",
+      "scene": "idea",
+      "text": "Cosine Decay បន្ថយ Learning Rate តាមខ្សែកោង Cosine ពាក់កណ្ដាលវដ្ត ពី Peak ចុះទៅជិតសូន្យ។ វាធ្វើឱ្យការរៀនយឺតបន្តិចម្ដងៗ ពេល Model កាន់តែល្អ ដើម្បីកុំឱ្យរំលង Minimum។"
+    },
+    {
+      "id": "l03",
+      "scene": "formula",
+      "text": "ក្នុង Code ក្រោយ Warmup យើងគណនា progress ពីសូន្យទៅមួយ។ Learning Rate ស្មើ min_lr បូកចន្លោះរវាង peak_lr និង min_lr គុណពាក់កណ្ដាល គុណមួយបូក Cosine នៃ pi គុណ progress។ min_lr ស្មើដប់ភាគរយនៃ initial_lr។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ នៅពាក់កណ្ដាលដំណាក់កាល Cosine ពោលគឺ progress ស្មើពាក់កណ្ដាល តើ Learning Rate ប្រហែលប៉ុន្មាន?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ ប្រហែលពាក់កណ្ដាលនៃ Peak។ Cosine នៃ pi គុណពាក់កណ្ដាល ស្មើសូន្យ ដូច្នេះ Learning Rate ស្មើ min_lr បូកពាក់កណ្ដាលនៃចន្លោះ ពោលគឺប្រហែលសូន្យចុចសូន្យសូន្យប្រាំ។"
+    },
+    {
+      "id": "l06",
+      "scene": "linear",
+      "text": "Cosine Decay ពេញនិយមជាង Linear Decay ព្រោះការផ្លាស់ប្ដូររលូនជាង ប៉ុន្តែ Linear Decay ក៏នៅតែប្រើក្នុងការអនុវត្ត ឧទាហរណ៍ក្នុង Model OLMo។"
+    },
+    {
+      "id": "l07",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Warmup ឡើងជាបន្ទាត់ត្រង់ បន្ទាប់មក Cosine ចុះរលូនទៅ min_lr។ មេរៀនបន្ទាប់៖ Gradient Clipping។"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lesson-5-4-saving-and-loading-model-weights",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំចុចបួន៖ Saving and Loading Model Weights។ ពេលបិទកុំព្យូទ័រ តើយើងត្រូវរក្សាទុកអ្វី ដើម្បីប្រើ Model ម្ដងទៀត?"
+    },
+    {
+      "id": "l02",
+      "scene": "state",
+      "text": "បន្ទាប់ពី Training យើងរក្សាទុក State Dict របស់ Model។ វាផ្ទុកឈ្មោះ និងតម្លៃរបស់ Weights រួមជាមួយ Buffers ដែលត្រូវរក្សាទុក។"
+    },
+    {
+      "id": "l03",
+      "scene": "load",
+      "text": "ដើម្បីប្រើសម្រាប់ Inference យើងបង្កើត GPT Model ថ្មី ជាមួយ Configuration ដែលត្រូវគ្នា។ បន្ទាប់មកយើង Load State Dict ហើយប្ដូរទៅ Evaluation Mode។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ បើចង់បន្ត Training ជាមួយ AdamW តើយើងរក្សាទុកតែ Model State ឬរក្សាទុក Optimizer State ផងដែរ?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ចម្លើយគឺរក្សាទុកទាំងពីរ។ Model State មាន Weights។ Optimizer State មានព័ត៌មានដែល AdamW ប្រមូលពីជំហានមុនៗ សម្រាប់ការកែ Weights បន្ទាប់។"
+    },
+    {
+      "id": "l06",
+      "scene": "resume",
+      "text": "ពេលបន្ត Training យើងបញ្ចូល Model State ទៅ Model ថ្មី។ បន្ទាប់មកភ្ជាប់ AdamW ទៅ Model នោះ បញ្ចូល Optimizer State ហើយប្ដូរទៅ Training Mode។"
+    },
+    {
+      "id": "l07",
+      "scene": "recap",
+      "text": "សម្រាប់ Inference រក្សាទុក Model State។ សម្រាប់បន្ត Training តាមលំហាត់ក្នុងសៀវភៅ រក្សាទុក Model State និង Optimizer State។"
+    }
+  ]
+}

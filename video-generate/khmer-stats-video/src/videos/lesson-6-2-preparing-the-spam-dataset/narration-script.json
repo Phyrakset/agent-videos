@@ -1,0 +1,47 @@
+{
+  "id": "lesson-6-2-preparing-the-spam-dataset",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀនប្រាំមួយចុចពីរ៖ Preparing the Spam Dataset។ មុនបង្វឹក Model ចម្រោះសារ តើយើងរៀបចំសារ និង Label ដូចម្តេច?"
+    },
+    {
+      "id": "l02",
+      "scene": "read",
+      "text": "យើងយក SMS Spam Collection ពី UCI។ បន្ទាប់ពីពន្លាឯកសារ យើងអាន TSV ដែលមាន Label និង Text បំបែកដោយ Tab។ Ham មានន័យថា Not Spam។"
+    },
+    {
+      "id": "l03",
+      "scene": "count",
+      "text": "សូមរាប់ Label ជាមុន។ ក្នុង Dataset នេះ Ham មានច្រើនជាង Spam។ បើមើលតែ Accuracy អាចពិបាកដឹងថា Model ស្គាល់ Spam បានល្អប៉ុណ្ណា។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ ដើម្បីឲ្យ Dataset តូច និងមានចំនួនស្មើគ្នាតាមវិធីក្នុងសៀវភៅ តើយើងកាត់យក Ham មួយផ្នែក ឬបន្ថែម Spam ចម្លង?"
+    },
+    {
+      "id": "l05",
+      "scene": "balance",
+      "text": "ចម្លើយគឺ Undersampling។ សៀវភៅទុក Spam ទាំងអស់ ហើយជ្រើស Ham ដោយចៃដន្យឲ្យមានចំនួនស្មើនឹង Spam។ Seed ធ្វើឲ្យយើងអាចធ្វើការជ្រើសដដែលឡើងវិញ។"
+    },
+    {
+      "id": "l06",
+      "scene": "encode",
+      "text": "បន្ទាប់មកបម្លែង Label ទៅជា Integer។ Ham ក្លាយជាសូន្យ ហើយ Spam ក្លាយជាមួយ។ អត្ថបទសារនៅដដែល។"
+    },
+    {
+      "id": "l07",
+      "scene": "split",
+      "text": "យើង Shuffle មុនបែងចែក។ ប្រហែលចិតសិបភាគរយសម្រាប់ Training ដប់ភាគរយសម្រាប់ Validation និងផ្នែកនៅសល់សម្រាប់ Test។ ចំនួនពិតបង្គត់ចុះសម្រាប់ពីរផ្នែកដំបូង។"
+    },
+    {
+      "id": "l08",
+      "scene": "recap",
+      "text": "រក្សាទុកផ្នែកទាំងបីជា CSV ដាច់ដោយឡែក។ Training សម្រាប់រៀន Validation សម្រាប់តាមដាន និង Test សម្រាប់វាស់ចុងក្រោយ។ មេរៀនបន្ទាប់នឹងបង្កើត Data Loaders។"
+    }
+  ]
+}

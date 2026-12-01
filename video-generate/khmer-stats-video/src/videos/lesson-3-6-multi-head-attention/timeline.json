@@ -1,0 +1,247 @@
+{
+ "id": "lesson-3-6-multi-head-attention",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 4443,
+ "narration": "NEEDS NARRATION (timed reading captions; silent placeholder WAV)",
+ "items": [
+  {
+   "id": "l01",
+   "kind": "line",
+   "text": "មេរៀន 3.6៖ Extending Single-Head Attention to Multi-Head Attention។ ហេតុអ្វីការមើលពីច្រើនមុំ ល្អជាងមើលពីមុំតែមួយ?",
+   "scene": "title",
+   "pose": 0,
+   "effect": "#9 studio-reveal prism",
+   "startFrame": 0,
+   "speechFrames": 237,
+   "durationFrames": 243
+  },
+  {
+   "id": "l02",
+   "kind": "line",
+   "text": "Multi-Head មានន័យថា ចែក Attention Mechanism ជាក្បាល ឬ Heads ច្រើន ដែលដំណើរការដោយឯករាជ្យ។",
+   "scene": "title",
+   "pose": 1,
+   "effect": "#13 magazine-cover term",
+   "startFrame": 243,
+   "speechFrames": 191,
+   "durationFrames": 197
+  },
+  {
+   "id": "l03",
+   "kind": "line",
+   "text": "ផ្នែក 3.6.1៖ CausalAttention មួយ ហៅថា Single-Head Attention ព្រោះវាមាន Attention Weights តែមួយឈុត។",
+   "scene": "stack",
+   "pose": 2,
+   "effect": "one head",
+   "startFrame": 440,
+   "speechFrames": 221,
+   "durationFrames": 227
+  },
+  {
+   "id": "l04",
+   "kind": "line",
+   "text": "យើងគ្រាន់តែ Stack Single-Head ច្រើន។ Head នីមួយៗមាន W_q, W_k, W_v ផ្ទាល់ខ្លួន។",
+   "scene": "stack",
+   "pose": 2,
+   "effect": "#11 paper-cutout heads stack",
+   "startFrame": 667,
+   "speechFrames": 170,
+   "durationFrames": 176
+  },
+  {
+   "id": "l05",
+   "kind": "line",
+   "text": "គំនិតសំខាន់៖ រត់ Attention ច្រើនដងស្របគ្នា ជាមួយ Projections ដែលរៀនខុសៗគ្នា ដូច្នេះ Model អាចផ្ដោតលើព័ត៌មានប្រភេទផ្សេងៗ ពីទីតាំងផ្សេងៗ ក្នុងពេលតែមួយ។",
+   "scene": "stack",
+   "pose": 3,
+   "effect": "#1 orbit prism beams",
+   "startFrame": 843,
+   "speechFrames": 267,
+   "durationFrames": 273
+  },
+  {
+   "id": "l06",
+   "kind": "line",
+   "text": "សាកទាយ៖ MultiHeadAttentionWrapper មាន 2 Heads និង d_out = 2។ Input Batch គឺ 2 × 6 × 3។ តើ Output មាន Shape អ្វី?",
+   "scene": "predict",
+   "pose": 0,
+   "effect": "question",
+   "startFrame": 1116,
+   "speechFrames": 262,
+   "durationFrames": 268
+  },
+  {
+   "id": "h01",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "think: output shape",
+   "startFrame": 1384,
+   "durationFrames": 108,
+   "text": ""
+  },
+  {
+   "id": "h02",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 2,
+   "effect": "simulated selection + #4 snap-zoom",
+   "startFrame": 1492,
+   "durationFrames": 42,
+   "text": ""
+  },
+  {
+   "id": "l07",
+   "kind": "line",
+   "text": "ចម្លើយ៖ 2 × 6 × 4។ torch.cat ភ្ជាប់ Context Vectors របស់ Heads ទាំងពីរ តាម Dimension ចុងក្រោយ៖ 2 + 2 = 4។",
+   "scene": "predict",
+   "pose": 1,
+   "effect": "concat columns",
+   "startFrame": 1534,
+   "speechFrames": 237,
+   "durationFrames": 243
+  },
+  {
+   "id": "l08",
+   "kind": "line",
+   "text": "Columns ពីរដំបូងមកពី Head 1 ដូចលទ្ធផល CausalAttention មុន [−0.4519, 0.2216]។ Columns ពីរចុងក្រោយមកពី Head 2។",
+   "scene": "predict",
+   "pose": 3,
+   "effect": "head colours",
+   "startFrame": 1777,
+   "speechFrames": 246,
+   "durationFrames": 252
+  },
+  {
+   "id": "h03",
+   "kind": "hold",
+   "scene": "predict",
+   "pose": 4,
+   "effect": "reading: wrapper runs heads one by one",
+   "startFrame": 2029,
+   "durationFrames": 126,
+   "text": ""
+  },
+  {
+   "id": "l09",
+   "kind": "line",
+   "text": "ផ្នែក 3.6.2៖ Class MultiHeadAttention ធ្វើការដដែល តែមានប្រសិទ្ធភាពជាង៖ ប្រើ W_q, W_k, W_v តែមួយ រួចបំបែកជា Heads។",
+   "scene": "split",
+   "pose": 2,
+   "effect": "#14 liquid-glass big matrix",
+   "startFrame": 2155,
+   "speechFrames": 237,
+   "durationFrames": 243
+  },
+  {
+   "id": "l10",
+   "kind": "line",
+   "text": "head_dim = d_out ÷ num_heads។ view បំបែក Dimension ចុងក្រោយ ទៅជា num_heads × head_dim។",
+   "scene": "split",
+   "pose": 2,
+   "effect": "slice into heads",
+   "startFrame": 2398,
+   "speechFrames": 207,
+   "durationFrames": 213
+  },
+  {
+   "id": "l11",
+   "kind": "line",
+   "text": "transpose ផ្លាស់ Shape ពី (b, num_tokens, num_heads, head_dim) ទៅ (b, num_heads, num_tokens, head_dim) ដើម្បីឲ្យ Heads នៅខាងមុខ។",
+   "scene": "split",
+   "pose": 3,
+   "effect": "#12 dolly-zoom axes swap",
+   "startFrame": 2611,
+   "speechFrames": 292,
+   "durationFrames": 298
+  },
+  {
+   "id": "l12",
+   "kind": "line",
+   "text": "បន្ទាប់មក queries @ keys.transpose(2, 3) គណនា Scores សម្រាប់គ្រប់ Heads ក្នុងពេលតែមួយ ដូចការគណនា Head ម្ដងមួយៗ។",
+   "scene": "batched",
+   "pose": 2,
+   "effect": "two head matrices",
+   "startFrame": 2909,
+   "speechFrames": 237,
+   "durationFrames": 243
+  },
+  {
+   "id": "l13",
+   "kind": "line",
+   "text": "ក្រោយ Attention យើងផ្គុំ Heads ចូលគ្នាវិញ ហើយបញ្ចូល out_proj ដែលជា Linear Layer មិនប្ដូរ Dimension។",
+   "scene": "batched",
+   "pose": 3,
+   "effect": "heads merge",
+   "startFrame": 3152,
+   "speechFrames": 211,
+   "durationFrames": 217
+  },
+  {
+   "id": "l14",
+   "kind": "line",
+   "text": "ក្នុង Class នេះ d_out ជា Output Dimension សរុប។ ដូច្នេះ d_out = 2 ផ្ដល់ Output 2 × 6 × 2 មិនមែន 4 ទេ។",
+   "scene": "batched",
+   "pose": 3,
+   "effect": "shape badge",
+   "startFrame": 3369,
+   "speechFrames": 223,
+   "durationFrames": 229
+  },
+  {
+   "id": "h04",
+   "kind": "hold",
+   "scene": "batched",
+   "pose": 4,
+   "effect": "reading: out_proj optional",
+   "startFrame": 3598,
+   "durationFrames": 132,
+   "text": ""
+  },
+  {
+   "id": "l15",
+   "kind": "line",
+   "text": "GPT-2 តូចបំផុតមាន 12 Attention Heads និង Embedding Size 768 ដូច្នេះ head_dim = 64។",
+   "scene": "gpt2",
+   "pose": 2,
+   "effect": "#8 growth-curve 12 heads",
+   "startFrame": 3730,
+   "speechFrames": 193,
+   "durationFrames": 199
+  },
+  {
+   "id": "l16",
+   "kind": "line",
+   "text": "MultiHeadAttention ទំហំនោះ មាន Parameters 2,360,064 ក្នុង W_q, W_k, W_v និង out_proj។",
+   "scene": "gpt2",
+   "pose": 3,
+   "effect": "#4 snap-zoom param count",
+   "startFrame": 3929,
+   "speechFrames": 202,
+   "durationFrames": 208
+  },
+  {
+   "id": "h05",
+   "kind": "hold",
+   "scene": "recap",
+   "pose": 5,
+   "effect": "#5 checklist-pop recap",
+   "startFrame": 4137,
+   "durationFrames": 138,
+   "text": ""
+  },
+  {
+   "id": "l17",
+   "kind": "line",
+   "text": "មេរៀនបន្ទាប់៖ 4.1 Coding an LLM Architecture។",
+   "scene": "recap",
+   "pose": 0,
+   "effect": "next chip",
+   "startFrame": 4275,
+   "speechFrames": 117,
+   "durationFrames": 123
+  }
+ ]
+}

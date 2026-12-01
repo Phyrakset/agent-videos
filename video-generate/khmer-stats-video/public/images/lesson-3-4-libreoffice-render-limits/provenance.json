@@ -1,0 +1,73 @@
+[
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/fosdem-smartart.png",
+    "url": "https://archive.fosdem.org/2019/schedule/event/improving_smartart_import_in_libreoffice_impress/",
+    "phrase": "fallback rendering",
+    "captured": "2026-11-25T00:09:38",
+    "tool": "capture-text.py",
+    "type": "screenshot"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-font.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 9: missing Latin font Futura PT vs Calibri; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-table.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 2: table default style; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-chart.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 3: native column chart; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-gradient-emoji.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 4: 2-stop gradient + colour emoji; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-merged.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 11: merged table cells; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-gradient3.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 10: 3-stop gradient; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  },
+  {
+    "file": "images/lesson-3-4-libreoffice-render-limits/poc-khmer-break.png",
+    "type": "screenshot",
+    "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+    "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+    "note": "slide 8: Khmer line breaks, no ZWSP vs ZWSP; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+    "licence": "own work",
+    "captured": "2026-11-25T00:10:37"
+  }
+]

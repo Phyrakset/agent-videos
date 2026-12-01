@@ -1,0 +1,118 @@
+[
+ {
+  "file": "images/lesson-10-3-appendix-a-computation-graphs/docs-autograd-graph.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/notes/autograd.html",
+  "pageTitle": "Autograd mechanics — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T05:38:47",
+  "part": null,
+  "purpose": "full capture (cookie banner); the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-3-appendix-a-computation-graphs/docs-bce.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.binary_cross_entropy.html",
+  "pageTitle": "torch.nn.functional.binary_cross_entropy — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   900
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T05:40:16",
+  "part": null,
+  "purpose": "full capture (cookie banner); the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-3-appendix-a-computation-graphs/sigmoid-curve.png",
+  "part": "l04",
+  "purpose": "The sigmoid (logistic) curve that maps z = 2.42 to a ≈ 0.918",
+  "width": 600,
+  "height": 400,
+  "type": "photo-or-illustration",
+  "source": "Wikimedia Commons",
+  "title": "File:Logistic-curve.svg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Logistic-curve.svg",
+  "author": "Qef (talk)",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "attributionRequired": false,
+  "description": "The logistic sigmoid function.",
+  "attribution": "Qef (talk), Public domain, via Wikimedia Commons",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Logistic-curve.svg/500px-Logistic-curve.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "sha256": "9ea36ff4136be93f1ec2ed421e26224c66ed95f5dc701e5d2e1e8f74d81d08c1",
+  "retrieved": "2026-11-23"
+ },
+ {
+  "file": "images/lesson-10-3-appendix-a-computation-graphs/docs-autograd-dag.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/notes/autograd.html",
+  "pageTitle": "Autograd mechanics — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T05:38:47",
+  "part": "l02",
+  "purpose": "PyTorch docs: autograd records a directed acyclic graph of operations and applies the chain rule",
+  "derivedFrom": "images/lesson-10-3-appendix-a-computation-graphs/docs-autograd-graph.png",
+  "crop": [
+   20,
+   655,
+   1480,
+   1125
+  ],
+  "sha256": "c1dadf800e0ae1c3846ce5909370d4dace171f12590dbeaf0d3b9d9dd8305bf8"
+ },
+ {
+  "file": "images/lesson-10-3-appendix-a-computation-graphs/docs-bce-definition.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.binary_cross_entropy.html",
+  "pageTitle": "torch.nn.functional.binary_cross_entropy — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   900
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T05:40:16",
+  "part": null,
+  "purpose": "not used (did not fit without covering the graph)",
+  "derivedFrom": "images/lesson-10-3-appendix-a-computation-graphs/docs-bce.png",
+  "crop": [
+   0,
+   250,
+   1520,
+   690
+  ],
+  "sha256": "021978359ee86ed93caffff48ba45a6885ed1619dbe1a7c89322b30e823b0aaf"
+ },
+ {
+  "file": "images/lesson-10-3-appendix-a-computation-graphs/fig-a-7-computation-graph.png",
+  "part": "l07",
+  "purpose": "Logistic regression forward pass as a computation graph (multiply, add, sigmoid, loss nodes)",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 284,
+  "bookPage": 262,
+  "figure": "Figure A.7",
+  "box": "0.155,0.575,0.80,0.765",
+  "width": 951,
+  "height": 351,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure A.7, p. 262",
+  "sha256": "73b7b95b1750223ce867f33953cf1e8482672029bfb10c0863d5ce559e92306e",
+  "retrieved": "2026-11-23"
+ }
+]

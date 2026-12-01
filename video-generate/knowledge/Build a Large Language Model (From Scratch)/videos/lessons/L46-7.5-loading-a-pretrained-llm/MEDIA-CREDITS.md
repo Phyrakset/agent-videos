@@ -1,0 +1,2 @@
+# Media credits
+Three direct Playwright captures of Sebastian Raschka’s LLMs-from-scratch Chapter7 notebook (Apache-2.0): base configuration, generation settings, baseline response. Captured2026-11-22, cropped to the relevant code/output. On-screen source credits omit production metadata. Full URLs and capture parameters: public/images/lesson-7-5-loading-a-pretrained-llm/provenance.json. Presenter and VoxCPM2 voice use approved local assets; SFX and music use the project-generated library.

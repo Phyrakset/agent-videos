@@ -1,0 +1,163 @@
+{
+  "id": "lesson-2-3-how-tokens-get-their-ids",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "យើងបានបំបែកអត្ថបទជា Tokens រួចហើយ។ តើធ្វើដូចម្តេចឱ្យ Token នីមួយៗមានលេខ?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "យើងបានបំបែកអត្ថបទជា Tokens រួចហើយ។"
+        },
+        {
+          "start": 3.2,
+          "end": 6.56,
+          "text": "តើធ្វើដូចម្តេចឱ្យ Token នីមួយៗមានលេខ?"
+        }
+      ],
+      "audio": "audio/lesson-2-3-how-tokens-get-their-ids/s01.wav",
+      "audioHash": "31ff9bf336e5d0f0e7dab31635a516cc4ba82ab83d79a109f23f05200ba621d7",
+      "durationSeconds": 6.72,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "យើងប្រមូល Tokens ខុសៗគ្នាពីអត្ថបទបង្វឹក រួចរៀបតាមលំដាប់កំណត់។ បន្ទាប់មក យើងផ្ដល់លេខគត់មួយឱ្យ Token នីមួយៗ។ Token ដដែលប្រើ ID ដដែល។ តារាងនេះហៅថា Vocabulary។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "យើងប្រមូល Tokens ខុសៗគ្នាពីអត្ថបទបង្វឹក រួចរៀបតាមលំដាប់កំណត់។"
+        },
+        {
+          "start": 4.48,
+          "end": 8.32,
+          "text": "បន្ទាប់មក យើងផ្ដល់លេខគត់មួយឱ្យ Token នីមួយៗ។"
+        },
+        {
+          "start": 8.48,
+          "end": 10.4,
+          "text": "Token ដដែលប្រើ ID ដដែល។"
+        },
+        {
+          "start": 10.56,
+          "end": 13.28,
+          "text": "តារាងនេះហៅថា Vocabulary។"
+        }
+      ],
+      "audio": "audio/lesson-2-3-how-tokens-get-their-ids/s02.wav",
+      "audioHash": "464ebb377ba88c5a8054dc07bd8bacf541e7c0c7b98bdc21589cff4117e0d0d0",
+      "durationSeconds": 13.44,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "Encode រកលេខរបស់ Token នីមួយៗក្នុង Vocabulary ហើយរក្សាលំដាប់ដើមក្នុងប្រយោគ។ សម្រាប់ «Hello, Dara.» យើងបាន Token IDs បី សូន្យ ពីរ មួយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "Encode រកលេខរបស់ Token នីមួយៗក្នុង Vocabulary ហើយរក្សាលំដាប់ដើមក្នុងប្រយោគ។ សម្រាប់ «Hello,"
+        },
+        {
+          "start": 5.28,
+          "end": 8.96,
+          "text": "Dara.» យើងបាន Token IDs បី សូន្យ ពីរ មួយ។"
+        }
+      ],
+      "audio": "audio/lesson-2-3-how-tokens-get-their-ids/s03.wav",
+      "audioHash": "65fce623249a19347cd0775992561011067de0adaa937b836f5f4730622f9076",
+      "durationSeconds": 9.12,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "Decode ប្រើតារាងបញ្ច្រាស។ យើងចាប់ផ្ដើមពី ID នីមួយៗ ដើម្បីរក Token របស់វា។ បន្ទាប់មក ភ្ជាប់ Tokens ហើយរៀបចំចន្លោះជុំវិញសញ្ញាវណ្ណយុត្តិ ដើម្បីបានអត្ថបទដែលអាចអានបាន។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 1.92,
+          "text": "Decode ប្រើតារាងបញ្ច្រាស។"
+        },
+        {
+          "start": 2.08,
+          "end": 5.6,
+          "text": "យើងចាប់ផ្ដើមពី ID នីមួយៗ ដើម្បីរក Token របស់វា។"
+        },
+        {
+          "start": 5.76,
+          "end": 12.0,
+          "text": "បន្ទាប់មក ភ្ជាប់ Tokens ហើយរៀបចំចន្លោះជុំវិញសញ្ញាវណ្ណយុត្តិ ដើម្បីបានអត្ថបទដែលអាចអានបាន។"
+        }
+      ],
+      "audio": "audio/lesson-2-3-how-tokens-get-their-ids/s04.wav",
+      "audioHash": "e75af6b978c5024e22a68809a43cc598b5326405e407712bfd30ce3355723c96",
+      "durationSeconds": 12.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "Vocabulary តូចមានដែនកំណត់។ បើយើងសាក Encode «Mira» តារាងនេះគ្មាន Token នោះទេ។ Tokenizer សាមញ្ញនេះមិនអាចផ្ដល់ ID បាន។ មេរៀនបន្ទាប់នឹងបង្ហាញពីរបៀបដោះស្រាយ Unknown Token។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "text": "Vocabulary តូចមានដែនកំណត់។"
+        },
+        {
+          "start": 1.76,
+          "end": 5.92,
+          "text": "បើយើងសាក Encode «Mira» តារាងនេះគ្មាន Token នោះទេ។"
+        },
+        {
+          "start": 6.08,
+          "end": 8.96,
+          "text": "Tokenizer សាមញ្ញនេះមិនអាចផ្ដល់ ID បាន។"
+        },
+        {
+          "start": 9.12,
+          "end": 13.12,
+          "text": "មេរៀនបន្ទាប់នឹងបង្ហាញពីរបៀបដោះស្រាយ Unknown Token។"
+        }
+      ],
+      "audio": "audio/lesson-2-3-how-tokens-get-their-ids/s05.wav",
+      "audioHash": "6e112e7d74b33c0fe13782f3a506a02a2ed914f0ff390bbbab61480987a34cb0",
+      "durationSeconds": 13.28,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "សាកឆ្លើយមើល។ បើ ID គឺពីរ តើ Decode ត្រូវផ្ដល់ Token មួយណា?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 6.08,
+          "text": "បើ ID គឺពីរ តើ Decode ត្រូវផ្ដល់ Token មួយណា?"
+        }
+      ],
+      "audio": "audio/lesson-2-3-how-tokens-get-their-ids/s06.wav",
+      "audioHash": "2683c8e8234d48f61aaed991ec78f14168cab6e02102fcf02a3dc2afe850322d",
+      "durationSeconds": 6.24,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 1952,
+  "audio": "audio/lesson-2-3-how-tokens-get-their-ids/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.3784219936233266,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

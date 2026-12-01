@@ -1,0 +1,188 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "Whisper ស្គាល់ភាសាជិតមួយរយ។ ប៉ុន្តែហេតុអ្វីវាស្តាប់ភាសាខ្មែរមិនបាន? ថ្ងៃនេះ យើងរៀនបង្រៀន AI ឱ្យស្តាប់ខ្មែរ និងរបៀបវាស់ថាវាល្អប៉ុណ្ណា។",
+    "heading": "Whisper Knows ~100 Languages. Why Does It Fail on Khmer?",
+    "points": [
+      "Khmer speech recognition"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "មេរៀនមុន យើងឃើញថា សំឡេងខ្មែរមានតិច ហើយចំណាយ token ច្រើន។ ថ្ងៃនេះ យើងបម្លែងសំឡេងខ្មែរ ទៅជាអក្សរខ្មែរ។",
+    "heading": "Last Lesson: Little Data, Many Tokens",
+    "points": [
+      "Khmer speech: about 100–750 h",
+      "Today: speech → Khmer text"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "whisper",
+    "text": "ជំហានទីមួយ៖ Whisper មាន token សម្រាប់ខ្មែរ ប៉ុន្តែកំហុសពាក្យលើ FLEURS ខ្មែរ ខ្ពស់ដល់កៅសិបប្រាំបួនភាគរយ។ វាអាចច្រឡំជាភាសាថៃ ឬឡាវ ដូច្នេះត្រូវកំណត់ភាសាខ្មែរ។",
+    "heading": "Step 1 · Whisper Out of the Box",
+    "points": [
+      "Has a \"km\" token, but FLEURS Khmer WER 99.7 %",
+      "Can drift to Thai or Lao → force the Khmer token"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "cer",
+    "text": "ជំហានទីពីរ៖ ហេតុអ្វីប្រើ CER មិនមែន WER? ព្រោះភាសាខ្មែរគ្មានដកឃ្លារវាងពាក្យ។ យើងរាប់អក្សរខុស មិនមែនពាក្យខុសទេ។",
+    "heading": "Step 2 · Why CER, Not WER",
+    "points": [
+      "Khmer has no spaces between words",
+      "Count wrong letters, not wrong words"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "cer",
+    "text": "ឧទាហរណ៍របស់យើង៖ ប្រយោគមានអក្សរសាមសិប ខុសបួន។ CER ស្មើបួនចែកសាមសិប គឺដប់បីភាគរយ។ ប៉ុន្តែគ្មានដកឃ្លា វារាប់ជាពាក្យតែមួយ ដូច្នេះ WER ស្មើមួយរយភាគរយ។",
+    "heading": "Our Example: Same Mistakes, Two Scores",
+    "points": [
+      "30 letters, 4 wrong → CER = 4 ÷ 30 = 13.3 %",
+      "No spaces = one \"word\" → WER = 100 %"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "fair",
+    "text": "ជំហានទីបី ប្រៀបធៀបដោយយុត្តិធម៌ ប្រើ CER លើ FLEURS ដូចគ្នា៖ Whisper មួយរយម្ភៃប្រាំបី។ MMS ជាមួយ language model ដប់ប្រាំបួន។ MMS ដែល fine-tune រួច ដប់។",
+    "heading": "Step 3 · A Fair Comparison: FLEURS Khmer CER",
+    "points": [
+      "Whisper large-v2: 128.9",
+      "MMS with a language model: 19.7",
+      "MMS fine-tuned on FLEURS: 10.3"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "community",
+    "text": "ជំហានទីបួន៖ សហគមន៍បាន fine-tune model ខ្លះ។ Tha-ASR ប្រើ whisper-small និងសំឡេងខ្មែរ សាមសិបប្រាំមួយម៉ោងកន្លះ ហើយរាយការណ៍ CER ប្រហែលដប់ពីរភាគរយកន្លះ។",
+    "heading": "Step 4 · Community Fine-Tunes: Tha-ASR",
+    "points": [
+      "whisper-small, 36.5 h of Khmer",
+      "FLEURS Khmer CER 12.57 % (self-reported)"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "community",
+    "text": "Model Qwen3-ASR ខ្មែរ ប្រើសំឡេងប្រហែលប្រាំពីររយម៉ោង។ Card របស់វារាយការណ៍ CER មួយក្បៀសប្រាំបួនភាគរយ ក្នុង domain និងប្រាំពីរក្បៀសប្រាំបួនភាគរយ ក្រៅ domain។",
+    "heading": "Qwen3-ASR-0.6B-Khmer: About 700 Hours",
+    "points": [
+      "In-domain CER 1.96 %",
+      "Out-of-domain CER 7.91 %",
+      "One card, self-reported"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "data",
+    "text": "ជំហានទីប្រាំ ទិន្នន័យនៅពីក្រោយ model ទាំងនេះ គឺ FLEURS, SLR42, km-speech-corpus និង dataset DDD ដែលធំបំផុត។",
+    "heading": "Step 5 · The Data Behind Them",
+    "points": [
+      "FLEURS · SLR42 · km-speech-corpus",
+      "DDD Khmer dataset (largest)"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "finetune",
+    "text": "ជំហានទីប្រាំមួយ៖ រូបមន្ត Hugging Face សម្រាប់ fine-tune Whisper ប្រើ learning rate មួយ គុណដប់ស្វ័យគុណដកប្រាំ batch ដប់ប្រាំមួយ និងរហូតដល់ប្រាំពាន់ជំហាន។",
+    "heading": "Step 6 · How to Fine-Tune Whisper",
+    "points": [
+      "learning rate 1e-5 · batch 16",
+      "warmup 500 · up to 5000 steps",
+      "Cheap baseline: MMS Khmer adapter"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "text",
+    "text": "ជំហានទីប្រាំពីរ៖ សម្អាតអក្សរជាមុន។ បម្លែងលេខ និងកាលបរិច្ឆេទ ទៅជាពាក្យ ហើយកាត់ពាក្យខ្មែរ ដោយ khmer-nltk ឬ ICU ពេលត្រូវការវាស់ជាពាក្យ។",
+    "heading": "Step 7 · Clean the Text First",
+    "points": [
+      "Numbers and dates → words",
+      "Segment words (khmer-nltk or ICU) for word scores"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "cloud",
+    "text": "ជំហានទីប្រាំបី៖ ក៏មានសេវា cloud ផងដែរ។ Google Speech-to-Text គាំទ្រ km-KH ជាមួយ model chirp ហើយ Azure Speech ក៏គាំទ្រ km-KH ដែរ។",
+    "heading": "Step 8 · Cloud Options",
+    "points": [
+      "Google Speech-to-Text: km-KH (chirp)",
+      "Azure Speech: km-KH speech-to-text"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ ពិន្ទុសហគមន៍ ជាការរាយការណ៍ខ្លួនឯង។ ប្រយោគតេស្ត ប្រាំរយសាមសិបប្រាំពីរ ក្នុងប្រាំពីររយហុកសិបប្រាំ ជាន់គ្នាជាមួយ FLEURS។ ហើយការនិយាយពិត នឹងពិបាកជាងការអាន។",
+    "heading": "Limitation · Read the Fine Print",
+    "points": [
+      "Community scores are self-reported",
+      "537 of 765 test sentences overlap FLEURS",
+      "Read speech: real talk scores worse · MMS is non-commercial"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅបី។ មួយ ប្រើ WER សម្រាប់ខ្មែរ។ ពីរ ឱ្យ Whisper ទាយភាសាខ្លួនឯង។ បី ប្រៀបធៀប CER ពីសំណុំតេស្តផ្សេងគ្នា ដូចជាវាដូចគ្នា។",
+    "heading": "Three Common Mistakes",
+    "points": [
+      "Reporting WER for Khmer",
+      "Letting Whisper guess the language",
+      "Comparing CER from different test sets"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ Whisper តែឯងមិនបានល្អលើខ្មែរ។ វាស់ដោយ CER។ Model ដែល fine-tune បាន CER ប្រហែលពីរ ទៅដប់បីភាគរយ។ កំណត់ភាសាខ្មែរ ហើយសម្អាតអក្សរ។",
+    "heading": "Four Ideas to Remember",
+    "points": [
+      "Whisper alone fails on Khmer",
+      "Measure with CER",
+      "Fine-tunes: about 2–13 % CER (self-reported)",
+      "Force Khmer, clean the text"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "quiz",
+    "text": "សំណួរ៖ ហេតុអ្វីវាស់ Khmer ASR ដោយ CER ជំនួស WER? A ខ្មែរគ្មានដកឃ្លារវាងពាក្យ។ B CER ជាវិធីថ្មីជាង។ C CER គណនាលឿនជាង។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "Why CER Instead of WER for Khmer?",
+    "points": [
+      "A · Khmer has no spaces between words",
+      "B · CER is a newer metric",
+      "C · CER is faster to compute"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ A។ ខ្មែរគ្មានដកឃ្លារវាងពាក្យ ដូច្នេះ WER នៅជិតមួយរយភាគរយ ទោះបីអក្សរភាគច្រើនត្រឹមត្រូវក៏ដោយ។",
+    "heading": "A · No Spaces Between Words",
+    "points": [
+      "WER stays near 100 % even when most letters are right",
+      "CER counts letters"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "next",
+    "text": "ការស្តាប់ គឺពាក់កណ្តាលប៉ុណ្ណោះ។ មេរៀនបន្ទាប់ AI ត្រូវនិយាយភាសាខ្មែរ ដោយ text-to-speech។",
+    "heading": "Next: Giving AI a Khmer Voice",
+    "points": [
+      "Lesson 6.3"
+    ]
+  }
+]

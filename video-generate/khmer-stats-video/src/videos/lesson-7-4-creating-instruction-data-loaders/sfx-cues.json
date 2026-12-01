@@ -1,0 +1,186 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 418,
+      "sfx": "swipe",
+      "note": "Batch transfer diagram",
+      "gainDb": -16
+    },
+    {
+      "frame": 691,
+      "sfx": "notification",
+      "note": "Main-process note",
+      "gainDb": -13
+    },
+    {
+      "frame": 922,
+      "sfx": "pop",
+      "note": "Device choices",
+      "gainDb": -14
+    },
+    {
+      "frame": 1392,
+      "sfx": "key",
+      "note": "Prefilled arguments",
+      "gainDb": -13
+    },
+    {
+      "frame": 1508,
+      "sfx": "pop",
+      "note": "DataLoader binding",
+      "gainDb": -14
+    },
+    {
+      "frame": 1636,
+      "sfx": "pop",
+      "note": "Loader row 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1652,
+      "sfx": "pop",
+      "note": "Loader row 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1668,
+      "sfx": "pop",
+      "note": "Loader row 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 1751,
+      "sfx": "notification",
+      "note": "Training flags",
+      "gainDb": -13
+    },
+    {
+      "frame": 1927,
+      "sfx": "shutter",
+      "gainDb": -14,
+      "note": "Author notebook evidence"
+    },
+    {
+      "frame": 2345,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 2379,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 2413,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 2469,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 2495,
+      "sfx": "swipe",
+      "note": "Batch grid fills",
+      "gainDb": -16
+    },
+    {
+      "frame": 2725,
+      "sfx": "pop",
+      "note": "Drop incomplete batch",
+      "gainDb": -13
+    },
+    {
+      "frame": 2739,
+      "sfx": "notification",
+      "note": "Remainder calculation",
+      "gainDb": -13
+    },
+    {
+      "frame": 3023,
+      "sfx": "pop",
+      "note": "Shape bars 1-2",
+      "gainDb": -17
+    },
+    {
+      "frame": 3039,
+      "sfx": "pop",
+      "note": "Shape bars 3-4",
+      "gainDb": -17
+    },
+    {
+      "frame": 3055,
+      "sfx": "pop",
+      "note": "Shape bars 5-6",
+      "gainDb": -17
+    },
+    {
+      "frame": 3071,
+      "sfx": "pop",
+      "note": "Shape bars 7-8",
+      "gainDb": -17
+    },
+    {
+      "frame": 3258,
+      "sfx": "shutter",
+      "gainDb": -14,
+      "note": "Author notebook evidence"
+    },
+    {
+      "frame": 3388,
+      "sfx": "swipe",
+      "note": "Input tail",
+      "gainDb": -16
+    },
+    {
+      "frame": 3545,
+      "sfx": "swipe",
+      "note": "Target tail",
+      "gainDb": -16
+    },
+    {
+      "frame": 3671,
+      "sfx": "notification",
+      "note": "Padding count comparison",
+      "gainDb": -13
+    },
+    {
+      "frame": 3796,
+      "sfx": "shutter",
+      "note": "Author source code",
+      "gainDb": -14
+    },
+    {
+      "frame": 3946,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 3964,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 3982,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

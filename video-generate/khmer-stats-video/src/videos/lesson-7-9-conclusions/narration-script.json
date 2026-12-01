@@ -1,0 +1,15 @@
+{
+  "id": "lesson-7-9-conclusions",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {"id": "l01", "scene": "title", "text": "មេរៀនប្រាំពីរចុចប្រាំបួន៖ Conclusions។ នេះជាមេរៀនចុងក្រោយនៃជំពូកប្រាំពីរ និងនៃតួសៀវភៅ Build a Large Language Model From Scratch។ តោះមើលថា យើងបានធ្វើអ្វីខ្លះ។"},
+    {"id": "l02", "scene": "cycle", "text": "យើងបានឆ្លងកាត់ជំហានសំខាន់ៗនៃវដ្តបង្កើត LLM៖ សរសេរ Architecture របស់ LLM, Pretrain វាលើអត្ថបទ ហើយ Fine-Tune វា ទាំងសម្រាប់ Classification និងសម្រាប់ធ្វើតាម Instruction។"},
+    {"id": "l03", "scene": "chapter", "text": "ក្នុងជំពូកនេះ យើងរៀបចំ Instruction Dataset ជា Alpaca Prompt, Pad និង Mask ក្នុង Batch, Fine-Tune GPT-2 Medium ហើយឱ្យ Llama 3 ដាក់ពិន្ទុលើចម្លើយ។"},
+    {"id": "l04", "scene": "quiz", "text": "សាកទាយ។ ក្រោយ Instruction Fine-Tuning មានជំហានជម្រើសមួយទៀត ដែលគេប្រើពេលខ្លះ។ តើវាជា Preference Fine-Tuning ឬ Pretrain ម្ដងទៀតពីដំបូង?"},
+    {"id": "l05", "scene": "answer", "text": "ចម្លើយគឺ Preference Fine-Tuning។ វាមានប្រយោជន៍ សម្រាប់កែសម្រួល Model ឱ្យស្របនឹងចំណូលចិត្តរបស់អ្នកប្រើ។ GitHub Repository របស់សៀវភៅ មានឧទាហរណ៍ DPO សម្រាប់អ្នកចង់រៀនបន្ថែម។"},
+    {"id": "l06", "scene": "uptodate", "text": "វិស័យនេះផ្លាស់ប្ដូរលឿនណាស់។ ដើម្បីតាមឱ្យទាន់ អ្នកនិពន្ធណែនាំឱ្យអានឯកសារស្រាវជ្រាវថ្មីៗ ដូចជានៅលើ arXiv និងតាមដានសហគមន៍អ្នកស្រាវជ្រាវ និងអ្នកអនុវត្ត។"},
+    {"id": "l07", "scene": "final", "text": "អ្នកនិពន្ធយល់ថា ការសរសេរ LLM ពីសូន្យ ជាវិធីល្អបំផុត ដើម្បីយល់ពីរបៀបដែល LLM ដំណើរការ។ សម្រាប់ការងារពិត អ្នកអាចប្រើឧបករណ៍ដូចជា Axolotl ឬ LitGPT ជាមួយ Model ដែលខ្លាំងជាងនេះ។"},
+    {"id": "l08", "scene": "recap", "text": "អបអរសាទរ! អ្នកបានរៀនចប់ជំពូកទាំងប្រាំពីរហើយ។ មេរៀនបន្ទាប់ យើងនឹងចូល Appendix A ដើម្បីរៀនមូលដ្ឋាន PyTorch ដែលប្រើពេញសៀវភៅនេះ។"}
+  ]
+}

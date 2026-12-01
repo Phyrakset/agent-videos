@@ -1,0 +1,156 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title",
+      "gainDb": -16
+    },
+    {
+      "frame": 521,
+      "sfx": "swipe",
+      "note": "Gradient shrinks",
+      "gainDb": -14
+    },
+    {
+      "frame": 794,
+      "sfx": "shutter",
+      "note": "Source reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 1096,
+      "sfx": "pop",
+      "note": "Sequential matrix reveal",
+      "gainDb": -15
+    },
+    {
+      "frame": 1651,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 1685,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 1719,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 1775,
+      "sfx": "click",
+      "note": "Select scale",
+      "gainDb": -2
+    },
+    {
+      "frame": 1805,
+      "sfx": "ding",
+      "note": "Answer",
+      "gainDb": -14
+    },
+    {
+      "frame": 2070,
+      "sfx": "shutter",
+      "note": "Source reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 2428,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 2456,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2484,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 2674,
+      "sfx": "pop",
+      "note": "Before after bar",
+      "gainDb": -15
+    },
+    {
+      "frame": 2724,
+      "sfx": "swipe",
+      "note": "Before after bar",
+      "gainDb": -15
+    },
+    {
+      "frame": 3081,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 3109,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3137,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3293,
+      "sfx": "shutter",
+      "note": "Source reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 3591,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 3619,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3647,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3827,
+      "sfx": "click-soft",
+      "note": "Reading or recap row",
+      "gainDb": -5
+    },
+    {
+      "frame": 3845,
+      "sfx": "pop",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3863,
+      "sfx": "swipe",
+      "note": "Reading or recap row",
+      "gainDb": -15
+    }
+  ]
+}

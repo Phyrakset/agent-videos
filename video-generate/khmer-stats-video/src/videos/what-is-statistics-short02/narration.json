@@ -1,0 +1,148 @@
+{
+  "id": "what-is-statistics-short02",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 1.5,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "ស្ថិតិមាននៅគ្រប់ទីកន្លែង ចាប់ពីការស្ទង់មតិ រហូតដល់ការស្រាវជ្រាវផ្នែកវេជ្ជសាស្ត្រ។ ប៉ុន្តែ តើស្ថិតិពិតប្រាកដជាអ្វី?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.48,
+          "text": "ស្ថិតិមាននៅគ្រប់ទីកន្លែង ចាប់ពីការស្ទង់មតិ រហូតដល់ការស្រាវជ្រាវផ្នែកវេជ្ជសាស្ត្រ។"
+        },
+        {
+          "start": 4.64,
+          "end": 7.52,
+          "text": "ប៉ុន្តែ តើស្ថិតិពិតប្រាកដជាអ្វី?"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s01.wav",
+      "audioHash": "82919fee80ccc6ee1872fd87ab330c6ffc5b9a176dc287edbc91bfab9a14ea84",
+      "durationSeconds": 7.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ស្ថិតិ គឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល ការវិភាគ និងការបង្ហាញទិន្នន័យ ហើយមានពីរផ្នែកសំខាន់ៗ៖",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.28,
+          "text": "ស្ថិតិ គឺជាវិទ្យាសាស្ត្រដែលទាក់ទងនឹងការប្រមូល ការវិភាគ និងការបង្ហាញទិន្នន័យ"
+        },
+        {
+          "start": 5.44,
+          "end": 7.52,
+          "text": "ហើយមានពីរផ្នែកសំខាន់ៗ៖"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s02.wav",
+      "audioHash": "967dd0c967511931afb6393aad9a043fb4fac4c54f135d467405598a44d5177c",
+      "durationSeconds": 7.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ទីមួយ ស្ថិតិពិពណ៌នា (Descriptive Statistics) ជួយសង្ខេបទិន្នន័យគំរូ, ដោយប្រើ មធ្យមភាគ មេដ្យាន និង ម៉ូដ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "ទីមួយ ស្ថិតិពិពណ៌នា (Descriptive Statistics) ជួយសង្ខេបទិន្នន័យគំរូ,"
+        },
+        {
+          "start": 5.28,
+          "end": 7.36,
+          "text": "ដោយប្រើ មធ្យមភាគ មេដ្យាន និង ម៉ូដ។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s03.wav",
+      "audioHash": "0b665839545f484691139d043fd432527e8a4460249f522ef277303d044a67c9",
+      "durationSeconds": 7.52,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ព្រមទាំង គម្លាតស្តង់ដារ (Standard Deviation) តារាងប្រេកង់ និងក្រាហ្វ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.36,
+          "text": "ព្រមទាំង គម្លាតស្តង់ដារ (Standard Deviation) តារាងប្រេកង់ និងក្រាហ្វ។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s04.wav",
+      "audioHash": "fad1b924b18f684294f6473db9ee27a93d6b894ba0c6db19b39c477e82890a23",
+      "durationSeconds": 3.52,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "ទីពីរ ស្ថិតិអនុមាណ (Inferential Statistics) ប្រើទិន្នន័យគំរូ, ដើម្បីធ្វើសេចក្តីសន្និដ្ឋានអំពីប្រជាជនទាំងមូល",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.04,
+          "text": "ទីពីរ ស្ថិតិអនុមាណ (Inferential Statistics) ប្រើទិន្នន័យគំរូ,"
+        },
+        {
+          "start": 3.2,
+          "end": 6.4,
+          "text": "ដើម្បីធ្វើសេចក្តីសន្និដ្ឋានអំពីប្រជាជនទាំងមូល"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s05.wav",
+      "audioHash": "5fd6e5d2eada09aa5f409e6971e0a337249136a641195c4b38e710a48427b1b0",
+      "durationSeconds": 6.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "តាមរយៈ Hypothesis Testing និង P-values និង Confidence Intervals។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "តាមរយៈ Hypothesis Testing និង P-values និង Confidence Intervals។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s06.wav",
+      "audioHash": "fc6e6e0694a49efe4e0e5f024f5dcdd45f6e8062bb6c1c5b9a5d29e226c75f89",
+      "durationSeconds": 4.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "ឧទាហរណ៍៖ ការស្ទង់មតិមនុស្ស ១០០ នាក់ អំពីចំណូលចិត្តកាសែត គឺស្ថិតិពិពណ៌នា (Descriptive)។ រីឯការព្យាករណ៍ថាមនុស្សទាំងអស់ចូលចិត្តអ្វី គឺស្ថិតិអនុមាណ (Inferential)។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.72,
+          "text": "ឧទាហរណ៍៖ ការស្ទង់មតិមនុស្ស ១០០ នាក់ អំពីចំណូលចិត្តកាសែត គឺស្ថិតិពិពណ៌នា (Descriptive)។"
+        },
+        {
+          "start": 6.88,
+          "end": 11.04,
+          "text": "រីឯការព្យាករណ៍ថាមនុស្សទាំងអស់ចូលចិត្តអ្វី គឺស្ថិតិអនុមាណ (Inferential)។"
+        }
+      ],
+      "audio": "audio/what-is-statistics-short02/s07.wav",
+      "audioHash": "8e76411bcfbe4f26fe2c670b28dce4161d62be8c74fb4dbaa7d4637be045d1e4",
+      "durationSeconds": 11.2,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 1516,
+  "audio": "audio/what-is-statistics-short02/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.9114763772746333,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

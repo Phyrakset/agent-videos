@@ -1,0 +1,211 @@
+[
+  {
+    "id": "l01",
+    "scene": "title",
+    "text": "ស្លាយខ្មែរបង្ហាញប្រអប់ និងអក្សរខូច។ LibreOffice គាំទ្រខ្មែរ ដូច្នេះតើមានបញ្ហាអ្វី? ថ្ងៃនេះ យើងរៀនធ្វើឱ្យស្លាយខ្មែរបង្ហាញត្រឹមត្រូវ ដោយភស្តុតាងពីការសាកល្បងរបស់យើង។",
+    "heading": "Boxes and Broken Letters on a Khmer Slide — Why?",
+    "points": [
+      "Khmer slides"
+    ]
+  },
+  {
+    "id": "l02",
+    "scene": "recap",
+    "text": "រំលឹក៖ មេរៀន 3.4 យើងឃើញថា font ដែលបាត់ ធ្វើឱ្យបន្ទាត់ផ្លាស់ទី។ ថ្ងៃនេះ យើងផ្តោតលើអក្សរខ្មែរ ដែលជាអក្សរស្មុគស្មាញ។",
+    "heading": "Recap: Render Limits and Khmer Tokens",
+    "points": [
+      "Lesson 3.4: fonts change line breaks",
+      "Lesson 6.1: Khmer is a complex script"
+    ]
+  },
+  {
+    "id": "l03",
+    "scene": "script",
+    "text": "ជំហានទីមួយ៖ ជើងអក្សរ ត្រូវបានរក្សាទុកជា COENG បូកព្យញ្ជនៈ។ ស្រៈខ្លះគូរនៅខាងឆ្វេង តែរក្សាទុកនៅខាងក្រោយ។ ដូច្នេះត្រូវការ shaping engine ដើម្បីតម្រៀបឡើងវិញ។",
+    "heading": "Step 1 · How Khmer Is Stored",
+    "points": [
+      "Subscript = COENG (U+17D2) + consonant",
+      "Some vowels drawn left, stored after",
+      "A shaping engine reorders them"
+    ]
+  },
+  {
+    "id": "l04",
+    "scene": "engine",
+    "text": "ជំហានទីពីរ៖ LibreOffice ប្រើ HarfBuzz តាំងពីកំណែ 5.3 ដើម្បីតម្រៀបអក្សរ។ វាចាត់ទុកខ្មែរជាអក្សរស្មុគស្មាញ ហើយប្រើ font ក្នុងរន្ធ CTL។",
+    "heading": "Step 2 · LibreOffice Already Shapes Khmer",
+    "points": [
+      "HarfBuzz since LibreOffice 5.3",
+      "Khmer uses the complex-script (CTL) font slot"
+    ]
+  },
+  {
+    "id": "l05",
+    "scene": "font",
+    "text": "ជំហានទីបី បញ្ហាទីមួយ៖ LibreOffice មិនភ្ជាប់ font ខ្មែរមកជាមួយទេ។ បើ server គ្មាន font ខ្មែរ វានឹងជំនួស ហើយបន្ទាត់ផ្លាស់ទី។ ត្រូវដំឡើង font ហើយពិនិត្យដោយ fc-list។",
+    "heading": "Step 3 · Problem 1: No Khmer Font on the Server",
+    "points": [
+      "LibreOffice ships no Khmer font",
+      "Install fonts-noto-core or fonts-khmeros",
+      "Check: fc-list :lang=km"
+    ]
+  },
+  {
+    "id": "l06",
+    "scene": "font",
+    "text": "ក្នុងការសាកល្បងរបស់យើង ស្លាយខ្មែរទាំងបី បង្ហាញត្រឹមត្រូវ ព្រោះ Windows មាន font ខ្មែរស្រាប់។ ហានិភ័យពិត គឺ server ដែលគ្មាន font ដែលយើងមិនទាន់បានសាក។",
+    "heading": "Our Test: All Three Variants Rendered Fine — Here",
+    "points": [
+      "With <a:cs>, without it, with a missing font",
+      "Windows has Khmer fonts → fallback worked",
+      "A server without fonts: not tested"
+    ]
+  },
+  {
+    "id": "l07",
+    "scene": "cs",
+    "text": "ជំហានទីបួន បញ្ហាទីពីរ៖ python-pptx ពេលកំណត់ font.name វាសរសេរតែ font ឡាតាំង។ សម្រាប់ខ្មែរ ត្រូវបន្ថែម a:cs ជាមួយឈ្មោះ font ខ្មែរ លើគ្រប់ run។",
+    "heading": "Step 4 · Problem 2: python-pptx Sets Only the Latin Font",
+    "points": [
+      "font.name writes <a:latin> only",
+      "Add <a:cs typeface=\"Noto Sans Khmer\"/> to every run"
+    ]
+  },
+  {
+    "id": "l08",
+    "scene": "breaks",
+    "text": "ជំហានទីប្រាំ បញ្ហាទីបី៖ ការកាត់បន្ទាត់។ ខ្មែរគ្មានដកឃ្លា។ ក្នុងការសាកល្បងរបស់យើង PowerPoint កាត់ពាក្យ អាគ្នេយ៍ ជាពីរ ទោះមាន ZWSP ក៏ដោយ ឯ LibreOffice កាត់នៅចន្លោះពាក្យ។",
+    "heading": "Step 5 · Problem 3: Line Breaks",
+    "points": [
+      "No spaces between Khmer words",
+      "Our test: PowerPoint split a word, even with ZWSP",
+      "LibreOffice broke between words"
+    ]
+  },
+  {
+    "id": "l09",
+    "scene": "breaks",
+    "text": "Microsoft ណែនាំ ZWSP គឺដកឃ្លាមើលមិនឃើញ ដើម្បីសម្គាល់ព្រំដែនពាក្យ។ បញ្ចូលវារវាងពាក្យ ដោយ khmer-nltk ឬ ICU ហើយពិនិត្យលទ្ធផលដោយភ្នែក។",
+    "heading": "ZWSP Marks Word Boundaries",
+    "points": [
+      "U+200B ZERO WIDTH SPACE",
+      "Insert it between words (khmer-nltk or ICU)",
+      "Then check the result by eye"
+    ]
+  },
+  {
+    "id": "l10",
+    "scene": "dotted",
+    "text": "ជំហានទីប្រាំមួយ បញ្ហាទីបួន៖ រង្វង់ចុច។ ក្នុងការសាកល្បងរបស់យើង ពេលស្រៈ ឬ COENG នៅមុនព្យញ្ជនៈ ទាំង PowerPoint និង LibreOffice គូររង្វង់ចុច។ នេះមិនមែនបញ្ហា font ទេ។",
+    "heading": "Step 6 · Problem 4: The Dotted Circle",
+    "points": [
+      "Our test: wrong order → dotted circle",
+      "In PowerPoint and in LibreOffice",
+      "Not a font problem"
+    ]
+  },
+  {
+    "id": "l11",
+    "scene": "dotted",
+    "text": "ឯកសារ Microsoft ពន្យល់ថា បើលំដាប់មិនត្រឹមត្រូវ វាបង្កើត cluster ថ្មីដែលមានរង្វង់ចុចជាមូលដ្ឋាន។ ដូច្នេះ ត្រូវពិនិត្យអក្សរខ្មែរដែល LLM សរសេរ មុនពេល render។",
+    "heading": "The Spec: Invalid Order Gets a Dotted Circle",
+    "points": [
+      "\"a new cluster … has the dotted circle as the base glyph\"",
+      "Validate LLM-generated Khmer before rendering"
+    ]
+  },
+  {
+    "id": "l12",
+    "scene": "punct",
+    "text": "ជំហានទីប្រាំពីរ៖ វណ្ណយុត្តិនៅជាប់អក្សរខ្មែរ អាចប្រើ font ឡាតាំង។ ដូច្នេះ កំណត់ font.name ជា font ខ្មែរផងដែរ។",
+    "heading": "Step 7 · Punctuation Next to Khmer",
+    "points": [
+      "May take the Western font",
+      "Set font.name to the Khmer font too"
+    ]
+  },
+  {
+    "id": "l13",
+    "scene": "pdf",
+    "text": "ជំហានទីប្រាំបី៖ ពិនិត្យ PDF ដោយ pdffonts ថា font ទាំងអស់ត្រូវបានបង្កប់។ ក្នុងការសាកល្បងរបស់យើង Khmer UI ត្រូវបានបង្កប់។ បន្ទាប់មក ប្រើ pdftoppm បង្កើតរូបភាព។",
+    "heading": "Step 8 · Check the PDF, Then Make PNGs",
+    "points": [
+      "pdffonts: emb = yes for every font",
+      "Then pdftoppm -r 150 -png"
+    ]
+  },
+  {
+    "id": "l14",
+    "scene": "licence",
+    "text": "ជំហានទីប្រាំបួន font និង licence៖ Noto Sans Khmer, Kantumruy Pro, Battambang និង Hanuman ប្រើ licence OFL។ Khmer OS ប្រើ LGPL។",
+    "heading": "Step 9 · Fonts and Licences",
+    "points": [
+      "Noto Sans Khmer · Kantumruy Pro · Battambang · Hanuman: OFL",
+      "Khmer OS: LGPL-2.1+"
+    ]
+  },
+  {
+    "id": "l15",
+    "scene": "limits",
+    "text": "ដែនកំណត់៖ យើងសាកលើ Windows ដែលមាន font ខ្មែរ មិនទាន់សាកលើ Linux គ្មាន font ទេ។ ត្រូវកំណត់កំណែ LibreOffice ហើយចំណាំថា ZWSP បន្ថែម token។",
+    "heading": "Limitation · One Machine With Fonts",
+    "points": [
+      "Tested on Windows 11 with Khmer fonts",
+      "Linux without fonts: not tested",
+      "Pin one LibreOffice version · ZWSP adds tokens"
+    ]
+  },
+  {
+    "id": "l16",
+    "scene": "mistakes",
+    "text": "កំហុសទូទៅបី។ មួយ កំណត់តែ font.name។ ពីរ ជឿអក្សរខ្មែររបស់ LLM ដោយមិនពិនិត្យ។ បី គិតថា server មាន font ដូចកុំព្យូទ័ររបស់យើង។",
+    "heading": "Three Common Mistakes",
+    "points": [
+      "Setting only font.name",
+      "Trusting LLM Khmer without checking",
+      "Assuming the server has your fonts"
+    ]
+  },
+  {
+    "id": "l17",
+    "scene": "recap2",
+    "text": "ចងចាំ៖ ដំឡើង font ខ្មែរ។ កំណត់ a:cs។ បញ្ចូល ZWSP។ រង្វង់ចុចមានន័យថាលំដាប់ខុស។ ហើយពិនិត្យការបង្កប់ font ដោយ pdffonts។",
+    "heading": "Six Checks for Khmer Slides",
+    "points": [
+      "Install a Khmer font · set <a:cs>",
+      "Add ZWSP between words",
+      "Dotted circle = bad order",
+      "Check embedding with pdffonts"
+    ]
+  },
+  {
+    "id": "l18",
+    "scene": "quiz",
+    "text": "សំណួរ៖ រង្វង់ចុចលេចឡើងក្នុងពាក្យខ្មែរនៅលើស្លាយ។ មូលហេតុទំនងបំផុតជាអ្វី? A លំដាប់តួអក្សរខុស។ B server យឺត។ C កំណែ PDF។ សូមគិតមុនជ្រើសរើស។",
+    "heading": "A Dotted Circle Appears in a Khmer Word. Why?",
+    "points": [
+      "A · Wrong character order in the text",
+      "B · A slow server",
+      "C · The PDF version"
+    ]
+  },
+  {
+    "id": "l19",
+    "scene": "answer",
+    "text": "ចម្លើយគឺ A លំដាប់តួអក្សរខុស។ ក្នុងការសាកល្បងរបស់យើង កម្មវិធីទាំងពីរគូររង្វង់ចុច។ ត្រូវជួសជុលអក្សរ មិនមែនប្តូរ font ទេ។",
+    "heading": "A · Wrong Character Order",
+    "points": [
+      "Both renderers drew it in our test",
+      "Fix the text, not the font"
+    ]
+  },
+  {
+    "id": "l20",
+    "scene": "next",
+    "text": "មេរៀនចុងក្រោយ យើងសង្ខេបថា AI ខ្មែរ អ្វីអាចធ្វើបានឥឡូវ ហើយកម្ពុជានៅត្រូវការអ្វីខ្លះ។",
+    "heading": "Next: Khmer AI — What Works Now, What Cambodia Needs",
+    "points": [
+      "Lesson 6.6"
+    ]
+  }
+]

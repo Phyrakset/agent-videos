@@ -1,0 +1,192 @@
+{
+  "id": "lesson-1-2-applications-of-llms-full-section",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើ LLM អាចជួយធ្វើអ្វីខ្លះជាមួយសេចក្ដីជូនដំណឹងរបស់សាលា សារអញ្ជើញ និងឯកសារជាច្រើន?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.44,
+          "text": "តើ LLM អាចជួយធ្វើអ្វីខ្លះជាមួយសេចក្ដីជូនដំណឹងរបស់សាលា សារអញ្ជើញ និងឯកសារជាច្រើន?"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s01.wav",
+      "audioHash": "33f62ab8c9b971c97946d653c5a58de2413c91e5851dbab436b934ff47e7c745",
+      "durationSeconds": 5.6,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ឧបមាថា សេចក្ដីជូនដំណឹងជាភាសាអង់គ្លេសប្រាប់ថា ក្លឹបអានសៀវភៅជួបគ្នានៅបណ្ណាល័យថ្ងៃសុក្រ។ Machine Translation ប្ដូរអត្ថបទនោះមកជាភាសាខ្មែរ។ Summarization រក្សាចំណុចសំខាន់ៗ ដើម្បីឱ្យអ្នកដឹងថា ក្លឹបជួបគ្នាពេលណា និងនៅឯណា។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.08,
+          "text": "ឧបមាថា សេចក្ដីជូនដំណឹងជាភាសាអង់គ្លេសប្រាប់ថា ក្លឹបអានសៀវភៅជួបគ្នានៅបណ្ណាល័យថ្ងៃសុក្រ។"
+        },
+        {
+          "start": 6.24,
+          "end": 9.28,
+          "text": "Machine Translation ប្ដូរអត្ថបទនោះមកជាភាសាខ្មែរ។"
+        },
+        {
+          "start": 9.44,
+          "end": 15.36,
+          "text": "Summarization រក្សាចំណុចសំខាន់ៗ ដើម្បីឱ្យអ្នកដឹងថា ក្លឹបជួបគ្នាពេលណា និងនៅឯណា។"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s02.wav",
+      "audioHash": "1923597347ca265c47d44baa7cbfb5f924089f2d694f7cb1b79da56caef9f684",
+      "durationSeconds": 15.52,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "ពេលប្រើ Text Generation អ្នកអាចសុំឱ្យ LLM ព្រាងសារអញ្ជើញថ្មីមួយ ដើម្បីផ្ញើទៅមិត្តរួមថ្នាក់។ សៀវភៅក៏លើកឧទាហរណ៍ដូចជា ការសរសេររឿងប្រឌិត អត្ថបទ និងកូដកុំព្យូទ័រ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.32,
+          "text": "ពេលប្រើ Text Generation អ្នកអាចសុំឱ្យ LLM ព្រាងសារអញ្ជើញថ្មីមួយ"
+        },
+        {
+          "start": 4.48,
+          "end": 6.4,
+          "text": "ដើម្បីផ្ញើទៅមិត្តរួមថ្នាក់។"
+        },
+        {
+          "start": 6.56,
+          "end": 11.52,
+          "text": "សៀវភៅក៏លើកឧទាហរណ៍ដូចជា ការសរសេររឿងប្រឌិត អត្ថបទ និងកូដកុំព្យូទ័រ។"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s03.wav",
+      "audioHash": "8ccaccc89b58f62418b57014d0cd299435b4f808645e347eb32a11c295ee76aa",
+      "durationSeconds": 11.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "Sentiment Analysis ជួយសម្គាល់ថា សារមួយបង្ហាញមតិបែបណា។ បើមានគេសរសេរថា «ខ្ញុំពិតជាចូលចិត្តក្លឹបអានសៀវភៅនេះ» សារនោះបង្ហាញមតិវិជ្ជមាន។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "Sentiment Analysis ជួយសម្គាល់ថា សារមួយបង្ហាញមតិបែបណា។"
+        },
+        {
+          "start": 4.16,
+          "end": 9.92,
+          "text": "បើមានគេសរសេរថា «ខ្ញុំពិតជាចូលចិត្តក្លឹបអានសៀវភៅនេះ» សារនោះបង្ហាញមតិវិជ្ជមាន។"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s04.wav",
+      "audioHash": "6ea6dde9f0ac185a770abb1d65e7d7c198cb16be4f9b649009841375b59f45d4",
+      "durationSeconds": 10.08,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "LLM អាចដំណើរការនៅក្នុង Chatbot ឬ Virtual Assistant ដើម្បីឆ្លើយសំណួរ។ សាកសួរថា «ក្លឹបជួបគ្នានៅឯណា?» ពេលមានសេចក្ដីជូនដំណឹងជាបរិបទ វាអាចឆ្លើយថា «នៅបណ្ណាល័យ»។ Virtual Assistant ក៏អាចបន្ថែមចម្លើយបែបសន្ទនាទៅក្នុងការស្វែងរកបានដែរ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.76,
+          "text": "LLM អាចដំណើរការនៅក្នុង Chatbot ឬ Virtual Assistant ដើម្បីឆ្លើយសំណួរ។"
+        },
+        {
+          "start": 5.92,
+          "end": 8.64,
+          "text": "សាកសួរថា «ក្លឹបជួបគ្នានៅឯណា?»"
+        },
+        {
+          "start": 9.19,
+          "end": 13.19,
+          "text": "ពេលមានសេចក្ដីជូនដំណឹងជាបរិបទ វាអាចឆ្លើយថា «នៅបណ្ណាល័យ»។"
+        },
+        {
+          "start": 13.35,
+          "end": 17.51,
+          "text": "Virtual Assistant ក៏អាចបន្ថែមចម្លើយបែបសន្ទនាទៅក្នុងការស្វែងរកបានដែរ។"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s05.wav",
+      "audioHash": "2613091e6dc8ffba38c24bf18cd95fc91d4d8a9c39cc0aa765a4e5adf582d986",
+      "durationSeconds": 17.67,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "ពេលមានឯកសារច្រើន LLM អាចជួយរកព័ត៌មានដែលពាក់ព័ន្ធ។ ការងារនេះហៅថា Knowledge Retrieval។ សៀវភៅលើកវិស័យវេជ្ជសាស្ត្រ និងច្បាប់ ជាឧទាហរណ៍នៃវិស័យដែលមានអត្ថបទច្រើន។ ក្នុងឧទាហរណ៍សាលារបស់យើង សូមរកសេចក្ដីជូនដំណឹងដែលប្រាប់ពីកន្លែងជួបជុំ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "ពេលមានឯកសារច្រើន LLM អាចជួយរកព័ត៌មានដែលពាក់ព័ន្ធ។"
+        },
+        {
+          "start": 4.8,
+          "end": 7.04,
+          "text": "ការងារនេះហៅថា Knowledge Retrieval។"
+        },
+        {
+          "start": 7.2,
+          "end": 12.16,
+          "text": "សៀវភៅលើកវិស័យវេជ្ជសាស្ត្រ និងច្បាប់ ជាឧទាហរណ៍នៃវិស័យដែលមានអត្ថបទច្រើន។"
+        },
+        {
+          "start": 12.32,
+          "end": 16.32,
+          "text": "ក្នុងឧទាហរណ៍សាលារបស់យើង សូមរកសេចក្ដីជូនដំណឹងដែលប្រាប់ពីកន្លែងជួបជុំ។"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s06.wav",
+      "audioHash": "4b175507b869b3386a3907d1d93d7511959a881c733ef52cfcbf1cfaa672a7c5",
+      "durationSeconds": 16.48,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "សាកឆ្លើយមើល។ បើអ្នកចង់បានចំណុចសំខាន់ៗពីសេចក្ដីជូនដំណឹងមួយ តើគួរប្រើការងារមួយណា? បើអ្នកចង់រកសេចក្ដីជូនដំណឹងដែលពាក់ព័ន្ធពីក្នុងថតឯកសារ តើគួរប្រើការងារមួយណា?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "សាកឆ្លើយមើល។"
+        },
+        {
+          "start": 2.4,
+          "end": 7.84,
+          "text": "បើអ្នកចង់បានចំណុចសំខាន់ៗពីសេចក្ដីជូនដំណឹងមួយ តើគួរប្រើការងារមួយណា?"
+        },
+        {
+          "start": 8.0,
+          "end": 13.6,
+          "text": "បើអ្នកចង់រកសេចក្ដីជូនដំណឹងដែលពាក់ព័ន្ធពីក្នុងថតឯកសារ តើគួរប្រើការងារមួយណា?"
+        }
+      ],
+      "audio": "audio/lesson-1-2-applications-of-llms-full-section/s07.wav",
+      "audioHash": "2e14c2c6bb45dce9fe93f619ce6e69b78420023d9988afa9d3da834fcace234d",
+      "durationSeconds": 13.76,
+      "pronunciationReviewed": false
+    }
+  ],
+  "phrasePlan": "phrases.json",
+  "pauseAfterPhraseSeconds": {
+    "s05-02": 0.55
+  },
+  "durationInFrames": 2847,
+  "audio": "audio/lesson-1-2-applications-of-llms-full-section/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.547004112477944,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

@@ -1,0 +1,55 @@
+{
+  "video": "Website Development with AI — Online Course Promo",
+  "id": "website-development-with-ai-promo",
+  "verifiedWith": "Python 3 (.voice-venv) exact arithmetic check against supplied poster and E. COURSE OUTLINE",
+  "calculations": [
+    {
+      "id": "practice-vs-theory-split",
+      "segment": "s03",
+      "description": "Hands-on practice percentage stated on the course poster",
+      "formula": "80% hands-on practice + (100% - 80%) guided concepts = 100%",
+      "handsOnPercent": 80,
+      "guidedTheoryPercent": 20,
+      "totalPercent": 100,
+      "units": "percent (%)",
+      "displayed": "80% Hands-On Practice"
+    },
+    {
+      "id": "course-sessions-and-weeks",
+      "segment": "s04-s06",
+      "description": "8-week course structure from E. COURSE OUTLINE (Weeks 1 to 8, Sessions 1 to 16, LO1 to LO16)",
+      "weeks": 8,
+      "sessionsPerWeek": 2,
+      "formula": "8 weeks * 2 sessions/week = 16 sessions",
+      "totalSessions": 16,
+      "totalLearningOutcomes": 16,
+      "fourStageBreakdown": [
+        {"stage": 1, "weeks": "Weeks 1–2", "sessions": "Sessions 1–4 (4 sessions)", "focus": "Research, Wireframe, Brand & Copy (LO1–LO4)"},
+        {"stage": 2, "weeks": "Weeks 3–4", "sessions": "Sessions 5–8 (4 sessions)", "focus": "AI Visuals, HTML/CSS & Responsive Pages (LO5–LO8)"},
+        {"stage": 3, "weeks": "Weeks 5–6", "sessions": "Sessions 9–12 (4 sessions)", "focus": "JavaScript Interactivity, AI Rules & Git (LO9–LO12)"},
+        {"stage": 4, "weeks": "Weeks 7–8", "sessions": "Sessions 13–16 (4 sessions)", "focus": "QA Audit, User Testing & Live HTTPS Launch (LO13–LO16)"}
+      ],
+      "stageSumCheck": "4 + 4 + 4 + 4 = 16 sessions"
+    },
+    {
+      "id": "course-hours-note",
+      "segment": "s06",
+      "description": "Course hours stated on poster vs session table",
+      "posterHours": 24,
+      "outlineTableHours": 32,
+      "outlineFormula": "16 sessions * 2 hours/session = 32 hours (outline table column); poster displays 24 HOURS / 16 sessions",
+      "displayed": "24 Hours • 16 Sessions • 8 Weeks",
+      "startDate": "25 Nov 2026"
+    },
+    {
+      "id": "syllabus-task-counts",
+      "segment": "s05",
+      "description": "Specific numerical requirements in the course outline",
+      "websitesResearchedInLO1": 3,
+      "minTestCasesInLO10": 5,
+      "usabilityTestersInLO14": 2,
+      "visitorTasksInLO14": 3
+    }
+  ]
+}
+

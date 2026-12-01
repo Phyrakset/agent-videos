@@ -1,0 +1,160 @@
+{
+  "videoTitle": "Setting Up Efficient Data Loaders",
+  "slug": "lesson-10-6-appendix-a-efficient-data-loaders",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Setting Up Efficient Data Loaders",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Dataset and DataLoader feed batches to training",
+      "narration": "មេរៀន A ចុចប្រាំមួយ៖ Setting Up Efficient Data Loaders។ មុន Train យើងត្រូវផ្គត់ផ្គង់ទិន្នន័យជា Batch។ PyTorch មាន Dataset និង DataLoader សម្រាប់ការងារនេះ។",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "Toy dataset",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "5 training and 2 test examples, 2 features, classes 0 and 1",
+      "narration": "យើងប្រើ Toy Dataset តូចមួយ៖ ឧទាហរណ៍ប្រាំសម្រាប់ Training និងពីរសម្រាប់ Test។ ឧទាហរណ៍នីមួយៗមាន Feature ពីរ ហើយ Label គឺ Class សូន្យ ឬ Class មួយ។",
+      "visual": "bar-chart",
+      "needsImage": false,
+      "whyNoImage": "Scatter of the exact toy values."
+    },
+    {
+      "part": "l03",
+      "partTitle": "A Dataset Needs __getitem__ and __len__",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Dataset subclass with __getitem__ (one example) and __len__ (count)",
+      "narration": "Class ToyDataset Inherit ពី Dataset ហើយមាន Method សំខាន់ពីរ៖ getitem ត្រឡប់ឧទាហរណ៍មួយ និង Label របស់វាតាម Index ហើយ len ត្រឡប់ចំនួនឧទាហរណ៍។",
+      "visual": "code",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-6-appendix-a-efficient-data-loaders/fig-a-10-dataset-dataloader.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.10: Dataset and DataLoader classes",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.10, p. 270",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 4.6,
+          "showFrom": "l03+6"
+        },
+        {
+          "image": "images/lesson-10-6-appendix-a-efficient-data-loaders/docs-map-style-dataset.png",
+          "kind": "screenshot",
+          "purpose": "Docs: a map-style dataset implements __getitem__() and __len__()",
+          "credit": "docs.pytorch.org · torch.utils.data",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l04",
+      "partTitle": "DataLoader Settings",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "batch_size 2, shuffle for training, num_workers 0",
+      "narration": "DataLoader យកឧទាហរណ៍មកជា Batch។ យើងកំណត់ Batch Size ពីរ, shuffle ស្មើ True សម្រាប់ Training និង num_workers ស្មើសូន្យ។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l05",
+      "partTitle": "5 Examples, Batch Size 2: How Many Batches?",
+      "items": [
+        "l05",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ Training Set មានប្រាំឧទាហរណ៍ ហើយ Batch Size ពីរ។ បើគ្មាន drop_last តើមាន Batch ប៉ុន្មាន?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l06",
+      "partTitle": "3 Batches → drop_last=True Keeps 2",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "The last batch has one example; drop_last removes it",
+      "narration": "ចម្លើយគឺបី។ Batch ពីរដំបូងមានពីរឧទាហរណ៍ ប៉ុន្តែ Batch ទីបីមានតែមួយ។ Batch តូចពេកអាចធ្វើឱ្យ Training រំខាន ដូច្នេះយើងកំណត់ drop_last ស្មើ True ដើម្បីបោះចោលវា ហើយនៅសល់ពីរ Batch។",
+      "visual": "flow",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l07",
+      "partTitle": "num_workers: Load Data in Parallel",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Workers prepare batches in the background; 0 is simple for small data and notebooks",
+      "narration": "num_workers កំណត់ចំនួន Process ដែលរៀបចំទិន្នន័យស្របគ្នា។ ពេល Dataset ធំ Worker ច្រើនជួយកុំឱ្យ GPU ចាំទិន្នន័យ។ ប៉ុន្តែសម្រាប់ Dataset តូច ឬក្នុង Notebook ការប្រើសូន្យ គឺសាមញ្ញ និងសុវត្ថិភាពជាង។",
+      "visual": "compare",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-10-6-appendix-a-efficient-data-loaders/fig-a-11-num-workers.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure A.11: loading bottleneck without workers vs background queue with workers",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. A.11, p. 274",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 7.8,
+          "showFrom": "l07+6"
+        }
+      ]
+    },
+    {
+      "part": "l08",
+      "partTitle": "Batches on Demand",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Recap; next lesson: training loop",
+      "narration": "សូមចាំ៖ Dataset មាន getitem និង len, DataLoader បង្កើត Batch ហើយ drop_last បោះចោល Batch ចុងក្រោយដែលមិនពេញ។ មេរៀនបន្ទាប់៖ Training Loop។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Recap."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "init": "Initialized D:\\My Agent\\video-generate\\khmer-stats-video\\out\\skill-check-xabl023p\\src\\videos\\test-check",
+  "plan": "1 segments, 1 phrases",
+  "cached_generate": "Audio ready: 3.43s; gain 2.95dB; no speed change. Review new speech before final delivery.",
+  "rebuild": "Audio ready: 3.43s; gain 2.95dB; no speed change. Review new speech before final delivery.",
+  "passed": true,
+  "scope": "Isolated temporary fixture: init, plan, cached assembly, rebuild, exact sample/frame timing and SRT. No model synthesis or video rendering performed."
+}

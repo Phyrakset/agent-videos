@@ -1,0 +1,148 @@
+{
+  "id": "website-development-with-ai-promo",
+  "kind": "promotional course video",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 1.5,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "ចង់បង្កើតគេហទំព័រផ្ទាល់ខ្លួន ឬសម្រាប់អាជីវកម្ម ដោយប្រើ AI ទោះមិនធ្លាប់សរសេរ Code មែនទេ?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.24,
+          "text": "ចង់បង្កើតគេហទំព័រផ្ទាល់ខ្លួន ឬសម្រាប់អាជីវកម្ម ដោយប្រើ AI ទោះមិនធ្លាប់សរសេរ Code មែនទេ?"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s01.wav",
+      "audioHash": "76ae6146e85e89066c037c2b50808d95ca22dd8700a2f282a516539322dc2680",
+      "durationSeconds": 6.4,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "Data Insight Cambodia សូមណែនាំវគ្គសិក្សាថ្មី៖ Website Development with AI, ពីគំនិត រហូតដល់ការដាក់ឱ្យដំណើរការគេហទំព័រពិតប្រាកដ!",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.96,
+          "text": "Data Insight Cambodia សូមណែនាំវគ្គសិក្សាថ្មី៖ Website Development with AI,"
+        },
+        {
+          "start": 5.12,
+          "end": 8.64,
+          "text": "ពីគំនិត រហូតដល់ការដាក់ឱ្យដំណើរការគេហទំព័រពិតប្រាកដ!"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s02.wav",
+      "audioHash": "5cbbbca38987cb44ad542ba80a1a29294950a4b0f84b83020817cb4f3d51b62c",
+      "durationSeconds": 8.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "វគ្គនេះផ្តោតលើការអនុវត្តផ្ទាល់ ៨០ ភាគរយ, ចាប់ពីការរៀបចំផែនការ បង្កើតមាតិកា និងរូបភាពដោយប្រើ AI។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "វគ្គនេះផ្តោតលើការអនុវត្តផ្ទាល់ ៨០ ភាគរយ,"
+        },
+        {
+          "start": 3.04,
+          "end": 7.04,
+          "text": "ចាប់ពីការរៀបចំផែនការ បង្កើតមាតិកា និងរូបភាពដោយប្រើ AI។"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s03.wav",
+      "audioHash": "520d8b1509d9877c02d049e405b3fc06722e74e327504411f6bb0398e4e6a3e5",
+      "durationSeconds": 7.2,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "រហូតដល់ការបង្កើត Responsive Website ដែលប្រើបានគ្រប់ឧបករណ៍ ជាមួយ HTML និង CSS និង JavaScript។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.4,
+          "text": "រហូតដល់ការបង្កើត Responsive Website ដែលប្រើបានគ្រប់ឧបករណ៍ ជាមួយ HTML និង CSS និង JavaScript។"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s04.wav",
+      "audioHash": "4db42a84ec62bd8766691d3f25c5b55495d4c31f57eaad5af7349ce39081de21",
+      "durationSeconds": 6.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "អ្នកនឹងបង្កើតមុខងារអន្តរកម្ម ដូចជា Mobile Menu និងប្រព័ន្ធស្វែងរក, ព្រមទាំងការត្រួតពិនិត្យគុណភាព និងដាក់ឱ្យដំណើរការលើអ៊ីនធឺណិតផ្ទាល់។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.64,
+          "text": "អ្នកនឹងបង្កើតមុខងារអន្តរកម្ម ដូចជា Mobile Menu និងប្រព័ន្ធស្វែងរក,"
+        },
+        {
+          "start": 4.8,
+          "end": 8.48,
+          "text": "ព្រមទាំងការត្រួតពិនិត្យគុណភាព និងដាក់ឱ្យដំណើរការលើអ៊ីនធឺណិតផ្ទាល់។"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s05.wav",
+      "audioHash": "8a756ebded00c97aa5143d943cad543d4f5b22ab062acc69ee49b5e39cbd3f07",
+      "durationSeconds": 8.64,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "សិក្សាតាមអនឡាញ ១៦ វគ្គ ក្នុងរយៈពេល ៨ សប្តាហ៍ សម្រាប់អ្នកចាប់ផ្តើមពីសូន្យ, ចាប់ផ្តើមថ្ងៃទី ២៥ វិច្ឆិកា ២០២៦ នេះហើយ!",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.44,
+          "text": "សិក្សាតាមអនឡាញ ១៦ វគ្គ ក្នុងរយៈពេល ៨ សប្តាហ៍ សម្រាប់អ្នកចាប់ផ្តើមពីសូន្យ,"
+        },
+        {
+          "start": 5.6,
+          "end": 10.4,
+          "text": "ចាប់ផ្តើមថ្ងៃទី ២៥ វិច្ឆិកា ២០២៦ នេះហើយ!"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s06.wav",
+      "audioHash": "d1a58f7381461334b558755fd5faec44993919f3091d5eefdb39c9f75c69d653",
+      "durationSeconds": 10.56,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s07",
+      "text": "ចុះឈ្មោះឥឡូវនេះ ឬ Comment ពាក្យ AI ខាងក្រោម, ដើម្បីទទួលបានព័ត៌មានលម្អិត និងកក់កន្លែងសិក្សារបស់អ្នក!",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.52,
+          "text": "ចុះឈ្មោះឥឡូវនេះ ឬ Comment ពាក្យ AI ខាងក្រោម,"
+        },
+        {
+          "start": 3.68,
+          "end": 6.4,
+          "text": "ដើម្បីទទួលបានព័ត៌មានលម្អិត និងកក់កន្លែងសិក្សារបស់អ្នក!"
+        }
+      ],
+      "audio": "audio/website-development-with-ai-promo/s07.wav",
+      "audioHash": "51eaba1b68fc8b5dea52edfb3bf8aba5dc671cccccedf833f243b8c5040b6765",
+      "durationSeconds": 6.56,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 1688,
+  "audio": "audio/website-development-with-ai-promo/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": -0.448506292560761,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

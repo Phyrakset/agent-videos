@@ -1,0 +1,231 @@
+{
+  "slug": "lesson-13-1-appendix-d-learning-rate-warmup",
+  "videoTitle": "Learning Rate Warmup",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Learning Rate Warmup",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Learning Rate Warmup",
+      "narration": "មេរៀន D ចុចមួយ៖ Learning Rate Warmup។ Appendix D បន្ថែមបច្ចេកទេសបីទៅ Training Loop ពីជំពូកប្រាំ។ បច្ចេកទេសទីមួយគឺ Warmup។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "title"
+    },
+    {
+      "part": "l02",
+      "partTitle": "Why Warm Up the Learning Rate?",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Why Warm Up the Learning Rate?",
+      "narration": "ពេល Train Model ធំដូច LLM, Update ធំៗនៅដើមដំបូងអាចធ្វើឱ្យ Training មិនស្ថិរ។ Warmup ចាប់ផ្ដើម Learning Rate ពីតម្លៃតូចណាស់ ហើយបង្កើនបន្តិចម្ដងៗ ដល់តម្លៃខ្ពស់បំផុត ដែលហៅថា Peak។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "compare"
+    },
+    {
+      "part": "r01",
+      "partTitle": "Warmup, Then a Constant Learning Rate",
+      "items": [
+        "r01"
+      ],
+      "teachingPoint": "Warmup, Then a Constant Learning Rate",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-1-appendix-d-learning-rate-warmup/hf-warmup-definition.png",
+          "kind": "screenshot",
+          "purpose": "Shows a real API for linear warmup followed by constant LR; its zero starting value is distinguished from the book",
+          "showFrom": "r01+0",
+          "seconds": 6,
+          "credit": "Hugging Face · Transformers · constant schedule with warmup",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "Settings From the Notebook",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Settings From the Notebook",
+      "narration": "ក្នុង Notebook យើងប្រើ GPT Model និង Data Loader ពីជំពូកប្រាំ។ initial_lr ស្មើសូន្យចុចសូន្យសូន្យសូន្យមួយ, peak_lr ស្មើសូន្យចុចសូន្យមួយ ហើយ Train ដប់ប្រាំ Epoch។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r02",
+      "partTitle": "Reuse the Chapter 5 Setup",
+      "items": [
+        "r02"
+      ],
+      "teachingPoint": "Reuse the Chapter 5 Setup",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l04",
+      "partTitle": "Book Guidance: 0.1 %–20 % of Steps",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Book Guidance: 0.1 %–20 % of Steps",
+      "narration": "ជាទូទៅ ចំនួនជំហាន Warmup ស្ថិតនៅចន្លោះ សូន្យចុចមួយភាគរយ ដល់ម្ភៃភាគរយ នៃជំហានសរុប។ ក្នុងឧទាហរណ៍នេះ យើងជ្រើសម្ភៃភាគរយ។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r03",
+      "partTitle": "Linear Learning-Rate Scheduling",
+      "items": [
+        "r03"
+      ],
+      "teachingPoint": "Linear Learning-Rate Scheduling",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-1-appendix-d-learning-rate-warmup/linear-lr-summary.png",
+          "kind": "screenshot",
+          "purpose": "Shows the official linear factor schedule definition; alternative API, not this custom implementation",
+          "showFrom": "r03+0",
+          "seconds": 6,
+          "credit": "docs.pytorch.org · LinearLR",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l05",
+      "partTitle": "9 Batches × 15 Epochs → 20 % = ?",
+      "items": [
+        "l05",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "9 Batches × 15 Epochs → 20 % = ?",
+      "narration": "សាកទាយ។ Data Loader មានប្រាំបួន Batch ក្នុងមួយ Epoch ហើយយើង Train ដប់ប្រាំ Epoch។ ម្ភៃភាគរយនៃជំហានសរុប ស្មើប៉ុន្មានជំហាន?",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "quiz"
+    },
+    {
+      "part": "l06",
+      "partTitle": "135 Steps × 20 % = 27 Warmup Steps",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "135 Steps × 20 % = 27 Warmup Steps",
+      "narration": "ចម្លើយគឺម្ភៃប្រាំពីរ។ ប្រាំបួនគុណដប់ប្រាំ ស្មើមួយរយសាមសិបប្រាំជំហាន ហើយម្ភៃភាគរយនៃវា គឺម្ភៃប្រាំពីរ។ Notebook ក៏បោះពុម្ពម្ភៃប្រាំពីរដែរ។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r04",
+      "partTitle": "Check the Figure Against the Calculation",
+      "items": [
+        "r04"
+      ],
+      "teachingPoint": "Check the Figure Against the Calculation",
+      "narration": "Timed learner reading hold",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-13-1-appendix-d-learning-rate-warmup/fig-d-1.png",
+          "kind": "book-excerpt",
+          "purpose": "Shows source ramp and plateau plus the leftover 20-step caption; explicit notebook correction is on screen",
+          "showFrom": "r04+0",
+          "seconds": 6,
+          "credit": "Raschka · Build a Large Language Model (From Scratch) · Fig. D.1 · p. 316",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l07",
+      "partTitle": "Linear Ramp, Then Hold at the Peak",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Linear Ramp, Then Hold at the Peak",
+      "narration": "រៀងរាល់ជំហាន Learning Rate កើនឡើងដោយចំនួនថេរ ដែលស្មើផលដករវាង peak_lr និង initial_lr ចែកនឹងចំនួនជំហាន Warmup។ ក្រោយជំហានម្ភៃប្រាំពីរ Learning Rate នៅត្រឹម Peak។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "line-chart"
+    },
+    {
+      "part": "r05",
+      "partTitle": "Apply and Record One LR Each Step",
+      "items": [
+        "r05"
+      ],
+      "teachingPoint": "Apply and Record One LR Each Step",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "keypoint"
+    },
+    {
+      "part": "r06",
+      "partTitle": "Read the Zero-Based Step Index",
+      "items": [
+        "r06"
+      ],
+      "teachingPoint": "Read the Zero-Based Step Index",
+      "narration": "Timed learner reading hold",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "keypoint"
+    },
+    {
+      "part": "l08",
+      "partTitle": "What Comes After Warmup?",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Warmup in One Line",
+      "narration": "សូមចាំ៖ Warmup ចាប់ផ្ដើមពីតូច ហើយកើនជាបន្ទាត់ត្រង់ដល់ Peak ដើម្បីកុំឱ្យ Update ដំបូងធំពេក។ មេរៀនបន្ទាប់៖ Cosine Decay។",
+      "needsImage": false,
+      "whyNoImage": "Computed diagram or concept card explains the exact teaching point more clearly than a photo",
+      "visual": "checklist"
+    }
+  ],
+  "minRealImages": 3
+}

@@ -1,0 +1,168 @@
+{
+  "id": "lesson-2-7-embedding-layer-lookup",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "Token ID លេខបី ចូលទៅក្នុង Embedding Layer។ តើលេខបីនេះក្លាយជា Vector ដោយរបៀបណា? គន្លឹះគឺប្រើ Token ID ដើម្បីរកជួរដេកក្នុង Weight Matrix។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.16,
+          "text": "Token ID លេខបី ចូលទៅក្នុង Embedding Layer។"
+        },
+        {
+          "start": 4.32,
+          "end": 8.16,
+          "text": "តើលេខបីនេះក្លាយជា Vector ដោយរបៀបណា?"
+        },
+        {
+          "start": 8.32,
+          "end": 12.64,
+          "text": "គន្លឹះគឺប្រើ Token ID ដើម្បីរកជួរដេកក្នុង Weight Matrix។"
+        }
+      ],
+      "audio": "audio/lesson-2-7-embedding-layer-lookup/s01.wav",
+      "audioHash": "9900bbec9d284f11d712db61f3020c4546cdc8e963509b172b7161a31ce1486c",
+      "durationSeconds": 12.8,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "ក្នុងឧទាហរណ៍នេះ Vocabulary មានប្រាំមួយ Token។ យើងកំណត់ Embedding Dimension ស្មើបី។ ដូច្នេះ Weight Matrix មានប្រាំមួយជួរដេក និងបីជួរឈរ។ ជួរដេកនីមួយៗផ្ទុក Vector របស់ Token មួយ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "text": "ក្នុងឧទាហរណ៍នេះ Vocabulary មានប្រាំមួយ Token។"
+        },
+        {
+          "start": 3.36,
+          "end": 7.36,
+          "text": "យើងកំណត់ Embedding Dimension ស្មើបី។"
+        },
+        {
+          "start": 7.52,
+          "end": 11.04,
+          "text": "ដូច្នេះ Weight Matrix មានប្រាំមួយជួរដេក និងបីជួរឈរ។"
+        },
+        {
+          "start": 11.2,
+          "end": 15.2,
+          "text": "ជួរដេកនីមួយៗផ្ទុក Vector របស់ Token មួយ។"
+        }
+      ],
+      "audio": "audio/lesson-2-7-embedding-layer-lookup/s02.wav",
+      "audioHash": "f6f7d1197b6d5a42c52c5cc58324a6c5c009de6d38f47a215421b7c70d554bda",
+      "durationSeconds": 15.36,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "Row Index ចាប់ពីសូន្យ។ ពេល Token ID ស្មើបី យើងបើកជួរដេក Index បី ដែលជាជួរដេកទីបួន។ ក្នុងតារាងគំរូនេះ វាផ្តល់ Vector ដែលមានលេខ ដកមួយ ពីរ និងសូន្យ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 1.6,
+          "text": "Row Index ចាប់ពីសូន្យ។"
+        },
+        {
+          "start": 1.76,
+          "end": 6.24,
+          "text": "ពេល Token ID ស្មើបី យើងបើកជួរដេក Index បី ដែលជាជួរដេកទីបួន។"
+        },
+        {
+          "start": 6.4,
+          "end": 10.88,
+          "text": "ក្នុងតារាងគំរូនេះ វាផ្តល់ Vector ដែលមានលេខ ដកមួយ ពីរ និងសូន្យ។"
+        }
+      ],
+      "audio": "audio/lesson-2-7-embedding-layer-lookup/s03.wav",
+      "audioHash": "78997e680b249480c334f3246d2225cd342f51806a373a4e7e95c3f407a1c605",
+      "durationSeconds": 11.04,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ឥឡូវបញ្ចូល Token IDs ពីរ បី ប្រាំ និងមួយ។ Embedding Layer រក Vector មួយសម្រាប់ ID នីមួយៗ ហើយរក្សាលំដាប់ដដែល។ ដូច្នេះ Output Shape គឺបួន គុណនឹងបី។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.88,
+          "text": "ឥឡូវបញ្ចូល Token IDs ពីរ បី ប្រាំ និងមួយ។"
+        },
+        {
+          "start": 3.04,
+          "end": 7.36,
+          "text": "Embedding Layer រក Vector មួយសម្រាប់ ID នីមួយៗ ហើយរក្សាលំដាប់ដដែល។"
+        },
+        {
+          "start": 7.52,
+          "end": 10.08,
+          "text": "ដូច្នេះ Output Shape គឺបួន គុណនឹងបី។"
+        }
+      ],
+      "audio": "audio/lesson-2-7-embedding-layer-lookup/s04.wav",
+      "audioHash": "e316ea384ac3323cf954ed0bad3268ce1eae522648ecc55a86391511c7de1884",
+      "durationSeconds": 10.24,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "នៅពេលបង្កើត Model ថ្មី ជាធម្មតា Weight ចាប់ផ្ដើមពីតម្លៃចៃដន្យ ហើយត្រូវបានកែពេល Training។ សម្រាប់ Weight ដដែល បើ Token ID បីលេចឡើងពីរដង វាយក Vector ដូចគ្នាទាំងពីរដង។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 6.24,
+          "text": "នៅពេលបង្កើត Model ថ្មី ជាធម្មតា Weight ចាប់ផ្ដើមពីតម្លៃចៃដន្យ ហើយត្រូវបានកែពេល Training។"
+        },
+        {
+          "start": 6.4,
+          "end": 12.48,
+          "text": "សម្រាប់ Weight ដដែល បើ Token ID បីលេចឡើងពីរដង វាយក Vector ដូចគ្នាទាំងពីរដង។"
+        }
+      ],
+      "audio": "audio/lesson-2-7-embedding-layer-lookup/s05.wav",
+      "audioHash": "4dec89c76c496f6696b536e98038c3ea383bd591d0a549da2cd883fbb345d720",
+      "durationSeconds": 12.64,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "សាកល្បងមើល។ បើ Token ID ស្មើប្រាំ តើត្រូវបើកជួរដេកទីប៉ុន្មាន? មេរៀនបន្ទាប់យើងនឹងឃើញពីរបៀបបញ្ចូល Position ទៅក្នុង Input Embeddings។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 1.12,
+          "text": "សាកល្បងមើល។"
+        },
+        {
+          "start": 1.28,
+          "end": 5.12,
+          "text": "បើ Token ID ស្មើប្រាំ តើត្រូវបើកជួរដេកទីប៉ុន្មាន?"
+        },
+        {
+          "start": 5.28,
+          "end": 9.28,
+          "text": "មេរៀនបន្ទាប់យើងនឹងឃើញពីរបៀបបញ្ចូល Position ទៅក្នុង Input Embeddings។"
+        }
+      ],
+      "audio": "audio/lesson-2-7-embedding-layer-lookup/s06.wav",
+      "audioHash": "7af4d1c813322847f51d52cdf38ada3c9786e951a826aa1a2bc3db2fe50ff96f",
+      "durationSeconds": 9.44,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 2269,
+  "audio": "audio/lesson-2-7-embedding-layer-lookup/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 2.7133238523688084,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

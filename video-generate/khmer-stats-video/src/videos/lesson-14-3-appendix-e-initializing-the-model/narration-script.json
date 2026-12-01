@@ -1,0 +1,37 @@
+{
+  "id": "lesson-14-3-appendix-e-initializing-the-model",
+  "status": "needs-authorized-voice-synthesis",
+  "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+  "lines": [
+    {
+      "id": "l01",
+      "scene": "title",
+      "text": "មេរៀន E ចុចបី៖ Initializing the Model។ យើង Load GPT-2 Small មួយរយម្ភៃបួនលាន Parameter ជាមួយ Pretrained Weights ដូចជំពូកប្រាំមួយ។"
+    },
+    {
+      "id": "l02",
+      "scene": "check",
+      "text": "ដើម្បីពិនិត្យថា Load ត្រឹមត្រូវ យើងឱ្យ Model បន្តប្រយោគ Every effort moves you។ វាបង្កើតអត្ថបទដែលមានន័យ៖ forward។ The first step is to understand the importance of your work។"
+    },
+    {
+      "id": "l03",
+      "scene": "head",
+      "text": "បន្ទាប់មក ដូចជំពូកប្រាំមួយ យើងជំនួស Output Layer ដោយ Linear Layer ថ្មី ដែលមាន Input ប្រាំពីររយហុកសិបប្រាំបី និង Output ពីរ សម្រាប់ Class ពីរ គឺ Spam និង Not Spam។"
+    },
+    {
+      "id": "l04",
+      "scene": "quiz",
+      "text": "សាកទាយ។ មុន Fine-Tune Head ថ្មីមាន Weight ចៃដន្យ។ តើ Classification Accuracy គួរប្រហែលប៉ុន្មាន?"
+    },
+    {
+      "id": "l05",
+      "scene": "answer",
+      "text": "ចម្លើយ៖ ប្រហែលហាសិបភាគរយ ដូចការទាយចៃដន្យ។ Notebook វាស់លើដប់ Batch បានប្រហែល សែសិបប្រាំមួយ សែសិបប្រាំ និងសែសិបប្រាំបួនភាគរយ សម្រាប់ Train, Validation និង Test។"
+    },
+    {
+      "id": "l06",
+      "scene": "recap",
+      "text": "សូមចាំ៖ Load GPT-2 Small ពិនិត្យដោយបង្កើតអត្ថបទ ជំនួស Output Head ដោយ Class ពីរ ហើយ Accuracy ដំបូងប្រហែលហាសិបភាគរយ។ មេរៀនបន្ទាប់ យើងអនុវត្ត LoRA។"
+    }
+  ]
+}

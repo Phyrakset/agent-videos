@@ -1,0 +1,15 @@
+{
+  "status": "narration running; export not started",
+  "preflight": "PASS",
+  "typecheck": "Lesson-scoped tsc PASS; full workspace only missing unassembled later-lesson timelines",
+  "pdf": "Pages248\u2013251 and Figure7.15 visually checked",
+  "images": "Three actual source captures visually checked; image review PASS without warnings",
+  "stills": "14 draft-timing stills inspected; generation-source crop tightened to exclude partial next line; recheck at measured timing",
+  "narrationJob": "fd0c436de8261cc6a5260d425d4f0e1997da76ae8b8dcbd6ffb47162c3fec2a7",
+  "next": "Wait for voice; prepare-lesson75-delivery.py; measured stills; export; master; qa; VerifyExisting; split; verify-posting-delivery; delivery records",
+  "notCompleted": [
+    "Final encoded video and audio QA",
+    "Human Khmer pronunciation listening",
+    "Physical phone playback"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "edition": "music-only",
+  "status": "music-only-user-adds-voice-later",
+  "fps": 30,
+  "tailSeconds": 1.5,
+  "segments": [
+    {
+      "id": "s01",
+      "scene": "intro",
+      "text": "Data Science ជាអ្វី?",
+      "durationSeconds": 3,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s02",
+      "scene": "intro",
+      "text": "Data Science ជាអ្វី?",
+      "durationSeconds": 3,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s03",
+      "scene": "problem",
+      "text": "Data Science កើតឡើងដើម្បីដោះស្រាយបញ្ហាមួយ៖ Organization សព្វថ្ងៃមាន Data ចំនួនច្រើនណាស់ (ពី User Behavior, Transaction, Sensor, Social Media)",
+      "durationSeconds": 9.4,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s04",
+      "scene": "problem",
+      "text": "តែ Data ទាំងនោះមិនមានតម្លៃអ្វីទាល់តែសោះ បើគ្មាននរណាម្នាក់ចេះទាញយក Insight ចេញពីវា។",
+      "durationSeconds": 5.47,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s05",
+      "scene": "definition",
+      "text": "Data Science ជា Field ដែលផ្គុំ Statistics, Programming, និង Domain Knowledge ចូលគ្នា",
+      "durationSeconds": 5.6,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s06",
+      "scene": "definition",
+      "text": "ដើម្បីស្រង់យក Pattern, Insight, ឬ Prediction ដែលមានប្រយោជន៍ពី Data ធំៗនិងច្របូកច្របល់។",
+      "durationSeconds": 5.73,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s07",
+      "scene": "skills",
+      "text": "Skill សំខាន់ៗដែល Data Scientist ត្រូវការ",
+      "durationSeconds": 3,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s08",
+      "scene": "skills",
+      "text": "Statistics និង Math ជា Foundation សំខាន់បំផុត — ព្រោះមិនចេះ Probability, Distribution, ឬ Hypothesis Testing",
+      "durationSeconds": 7.13,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s09",
+      "scene": "skills",
+      "text": "នោះ Model ដែលបង្កើតឡើងអាចខុសទាំងស្រុងដោយមិនដឹងខ្លួន ទោះបី Code Run បានក៏ដោយ។",
+      "durationSeconds": 5.07,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s10",
+      "scene": "skills",
+      "text": "Programming (ភាគច្រើនប្រើ Python ឬ R) ត្រូវការសម្រាប់ Clean Data, Build Model, និង Automate Workflow។",
+      "durationSeconds": 6.73,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s11",
+      "scene": "skills",
+      "text": "Domain Knowledge ក៏សំខាន់ដូចគ្នា ព្រោះ Model ដែលត្រឹមត្រូវតាម Math តែមិនយល់ពី Business Context អាចផ្ដល់ Insight ដែលមិនអាច Action បានជាក់ស្ដែង។",
+      "durationSeconds": 9.47,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s12",
+      "scene": "prepare",
+      "text": "Flow ការងារជាទូទៅ",
+      "durationSeconds": 3,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s13",
+      "scene": "prepare",
+      "text": "Data Scientist ចាប់ផ្ដើមពី Collect Data ពី Source ខុសៗគ្នា",
+      "durationSeconds": 3.87,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s14",
+      "scene": "prepare",
+      "text": "រួច Clean Data (Handle Missing Value, Duplicate) ដែលជាធម្មតាចំណាយពេលច្រើនបំផុតក្នុង Process ទាំងមូល។",
+      "durationSeconds": 6.67,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s15",
+      "scene": "model",
+      "text": "បន្ទាប់មក Explore Data (EDA - Exploratory Data Analysis) ដើម្បីយល់ពី Pattern ដំបូង",
+      "durationSeconds": 5.47,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s16",
+      "scene": "model",
+      "text": "មុននឹង Build Model ដូចជា Regression, Classification, ឬ Clustering អាស្រ័យលើ Problem។",
+      "durationSeconds": 5.6,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s17",
+      "scene": "model",
+      "text": "ចុងក្រោយ Communicate Result ទៅ Stakeholder ដោយប្រើ Visualization ឬ Dashboard ដែលអ្នកមិនចេះ Technical ក៏អាចយល់បាន។",
+      "durationSeconds": 7.53,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s18",
+      "scene": "roles",
+      "text": "ខុសពី Data Analyst និង Data Engineer",
+      "durationSeconds": 3,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s19",
+      "scene": "roles",
+      "text": "Data Engineer ដោះស្រាយបញ្ហា Infrastructure — សាងសង់ Pipeline ដើម្បីនាំ Data ចេញ ចូល Store ត្រឹមត្រូវ។",
+      "durationSeconds": 6.73,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s20",
+      "scene": "roles",
+      "text": "Data Analyst ដោះស្រាយបញ្ហា \"អ្វីបានកើតឡើងកន្លងមក\" ដោយប្រើ SQL និង Dashboard។",
+      "durationSeconds": 5.07,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s21",
+      "scene": "roles",
+      "text": "ចំណែក Data Scientist ដោះស្រាយបញ្ហា \"អ្វីនឹងកើតឡើងបន្ទាប់\" ដោយប្រើ Machine Learning ដើម្បី Predict ចំណេះដឹងអនាគត ដែលទាមទារ Skill ស្មុគស្មាញជាង។",
+      "durationSeconds": 9.47,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s22",
+      "scene": "cases",
+      "text": "Use Case ជាក់ស្ដែង",
+      "durationSeconds": 3,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s23",
+      "scene": "cases",
+      "text": "Recommendation System (ដូចជា Netflix ណែនាំរឿង), Fraud Detection ក្នុង Banking,",
+      "durationSeconds": 5.2,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s24",
+      "scene": "cases",
+      "text": "Demand Forecasting សម្រាប់ Retail, ឬ Medical Diagnosis Support ក្នុង Healthcare",
+      "durationSeconds": 5.27,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    },
+    {
+      "id": "s25",
+      "scene": "cases",
+      "text": "សុទ្ធតែជា Application របស់ Data Science ដែលប្រើប្រចាំថ្ងៃដោយមិនដឹងខ្លួន។",
+      "durationSeconds": 4.8,
+      "audio": null,
+      "pronunciationApproved": false,
+      "cues": []
+    }
+  ]
+}

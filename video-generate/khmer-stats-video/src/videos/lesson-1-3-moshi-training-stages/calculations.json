@@ -1,0 +1,20 @@
+{
+  "source": "Moshi paper arXiv 2410.00037v2 §1, §4.1-4.4, Table 19; verified 2026-11-24 (RESEARCH-BRIEFS.md)",
+  "helium": {
+    "params": "7B",
+    "tokens": "2.1T",
+    "curated_pct": 12.5,
+    "commoncrawl_pct": 87.5,
+    "sum_pct": 100.0
+  },
+  "stage1_hours": 7000000,
+  "stage3_fisher_hours": 2000,
+  "stage4_synthetic_hours_min": 20000,
+  "years_of_audio_7M": 799.1,
+  "days_2000h": 83.3,
+  "fisher_upsample_khz": [
+    8,
+    24
+  ],
+  "voice_styles_text": "more than 70 (Table 19 lists 92)"
+}

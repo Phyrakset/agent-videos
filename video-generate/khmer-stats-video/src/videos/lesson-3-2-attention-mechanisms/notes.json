@@ -1,0 +1,108 @@
+{
+ "lesson": "Lesson 3.2",
+ "title": "Capturing Data Dependencies with Attention Mechanisms",
+ "comp": "Lesson32AttentionMechanisms",
+ "section": "§3.2 Capturing data dependencies with attention mechanisms",
+ "pages": "print p. 54, PDF p. 76",
+ "depth": 5,
+ "calc": "no numbers in this section (the notebook says “No code in this section”)",
+ "calcOut": "No numerical results. Beam widths and bars are illustrative and labelled on screen; real attention weights start in §3.3.",
+ "identity": "“Searchlight Harbor”: navy night with a dot motif. The decoder is a searchlight whose cyan beams reach the input words, and lime marks the focused word.",
+ "interaction": "Choose: while the decoder writes “help”, which German input deserves the most attention? (3.4 s think ring, cursor press with snap zoom, then the answer: helfen, explained as helfen = help.) Illustrative attention bars then rise, with helfen highest.",
+ "effects": [
+  "#9 Studio Reveal (searchlight title)",
+  "#6 Headline Story (2014 headline)",
+  "#4 Snap Zoom (selection)",
+  "#8 Growth Curve (bars rise)",
+  "#3 Frame Escape (RNN cells fly out)",
+  "#13 Magazine Cover (Transformer 2017)",
+  "#1 Orbit (beams circling the token ring)",
+  "#15 Zoom Through Cut (into the Chapter 3 focus)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 3.1 used a teal telegraph relay with locked states and a translation prediction. This lesson uses a navy searchlight look with a dot motif. Its interaction is a pick-the-focus choice followed by importance bars, and it adds a Bahdanau vs Self-Attention contrast board.",
+ "improved": [
+  "Covers all of §3.2: RNNs are fine for short text but not long; Bahdanau attention (2014) lets the decoder selectively access all inputs at each step; some tokens matter more, measured by attention weights; the 2017 Transformer drops RNNs and uses self-attention inspired by Bahdanau; self-attention lets each position attend to all positions in the same sequence; it is core to GPT; Chapter 3's focus.",
+  "Uses the book's Chapter 3 sentence “Your journey starts with one step” for the self-attention ring.",
+  "Contrast board (5.4 s) separates encoder-decoder attention from self-attention."
+ ],
+ "factRows": [
+  [
+   "RNNs work for short sentences, not long texts (no direct access to previous words)",
+   "l02",
+   "§3.2 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Bahdanau attention for RNNs, 2014",
+   "l03",
+   "§3.2 text; Bahdanau, Cho & Bengio, arXiv:1409.0473 (2014)",
+   "Recollection + paper date",
+   "Supported (year); wording re-check"
+  ],
+  [
+   "Decoder can selectively access all input tokens; some tokens matter more",
+   "l04–l06",
+   "ch03.ipynb §3.2 (Fig 3.5)",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Importance is determined by attention weights (computed later)",
+   "l09",
+   "§3.2 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "helfen → help focus example and bar heights",
+   "l07–l08, l09",
+   "not from the book",
+   "Illustration (labelled)",
+   "Illustration"
+  ],
+  [
+   "2017: RNNs not required; original Transformer with self-attention inspired by Bahdanau",
+   "l10–l11",
+   "§3.2 text; Vaswani et al. 2017",
+   "Recollection + paper date",
+   "Supported (year); wording re-check"
+  ],
+  [
+   "Self-attention: each position attends to (weighs the relevance of) every other position in the same sequence",
+   "l12–l13",
+   "ch03.ipynb §3.2 (Fig 3.6)",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Self-attention is a key component of transformer LLMs such as GPT",
+   "l14",
+   "§3.2 text",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Chapter focuses on coding self-attention used in GPT-like models",
+   "l15",
+   "§3.2 text / Fig 3.6",
+   "Recollection",
+   "re-check"
+  ],
+  [
+   "Example sentence “Your journey starts with one step”",
+   "l12",
+   "ch03.ipynb §3.3",
+   "Author's notebook",
+   "Supported"
+  ]
+ ],
+ "unverified": [
+  "Page p. 54 is from LESSON-ORDER.md (PDF unavailable).",
+  "Recollection-based statements marked re-check in FACT-CHECK.md."
+ ],
+ "fixes": [
+  "none needed after the still review (20 offsets checked)"
+ ]
+}

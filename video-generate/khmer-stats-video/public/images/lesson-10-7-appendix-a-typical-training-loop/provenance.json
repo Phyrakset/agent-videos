@@ -1,0 +1,167 @@
+[
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-zero-grad.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.Optimizer.zero_grad.html",
+  "pageTitle": "torch.optim.Optimizer.zero_grad — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:07:51",
+  "part": null,
+  "purpose": "full capture; the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-sgd.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.SGD.html",
+  "pageTitle": "SGD — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:09:33",
+  "part": null,
+  "purpose": "full capture; the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-autograd-notes.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/notes/autograd.html",
+  "pageTitle": "Autograd mechanics — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1400
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:10:01"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-module.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html",
+  "pageTitle": "Module — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:10:29",
+  "part": null,
+  "purpose": "full capture; the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-sgd-summary.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.SGD.html",
+  "pageTitle": "SGD — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:09:33",
+  "part": "l02",
+  "purpose": "Docs: torch.optim.SGD implements stochastic gradient descent (lr parameter)",
+  "derivedFrom": "images/lesson-10-7-appendix-a-typical-training-loop/docs-sgd.png",
+  "crop": [
+   [
+    0,
+    270,
+    1520,
+    640
+   ]
+  ],
+  "sha256": "b73a0a96d0bb6ec9404eac4e69ed542cd6e0331b8317f93237c0a5f2df169889"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-zero-grad-summary.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.Optimizer.zero_grad.html",
+  "pageTitle": "torch.optim.Optimizer.zero_grad — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:07:51",
+  "part": "l03",
+  "purpose": "Docs: Optimizer.zero_grad resets the gradients of all optimized tensors",
+  "derivedFrom": "images/lesson-10-7-appendix-a-typical-training-loop/docs-zero-grad.png",
+  "crop": [
+   [
+    0,
+    270,
+    1520,
+    520
+   ]
+  ],
+  "sha256": "5d01442ce586e3310368d1e243f52a1d8f689ddb0ca13522a59da3751e590402"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-module-training-flag.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html",
+  "pageTitle": "Module — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1100
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T08:10:29",
+  "part": "l06",
+  "purpose": "Docs: Module.training says whether the module is in training or evaluation mode",
+  "derivedFrom": "images/lesson-10-7-appendix-a-typical-training-loop/docs-module.png",
+  "crop": [
+   [
+    0,
+    270,
+    1520,
+    470
+   ],
+   [
+    0,
+    1780,
+    1520,
+    1930
+   ]
+  ],
+  "sha256": "92eff980111fc4a452bf7bc6a32c063779bdd2d05fe306b7aa70bb31d5cd62ac"
+ },
+ {
+  "file": "images/lesson-10-7-appendix-a-typical-training-loop/docs-grad-accumulates.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.Tensor.grad.html",
+  "pageTitle": "torch.Tensor.grad — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   900
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T05:47:03",
+  "part": "l05",
+  "purpose": "Docs: future calls to backward() accumulate (add) gradients into .grad",
+  "derivedFrom": "images/lesson-10-4-appendix-a-automatic-differentiation/docs-tensor-grad.png",
+  "crop": [
+   [
+    0,
+    280,
+    1520,
+    625
+   ]
+  ],
+  "sha256": "3fd6e96463bd896c9202c4f60c3cb14cfeae5d81722f856e11b9026df67a4397",
+  "copiedFrom": "images/lesson-10-4-appendix-a-automatic-differentiation/docs-grad-attribute.png"
+ }
+]

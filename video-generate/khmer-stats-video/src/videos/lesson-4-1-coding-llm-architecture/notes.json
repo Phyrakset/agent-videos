@@ -1,0 +1,100 @@
+{
+ "lesson": "Lesson 4.1",
+ "title": "Coding an LLM Architecture",
+ "comp": "Lesson41CodingLLMArchitecture",
+ "section": "§4.1 Coding an LLM architecture",
+ "pages": "print pp. 93–98, PDF pp. 115–120",
+ "depth": 5,
+ "calc": "khmer-stats-video/src/videos/lesson-4-1-coding-llm-architecture/calc-l41.py",
+ "calcOut": "Every effort moves you [6109, 3626, 6100, 345] ['Every', ' effort', ' moves', ' you']\nEvery day holds a [6109, 1110, 6622, 257] ['Every', ' day', ' holds', ' a']\nbatch shape (2, 4) logits shape (2, 4, 50257)\nemb params tok 38597376 pos 786432 out_head 38597376\ndropout 0.1 = 10% hidden units",
+ "identity": "“Architect's Blueprint”: blueprint blue with a grid motif. Components are white line drawings, placeholders are cyan dashed outlines, and dimension tags are amber.",
+ "interaction": "Predict: what shape do the logits have for a (2, 4) batch? Options are (2, 4, 768), (2, 4, 50257) and (2, 50257). (3.6 s think ring, cursor press with snap zoom, then the answer: (2, 4, 50257).) The token vectors then dolly-zoom out to vocabulary length.",
+ "effects": [
+  "#9 Studio Reveal (blueprint lines draw in)",
+  "#13 Magazine Cover (decoder-like)",
+  "#11 Paper Cutout (12 repeated blocks)",
+  "#18 Digital Zoom (124M)",
+  "#7 Zoom Portal (skeleton)",
+  "#15 Zoom Through Cut (data-flow highlight)",
+  "#4 Snap Zoom (ID 6109, selection)",
+  "#12 Dolly Zoom (logit vectors stretch)",
+  "#20 Checklist (roadmap)",
+  "#5 Checklist Pop (recap)"
+ ],
+ "versus": "Lesson 3.6 used an indigo prism for heads. This chapter opener uses a blueprint drawing that shows the model as a skeleton with dashed placeholders to be filled in §4.2–4.6. The interaction is a logits-shape prediction using the notebook's real token IDs.",
+ "improved": [
+  "Covers all of §4.1: decoder-like GPT/Llama; size comes from parameters, not code; repeated elements; GPT-2 small 124M (first reported 117M); every GPT_CONFIG_124M entry explained; later 345M/762M/1542M weights; DummyGPTModel placeholders and data flow; the real tokenized batch [[6109, 3626, 6100, 345], [6109, 1110, 6622, 257]]; logits (2, 4, 50257) with random values; the roadmap for §4.2–4.6.",
+  "Token IDs recomputed with GPT-2 BPE (the repo's encoder files)."
+ ],
+ "factRows": [
+  [
+   "GPT and Llama generate sequentially; decoder-based → decoder-like LLMs",
+   "l02–l03",
+   "ch04.ipynb §4.1",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "LLMs larger due to parameters, not code; repeated elements",
+   "l03",
+   "ch04.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "GPT-2 small 124M; initially reported 117M",
+   "l04",
+   "ch04.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Config values and meanings (incl. drop 10% of hidden units, no qkv bias)",
+   "l05–l07",
+   "ch04.ipynb",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Later loading of 345M, 762M, 1542M weights",
+   "h01",
+   "ch04.ipynb (says chapter 6)",
+   "Author's notebook",
+   "Supported (chapter number per notebook)"
+  ],
+  [
+   "DummyGPTModel structure and flow",
+   "l08–l09",
+   "ch04.ipynb code",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Batch token IDs",
+   "l10–l11",
+   "ch04.ipynb output",
+   "Recomputed (GPT-2 BPE)",
+   "Supported"
+  ],
+  [
+   "Logits (2, 4, 50257), random values, OS-dependent",
+   "l12–l14, h04",
+   "ch04.ipynb output and note",
+   "Author's notebook",
+   "Supported"
+  ],
+  [
+   "Roadmap: LayerNorm, FFN + GELU, shortcuts, block, GPT model",
+   "l15",
+   "ch04.ipynb section order",
+   "Author's notebook",
+   "Supported"
+  ]
+ ],
+ "unverified": [
+  "Page range pp. 93–98 is from LESSON-ORDER.md (PDF unavailable)."
+ ],
+ "fixes": [
+  "Title blueprint moved up so “decoder-like LLM” no longer touches the presenter"
+ ]
+}

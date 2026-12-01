@@ -1,0 +1,156 @@
+{
+  "status": "code-aligned; sigmoid shutter raised after encoded QA",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 327,
+      "sfx": "pop",
+      "note": "Graph step 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 360,
+      "sfx": "pop",
+      "note": "Graph step 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 394,
+      "sfx": "pop",
+      "note": "Graph step 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 427,
+      "sfx": "pop",
+      "note": "Graph step 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 484,
+      "sfx": "shutter",
+      "note": "Docs: autograd records a DAG",
+      "gainDb": -10
+    },
+    {
+      "frame": 630,
+      "sfx": "pop",
+      "note": "Value card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 699,
+      "sfx": "pop",
+      "note": "Value card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 768,
+      "sfx": "pop",
+      "note": "Value card 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 837,
+      "sfx": "pop",
+      "note": "Value card 4",
+      "gainDb": -15
+    },
+    {
+      "frame": 1010,
+      "sfx": "whoosh-short",
+      "note": "Multiply node",
+      "gainDb": -15
+    },
+    {
+      "frame": 1054,
+      "sfx": "pop",
+      "note": "Add node",
+      "gainDb": -15
+    },
+    {
+      "frame": 1137,
+      "sfx": "pop",
+      "note": "Sigmoid node",
+      "gainDb": -15
+    },
+    {
+      "frame": 1139,
+      "sfx": "shutter",
+      "note": "Sigmoid curve",
+      "gainDb": -4
+    },
+    {
+      "frame": 1548,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1582,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1616,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1672,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1696,
+      "sfx": "chime-reveal",
+      "note": "Small loss 0.0852",
+      "gainDb": -13
+    },
+    {
+      "frame": 1977,
+      "sfx": "swipe",
+      "note": "Figure A.7",
+      "gainDb": -12
+    },
+    {
+      "frame": 2093,
+      "sfx": "pop",
+      "note": "Nodes highlight",
+      "gainDb": -15
+    },
+    {
+      "frame": 2183,
+      "sfx": "whoosh",
+      "note": "Backward arrow",
+      "gainDb": -15
+    },
+    {
+      "frame": 2250,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2268,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2286,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

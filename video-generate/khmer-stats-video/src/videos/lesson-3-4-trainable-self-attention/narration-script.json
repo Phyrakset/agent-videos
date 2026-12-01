@@ -1,0 +1,113 @@
+{
+ "id": "lesson-3-4-trainable-self-attention",
+ "status": "needs-authorized-voice-synthesis",
+ "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+ "note": "Synthesize each line as one phrase WAV (48 kHz mono) into public/audio/<slug>/chunks/<id>.wav, then switch plan kinds to say and re-run assemble_generic.py. Numbers may need spelling out in Khmer for synthesis.",
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "title",
+   "text": "មេរៀន 3.4៖ Implementing Self-Attention with Trainable Weights។ ឥឡូវ Self-Attention អាចរៀនពី Data បាន។"
+  },
+  {
+   "id": "l02",
+   "scene": "title",
+   "text": "នេះជា Self-Attention ដែលប្រើក្នុង Transformer ដើម GPT Models និង LLM ពេញនិយមភាគច្រើន។ គេហៅវាថា Scaled Dot-Product Attention។"
+  },
+  {
+   "id": "l03",
+   "scene": "title",
+   "text": "គំនិតនៅដដែល៖ Context Vector ជា Weighted Sum។ ភាពខុសគ្នាធំ គឺមាន Weight Matrices ដែលត្រូវកែប្រែពេល Training។"
+  },
+  {
+   "id": "l04",
+   "scene": "qkv",
+   "text": "ផ្នែក 3.4.1៖ យើងមាន Trainable Weight Matrices បី៖ W_q, W_k និង W_v។"
+  },
+  {
+   "id": "l05",
+   "scene": "qkv",
+   "text": "គុណ Input x នីមួយៗជាមួយពួកវា ដើម្បីបាន Query q, Key k និង Value v។"
+  },
+  {
+   "id": "l06",
+   "scene": "qkv",
+   "text": "ឧទាហរណ៍នេះ d_in = 3 និង d_out = 2។ ក្នុង GPT ជាធម្មតាវាស្មើគ្នា តែទីនេះដាក់ខុសគ្នា ដើម្បីងាយតាមដាន។"
+  },
+  {
+   "id": "l07",
+   "scene": "qkv",
+   "text": "ជាមួយ torch.manual_seed(123) Query របស់ journey គឺ q2 = [0.4306, 1.4551]។ Keys និង Values ទាំងអស់មាន Shape 6 × 2។"
+  },
+  {
+   "id": "l08",
+   "scene": "names",
+   "text": "ឈ្មោះ Query, Key, Value មកពី Information Retrieval និង Database។"
+  },
+  {
+   "id": "l09",
+   "scene": "names",
+   "text": "Query ដូចពាក្យស្វែងរក។ Key ដូចស្លាកសម្រាប់ផ្គូផ្គង និងរក។ Value គឺខ្លឹមសារពិត ដែលយើងយកមកប្រើ។"
+  },
+  {
+   "id": "l10",
+   "scene": "scores",
+   "text": "Attention Score គឺ Dot Product រវាង Query និង Key នីមួយៗ។ ω22 = q2 · k2 = 1.8524។"
+  },
+  {
+   "id": "l11",
+   "scene": "scores",
+   "text": "សម្រាប់ Query journey Scores ទាំងប្រាំមួយគឺ 1.2705, 1.8524, 1.8111, 1.0795, 0.5577 និង 1.5440។"
+  },
+  {
+   "id": "l12",
+   "scene": "scale",
+   "text": "មុន Softmax យើងចែក Scores នឹងឫសការេនៃ Dimension របស់ Keys៖ √d_k = √2 ≈ 1.4142។"
+  },
+  {
+   "id": "l13",
+   "scene": "predict",
+   "text": "សាកទាយ៖ ក្រោយចែកនឹង √2 តើ Weight ខ្ពស់ជាងគេរបស់ journey កើនឡើង ថយចុះ ឬនៅដដែល?"
+  },
+  {
+   "id": "l14",
+   "scene": "predict",
+   "text": "ចម្លើយ៖ ថយចុះ ពី 0.2507 មក 0.2264។ Scaling ធ្វើឲ្យ Weights រាបស្មើជាងមុន។"
+  },
+  {
+   "id": "l15",
+   "scene": "predict",
+   "text": "ហេតុអ្វី? ពេល Dimension ធំ Dot Products ធំខ្លាំង ហើយ Softmax ប្រែដូច Step Function ដែលធ្វើឲ្យ Gradients តូចពេក និងរៀនយឺត។"
+  },
+  {
+   "id": "l16",
+   "scene": "context",
+   "text": "ជំហានចុងក្រោយ៖ z2 ជា Weighted Sum នៃ Values ដែលស្មើ [0.3061, 0.8210]។"
+  },
+  {
+   "id": "l17",
+   "scene": "code",
+   "text": "ផ្នែក 3.4.2៖ យើងដាក់ជំហានទាំងអស់ក្នុង Class SelfAttention_v1 ដែលជា nn.Module។"
+  },
+  {
+   "id": "l18",
+   "scene": "code",
+   "text": "forward គណនា Keys, Queries, Values រួច Scores, Softmax ដែលបាន Scale និង Context Vectors។ Output មាន Shape 6 × 2 ហើយជួរដេកទី 2 គឺ z2។"
+  },
+  {
+   "id": "l19",
+   "scene": "code",
+   "text": "SelfAttention_v2 ប្រើ nn.Linear ដោយបិទ Bias។ វាស្មើ Matrix Multiplication តែមាន Weight Initialization ល្អជាង ធ្វើឲ្យ Training មានស្ថេរភាព។"
+  },
+  {
+   "id": "l20",
+   "scene": "code",
+   "text": "v1 និង v2 ផ្ដល់លទ្ធផលខុសគ្នា ព្រោះ Weights ដំបូងខុសគ្នា មិនមែនព្រោះការគណនាខុសទេ។"
+  },
+  {
+   "id": "l21",
+   "scene": "recap",
+   "text": "មេរៀនបន្ទាប់៖ 3.5 Hiding Future Words with Causal Attention។"
+  }
+ ]
+}

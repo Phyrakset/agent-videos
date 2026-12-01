@@ -1,0 +1,16 @@
+{
+  "source": "D:/My Agent/video-generate/my-voice/my-voice.ogg",
+  "preparedWav": "D:/My Agent/video-generate/my-voice/my-voice-reference-24k.wav",
+  "authorizedByUser": true,
+  "durationSeconds": 10.38,
+  "sampleRate": 24000,
+  "channels": 1,
+  "provider": "local VoxCPM repository",
+  "model": null,
+  "khmerSupportVerified": false,
+  "voiceQualityReviewed": false,
+  "candidateModel": "openbmb/VoxCPM2",
+  "khmerSupportDocumented": true,
+  "supportEvidence": "D:/My Agent/VoxCPM/README.md:39-53",
+  "note": "User selected music-only delivery. Runtime checkpoint and pronunciation unverified; no voice generation performed."
+}

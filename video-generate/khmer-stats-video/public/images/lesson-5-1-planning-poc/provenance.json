@@ -1,0 +1,60 @@
+[
+ {
+  "url": "https://github.com/Liquid4All/liquid-audio",
+  "pageTitle": "GitHub - Liquid4All/liquid-audio: Liquid Audio - Speech-to-Speech audio models by Liquid AI · GitHub",
+  "file": "images/lesson-5-1-planning-poc/repo-commands.png",
+  "derivedFrom": "liquid-audio-repo.png",
+  "box": [
+   54,
+   13417,
+   1458,
+   14119
+  ],
+  "cropScript": "scripts/prepare-avss-l07-crops.py",
+  "captured": "2026-11-24T14:48:20",
+  "added": "2026-11-25T00:38:34",
+  "crop": "crop",
+  "type": "screenshot",
+  "copiedFrom": "images/lesson-2-3-audio-model-fine-tuning/repo-commands.png"
+ },
+ {
+  "file": "images/lesson-5-1-planning-poc/poc-pages.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test, 2026-11-24)",
+  "note": "poc-deck.pptx → LibreOffice 26.8.3 headless PDF → pdftoppm -png -r 150 → slide-1..8.png (grid of the real outputs)",
+  "licence": "own work",
+  "captured": "2026-11-24T23:53:58",
+  "copiedFrom": "images/lesson-3-3-document-to-image/poc-pages.png",
+  "added": "2026-11-25T00:38:34"
+ },
+ {
+  "file": "images/lesson-5-1-planning-poc/poc-font.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+  "note": "slide 9: missing Latin font Futura PT vs Calibri; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+  "licence": "own work",
+  "captured": "2026-11-25T00:10:37",
+  "copiedFrom": "images/lesson-3-4-libreoffice-render-limits/poc-font.png",
+  "added": "2026-11-25T00:38:34"
+ },
+ {
+  "url": "https://huggingface.co/LiquidAI/LFM2-Audio-1.5B",
+  "pageTitle": "LiquidAI/LFM2-Audio-1.5B · Hugging Face",
+  "file": "images/lesson-5-1-planning-poc/card-run.png",
+  "derivedFrom": "lfm2-card.png",
+  "box": [
+   54,
+   3600,
+   1060,
+   3790
+  ],
+  "cropScript": "scripts/prepare-avss-l05-crops.py",
+  "captured": "2026-11-24T14:47:37",
+  "added": "2026-11-25T00:41:46",
+  "crop": "crop",
+  "type": "screenshot",
+  "copiedFrom": "images/lesson-2-1-lfm2-audio-parts/card-run.png"
+ }
+]

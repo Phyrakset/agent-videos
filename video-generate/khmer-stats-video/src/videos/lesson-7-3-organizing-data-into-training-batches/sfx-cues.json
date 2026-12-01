@@ -1,0 +1,174 @@
+{
+  "status": "aligned; all 28 cues detected in encoded audio QA",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 323,
+      "sfx": "pop",
+      "note": "Token example row 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 337,
+      "sfx": "pop",
+      "note": "Token example row 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 351,
+      "sfx": "pop",
+      "note": "Token example row 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 667,
+      "sfx": "notification",
+      "note": "End-of-text ID chip",
+      "gainDb": -12
+    },
+    {
+      "frame": 924,
+      "sfx": "swipe",
+      "note": "Dataset padding comparison",
+      "gainDb": -16
+    },
+    {
+      "frame": 1112,
+      "sfx": "pop",
+      "note": "Per-batch width 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1132,
+      "sfx": "pop",
+      "note": "Per-batch width 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1609,
+      "sfx": "key",
+      "note": "Padding cells begin filling",
+      "gainDb": -12
+    },
+    {
+      "frame": 1933,
+      "sfx": "whoosh-short",
+      "note": "Next-token prediction arrows",
+      "gainDb": -16
+    },
+    {
+      "frame": 1983,
+      "sfx": "notification",
+      "note": "End-of-text target highlight",
+      "gainDb": -12
+    },
+    {
+      "frame": 2562,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 2596,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 2630,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 2686,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 2741,
+      "sfx": "pop",
+      "note": "Masked target row 2 flips",
+      "gainDb": -14
+    },
+    {
+      "frame": 2753,
+      "sfx": "pop",
+      "note": "Masked target row 3 flips",
+      "gainDb": -14
+    },
+    {
+      "frame": 3091,
+      "sfx": "pop",
+      "note": "Loss example card",
+      "gainDb": -15
+    },
+    {
+      "frame": 3175,
+      "sfx": "pop",
+      "note": "Loss example card",
+      "gainDb": -15
+    },
+    {
+      "frame": 3267,
+      "sfx": "pop",
+      "note": "Loss example card",
+      "gainDb": -15
+    },
+    {
+      "frame": 3297,
+      "sfx": "notification",
+      "note": "Equal loss confirmation",
+      "gainDb": -12
+    },
+    {
+      "frame": 3394,
+      "sfx": "pop",
+      "note": "Maximum context option",
+      "gainDb": -15
+    },
+    {
+      "frame": 3661,
+      "sfx": "swipe",
+      "note": "Optional instruction masking",
+      "gainDb": -14
+    },
+    {
+      "frame": 3888,
+      "sfx": "shutter",
+      "note": "Author code source",
+      "gainDb": -14
+    },
+    {
+      "frame": 4038,
+      "sfx": "pop",
+      "note": "Recap item 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 4056,
+      "sfx": "pop",
+      "note": "Recap item 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 4074,
+      "sfx": "pop",
+      "note": "Recap item 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 4092,
+      "sfx": "pop",
+      "note": "Recap item 4",
+      "gainDb": -15
+    }
+  ]
+}

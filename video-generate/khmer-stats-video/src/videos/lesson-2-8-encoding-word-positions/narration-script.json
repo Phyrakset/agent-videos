@@ -1,0 +1,143 @@
+{
+ "id": "lesson-2-8-encoding-word-positions",
+ "status": "needs-authorized-voice-synthesis",
+ "voice": "authorized VoxCPM2 profile only (private/voice/profile.json)",
+ "note": "Synthesize each line as one phrase WAV (48 kHz mono) into public/audio/<slug>/chunks/<id>.wav, then switch plan kinds to say and re-run assemble_generic.py. Numbers may need spelling out in Khmer for synthesis.",
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "title",
+   "text": "មេរៀន 2.8៖ Encoding Word Positions។ ហេតុអ្វី LLM ត្រូវដឹងថា Token នីមួយៗនៅទីតាំងណា?"
+  },
+  {
+   "id": "l02",
+   "scene": "title",
+   "text": "មេរៀនមុន Embedding Layer បម្លែង Token ID ទៅជា Vector ដោយរកជួរដេកមួយក្នុង Weight Matrix។"
+  },
+  {
+   "id": "l03",
+   "scene": "problem",
+   "text": "បញ្ហាគឺ៖ Token ID ដដែល តែងតែបាន Vector ដដែល ទោះវានៅទីតាំងណាក៏ដោយក្នុង Input។"
+  },
+  {
+   "id": "l04",
+   "scene": "problem",
+   "text": "ចំណែក Self-Attention ដែលយើងនឹងរៀននៅ Chapter 3 ខ្លួនវាមិនដឹងពីលំដាប់របស់ Token ទេ។"
+  },
+  {
+   "id": "l05",
+   "scene": "problem",
+   "text": "ឧទាហរណ៍ dog bites man និង man bites dog ប្រើ Token ដូចគ្នា តែអត្ថន័យខុសគ្នាទាំងស្រុង។"
+  },
+  {
+   "id": "l06",
+   "scene": "predict",
+   "text": "សាកទាយមើល៖ man នៅទីតាំង 0 និង man នៅទីតាំង 2 តើបាន Token Embedding ដូចគ្នាឬទេ?"
+  },
+  {
+   "id": "l07",
+   "scene": "predict",
+   "text": "ចម្លើយ៖ ដូចគ្នា។ Embedding Layer មើលតែ Token ID មិនមើលទីតាំងទេ។ ដូច្នេះយើងត្រូវបញ្ចូលព័ត៌មាន Position។"
+  },
+  {
+   "id": "l08",
+   "scene": "types",
+   "text": "មានវិធីសំខាន់ពីរ៖ Absolute Positional Embeddings និង Relative Positional Embeddings។"
+  },
+  {
+   "id": "l09",
+   "scene": "types",
+   "text": "Absolute ផ្ដល់ Embedding ជាក់លាក់មួយ សម្រាប់ទីតាំងនីមួយៗ៖ ទីតាំង 0, 1, 2, 3 …"
+  },
+  {
+   "id": "l10",
+   "scene": "types",
+   "text": "Embedding នៃទីតាំង ត្រូវបូកជាមួយ Token Embedding ដើម្បីប្រាប់ថា Token នោះនៅទីតាំងពិតប្រាកដណា។"
+  },
+  {
+   "id": "l11",
+   "scene": "types",
+   "text": "Relative វិញ ផ្ដោតលើចម្ងាយរវាង Token៖ នៅឆ្ងាយពីគ្នាប៉ុន្មាន មិនមែននៅទីតាំងលេខប៉ុន្មានទេ។"
+  },
+  {
+   "id": "l12",
+   "scene": "types",
+   "text": "វាអាចជួយ Model ឲ្យដំណើរការល្អជាមួយ Sequence ប្រវែងខុសៗគ្នា សូម្បីប្រវែងដែលមិនធ្លាប់ឃើញពេល Training។"
+  },
+  {
+   "id": "l13",
+   "scene": "types",
+   "text": "វិធីទាំងពីរមានគោលដៅដូចគ្នា៖ ជួយ LLM ឲ្យយល់លំដាប់ និងទំនាក់ទំនងរវាង Token។ ការជ្រើសរើសអាស្រ័យលើកម្មវិធី និងទិន្នន័យ។"
+  },
+  {
+   "id": "l14",
+   "scene": "gpt",
+   "text": "GPT Models របស់ OpenAI ប្រើ Absolute Positional Embeddings ដែលត្រូវបាន Optimize ពេល Training។"
+  },
+  {
+   "id": "l15",
+   "scene": "gpt",
+   "text": "នេះខុសពី Positional Encodings ក្នុង Transformer ដើម ដែលថេរ និងកំណត់ទុកជាមុនដោយរូបមន្ត។"
+  },
+  {
+   "id": "l16",
+   "scene": "add",
+   "text": "ឥឡូវបូកវាពិតៗ។ ឧទាហរណ៍បង្ហាញ៖ Token Embedding នៃ man បូក Position 0 និងបូក Position 2។"
+  },
+  {
+   "id": "l17",
+   "scene": "add",
+   "text": "លទ្ធផល Input Embeddings ទាំងពីរលែងដូចគ្នាហើយ ទោះ Token ID ដូចគ្នា។"
+  },
+  {
+   "id": "l18",
+   "scene": "code",
+   "text": "កូដក្នុងសៀវភៅ៖ BPE Tokenizer មាន Vocabulary 50,257 Tokens ហើយ Token នីមួយៗក្លាយជា Vector 256 Dimensions។"
+  },
+  {
+   "id": "l19",
+   "scene": "code",
+   "text": "Data Loader ផ្ដល់ Batch 8 Samples ហើយ Sample នីមួយៗមាន 4 Tokens ដូច្នេះ Token IDs មាន Shape 8 × 4។"
+  },
+  {
+   "id": "l20",
+   "scene": "code",
+   "text": "Token Embedding Layer បម្លែង Token IDs ទាំងនោះទៅជា Tensor ដែលមាន Shape 8 × 4 × 256។"
+  },
+  {
+   "id": "l21",
+   "scene": "pos",
+   "text": "សម្រាប់ទីតាំង យើងបង្កើត Embedding Layer មួយទៀត ដែលមានជួរដេកស្មើ context_length គឺ 4 នៅទីនេះ។"
+  },
+  {
+   "id": "l22",
+   "scene": "pos",
+   "text": "torch.arange(4) ផ្ដល់ 0, 1, 2, 3 ហើយ Positional Embeddings មាន Shape 4 × 256។"
+  },
+  {
+   "id": "l23",
+   "scene": "quiz",
+   "text": "សាកទាយ៖ បូក Tensor 8 × 4 × 256 ជាមួយ 4 × 256 តើទទួលបាន Shape អ្វី?"
+  },
+  {
+   "id": "l24",
+   "scene": "quiz",
+   "text": "ចម្លើយ៖ 8 × 4 × 256។ PyTorch Broadcast Positional Embeddings 4 × 256 ទៅគ្រប់ Sample ទាំង 8។"
+  },
+  {
+   "id": "l25",
+   "scene": "pipeline",
+   "text": "សង្ខេប Chapter 2៖ Input Text → Tokens → Token IDs → Token Embeddings + Positional Embeddings → Input Embeddings។"
+  },
+  {
+   "id": "l26",
+   "scene": "pipeline",
+   "text": "Input Embeddings ទាំងនេះហើយ ដែលចូលទៅក្នុង GPT Model ហើយត្រៀមសម្រាប់ Attention នៅ Chapter 3។"
+  },
+  {
+   "id": "l27",
+   "scene": "recap",
+   "text": "មេរៀនបន្ទាប់៖ 3.1 The Problem with Modeling Long Sequences។"
+  }
+ ]
+}

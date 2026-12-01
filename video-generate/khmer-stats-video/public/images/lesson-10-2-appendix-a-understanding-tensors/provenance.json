@@ -1,0 +1,88 @@
+[
+ {
+  "file": "images/lesson-10-2-appendix-a-understanding-tensors/docs-from-numpy.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.from_numpy.html",
+  "pageTitle": "torch.from_numpy — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   900
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T03:25:53",
+  "part": null,
+  "purpose": "full capture (cookie banner); the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-2-appendix-a-understanding-tensors/docs-tensor-dtypes.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/tensors.html",
+  "pageTitle": "torch.Tensor — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1400
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T03:26:12",
+  "part": null,
+  "purpose": "full capture (cookie banner); the video uses a crop"
+ },
+ {
+  "file": "images/lesson-10-2-appendix-a-understanding-tensors/docs-from-numpy-shares-memory.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/generated/torch.from_numpy.html",
+  "pageTitle": "torch.from_numpy — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   900
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T03:25:53",
+  "part": "l05",
+  "purpose": "PyTorch docs: from_numpy tensor and ndarray share the same memory",
+  "derivedFrom": "images/lesson-10-2-appendix-a-understanding-tensors/docs-from-numpy.png",
+  "crop": "rows 230-680",
+  "sha256": "fe370e175ef3bf8ed36eaaf761f18545f6f2087fa2b0e8b2b432663ea7ee766f"
+ },
+ {
+  "file": "images/lesson-10-2-appendix-a-understanding-tensors/docs-tensor-always-copies.png",
+  "type": "screenshot",
+  "url": "https://docs.pytorch.org/docs/stable/tensors.html",
+  "pageTitle": "torch.Tensor — PyTorch 2.15 documentation",
+  "viewport": [
+   760,
+   1400
+  ],
+  "scale": 2.0,
+  "selector": null,
+  "captured": "2026-11-23T03:26:12",
+  "part": "l05",
+  "purpose": "PyTorch docs: torch.tensor() always copies data",
+  "derivedFrom": "images/lesson-10-2-appendix-a-understanding-tensors/docs-tensor-dtypes.png",
+  "crop": "title rows 235-380 + warning rows 1240-1540",
+  "sha256": "72c91bb66961ab816dc2995171ed853b9486fceff6e3e889750deb4313b0a22f"
+ },
+ {
+  "file": "images/lesson-10-2-appendix-a-understanding-tensors/fig-a-6-tensor-ranks.png",
+  "part": "l02",
+  "purpose": "Scalar = 0D, vector = 1D, matrix = 2D tensor (book figure)",
+  "type": "book-excerpt",
+  "source": "Build a Large Language Model (From Scratch)",
+  "author": "Sebastian Raschka",
+  "pdf": "knowledge/book/Sebastian_Raschka_Build_a_Large_Language_Model_From_Scratch_2024.pdf",
+  "pdfPage": 280,
+  "bookPage": 258,
+  "figure": "Figure A.6",
+  "box": "0.16,0.225,0.625,0.41",
+  "width": 686,
+  "height": 342,
+  "licence": "Copyrighted book: short cited excerpt",
+  "attributionRequired": true,
+  "attribution": "Source: Sebastian Raschka, Build a Large Language Model (From Scratch), Figure A.6, p. 258",
+  "sha256": "a8ecb401ad7d8d66e8dfcfd63710860916b2cb043ad9f28bdc524aefe75c6924",
+  "retrieved": "2026-11-23"
+ }
+]

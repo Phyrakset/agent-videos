@@ -1,0 +1,134 @@
+{
+  "status": "aligned",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "First title line enters"
+    },
+    {
+      "frame": 302,
+      "sfx": "pop",
+      "note": "Next-word tile 1",
+      "gainDb": -16
+    },
+    {
+      "frame": 318,
+      "sfx": "pop",
+      "note": "Next-word tile 2",
+      "gainDb": -16
+    },
+    {
+      "frame": 334,
+      "sfx": "pop",
+      "note": "Next-word tile 3",
+      "gainDb": -16
+    },
+    {
+      "frame": 350,
+      "sfx": "pop",
+      "note": "Next-word tile 4",
+      "gainDb": -16
+    },
+    {
+      "frame": 632,
+      "sfx": "key",
+      "note": "First typed instruction character",
+      "gainDb": -12
+    },
+    {
+      "frame": 1297,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -12
+    },
+    {
+      "frame": 1331,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -12
+    },
+    {
+      "frame": 1365,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -12
+    },
+    {
+      "frame": 1421,
+      "sfx": "click",
+      "note": "Quiz cursor press (Kit.Quiz press = select + 22)"
+    },
+    {
+      "frame": 1449,
+      "sfx": "notification",
+      "note": "Notebook response appears"
+    },
+    {
+      "frame": 1761,
+      "sfx": "pop",
+      "note": "Instruction/response card 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 1783,
+      "sfx": "pop",
+      "note": "Instruction/response card 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 1805,
+      "sfx": "pop",
+      "note": "Instruction/response card 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 2120,
+      "sfx": "swipe",
+      "note": "Before/after wipe begins at l07 + 20"
+    },
+    {
+      "frame": 2456,
+      "sfx": "pop",
+      "note": "Roadmap stage enters",
+      "gainDb": -15
+    },
+    {
+      "frame": 2543,
+      "sfx": "pop",
+      "note": "Roadmap stage enters",
+      "gainDb": -15
+    },
+    {
+      "frame": 2646,
+      "sfx": "pop",
+      "note": "Roadmap stage enters",
+      "gainDb": -15
+    },
+    {
+      "frame": 2768,
+      "sfx": "shutter",
+      "note": "Author source screenshot appears"
+    },
+    {
+      "frame": 2918,
+      "sfx": "pop",
+      "note": "Recap item 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2936,
+      "sfx": "pop",
+      "note": "Recap item 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2954,
+      "sfx": "pop",
+      "note": "Recap item 3",
+      "gainDb": -15
+    }
+  ],
+  "verification": "Encoded action frames inspected; all 22 cues detected in final audio QA"
+}

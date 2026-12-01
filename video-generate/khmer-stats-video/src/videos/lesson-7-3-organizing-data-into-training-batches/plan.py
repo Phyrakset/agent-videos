@@ -1,0 +1,31 @@
+SRC = 'lesson-7-3-organizing-data-into-training-batches-voiced'
+PLAN = [
+    ('l01', 'say', 'l01', 'title', 0, 'headline'),
+    ('l02', 'say', 'l02', 'dataset', 1, 'uneven token rows'),
+    ('l03', 'say', 'l03', 'dataset', 2, 'pad token chip'),
+    ('l04', 'say', 'l04', 'collate', 4, 'global vs per-batch padding'),
+    ('l05', 'say', 'l05', 'toy', 2, 'grid padding fill'),
+    ('l06', 'say', 'l06', 'targets', 1, 'shift arrow'),
+    ('l07', 'say', 'l07', 'quiz', 0, 'prediction'),
+    ('h01', 'hold', 3.4, 'quiz', 4, 'think'),
+    ('h02', 'hold', 1.4, 'quiz', 2, 'simulated selection'),
+    ('l08', 'say', 'l08', 'answer', 3, 'mask flip'),
+    ('l09', 'say', 'l09', 'ignore', 4, 'loss equality check'),
+    ('l10', 'say', 'l10', 'extras', 1, 'card reveal'),
+    ('h03', 'hold', 5.0, 'source', 2, 'author code reading'),
+    ('l11', 'say', 'l11', 'recap', 5, 'checklist'),
+]
+EFFECT_CHECKS = [
+    ('headline', 'l01', [0, 35, 85]),
+    ('uneven token rows', 'l02', [0, 60, 140]),
+    ('pad token chip', 'l03', [0, 40, 100]),
+    ('per-batch padding', 'l04', [0, 90, 200]),
+    ('grid padding fill', 'l05', [0, 90, 200]),
+    ('shift arrow', 'l06', [0, 80, 180]),
+    ('countdown', 'h01', [0, 50, 99]),
+    ('selection', 'h02', [0, 24, 40]),
+    ('mask flip', 'l08', [0, 40, 110]),
+    ('loss equality', 'l09', [0, 120, 300]),
+    ('card reveal', 'l10', [0, 80, 200]),
+    ('checklist', 'l11', [0, 30, 85]),
+]

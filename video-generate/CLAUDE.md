@@ -1,0 +1,17 @@
+# Video project preferences
+
+> **READ FIRST, before any video work:** `D:/My Agent/video-generate/VIDEO-METHOD.md` is the user-approved method from the Lesson 1.1 comparison edition (2026-11-08). It covers the voice rules, the item plan with think and reading holds, full section coverage, layout zones, the choice interaction, effects, the stills-first render, the single AAC mux with range normalization, sync and effects QA, and the delivery report. Every agent (Claude, Codex, Cursor and others) must read it, together with this file, before planning, scripting or rendering a video. The user's current request overrides it, and an instructions-only request must not trigger a render.
+
+> **ALSO REQUIRED (2026-11-22): tools, sound and real images.** Every video uses **Node** (Remotion), **FFmpeg** (full build 9.1, plus Remotion's minimal build for the mux) and **Playwright** (real web screenshots and scroll B-roll). Every video has the authorized Khmer **voiceover**, **SFX** on visible actions (mouse clicks, pops, whooshes, ticks, chimes) and a ducked **music bed**. Use **at least 3 real, licensed images** per video (research, official sources or the book) and online primary-source research, and explain every other part with the clearest visual from the **visual kit** (diagrams, charts, key-point cards, code cards, book-figure redraws). On-screen credits show the source only: never "screenshot" or a capture date. Run `npm run tools:check` in `khmer-stats-video/` first, then read the skill references `tool-playbook.md` (capabilities and your own judgment), `tools.md`, `sound-design.md` and `real-images.md`, and pass the quality gate in `VIDEO-METHOD.md` §10.
+
+> **NEW SOURCE OR NEW VIDEO (2026-11-22):** read `D:/My Agent/AGENTS.md` (map of video-generate, multi-ai-harness, AI-Shared-Brain vault, VoxCPM) and `knowledge/NEW-BOOK-VIDEO-PIPELINE.md`. Run everything through `python scripts/video-method/vp.py` in `khmer-stats-video/` (new-source → extract → new-video → draft/stills → voice → assemble → export → qa). Script map: `khmer-stats-video/scripts/video-method/README.md`.
+
+Read and follow `AGENTS.md` in this directory before creating videos. It records the user's standing preference for their saved presenter poses, contextual expression/body language, clear animated slides, Khmer voiceover, and no shaded background card around the person.
+
+Reuse the working Remotion and VoxCPM2 pipeline in `khmer-stats-video/`; inspect its `PRESENTER.md` and `VOICEOVER-03.md` first.
+
+## Reusable video skill and factual accuracy
+
+Before creating another video, read `khmer-stats-video/.agents/skills/khmer-presenter-video/SKILL.md` and its relevant references. This is the reusable workflow for a new script plus video type. Reuse project-local assets and voice settings. Verify teaching claims against authoritative primary sources, independently compute every numerical result, and align the spoken value, chart/equation, captions and presenter gesture. Label illustrative data and record sources, calculations and actual QA. Instructions-only requests must not trigger a video render.
+
+- Every new video must have a clear title specific to its actual topic/purpose, shown in its opening and consistently reflected in its descriptive composition ID, output filenames and delivery notes. Respect a suitable user-supplied title; never carry over a stale prior-video title. Split copies retain the topic and add part numbers. Preserve completed videos.

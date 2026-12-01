@@ -1,0 +1,168 @@
+{
+  "status": "aligned",
+  "bed": "bed-calm",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title",
+      "gainDb": -16
+    },
+    {
+      "frame": 536,
+      "sfx": "click",
+      "note": "Select gradual warmup",
+      "gainDb": -10
+    },
+    {
+      "frame": 741,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 936,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1095,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1253,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1342,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1370,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1398,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 1664,
+      "sfx": "swipe",
+      "note": "Choose warmup share",
+      "gainDb": -14
+    },
+    {
+      "frame": 1817,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 2294,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 2328,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 2362,
+      "sfx": "tick",
+      "note": "Think countdown",
+      "gainDb": -8
+    },
+    {
+      "frame": 2418,
+      "sfx": "click",
+      "note": "Select 27 steps",
+      "gainDb": -2
+    },
+    {
+      "frame": 2478,
+      "sfx": "ding",
+      "note": "Counter settles on 27 warmup steps",
+      "gainDb": -14
+    },
+    {
+      "frame": 2761,
+      "sfx": "shutter",
+      "note": "Source image reveal",
+      "gainDb": -10
+    },
+    {
+      "frame": 2941,
+      "sfx": "swipe",
+      "note": "Draw LR ramp",
+      "gainDb": -14
+    },
+    {
+      "frame": 3314,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3342,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3370,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3524,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3552,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3580,
+      "sfx": "pop",
+      "note": "Setting or reading row",
+      "gainDb": -15
+    },
+    {
+      "frame": 3730,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 3748,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    },
+    {
+      "frame": 3766,
+      "sfx": "pop",
+      "note": "Recap",
+      "gainDb": -15
+    }
+  ]
+}

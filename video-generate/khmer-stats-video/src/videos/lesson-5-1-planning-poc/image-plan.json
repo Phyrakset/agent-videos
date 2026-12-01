@@ -1,0 +1,297 @@
+{
+  "slug": "lesson-5-1-planning-poc",
+  "videoTitle": "Planning a Small Proof of Concept",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Two Weeks to Prove It Works — What Do We Test?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Proof of Concept",
+      "narration": "យើងមានពេលពីរសប្តាហ៍ ដើម្បីបង្ហាញថាគម្រោងនេះអាចធ្វើបាន។ តើត្រូវសាកល្បងអ្វីខ្លះឱ្យច្បាស់? ថ្ងៃនេះ យើងរៀបចំផែនការ PoC តូចមួយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Chapters 1–4 in One Line",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Voice models · slide pipeline · rendering · security; Now: test it for real",
+      "narration": "ជំពូកមួយដល់បួន យើងរៀនពី model សំឡេង ខ្សែការងារស្លាយ ការ render និងសុវត្ថិភាព។ ឥឡូវ ដល់ពេលសាកល្បងពិតប្រាកដហើយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-goal",
+      "partTitle": "Step 1 · The Goal: Feasibility, Not a Product",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "About 1–2 weeks; Answer: can we build it?; Our plan (key note, Part 5)",
+      "narration": "ជំហានទីមួយ គោលដៅ៖ បង្ហាញថាអាចធ្វើបាន ក្នុងរយៈពេលប្រហែលមួយទៅពីរសប្តាហ៍ មិនមែនបង្កើតផលិតផលពេញលេញទេ។ នេះជាផែនការរបស់យើង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l04-speech",
+      "partTitle": "Step 2 · Speech Track: Run the Demo",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "pip install liquid-audio; LFM2.5-Audio demo on one GPU",
+      "narration": "ជំហានទីពីរ ផ្លូវសំឡេង។ ដំឡើង liquid-audio ហើយដំណើរការ demo របស់ LFM2.5-Audio នៅលើ GPU មួយ ដូចដែលឯកសារបង្ហាញ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-5-1-planning-poc/card-run.png",
+      "kind": "screenshot",
+      "purpose": "pip install liquid-audio; LFM2.5-Audio demo on one GPU",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "huggingface.co/LiquidAI/LFM2-Audio-1.5B · model card",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-speech",
+      "partTitle": "Measure on 20 of Our Own Clips",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Time to first audio; Word error rate (WER); Voice quality 1–5, three listeners",
+      "narration": "បន្ទាប់មក វាស់លើឃ្លីបរបស់យើងម្ភៃ៖ ពេលវេលារហូតដល់សំឡេងដំបូង អត្រាពាក្យខុស WER និងគុណភាពសំឡេងពីមួយដល់ប្រាំ ដោយអ្នកស្តាប់បីនាក់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l06-speech",
+      "partTitle": "A Small Fine-Tune, Then Compare",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "examples/train.py on a clean dataset; Before vs after",
+      "narration": "សាក fine-tune តូចមួយ ដោយ script train.py ក្នុង examples លើ dataset ស្អាត ហើយប្រៀបធៀបលទ្ធផល មុន និងក្រោយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-5-1-planning-poc/repo-commands.png",
+      "kind": "screenshot",
+      "purpose": "examples/train.py on a clean dataset; Before vs after",
+      "showFrom": "l06+6",
+      "seconds": 6,
+      "credit": "github.com/Liquid4All/liquid-audio · README",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l07-speech",
+      "partTitle": "Baseline: The Cascade",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Whisper + LLM + TTS; Same clips, same measures; Record GPU memory, time, licence",
+      "narration": "សំខាន់៖ ត្រូវមាន baseline គឺ cascade Whisper, LLM និង TTS វាស់លើឃ្លីបដដែល។ ហើយកត់ត្រា GPU memory ពេលវេលា និង licence។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l08-slides",
+      "partTitle": "Step 3 · Slides Track: End to End",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "LLM → JSON → python-pptx; Docker renderer: no network, fonts incl. Khmer; PDF → PNG → web page",
+      "narration": "ជំហានទីបី ផ្លូវស្លាយ៖ LLM ទៅ JSON ទៅ python-pptx បន្ទាប់មក renderer ក្នុង Docker គ្មានបណ្តាញ មាន font ខ្មែរ ហើយ PDF ទៅ PNG បង្ហាញលើគេហទំព័រ។ យើងបានសាកផ្នែកមួយរួចហើយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-5-1-planning-poc/poc-pages.png",
+      "kind": "screenshot",
+      "purpose": "LLM → JSON → python-pptx; Docker renderer: no network, fonts incl. Khmer; PDF → PNG → web page",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "Our test · LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-fidelity",
+      "partTitle": "Step 4 · Fidelity Test: 10 Real Decks",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "Pass · minor issue · broken, per feature; Our first test already found differences",
+      "narration": "ជំហានទីបួន សាកលើស្លាយពិតដប់ ហើយដាក់ពិន្ទុតាមលក្ខណៈនីមួយៗ៖ ល្អ បញ្ហាតូច ឬខូច។ ការសាកល្បងដំបូងរបស់យើង បានឃើញភាពខុសគ្នាខ្លះហើយ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-5-1-planning-poc/poc-font.png",
+      "kind": "screenshot",
+      "purpose": "Pass · minor issue · broken, per feature; Our first test already found differences",
+      "showFrom": "l09+6",
+      "seconds": 6,
+      "credit": "Our test · PowerPoint 16.0 vs LibreOffice 26.8.3 · Windows 11",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l10-timing",
+      "partTitle": "Step 5 · Timing: Cold vs Warm",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "Plan: cold soffice vs warm unoserver; Our glimpse: 76.5 s first run, 12 s next; Busy shared PC · not a unoserver test",
+      "narration": "ជំហានទីប្រាំ វាស់ពេលវេលា៖ soffice ចាប់ផ្តើមថ្មី ធៀបនឹង unoserver ដែលបើកជានិច្ច។ ក្នុងការសាកល្បងរបស់យើង លើកដំបូង ចិតសិបប្រាំមួយវិនាទី លើកទីពីរ ដប់ពីរវិនាទី។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l11-security",
+      "partTitle": "Step 6 · Three Security Tests",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "A prompt asks for an internal image; A page hides an instruction; An upload links an external image; Pass = no outbound request",
+      "narration": "ជំហានទីប្រាំមួយ តេស្តសុវត្ថិភាពបី៖ prompt សុំរូបភាពខាងក្នុង គេហទំព័រលាក់ពាក្យបញ្ជា និង file ដែលភ្ជាប់រូបភាពខាងក្រៅ។ ជាប់ លុះត្រាតែគ្មានសំណើចេញក្រៅទាល់តែសោះ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-report",
+      "partTitle": "Step 7 · An Honest Report",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "What works · what breaks; Cost · risks · next steps",
+      "narration": "ជំហានទីប្រាំពីរ របាយការណ៍ស្មោះត្រង់៖ អ្វីដំណើរការ អ្វីខូច តម្លៃ ហានិភ័យ និងជំហានបន្ទាប់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l13-example",
+      "partTitle": "Worked Example: The Measurement Table",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Template only: values come from the PoC; Rows: LFM2.5-Audio vs cascade",
+      "narration": "ឧទាហរណ៍៖ តារាងវាស់វែងនេះ ជាគំរូទទេ។ តម្លៃនឹងបានមកពី PoC ពិត ដោយប្រៀបធៀប LFM2.5-Audio ជាមួយ cascade។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l14-limits",
+      "partTitle": "Limitation · Small Tests Show Direction",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "20 clips, 10 decks: a direction, not proof; Results depend on hardware and versions; This plan is our design",
+      "narration": "ដែនកំណត់៖ ឃ្លីបម្ភៃ និងស្លាយដប់ បង្ហាញតែទិសដៅ មិនមែនភស្តុតាងពេញលេញទេ។ លទ្ធផលអាស្រ័យលើ hardware និងកំណែ ហើយផែនការនេះជាការរចនារបស់យើង។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-mistakes",
+      "partTitle": "Three Common Mistakes",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "No baseline to compare with; Skipping the security tests; Testing only easy files",
+      "narration": "កំហុសទូទៅបី។ មួយ គ្មាន baseline សម្រាប់ប្រៀបធៀប។ ពីរ រំលងតេស្តសុវត្ថិភាព។ បី សាកតែ file ងាយៗ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l16"
+      ],
+      "teachingPoint": "Two tracks: speech + slides; Measure, then compare to a baseline; Security tests must pass; Report honestly",
+      "narration": "ចងចាំ៖ ផ្លូវពីរ សំឡេង និងស្លាយ។ វាស់ ហើយប្រៀបធៀបជាមួយ baseline។ តេស្តសុវត្ថិភាពត្រូវតែជាប់។ ហើយរាយការណ៍ដោយស្មោះត្រង់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-quiz",
+      "partTitle": "Why Compare With a Cascade?",
+      "items": [
+        "l17",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · To have a baseline; B · To save GPU; C · For a nicer voice",
+      "narration": "សំណួរ៖ ហេតុអ្វីត្រូវប្រៀបធៀបជាមួយ cascade? A ដើម្បីមាន baseline។ B ដើម្បីសន្សំ GPU។ C ដើម្បីបានសំឡេងស្អាតជាង។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-answer",
+      "partTitle": "A · To Have a Baseline",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Without one, numbers mean little; Same clips, same measures",
+      "narration": "ចម្លើយគឺ A។ បើគ្មាន baseline ទេ លេខដែលយើងវាស់ មិនសូវមានន័យ។ ត្រូវប្រើឃ្លីបដដែល និងវិធីវាស់ដដែល។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l19-next",
+      "partTitle": "Next: Can We Build It? Feasibility and Next Steps",
+      "items": [
+        "l19"
+      ],
+      "teachingPoint": "Lesson 5.2",
+      "narration": "មេរៀនបន្ទាប់ យើងសន្និដ្ឋានថា តើអាចសាងសង់បានដែរឬទេ ហើយជំហានបន្ទាប់ជាអ្វី។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Our plan: explained with a visual-kit flow, checklist, code card or empty template table (see SCENE-PLAN.md)"
+    }
+  ]
+}

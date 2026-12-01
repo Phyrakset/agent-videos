@@ -1,0 +1,198 @@
+{
+  "id": "lesson-1-6-gpt-decoder-only-loop",
+  "kind": "educational explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "tailSeconds": 4,
+  "status": "audio-ready-review-required",
+  "segments": [
+    {
+      "id": "s01",
+      "text": "តើក្នុង GPT មានអ្វីខ្លះ? GPT មកពី Generative Pretrained Transformer។ ការស្រាវជ្រាវ GPT ដំបូងចេញនៅឆ្នាំ 2018។ GPT-3 ពង្រីកវិធីសាស្ត្រនេះនៅឆ្នាំ 2020។ ChatGPT ដំបូងប្រើ Fine-Tuning និងមតិពីមនុស្ស លើគំរូក្នុងស៊េរី GPT-3.5។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "text": "តើក្នុង GPT មានអ្វីខ្លះ?"
+        },
+        {
+          "start": 2.4,
+          "end": 6.4,
+          "text": "GPT មកពី Generative Pretrained Transformer។"
+        },
+        {
+          "start": 6.56,
+          "end": 10.72,
+          "text": "ការស្រាវជ្រាវ GPT ដំបូងចេញនៅឆ្នាំ 2018។"
+        },
+        {
+          "start": 10.88,
+          "end": 14.56,
+          "text": "GPT-3 ពង្រីកវិធីសាស្ត្រនេះនៅឆ្នាំ 2020។"
+        },
+        {
+          "start": 14.72,
+          "end": 21.92,
+          "text": "ChatGPT ដំបូងប្រើ Fine-Tuning និងមតិពីមនុស្ស លើគំរូក្នុងស៊េរី GPT-3.5។"
+        }
+      ],
+      "audio": "audio/lesson-1-6-gpt-decoder-only-loop/s01.wav",
+      "audioHash": "6beb09346eaa74016a17cca82068d0d8034c23596a750d90d03cd03d029a1755",
+      "durationSeconds": 22.08,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s02",
+      "text": "GPT រៀនទាយ Token បន្ទាប់។ ក្នុងឧទាហរណ៍ «We drink water» អត្ថបទបញ្ចូល «We drink» មានចម្លើយគោលដៅនៅក្នុងអត្ថបទដើមស្រាប់ គឺ «water»។ នេះហៅថា Self-Supervised Learning។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.36,
+          "text": "GPT រៀនទាយ Token បន្ទាប់។"
+        },
+        {
+          "start": 3.52,
+          "end": 8.8,
+          "text": "ក្នុងឧទាហរណ៍ «We drink water» អត្ថបទបញ្ចូល «We drink»"
+        },
+        {
+          "start": 8.96,
+          "end": 12.8,
+          "text": "មានចម្លើយគោលដៅនៅក្នុងអត្ថបទដើមស្រាប់ គឺ «water»។"
+        },
+        {
+          "start": 12.96,
+          "end": 16.0,
+          "text": "នេះហៅថា Self-Supervised Learning។"
+        }
+      ],
+      "audio": "audio/lesson-1-6-gpt-decoder-only-loop/s02.wav",
+      "audioHash": "b4bfe3d437c4c48a6729b7f78098498183af0eed9c9f550aefcb611e13b42062",
+      "durationSeconds": 16.16,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s03",
+      "text": "Transformer ដើមសម្រាប់បកប្រែ មាន Encoder និង Decoder។ GPT ប្រើស្ថាបត្យកម្ម Decoder-Only។ វាប្រើ Token ដែលមានរួចនៅខាងឆ្វេង ដើម្បីទាយ Token បន្ទាប់។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "Transformer ដើមសម្រាប់បកប្រែ មាន Encoder និង Decoder។"
+        },
+        {
+          "start": 4.16,
+          "end": 7.2,
+          "text": "GPT ប្រើស្ថាបត្យកម្ម Decoder-Only។"
+        },
+        {
+          "start": 7.36,
+          "end": 11.36,
+          "text": "វាប្រើ Token ដែលមានរួចនៅខាងឆ្វេង ដើម្បីទាយ Token បន្ទាប់។"
+        }
+      ],
+      "audio": "audio/lesson-1-6-gpt-decoder-only-loop/s03.wav",
+      "audioHash": "2d544132523f422655277b78de435d60f6db9232c9833d7ff43b7608ea75b449",
+      "durationSeconds": 11.52,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s04",
+      "text": "ពេលបង្កើតអត្ថបទ GPT បន្ថែម Token ដែលវាជ្រើសបាន ហើយយកលំដាប់ដែលវែងជាងមុនមកប្រើជាអត្ថបទបញ្ចូលម្ដងទៀត។ ឧទាហរណ៍ «We drink» ក្លាយជា «We drink water» រួចជា «We drink water daily»។ នេះហៅថា Autoregressive Generation។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 3.36,
+          "text": "ពេលបង្កើតអត្ថបទ GPT បន្ថែម Token ដែលវាជ្រើសបាន"
+        },
+        {
+          "start": 3.52,
+          "end": 7.36,
+          "text": "ហើយយកលំដាប់ដែលវែងជាងមុនមកប្រើជាអត្ថបទបញ្ចូលម្ដងទៀត។"
+        },
+        {
+          "start": 7.52,
+          "end": 12.8,
+          "text": "ឧទាហរណ៍ «We drink» ក្លាយជា «We drink water» រួចជា «We drink water daily»។"
+        },
+        {
+          "start": 12.96,
+          "end": 15.52,
+          "text": "នេះហៅថា Autoregressive Generation។"
+        }
+      ],
+      "audio": "audio/lesson-1-6-gpt-decoder-only-loop/s04.wav",
+      "audioHash": "7791749bd07f0c2ec647f7dc8a2567486d66295f4c16a09afa2fc20538c75b72",
+      "durationSeconds": 15.68,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s05",
+      "text": "Transformer ដើមមាន Encoder ប្រាំមួយស្រទាប់ និង Decoder ប្រាំមួយស្រទាប់។ GPT-3 ទំហំធំបំផុត មានកៅសិបប្រាំមួយស្រទាប់ និងមួយរយចិតសិបប្រាំពាន់លាន Parameters។ Layers រាប់ស្រទាប់នៃស្ថាបត្យកម្ម។ Parameters រាប់តម្លៃដែលអាចកែសម្រួលក្នុងគំរូ។",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 4.8,
+          "text": "Transformer ដើមមាន Encoder ប្រាំមួយស្រទាប់ និង Decoder ប្រាំមួយស្រទាប់។"
+        },
+        {
+          "start": 4.96,
+          "end": 10.88,
+          "text": "GPT-3 ទំហំធំបំផុត មានកៅសិបប្រាំមួយស្រទាប់ និងមួយរយចិតសិបប្រាំពាន់លាន Parameters។"
+        },
+        {
+          "start": 11.04,
+          "end": 14.4,
+          "text": "Layers រាប់ស្រទាប់នៃស្ថាបត្យកម្ម។"
+        },
+        {
+          "start": 14.56,
+          "end": 17.92,
+          "text": "Parameters រាប់តម្លៃដែលអាចកែសម្រួលក្នុងគំរូ។"
+        }
+      ],
+      "audio": "audio/lesson-1-6-gpt-decoder-only-loop/s05.wav",
+      "audioHash": "1949f1834f91ff9458cd1be3877eec32204223f5cb78e93901c792889e4884a1",
+      "durationSeconds": 18.08,
+      "pronunciationReviewed": false
+    },
+    {
+      "id": "s06",
+      "text": "គំរូប្រភេទ GPT ក៏អាចកែអក្ខរាវិរុទ្ធ ចាត់ថ្នាក់អត្ថបទ ឬបកប្រែ។ សៀវភៅលើកការបកប្រែជាឧទាហរណ៍នៃ Emergent Behavior ព្រោះដំណាក់កាល Pretraining បង្វឹកគំរូឱ្យទាយ Token បន្ទាប់។ សាកឆ្លើយមើល៖ បន្ទាប់ពី GPT បង្កើត Token មួយ តើវាប្រើអ្វីសម្រាប់ទាយបន្ត?",
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 5.12,
+          "text": "គំរូប្រភេទ GPT ក៏អាចកែអក្ខរាវិរុទ្ធ ចាត់ថ្នាក់អត្ថបទ ឬបកប្រែ។"
+        },
+        {
+          "start": 5.28,
+          "end": 9.28,
+          "text": "សៀវភៅលើកការបកប្រែជាឧទាហរណ៍នៃ Emergent Behavior ព្រោះដំណាក់កាល Pretraining"
+        },
+        {
+          "start": 9.44,
+          "end": 12.16,
+          "text": "បង្វឹកគំរូឱ្យទាយ Token បន្ទាប់។"
+        },
+        {
+          "start": 12.32,
+          "end": 17.28,
+          "text": "សាកឆ្លើយមើល៖ បន្ទាប់ពី GPT បង្កើត Token មួយ តើវាប្រើអ្វីសម្រាប់ទាយបន្ត?"
+        }
+      ],
+      "audio": "audio/lesson-1-6-gpt-decoder-only-loop/s06.wav",
+      "audioHash": "48db97d168e304c7dbe9edb9d1ad4fb9acf2f45fd020e0a3af7f6b5ccbc183dc",
+      "durationSeconds": 17.44,
+      "pronunciationReviewed": false
+    }
+  ],
+  "durationInFrames": 3152,
+  "audio": "audio/lesson-1-6-gpt-decoder-only-loop/narration.wav",
+  "referenceHash": "c7231897b6008e34c65ed9d99af813bc1b196070c7083364fefea7c481140802",
+  "voiceModel": "VoxCPM2",
+  "normalizationGainDB": 1.1687531891726375,
+  "alignment": "Measured phrase WAV boundaries",
+  "voiceProfileApprovalScope": "User listened to four sample phrases; this does not claim every full-script word was separately reviewed."
+}

@@ -1,0 +1,63 @@
+[
+ {
+  "file": "gb-deny-private.png",
+  "url": "https://gotenberg.dev/docs/configuration",
+  "phrase": "Reject the requests LibreOffice sends whose host resolves to a non-public",
+  "captured": "2026-11-25T00:31:25",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "gb-macros.png",
+  "url": "https://gotenberg.dev/docs/configuration",
+  "phrase": "Run the macros of the converted documents",
+  "captured": "2026-11-25T00:31:33",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "docker-none.png",
+  "url": "https://docs.docker.com/engine/network/drivers/none/",
+  "phrase": "completely isolate the networking stack",
+  "captured": "2026-11-25T00:31:40",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "se-table6.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "Delimiter tags",
+  "captured": "2026-11-25T00:31:47",
+  "tool": "capture-text.py",
+  "note": "Table 6 (defence specifications); phrase \"Delimiter tags\" matched Table 6"
+ },
+ {
+  "file": "se-network.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "network-layer controls are effective when the attacker domain",
+  "captured": "2026-11-25T00:31:55",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "owasp-redirect.png",
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+  "phrase": "Disable the support for the following of the redirection",
+  "captured": "2026-11-25T00:32:02",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "se-table7.png",
+  "url": "https://arxiv.org/html/2602.22450",
+  "phrase": "66.7%",
+  "captured": "2026-11-25T00:32:39",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "images/lesson-4-3-eight-defences/tnai-mitigations.png",
+  "type": "screenshot",
+  "crop": "crop-stitch",
+  "url": "https://arxiv.org/pdf/2412.06090",
+  "pageTitle": "Trust No AI: Prompt Injection Along The CIA Security Triad (Rehberger)",
+  "note": "PDF page 3, §III.I \"Mitigations for loss of confidentiality\": left column end + right column top stitched (pdftoppm -r 200)",
+  "licence": "CC BY 4.0",
+  "attributionRequired": true,
+  "captured": "2026-11-25T00:32:58"
+ }
+]

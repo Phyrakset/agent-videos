@@ -1,0 +1,71 @@
+[
+ {
+  "file": "ms-dotted.png",
+  "url": "https://learn.microsoft.com/en-us/typography/script-development/khmer",
+  "phrase": "a new cluster will be formed that has the dotted circle as the base glyph",
+  "captured": "2026-11-25T07:11:15",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "ms-zwsp.png",
+  "url": "https://learn.microsoft.com/en-us/typography/script-development/khmer",
+  "phrase": "other Unicode code points that are recommended for inclusion",
+  "captured": "2026-11-25T07:12:08",
+  "tool": "capture-text.py"
+ },
+ {
+  "file": "images/lesson-6-5-khmer-slides-render/poc-order.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] Khmer order test (own test)",
+  "note": "khmer-order/order-test.pptx rendered by PowerPoint 16.0 and LibreOffice 26.8.3 headless, PDF -> pdftoppm 100 dpi",
+  "licence": "own work",
+  "captured": "2026-11-25T07:12:15"
+ },
+ {
+  "file": "images/lesson-6-5-khmer-slides-render/poc-khmer-break.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+  "note": "slide 8: Khmer line breaks, no ZWSP vs ZWSP; poc-deck.pptx rendered by PowerPoint 16.0 (top) and LibreOffice 26.8.3 headless (bottom), PDF → pdftoppm 100 dpi; pair.py crop",
+  "licence": "own work",
+  "captured": "2026-11-25T00:10:37",
+  "copiedFrom": "images/lesson-3-4-libreoffice-render-limits/poc-khmer-break.png",
+  "added": "2026-11-25T07:12:15"
+ },
+ {
+  "file": "images/lesson-6-5-khmer-slides-render/poc-khmer-variants.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/RESULTS.md",
+  "pageTitle": "[AI Voice and Smart Slides] PoC render test (own test)",
+  "note": "poc-deck slides 5-7, LibreOffice 26.8.3 headless on Windows 11 with Khmer fonts installed",
+  "licence": "own work",
+  "captured": "2026-11-25T07:12:15"
+ },
+ {
+  "file": "images/lesson-6-5-khmer-slides-render/poc-pdffonts.png",
+  "type": "screenshot",
+  "url": "file:///D:/My Agent/video-generate/knowledge/AI Voice and Smart Slides/poc-tests/pdffonts-lo.txt",
+  "pageTitle": "[AI Voice and Smart Slides] pdffonts output (own test)",
+  "note": "real pdffonts output (name, emb, sub, uni columns), rows filtered to Khmer/substitute/emoji fonts",
+  "licence": "own work",
+  "captured": "2026-11-25T07:13:12"
+ },
+ {
+  "url": "https://learn.microsoft.com/en-us/typography/script-development/khmer",
+  "phrase": "a new cluster will be formed that has the dotted circle as the base glyph",
+  "file": "images/lesson-6-5-khmer-slides-render/ms-dotted-crop.png",
+  "type": "screenshot",
+  "crop": true,
+  "derivedFrom": "ms-dotted.png",
+  "box": [
+   0,
+   0,
+   1584,
+   400
+  ],
+  "cropScript": "scripts/prepare-avss-l21-crops.py",
+  "captured": "2026-11-25T07:11:15",
+  "added": "2026-11-25T07:14:22"
+ }
+]

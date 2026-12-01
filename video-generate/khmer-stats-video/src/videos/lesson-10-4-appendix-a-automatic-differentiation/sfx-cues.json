@@ -1,0 +1,126 @@
+{
+  "status": "code-aligned; encoded QA pending",
+  "bed": "bed-tech",
+  "cues": [
+    {
+      "frame": 8,
+      "sfx": "whoosh-short",
+      "note": "Title reveal",
+      "gainDb": -16
+    },
+    {
+      "frame": 412,
+      "sfx": "whoosh-short",
+      "note": "Loss curve draws",
+      "gainDb": -15
+    },
+    {
+      "frame": 592,
+      "sfx": "pop",
+      "note": "Tangent slope",
+      "gainDb": -14
+    },
+    {
+      "frame": 924,
+      "sfx": "typing",
+      "note": "requires_grad lines",
+      "gainDb": -10
+    },
+    {
+      "frame": 1167,
+      "sfx": "shutter",
+      "note": "Docs: autograd.grad",
+      "gainDb": -10
+    },
+    {
+      "frame": 1193,
+      "sfx": "shutter",
+      "note": "Docs: Tensor.backward",
+      "gainDb": -10
+    },
+    {
+      "frame": 1278,
+      "sfx": "whoosh",
+      "note": "Backward pass on the graph",
+      "gainDb": -14
+    },
+    {
+      "frame": 1451,
+      "sfx": "shutter",
+      "note": "Docs: Tensor.grad",
+      "gainDb": -10
+    },
+    {
+      "frame": 1701,
+      "sfx": "tick",
+      "note": "Countdown 3",
+      "gainDb": -8
+    },
+    {
+      "frame": 1735,
+      "sfx": "tick",
+      "note": "Countdown 2",
+      "gainDb": -8
+    },
+    {
+      "frame": 1769,
+      "sfx": "tick",
+      "note": "Countdown 1",
+      "gainDb": -8
+    },
+    {
+      "frame": 1825,
+      "sfx": "click",
+      "note": "Quiz selection",
+      "gainDb": -2
+    },
+    {
+      "frame": 1857,
+      "sfx": "chime-reveal",
+      "note": "Negative gradients",
+      "gainDb": -13
+    },
+    {
+      "frame": 2269,
+      "sfx": "swipe",
+      "note": "Figure A.8",
+      "gainDb": -12
+    },
+    {
+      "frame": 2431,
+      "sfx": "pop",
+      "note": "Chain step 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2478,
+      "sfx": "pop",
+      "note": "Chain step 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2525,
+      "sfx": "pop",
+      "note": "Chain step 3",
+      "gainDb": -15
+    },
+    {
+      "frame": 2657,
+      "sfx": "pop",
+      "note": "Recap 1",
+      "gainDb": -15
+    },
+    {
+      "frame": 2675,
+      "sfx": "pop",
+      "note": "Recap 2",
+      "gainDb": -15
+    },
+    {
+      "frame": 2693,
+      "sfx": "pop",
+      "note": "Recap 3",
+      "gainDb": -15
+    }
+  ]
+}

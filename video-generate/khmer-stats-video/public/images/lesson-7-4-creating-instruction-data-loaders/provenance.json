@@ -1,0 +1,34 @@
+[
+  {
+    "file": "images/lesson-7-4-creating-instruction-data-loaders/author-collate-partial.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/ch07.ipynb",
+    "pageTitle": "LLMs-from-scratch/ch07/01_main-chapter-code/ch07.ipynb at main \u00b7 rasbt/LLMs-from-scratch \u00b7 GitHub",
+    "viewport": [
+      1280,
+      850
+    ],
+    "selector": "iframe pre containing customized_collate_fn = partial",
+    "captured": "2026-11-22T20:55:52.684755",
+    "note": "Direct high-resolution browser element screenshot. Video frame crops only unused white space on the right.",
+    "deviceScaleFactor": 3
+  },
+  {
+    "file": "images/lesson-7-4-creating-instruction-data-loaders/author-loader-settings.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/ch07.ipynb",
+    "selector": "iframe pre containing num_workers = 0",
+    "deviceScaleFactor": 3,
+    "part": "l04",
+    "note": "Direct high-resolution browser element capture. Composition shows the relevant opening lines."
+  },
+  {
+    "file": "images/lesson-7-4-creating-instruction-data-loaders/author-batch-shapes.png",
+    "type": "screenshot",
+    "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/ch07.ipynb",
+    "selector": "iframe pre containing torch.Size([8, 61])",
+    "deviceScaleFactor": 3,
+    "part": "l07",
+    "note": "Direct high-resolution browser element capture. Composition shows the relevant opening lines."
+  }
+]

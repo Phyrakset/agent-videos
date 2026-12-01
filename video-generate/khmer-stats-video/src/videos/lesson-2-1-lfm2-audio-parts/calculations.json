@@ -1,0 +1,13 @@
+{
+  "source": "LFM2-Audio-1.5B model card + liquid-audio README, captured 2026-11-24",
+  "total_params_B": 1.5,
+  "lm_params_B": 1.2,
+  "encoder_params_M": 115,
+  "context_tokens": 32768,
+  "text_vocab": 65536,
+  "audio_vocab_per_codebook": 2049,
+  "codebooks": 8,
+  "audio_vocab_total_entries": 16392,
+  "demo_port": 7860,
+  "tts_voices": 4
+}

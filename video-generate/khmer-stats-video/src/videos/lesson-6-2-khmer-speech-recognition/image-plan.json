@@ -1,0 +1,330 @@
+{
+  "slug": "lesson-6-2-khmer-speech-recognition",
+  "videoTitle": "Teaching AI to Hear Khmer",
+  "minRealImages": 3,
+  "parts": [
+    {
+      "part": "l01-title",
+      "partTitle": "Whisper Knows ~100 Languages. Why Does It Fail on Khmer?",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Khmer speech recognition",
+      "narration": "Whisper ស្គាល់ភាសាជិតមួយរយ។ ប៉ុន្តែហេតុអ្វីវាស្តាប់ភាសាខ្មែរមិនបាន? ថ្ងៃនេះ យើងរៀនបង្រៀន AI ឱ្យស្តាប់ខ្មែរ និងរបៀបវាស់ថាវាល្អប៉ុណ្ណា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l02-recap",
+      "partTitle": "Last Lesson: Little Data, Many Tokens",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Khmer speech: about 100–750 h; Today: speech → Khmer text",
+      "narration": "មេរៀនមុន យើងឃើញថា សំឡេងខ្មែរមានតិច ហើយចំណាយ token ច្រើន។ ថ្ងៃនេះ យើងបម្លែងសំឡេងខ្មែរ ទៅជាអក្សរខ្មែរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l03-whisper",
+      "partTitle": "Step 1 · Whisper Out of the Box",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Has a \"km\" token, but FLEURS Khmer WER 99.7 %; Can drift to Thai or Lao → force the Khmer token",
+      "narration": "ជំហានទីមួយ៖ Whisper មាន token សម្រាប់ខ្មែរ ប៉ុន្តែកំហុសពាក្យលើ FLEURS ខ្មែរ ខ្ពស់ដល់កៅសិបប្រាំបួនភាគរយ។ វាអាចច្រឡំជាភាសាថៃ ឬឡាវ ដូច្នេះត្រូវកំណត់ភាសាខ្មែរ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/tha-drift.png",
+      "kind": "screenshot",
+      "purpose": "Has a \"km\" token, but FLEURS Khmer WER 99.7 %; Can drift to Thai or Lao → force the Khmer token",
+      "showFrom": "l03+6",
+      "seconds": 6,
+      "credit": "huggingface.co/Thareah/Tha-ASR · model card (self-reported)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l04-cer",
+      "partTitle": "Step 2 · Why CER, Not WER",
+      "items": [
+        "l04"
+      ],
+      "teachingPoint": "Khmer has no spaces between words; Count wrong letters, not wrong words",
+      "narration": "ជំហានទីពីរ៖ ហេតុអ្វីប្រើ CER មិនមែន WER? ព្រោះភាសាខ្មែរគ្មានដកឃ្លារវាងពាក្យ។ យើងរាប់អក្សរខុស មិនមែនពាក្យខុសទេ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/q3-cer-note.png",
+      "kind": "screenshot",
+      "purpose": "Khmer has no spaces between words; Count wrong letters, not wrong words",
+      "showFrom": "l04+6",
+      "seconds": 6,
+      "credit": "huggingface.co/seanghay/Qwen3-ASR-0.6B-Khmer · model card (self-reported)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l05-cer",
+      "partTitle": "Our Example: Same Mistakes, Two Scores",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "30 letters, 4 wrong → CER = 4 ÷ 30 = 13.3 %; No spaces = one \"word\" → WER = 100 %",
+      "narration": "ឧទាហរណ៍របស់យើង៖ ប្រយោគមានអក្សរសាមសិប ខុសបួន។ CER ស្មើបួនចែកសាមសិប គឺដប់បីភាគរយ។ ប៉ុន្តែគ្មានដកឃ្លា វារាប់ជាពាក្យតែមួយ ដូច្នេះ WER ស្មើមួយរយភាគរយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l06-fair",
+      "partTitle": "Step 3 · A Fair Comparison: FLEURS Khmer CER",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Whisper large-v2: 128.9; MMS with a language model: 19.7; MMS fine-tuned on FLEURS: 10.3",
+      "narration": "ជំហានទីបី ប្រៀបធៀបដោយយុត្តិធម៌ ប្រើ CER លើ FLEURS ដូចគ្នា៖ Whisper មួយរយម្ភៃប្រាំបី។ MMS ជាមួយ language model ដប់ប្រាំបួន។ MMS ដែល fine-tune រួច ដប់។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l07-community",
+      "partTitle": "Step 4 · Community Fine-Tunes: Tha-ASR",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "whisper-small, 36.5 h of Khmer; FLEURS Khmer CER 12.57 % (self-reported)",
+      "narration": "ជំហានទីបួន៖ សហគមន៍បាន fine-tune model ខ្លះ។ Tha-ASR ប្រើ whisper-small និងសំឡេងខ្មែរ សាមសិបប្រាំមួយម៉ោងកន្លះ ហើយរាយការណ៍ CER ប្រហែលដប់ពីរភាគរយកន្លះ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/tha-fleurs-crop.png",
+      "kind": "screenshot",
+      "purpose": "whisper-small, 36.5 h of Khmer; FLEURS Khmer CER 12.57 % (self-reported)",
+      "showFrom": "l07+6",
+      "seconds": 6,
+      "credit": "huggingface.co/Thareah/Tha-ASR · model card (self-reported)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l08-community",
+      "partTitle": "Qwen3-ASR-0.6B-Khmer: About 700 Hours",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "In-domain CER 1.96 %; Out-of-domain CER 7.91 %; One card, self-reported",
+      "narration": "Model Qwen3-ASR ខ្មែរ ប្រើសំឡេងប្រហែលប្រាំពីររយម៉ោង។ Card របស់វារាយការណ៍ CER មួយក្បៀសប្រាំបួនភាគរយ ក្នុង domain និងប្រាំពីរក្បៀសប្រាំបួនភាគរយ ក្រៅ domain។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/q3-cer.png",
+      "kind": "screenshot",
+      "purpose": "In-domain CER 1.96 %; Out-of-domain CER 7.91 %; One card, self-reported",
+      "showFrom": "l08+6",
+      "seconds": 6,
+      "credit": "huggingface.co/seanghay/Qwen3-ASR-0.6B-Khmer · model card (self-reported)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l09-data",
+      "partTitle": "Step 5 · The Data Behind Them",
+      "items": [
+        "l09"
+      ],
+      "teachingPoint": "FLEURS · SLR42 · km-speech-corpus; DDD Khmer dataset (largest)",
+      "narration": "ជំហានទីប្រាំ ទិន្នន័យនៅពីក្រោយ model ទាំងនេះ គឺ FLEURS, SLR42, km-speech-corpus និង dataset DDD ដែលធំបំផុត។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l10-finetune",
+      "partTitle": "Step 6 · How to Fine-Tune Whisper",
+      "items": [
+        "l10"
+      ],
+      "teachingPoint": "learning rate 1e-5 · batch 16; warmup 500 · up to 5000 steps; Cheap baseline: MMS Khmer adapter",
+      "narration": "ជំហានទីប្រាំមួយ៖ រូបមន្ត Hugging Face សម្រាប់ fine-tune Whisper ប្រើ learning rate មួយ គុណដប់ស្វ័យគុណដកប្រាំ batch ដប់ប្រាំមួយ និងរហូតដល់ប្រាំពាន់ជំហាន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/hf-whisper-args-crop.png",
+      "kind": "screenshot",
+      "purpose": "learning rate 1e-5 · batch 16; warmup 500 · up to 5000 steps; Cheap baseline: MMS Khmer adapter",
+      "showFrom": "l10+6",
+      "seconds": 6,
+      "credit": "huggingface.co/blog · Fine-Tune Whisper",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l11-text",
+      "partTitle": "Step 7 · Clean the Text First",
+      "items": [
+        "l11"
+      ],
+      "teachingPoint": "Numbers and dates → words; Segment words (khmer-nltk or ICU) for word scores",
+      "narration": "ជំហានទីប្រាំពីរ៖ សម្អាតអក្សរជាមុន។ បម្លែងលេខ និងកាលបរិច្ឆេទ ទៅជាពាក្យ ហើយកាត់ពាក្យខ្មែរ ដោយ khmer-nltk ឬ ICU ពេលត្រូវការវាស់ជាពាក្យ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l12-cloud",
+      "partTitle": "Step 8 · Cloud Options",
+      "items": [
+        "l12"
+      ],
+      "teachingPoint": "Google Speech-to-Text: km-KH (chirp); Azure Speech: km-KH speech-to-text",
+      "narration": "ជំហានទីប្រាំបី៖ ក៏មានសេវា cloud ផងដែរ។ Google Speech-to-Text គាំទ្រ km-KH ជាមួយ model chirp ហើយ Azure Speech ក៏គាំទ្រ km-KH ដែរ។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/gcp-km-crop.png",
+      "kind": "screenshot",
+      "purpose": "Google Speech-to-Text: km-KH (chirp); Azure Speech: km-KH speech-to-text",
+      "showFrom": "l12+6",
+      "seconds": 6,
+      "credit": "cloud.google.com · Speech-to-Text v2 supported languages",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l13-limits",
+      "partTitle": "Limitation · Read the Fine Print",
+      "items": [
+        "l13"
+      ],
+      "teachingPoint": "Community scores are self-reported; 537 of 765 test sentences overlap FLEURS; Read speech: real talk scores worse · MMS is non-commercial",
+      "narration": "ដែនកំណត់៖ ពិន្ទុសហគមន៍ ជាការរាយការណ៍ខ្លួនឯង។ ប្រយោគតេស្ត ប្រាំរយសាមសិបប្រាំពីរ ក្នុងប្រាំពីររយហុកសិបប្រាំ ជាន់គ្នាជាមួយ FLEURS។ ហើយការនិយាយពិត នឹងពិបាកជាងការអាន។",
+      "needsImage": true,
+      "visual": "kit",
+      "image": "images/lesson-6-2-khmer-speech-recognition/tha-overlap.png",
+      "kind": "screenshot",
+      "purpose": "Community scores are self-reported; 537 of 765 test sentences overlap FLEURS; Read speech: real talk scores worse · MMS is non-commercial",
+      "showFrom": "l13+6",
+      "seconds": 6,
+      "credit": "huggingface.co/Thareah/Tha-ASR · model card (self-reported)",
+      "status": "verified",
+      "fitCheck": {
+        "showsExactSubject": true,
+        "supportsTeachingPoint": true,
+        "matchesPartTitle": true,
+        "fitsVideoTitle": true,
+        "readableAtUsedSize": true,
+        "noWatermarkTextOrPrivatePerson": true,
+        "factuallyCorrect": true
+      }
+    },
+    {
+      "part": "l14-mistakes",
+      "partTitle": "Three Common Mistakes",
+      "items": [
+        "l14"
+      ],
+      "teachingPoint": "Reporting WER for Khmer; Letting Whisper guess the language; Comparing CER from different test sets",
+      "narration": "កំហុសទូទៅបី។ មួយ ប្រើ WER សម្រាប់ខ្មែរ។ ពីរ ឱ្យ Whisper ទាយភាសាខ្លួនឯង។ បី ប្រៀបធៀប CER ពីសំណុំតេស្តផ្សេងគ្នា ដូចជាវាដូចគ្នា។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l15-recap2",
+      "partTitle": "Four Ideas to Remember",
+      "items": [
+        "l15"
+      ],
+      "teachingPoint": "Whisper alone fails on Khmer; Measure with CER; Fine-tunes: about 2–13 % CER (self-reported); Force Khmer, clean the text",
+      "narration": "ចងចាំ៖ Whisper តែឯងមិនបានល្អលើខ្មែរ។ វាស់ដោយ CER។ Model ដែល fine-tune បាន CER ប្រហែលពីរ ទៅដប់បីភាគរយ។ កំណត់ភាសាខ្មែរ ហើយសម្អាតអក្សរ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l16-quiz",
+      "partTitle": "Why CER Instead of WER for Khmer?",
+      "items": [
+        "l16",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "A · Khmer has no spaces between words; B · CER is a newer metric; C · CER is faster to compute",
+      "narration": "សំណួរ៖ ហេតុអ្វីវាស់ Khmer ASR ដោយ CER ជំនួស WER? A ខ្មែរគ្មានដកឃ្លារវាងពាក្យ។ B CER ជាវិធីថ្មីជាង។ C CER គណនាលឿនជាង។ សូមគិតមុនជ្រើសរើស។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l17-answer",
+      "partTitle": "A · No Spaces Between Words",
+      "items": [
+        "l17"
+      ],
+      "teachingPoint": "WER stays near 100 % even when most letters are right; CER counts letters",
+      "narration": "ចម្លើយគឺ A។ ខ្មែរគ្មានដកឃ្លារវាងពាក្យ ដូច្នេះ WER នៅជិតមួយរយភាគរយ ទោះបីអក្សរភាគច្រើនត្រឹមត្រូវក៏ដោយ។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    },
+    {
+      "part": "l18-next",
+      "partTitle": "Next: Giving AI a Khmer Voice",
+      "items": [
+        "l18"
+      ],
+      "teachingPoint": "Lesson 6.3",
+      "narration": "ការស្តាប់ គឺពាក់កណ្តាលប៉ុណ្ណោះ។ មេរៀនបន្ទាប់ AI ត្រូវនិយាយភាសាខ្មែរ ដោយ text-to-speech។",
+      "needsImage": false,
+      "visual": "kit",
+      "whyNoImage": "Explained with a visual-kit chart, key-point card or checklist (see SCENE-PLAN.md)"
+    }
+  ]
+}

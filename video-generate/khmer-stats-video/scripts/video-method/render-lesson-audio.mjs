@@ -1,0 +1,31 @@
+import {renderMedia, selectComposition} from '@remotion/renderer';
+import {copyFile, writeFile} from 'node:fs/promises';
+import {existsSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {bundleLesson} from './lesson-bundle.mjs';
+const [id,slug]=process.argv.slice(2);
+if (!/^lesson-[a-z0-9-]+$/.test(slug)) throw new Error('Invalid lesson slug');
+if (!/^Lesson[A-Za-z0-9]+$/.test(id)) throw new Error('Invalid composition ID');
+const path=`out/${slug}/mix.wav`;
+if (existsSync(path) && !existsSync(`out/${slug}/mix-before-sfx-adjustment.wav`)) await copyFile(path,`out/${slug}/mix-before-sfx-adjustment.wav`);
+const entry=`build/audio-only-${slug}.tsx`;
+await writeFile(entry, `import React from 'react';
+import {Audio, Composition, registerRoot, staticFile} from 'remotion';
+import {MusicBed, SfxTrack, speechSpans} from '../src/components/SoundDesign';
+import timeline from '../src/videos/${slug}/timeline.json';
+import sound from '../src/videos/${slug}/sfx-cues.json';
+const Track=()=> <><Audio src={staticFile('audio/${slug}/narration.wav')}/><SfxTrack cues={sound.cues as any}/><MusicBed bed={sound.bed as any} speech={speechSpans(timeline.items)} total={timeline.durationInFrames}/></>;
+registerRoot(()=> <Composition id="${id}" component={Track} durationInFrames={timeline.durationInFrames} fps={30} width={2} height={2}/>);
+`);
+const staged=await bundleLesson(entry,slug);
+try {
+ const opts={serveUrl:staged.serveUrl,browserExecutable:'C:/Program Files/Google/Chrome/Application/chrome.exe',chromiumOptions:{gl:'swangle'},timeoutInMilliseconds:150000};
+ const composition=await selectComposition({...opts,id});
+ const rendered=`out/${slug}/mix-rendered.wav`;
+ await renderMedia({...opts,composition,codec:'wav',audioCodec:'pcm-16',outputLocation:rendered,concurrency:1});
+ const manifest=`out/${slug}/audio-only-mix.json`;
+ await writeFile(manifest,JSON.stringify([{file:rendered,frames:composition.durationInFrames}]));
+ const joined=spawnSync('python',['-X','utf8','scripts/video-method/join-segment-pcm.py',manifest,path],{stdio:'inherit'});
+ if (joined.status!==0) throw new Error('Audio frame-boundary validation failed');
+ console.log('AUDIO_MIX_COMPLETE');
+} finally {await staged.dispose();}

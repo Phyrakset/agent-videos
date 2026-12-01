@@ -1,0 +1,192 @@
+{
+  "videoTitle": "Conclusions",
+  "slug": "lesson-7-9-conclusions",
+  "minRealImages": 3,
+  "realImageWaiver": "",
+  "parts": [
+    {
+      "part": "l01",
+      "partTitle": "Conclusions",
+      "items": [
+        "l01"
+      ],
+      "teachingPoint": "Last lesson of chapter 7 and of the main book",
+      "narration": "មេរៀនប្រាំពីរចុចប្រាំបួន៖ Conclusions។ នេះជាមេរៀនចុងក្រោយនៃជំពូកប្រាំពីរ និងនៃតួសៀវភៅ Build a Large Language Model From Scratch។ តោះមើលថា យើងបានធ្វើអ្វីខ្លះ។",
+      "visual": "title",
+      "needsImage": false,
+      "whyNoImage": "Title card."
+    },
+    {
+      "part": "l02",
+      "partTitle": "The LLM Development Cycle You Built",
+      "items": [
+        "l02"
+      ],
+      "teachingPoint": "Build the architecture, pretrain, fine-tune for classification and instructions",
+      "narration": "យើងបានឆ្លងកាត់ជំហានសំខាន់ៗនៃវដ្តបង្កើត LLM៖ សរសេរ Architecture របស់ LLM, Pretrain វាលើអត្ថបទ ហើយ Fine-Tune វា ទាំងសម្រាប់ Classification និងសម្រាប់ធ្វើតាម Instruction។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-9-conclusions/fig-7-21-three-stages.png",
+          "kind": "book-excerpt",
+          "purpose": "Book Figure 7.21: the three main stages of coding an LLM, step 9 (this chapter) marked",
+          "credit": "Raschka, Build a Large Language Model (From Scratch), Fig. 7.21, p. 248",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified",
+          "seconds": 5.7,
+          "showFrom": "l02+6"
+        }
+      ]
+    },
+    {
+      "part": "l03",
+      "partTitle": "Chapter 7 in Four Moves",
+      "items": [
+        "l03"
+      ],
+      "teachingPoint": "Alpaca prompts, pad + mask, fine-tune GPT-2 Medium, Llama 3 as judge",
+      "narration": "ក្នុងជំពូកនេះ យើងរៀបចំ Instruction Dataset ជា Alpaca Prompt, Pad និង Mask ក្នុង Batch, Fine-Tune GPT-2 Medium ហើយឱ្យ Llama 3 ដាក់ពិន្ទុលើចម្លើយ។",
+      "visual": "keypoint",
+      "needsImage": false,
+      "whyNoImage": "Kit / animated visual explains this step directly."
+    },
+    {
+      "part": "l04",
+      "partTitle": "Which Optional Step Can Follow?",
+      "items": [
+        "l04",
+        "h01",
+        "h02"
+      ],
+      "teachingPoint": "Prediction quiz",
+      "narration": "សាកទាយ។ ក្រោយ Instruction Fine-Tuning មានជំហានជម្រើសមួយទៀត ដែលគេប្រើពេលខ្លះ។ តើវាជា Preference Fine-Tuning ឬ Pretrain ម្ដងទៀតពីដំបូង?",
+      "visual": "quiz",
+      "needsImage": false,
+      "whyNoImage": "Quiz interaction."
+    },
+    {
+      "part": "l05",
+      "partTitle": "Optional Next Step: Preference Fine-Tuning",
+      "items": [
+        "l05"
+      ],
+      "teachingPoint": "Preference fine-tuning aligns a model with user preferences; the repo has DPO examples",
+      "narration": "ចម្លើយគឺ Preference Fine-Tuning។ វាមានប្រយោជន៍ សម្រាប់កែសម្រួល Model ឱ្យស្របនឹងចំណូលចិត្តរបស់អ្នកប្រើ។ GitHub Repository របស់សៀវភៅ មានឧទាហរណ៍ DPO សម្រាប់អ្នកចង់រៀនបន្ថែម។",
+      "visual": "flow",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-9-conclusions/dpo-folder-files.png",
+          "kind": "screenshot",
+          "purpose": "The real 04_preference-tuning-with-dpo folder with dpo-from-scratch.ipynb",
+          "credit": "github.com/rasbt/LLMs-from-scratch · ch07/04_preference-tuning-with-dpo",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l06",
+      "partTitle": "Staying Up to Date in a Fast-Moving Field",
+      "items": [
+        "l06"
+      ],
+      "teachingPoint": "Read recent papers on arXiv and follow researcher and practitioner communities",
+      "narration": "វិស័យនេះផ្លាស់ប្ដូរលឿនណាស់។ ដើម្បីតាមឱ្យទាន់ អ្នកនិពន្ធណែនាំឱ្យអានឯកសារស្រាវជ្រាវថ្មីៗ ដូចជានៅលើ arXiv និងតាមដានសហគមន៍អ្នកស្រាវជ្រាវ និងអ្នកអនុវត្ត។",
+      "visual": "keypoint",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-9-conclusions/arxiv-cs-lg-recent.png",
+          "kind": "screenshot",
+          "purpose": "arXiv cs.LG recent submissions page named in the book",
+          "credit": "arxiv.org/list/cs.LG/recent",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l07",
+      "partTitle": "Final Words",
+      "items": [
+        "l07"
+      ],
+      "teachingPoint": "Building from scratch is the best way to understand LLMs; for real work use Axolotl or LitGPT",
+      "narration": "អ្នកនិពន្ធយល់ថា ការសរសេរ LLM ពីសូន្យ ជាវិធីល្អបំផុត ដើម្បីយល់ពីរបៀបដែល LLM ដំណើរការ។ សម្រាប់ការងារពិត អ្នកអាចប្រើឧបករណ៍ដូចជា Axolotl ឬ LitGPT ជាមួយ Model ដែលខ្លាំងជាងនេះ។",
+      "visual": "keypoint",
+      "needsImage": true,
+      "images": [
+        {
+          "image": "images/lesson-7-9-conclusions/axolotl-repo.png",
+          "kind": "screenshot",
+          "purpose": "Axolotl repository",
+          "credit": "github.com/axolotl-ai-cloud/axolotl",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        },
+        {
+          "image": "images/lesson-7-9-conclusions/litgpt-repo.png",
+          "kind": "screenshot",
+          "purpose": "LitGPT repository",
+          "credit": "github.com/Lightning-AI/litgpt",
+          "fitCheck": {
+            "showsExactSubject": true,
+            "supportsTeachingPoint": true,
+            "matchesPartTitle": true,
+            "fitsVideoTitle": true,
+            "readableAtUsedSize": true,
+            "noWatermarkTextOrPrivatePerson": true,
+            "factuallyCorrect": true
+          },
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "part": "l08",
+      "partTitle": "You Finished All Seven Chapters",
+      "items": [
+        "l08"
+      ],
+      "teachingPoint": "Recap; next: Appendix A, PyTorch basics",
+      "narration": "អបអរសាទរ! អ្នកបានរៀនចប់ជំពូកទាំងប្រាំពីរហើយ។ មេរៀនបន្ទាប់ យើងនឹងចូល Appendix A ដើម្បីរៀនមូលដ្ឋាន PyTorch ដែលប្រើពេញសៀវភៅនេះ។",
+      "visual": "checklist",
+      "needsImage": false,
+      "whyNoImage": "Celebration recap."
+    }
+  ]
+}

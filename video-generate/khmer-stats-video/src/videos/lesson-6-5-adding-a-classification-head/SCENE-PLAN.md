@@ -1,0 +1,1 @@
+Use a plum model panel, distinct from the previous slate-blue context ruler. Reveal the head replacement and trainable layers, build four output rows, then quiz the learner before focusing on the last row. Keep class scores illustrative and verify the countdown, cursor and last-row focus in the encoded frames.
