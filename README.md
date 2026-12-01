@@ -96,6 +96,31 @@ You can still prepare lessons end-to-end (`vp.py claim <slug> --agent claude-cod
 
 ---
 
+## Setting Up Khmer Voice (VoxCPM2) & Pulling `VoxCPM`
+
+Khmer voice cloning uses two separate pieces — neither is committed inside this public repo (the model weights are 3.4 GB, exceeding GitHub's 100 MB limit, and the user's voice sample is private):
+
+1. **Pull the companion `VoxCPM` repo** (reference code & future LoRA training; hosted separately at [Phyrakset/VoxCPM](https://github.com/Phyrakset/VoxCPM)):
+   ```bash
+   python setup-machine.py --with-voxcpm
+   # equivalent to: git clone https://github.com/Phyrakset/VoxCPM.git VoxCPM
+   ```
+   *(Note: production narration does **not** run from `VoxCPM/`; it runs from the local native VoxCPM2 GGUF runtime in `video-generate/khmer-stats-video/private/voice/`.)*
+
+2. **Enable production Khmer voice synthesis (`private/voice/`):**
+   - **Option A (fastest — full copy):** Privately transfer `video-generate/khmer-stats-video/private/voice/` (via USB, LAN, or private cloud drive) to the exact same path on the new desktop. Because `profile.json` uses relative paths, it works immediately on any drive.
+   - **Option B (small private transfer + auto-download models):**
+     1. Download the two public VoxCPM2 GGUF weights (~3.4 GB) from HuggingFace (`DennisHuang648/VoxCPM2-GGUF`) into `private/voice/models/`:
+        ```bash
+        python setup-machine.py --download-models
+        ```
+     2. Privately copy only the remaining ~19 MB (`bin/`, `reference/`, `profile.json`, `integrity.json`) into `video-generate/khmer-stats-video/private/voice/`. Do **not** edit `profile.json` (`multi-ai-harness` verifies its SHA-256 hash).
+
+3. **Run the local narration worker:**
+   Keep `multi-ai-harness/Start-Narration-Worker.cmd` open (uses local port `8766`), then run `python scripts/video-method/vp.py voice <slug>` inside `video-generate/khmer-stats-video/`.
+
+---
+
 ## Using Claude (or Codex / Antigravity) on Another Desktop
 
 When you open this repository in **Claude Code** on another machine:

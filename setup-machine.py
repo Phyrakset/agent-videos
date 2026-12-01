@@ -2,9 +2,11 @@
 """Bootstrap or check this repository on a fresh desktop (Windows, macOS, or Linux).
 
 Usage:
-    python setup-machine.py            # Recreate skill links, update harness projects.json, check prerequisites
-    python setup-machine.py --check    # Read-only audit (changes nothing)
-    python setup-machine.py --global   # Also link ~/.codex/skills and register ~/.gemini/config/skills.json
+    python setup-machine.py                  # Recreate skill links, update projects.json, check prerequisites
+    python setup-machine.py --check          # Read-only audit (changes nothing)
+    python setup-machine.py --global         # Also link ~/.codex/skills and register ~/.gemini/config/skills.json
+    python setup-machine.py --with-voxcpm    # Also clone https://github.com/Phyrakset/VoxCPM.git into ./VoxCPM
+    python setup-machine.py --download-models # Download public VoxCPM2 GGUF weights (~3.4 GB) into private/voice/models/
 """
 from __future__ import annotations
 
@@ -14,6 +16,7 @@ import os
 import shutil
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 
 for _s in (sys.stdout, sys.stderr):
@@ -28,6 +31,19 @@ PROJECT = WS / "khmer-stats-video"
 SKILLS_SRC = PROJECT / ".agents" / "skills"
 HARNESS = ROOT / "multi-ai-harness"
 VAULT = ROOT / "AI-Shared-Brain"
+VOICE_DIR = PROJECT / "private" / "voice"
+
+VOXCPM_REPO_URL = "https://github.com/Phyrakset/VoxCPM.git"
+VOXCPM2_MODELS = [
+    (
+        "VoxCPM2-BaseLM-Q8_0.gguf",
+        "https://huggingface.co/DennisHuang648/VoxCPM2-GGUF/resolve/main/VoxCPM2-BaseLM-Q8_0.gguf",
+    ),
+    (
+        "VoxCPM2-Acoustic-F16.gguf",
+        "https://huggingface.co/DennisHuang648/VoxCPM2-GGUF/resolve/main/VoxCPM2-Acoustic-F16.gguf",
+    ),
+]
 
 REPO_LINK_DIRS = [
     ROOT / ".agents" / "skills",
@@ -145,31 +161,84 @@ def check_or_fix_projects_json(check_only: bool) -> list[str]:
     return issues
 
 
+def clone_voxcpm_repo() -> None:
+    target = ROOT / "VoxCPM"
+    if target.exists():
+        print(f"OK    VoxCPM already exists at {target}")
+        return
+    print(f"CLONE {VOXCPM_REPO_URL} -> {target}")
+    res = subprocess.run(["git", "clone", VOXCPM_REPO_URL, str(target)])
+    if res.returncode != 0:
+        raise RuntimeError(f"git clone {VOXCPM_REPO_URL} failed with code {res.returncode}")
+
+
+def download_voxcpm2_models() -> None:
+    models_dir = VOICE_DIR / "models"
+    models_dir.mkdir(parents=True, exist_ok=True)
+    for filename, url in VOXCPM2_MODELS:
+        dest = models_dir / filename
+        if dest.exists() and dest.stat().st_size > 100 * 1024 * 1024:
+            print(f"OK    {filename} already present ({dest.stat().st_size / 1024 / 1024:.1f} MB)")
+            continue
+        tmp = dest.with_suffix(dest.suffix + ".part")
+        print(f"DOWN  {filename} from {url} ...")
+        with urllib.request.urlopen(url, timeout=120) as resp, tmp.open("wb") as out:
+            total = int(resp.headers.get("Content-Length", "0") or "0")
+            done = 0
+            last_pct = -1
+            while True:
+                chunk = resp.read(2 * 1024 * 1024)
+                if not chunk:
+                    break
+                out.write(chunk)
+                done += len(chunk)
+                if total:
+                    pct = int(done * 100 / total)
+                    if pct >= last_pct + 5:
+                        print(f"      {filename}: {pct}% ({done / 1024 / 1024:.0f} / {total / 1024 / 1024:.0f} MB)")
+                        last_pct = pct
+        tmp.replace(dest)
+        print(f"DONE  {dest} ({dest.stat().st_size / 1024 / 1024:.1f} MB)")
+
+
 def print_environment_status() -> None:
     print("\n=== Environment & Local-Only Assets ===")
     checks = [
         ("Node.js", shutil.which("node"), "Install Node.js 18+ (https://nodejs.org)"),
         ("npm", shutil.which("npm"), "Bundled with Node.js"),
         ("FFmpeg (full build on PATH)", shutil.which("ffmpeg"), "Install full FFmpeg (e.g. winget install Gyan.FFmpeg / brew install ffmpeg)"),
-        ("Remotion node_modules", (PROJECT / "node_modules").exists(), f"Run: cd \"{PROJECT}\" && npm install"),
-        ("Harness Python .venv", (HARNESS / ".venv").exists(), f"Run: cd \"{HARNESS}\" && python -m venv .venv && .venv/Scripts/pip install -r requirements-ui.txt"),
+        ("Remotion node_modules", (PROJECT / "node_modules").exists(), f'Run: cd "{PROJECT}" && npm install'),
+        ("Harness Python .venv", (HARNESS / ".venv").exists(), f'Run: cd "{HARNESS}" && python -m venv .venv && .venv/Scripts/pip install -r requirements-ui.txt'),
         ("Presenter sprite sheet", (PROJECT / "public" / "presenter" / "presenter-poses-v2.png").exists(), "Canonical presenter poses sheet"),
-        ("Royalty-free SFX library", (PROJECT / "public" / "audio" / "sfx").exists(), f"Run: cd \"{PROJECT}\" && npm run sfx:build"),
+        ("Royalty-free SFX library", (PROJECT / "public" / "audio" / "sfx").exists(), f'Run: cd "{PROJECT}" && npm run sfx:build'),
     ]
     for label, ok, hint in checks:
         mark = "OK  " if ok else "TODO"
         print(f"  [{mark}] {label}" + ("" if ok else f"  ->  {hint}"))
 
-    print("\n=== Private / Excluded Assets (NOT stored in public git) ===")
+    models_ok = all((VOICE_DIR / "models" / name).exists() for name, _ in VOXCPM2_MODELS)
+    print("\n=== Khmer Voice (VoxCPM2) & Private Assets (NOT in public git) ===")
     private_items = [
-        ("Private voice profile & VoxCPM2 GGUF models", (PROJECT / "private" / "voice" / "profile.json").exists(),
-         "Copy your local `video-generate/khmer-stats-video/private/voice/` folder here for voice synthesis."),
-        ("Original voice reference recording", (WS / "my-voice").exists(),
-         "Copy `video-generate/my-voice/` locally if needed (never commit to git)."),
-        ("Source book PDFs (copyrighted)", any((WS / "knowledge" / "book").glob("*.pdf")),
-         "Copy source PDFs into `video-generate/knowledge/book/` if re-extracting book pages."),
-        ("Upstream VoxCPM repo (optional reference)", (ROOT / "VoxCPM").exists(),
-         "Optional: git clone https://github.com/Phyrakset/VoxCPM.git VoxCPM"),
+        (
+            "VoxCPM2 GGUF models (~3.4 GB, public HuggingFace)",
+            models_ok,
+            "Run: python setup-machine.py --download-models",
+        ),
+        (
+            "Private voice profile & reference (profile.json + reference/ + bin/)",
+            (VOICE_DIR / "profile.json").exists() and (VOICE_DIR / "bin" / "llama-tts-server.exe").exists(),
+            "Transfer `video-generate/khmer-stats-video/private/voice/` privately (USB/Drive/LAN). Never edit profile.json.",
+        ),
+        (
+            "Companion VoxCPM repository (reference/training)",
+            (ROOT / "VoxCPM").exists(),
+            f"Run: python setup-machine.py --with-voxcpm  (clones {VOXCPM_REPO_URL})",
+        ),
+        (
+            "Source book PDFs (copyrighted)",
+            any((WS / "knowledge" / "book").glob("*.pdf")),
+            "Copy source PDFs locally into `video-generate/knowledge/book/` if re-extracting book pages.",
+        ),
     ]
     for label, ok, hint in private_items:
         mark = "HERE" if ok else "ABSENT"
@@ -181,12 +250,22 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="Audit only; do not create links or modify files.")
     parser.add_argument("--global", dest="include_global", action="store_true",
                         help="Also link ~/.codex/skills and register ~/.gemini/config/skills.json.")
+    parser.add_argument("--with-voxcpm", action="store_true",
+                        help=f"Clone companion VoxCPM repo ({VOXCPM_REPO_URL}) into ./VoxCPM.")
+    parser.add_argument("--download-models", action="store_true",
+                        help="Download public VoxCPM2 GGUF weights (~3.4 GB) into private/voice/models/.")
     args = parser.parse_args()
 
     print(f"Repository root: {ROOT}")
     issues = []
     issues.extend(check_or_fix_skills(args.check, args.include_global))
     issues.extend(check_or_fix_projects_json(args.check))
+
+    if not args.check:
+        if args.with_voxcpm:
+            clone_voxcpm_repo()
+        if args.download_models:
+            download_voxcpm2_models()
 
     if issues:
         print("\n=== Setup Issues ===")
