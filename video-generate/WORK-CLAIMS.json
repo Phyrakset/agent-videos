@@ -1,72 +1,5 @@
 {
- "active": {
-  "lesson-4-1-what-is-ssrf": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-4-2-ssrf-ai-chatbot": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-4-3-eight-defences": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-5-1-planning-poc": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-5-2-feasibility": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-6-1-why-ai-english-better-than-khmer": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-6-2-khmer-speech-recognition": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-6-3-khmer-text-to-speech": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-6-4-khmer-voice-assistant": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-6-5-khmer-slides-render": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  },
-  "lesson-6-6-khmer-ai-feasibility": {
-   "agent": "codex",
-   "stage": "production",
-   "since": "2026-11-29T07:49:48",
-   "note": "Unattended AVSS handoff; production only, preserve approved preparation"
-  }
- },
+ "active": {},
  "history": [
   {
    "at": "2026-11-22T22:45:29",
@@ -1066,6 +999,94 @@
    "event": "release production",
    "status": "done",
    "note": "L11 DONE by avss_queue: QA PASS"
+  },
+  {
+   "at": "2026-12-02T19:03:38",
+   "agent": "codex",
+   "slug": "lesson-4-1-what-is-ssrf",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:38",
+   "agent": "codex",
+   "slug": "lesson-4-2-ssrf-ai-chatbot",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:38",
+   "agent": "codex",
+   "slug": "lesson-4-3-eight-defences",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:38",
+   "agent": "codex",
+   "slug": "lesson-5-1-planning-poc",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:39",
+   "agent": "codex",
+   "slug": "lesson-5-2-feasibility",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:39",
+   "agent": "codex",
+   "slug": "lesson-6-1-why-ai-english-better-than-khmer",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:39",
+   "agent": "codex",
+   "slug": "lesson-6-2-khmer-speech-recognition",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:39",
+   "agent": "codex",
+   "slug": "lesson-6-3-khmer-text-to-speech",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:39",
+   "agent": "codex",
+   "slug": "lesson-6-4-khmer-voice-assistant",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:40",
+   "agent": "codex",
+   "slug": "lesson-6-5-khmer-slides-render",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
+  },
+  {
+   "at": "2026-12-02T19:03:40",
+   "agent": "codex",
+   "slug": "lesson-6-6-khmer-ai-feasibility",
+   "event": "release production",
+   "status": "prep-done",
+   "note": "Released stale 2026-11-29 codex claim for new desktop handoff; approved prep preserved"
   }
  ]
 }
