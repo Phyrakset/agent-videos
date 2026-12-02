@@ -56,6 +56,10 @@
 /video-generate/khmer-stats-video/public/images/lesson-*/*.jpeg
 /video-generate/khmer-stats-video/public/images/lesson-*/*.webp
 /video-generate/khmer-stats-video/public/images/lesson-*/*.gif
+# Keep public licensed images for the 11 prepared-but-unrendered AVSS lessons (4.1-6.6, ~6 MB total)
+!/video-generate/khmer-stats-video/public/images/lesson-4-*/*
+!/video-generate/khmer-stats-video/public/images/lesson-5-*/*
+!/video-generate/khmer-stats-video/public/images/lesson-6-*/*
 
 # --- Auto-generated Obsidian mirror & local Obsidian UI config ---
 # Regenerated cleanly from video-generate/ via `python scripts/video-method/vp.py knowledge`.

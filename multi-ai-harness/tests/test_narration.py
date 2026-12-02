@@ -66,3 +66,31 @@ class NarrationTests(unittest.TestCase):
                 narration.retry(job["job_id"])
                 self.assertEqual("queued", narration.status(job["job_id"])["state"])
 
+    def test_local_approved_profile_digest_supported(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            voice = root / "private" / "voice"
+            voice.mkdir(parents=True)
+            prof = voice / "profile.json"
+            approval = voice / "local-approved-profile.sha256"
+            sample_prof = {
+                "model": "VoxCPM2",
+                "runtime": "private/voice/bin/llama-tts-server.exe",
+                "models": {"baseLM": "private/voice/models/a.gguf", "acoustic": "private/voice/models/b.gguf"},
+                "reference": "private/voice/reference/local.wav",
+                "referenceHash": "0" * 64,
+                "settings": {"seed": 42},
+            }
+            raw = json.dumps(sample_prof, indent=2).encode("utf-8")
+            prof.write_bytes(raw)
+            with patch.object(narration, "PROFILE", prof), patch.object(narration, "LOCAL_APPROVAL", approval):
+                with self.assertRaises(ValueError):
+                    narration.approved_profile_digest(raw)
+                digest = hashlib.sha256(raw).hexdigest()
+                approval.write_text(digest + "\n", encoding="utf-8")
+                self.assertEqual(digest, narration.approved_profile_digest(raw))
+                # Tampered profile must fail even with approval file present
+                with self.assertRaises(ValueError):
+                    narration.approved_profile_digest(raw + b" ")
+

@@ -108,13 +108,14 @@ Khmer voice cloning uses two separate pieces — neither is committed inside thi
    *(Note: production narration does **not** run from `VoxCPM/`; it runs from the local native VoxCPM2 GGUF runtime in `video-generate/khmer-stats-video/private/voice/`.)*
 
 2. **Enable production Khmer voice synthesis (`private/voice/`):**
-   - **Option A (fastest — full copy):** Privately transfer `video-generate/khmer-stats-video/private/voice/` (via USB, LAN, or private cloud drive) to the exact same path on the new desktop. Because `profile.json` uses relative paths, it works immediately on any drive.
-   - **Option B (small private transfer + auto-download models):**
-     1. Download the two public VoxCPM2 GGUF weights (~3.4 GB) from HuggingFace (`DennisHuang648/VoxCPM2-GGUF`) into `private/voice/models/`:
-        ```bash
-        python setup-machine.py --download-models
-        ```
-     2. Privately copy only the remaining ~19 MB (`bin/`, `reference/`, `profile.json`, `integrity.json`) into `video-generate/khmer-stats-video/private/voice/`. Do **not** edit `profile.json` (`multi-ai-harness` verifies its SHA-256 hash).
+   - **Option A — One-command self-bootstrap (recommended for a new Windows desktop):**
+     Place your authorized reference voice WAV (e.g. `reference-voice.wav`) inside `video-generate/khmer-stats-video/private/voice/reference/`, then run:
+     ```bash
+     python setup-machine.py --bootstrap-voice
+     ```
+     This automatically installs the bundled open-source MIT `llama-tts-server.exe` runtime (from `video-generate/khmer-stats-video/runtime/win64/`), downloads both public VoxCPM2 GGUF weights (~3.4 GB from HuggingFace `DennisHuang648/VoxCPM2-GGUF`, SHA-256 verified), normalizes a 16 kHz mono copy of your reference WAV, and writes `private/voice/profile.json` + the gitignored `local-approved-profile.sha256` so the narration worker accepts it immediately.
+   - **Option B — Copy original `private/voice/`:**
+     Privately copy the entire `video-generate/khmer-stats-video/private/voice/` folder (USB / LAN / private drive) to the new desktop. Because `profile.json` uses relative paths, it works immediately on any drive. Do **not** edit `profile.json`.
 
 3. **Run the local narration worker:**
    Keep `multi-ai-harness/Start-Narration-Worker.cmd` open (uses local port `8766`), then run `python scripts/video-method/vp.py voice <slug>` inside `video-generate/khmer-stats-video/`.

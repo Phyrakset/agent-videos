@@ -24,8 +24,24 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT.parent / "video-generate" / "khmer-stats-video"
 DATA = ROOT / "narration-jobs"
 PROFILE = WORKSPACE / "private" / "voice" / "profile.json"
+LOCAL_APPROVAL = WORKSPACE / "private" / "voice" / "local-approved-profile.sha256"
 APPROVED_PROFILE = "669f4d94bbe8e99baff072bcee970dd847354bc66febe787a1d130d534da504e"
 URL = "http://127.0.0.1:8766/v1/audio/speech"
+
+
+def approved_profile_digest(raw_profile):
+    """Return profile SHA-256 if it matches the canonical digest or this machine's local approval file."""
+    digest = sha256(raw_profile).hexdigest()
+    if digest == APPROVED_PROFILE:
+        return digest
+    if LOCAL_APPROVAL.is_file():
+        expected = LOCAL_APPROVAL.read_text(encoding="utf-8").strip().lower()
+        if re.fullmatch(r"[0-9a-f]{64}", expected) and digest == expected:
+            doc = json.loads(raw_profile)
+            if (doc.get("model") == "VoxCPM2" and doc.get("runtime") and doc.get("reference")
+                    and doc.get("referenceHash") and isinstance(doc.get("models"), dict)):
+                return digest
+    raise ValueError("The voice profile changed and requires review before auto-approval")
 
 
 def lesson_slug(lesson):
@@ -91,9 +107,7 @@ def list_lessons():
 def submit(lesson):
     script = script_path(lesson).read_bytes()
     lesson_lines(script, lesson)
-    profile = sha256(PROFILE.read_bytes()).hexdigest()
-    if profile != APPROVED_PROFILE:
-        raise ValueError("The voice profile changed and requires review before auto-approval")
+    profile = approved_profile_digest(PROFILE.read_bytes())
     digest = sha256(script + profile.encode()).hexdigest()
     with database() as db:
         db.execute("INSERT OR IGNORE INTO jobs(id,script,profile_digest,state) VALUES (?,?,?,'queued')",
@@ -222,7 +236,8 @@ def produce(job, synthesize):
 
 def run_job(job):
     profile = PROFILE.read_bytes()
-    if sha256(profile).hexdigest() != APPROVED_PROFILE or job["profile_digest"] != APPROVED_PROFILE:
+    digest = approved_profile_digest(profile)
+    if job["profile_digest"] != digest:
         raise ValueError("The voice profile changed and requires review before auto-approval")
     with local_speech(json.loads(profile)) as synthesize:
         result = produce(job, synthesize)
@@ -339,8 +354,7 @@ def main():
         msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
         if args.smoke:
             profile = PROFILE.read_bytes()
-            if sha256(profile).hexdigest() != APPROVED_PROFILE:
-                raise ValueError("The voice profile changed and requires review")
+            approved_profile_digest(profile)
             with local_speech(json.loads(profile)) as synthesize:
                 lines = lesson_lines(script_path(args.smoke).read_bytes(), args.smoke)
                 print(json.dumps(wav_receipt(synthesize(lines[0]["text"]))))

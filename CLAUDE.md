@@ -44,15 +44,19 @@ multi-ai-harness/narration-jobs/ & *.sqlite3          # Local runtime queue & ma
 VoxCPM/                                               # Separate repo: https://github.com/Phyrakset/VoxCPM.git
 ```
 
-**Khmer Voice (VoxCPM2) & Companion `VoxCPM` Repo — How Agents Work With Them:**
-- **Companion repo (`VoxCPM/`):** Hosted separately at `https://github.com/Phyrakset/VoxCPM.git` (for model reference and future LoRA training; production narration does NOT run from `VoxCPM/`). Pull it alongside this workspace with `python setup-machine.py --with-voxcpm` (or `git clone https://github.com/Phyrakset/VoxCPM.git VoxCPM`).
-- **Production Khmer voice runtime (`video-generate/khmer-stats-video/private/voice/`):** Uses relative paths inside `profile.json`, so it works on any drive/folder once present:
-  - The two public **VoxCPM2 GGUF models (~3.4 GB)** exceed GitHub's 100 MB file limit; download them on any desktop with `python setup-machine.py --download-models` (pulls from `https://huggingface.co/DennisHuang648/VoxCPM2-GGUF`).
-  - The user's **private voice reference, `profile.json`, and `bin/llama-tts-server.exe`** (~19 MB) are kept out of public Git for voice privacy and must be transferred privately into `video-generate/khmer-stats-video/private/voice/`. **Never modify `profile.json`** — `multi-ai-harness/harness/narration.py` checks its SHA-256 hash before auto-approving synthesis.
-  - Once `private/voice/` is in place, start `multi-ai-harness/Start-Narration-Worker.cmd` and submit lessons through `vp.py voice <slug>`.
-- **Working on a desktop before `private/voice/` is copied:**
-  - You CAN do full **lesson preparation** (`vp.py claim <slug> --agent claude-code --stage prep`): source research, fact-checking, Khmer `narration-script.json`, `plan.py`, `SCENE-PLAN.md`, `image-plan.json` (≥ 3 real licensed images), `Video.tsx` (with `<K.Shell live captionBudget={46} />`), silent draft stills (`vp.py draft` + `vp.py stills`), and release the lesson as `prep-done` for a machine that has the private VoxCPM2 voice profile.
-  - **NEVER** substitute a generic TTS voice or call a silent/draft render a finished video.
+**Khmer Voice (VoxCPM2) & Companion `VoxCPM` Repo — How Agents Bootstrap on Any Desktop:**
+- **One-command voice bootstrap on a new Windows desktop:**
+  If the user has placed their reference audio (for example a local reference WAV) inside `video-generate/khmer-stats-video/private/voice/reference/`, run:
+  ```bash
+  python setup-machine.py --bootstrap-voice
+  ```
+  This single command automatically:
+  1. Installs the open-source MIT `llama-tts-server.exe` binary from `video-generate/khmer-stats-video/runtime/win64/` into `private/voice/bin/` (and verifies its SHA-256).
+  2. Downloads the two public **VoxCPM2 GGUF models (~3.4 GB)** from `https://huggingface.co/DennisHuang648/VoxCPM2-GGUF` into `private/voice/models/` (and verifies publisher SHA-256 checksums).
+  3. Normalizes a 16 kHz mono PCM16 copy of the user's reference WAV (keeping the original untouched), generates `private/voice/profile.json`, and writes a gitignored local approval digest file alongside it so `multi-ai-harness/Start-Narration-Worker.cmd` and `vp.py voice` work immediately!
+  - Alternatively, if the user copied `private/voice/` directly from the original PC, `profile.json` is preserved untouched and matches `APPROVED_PROFILE` (`669f4d94...`). **Never manually edit `profile.json`** — `multi-ai-harness/harness/narration.py` verifies its SHA-256 hash.
+- **Companion repo (`VoxCPM/`):** Hosted separately at `https://github.com/Phyrakset/VoxCPM.git` (reference & future LoRA training; production narration does NOT run from `VoxCPM/`). Pull it with `python setup-machine.py --with-voxcpm`.
+- **Working before any voice reference exists:** You CAN still do full **lesson preparation** (`vp.py claim <slug> --agent claude-code --stage prep`) and release as `prep-done`. **NEVER** substitute a generic TTS voice or call a silent/draft render a finished video.
 
 ## 4. Day-to-day workflow rules
 

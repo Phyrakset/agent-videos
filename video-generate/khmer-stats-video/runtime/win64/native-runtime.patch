@@ -1,0 +1,83 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 9e7b125..ff36181 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -270,3 +270,8 @@ configure_file(cmake/llama.pc.in
+ 
+ install(FILES "${CMAKE_CURRENT_BINARY_DIR}/llama.pc"
+         DESTINATION ${CMAKE_INSTALL_LIBDIR}/pkgconfig)
++
++if(WIN32)
++  target_compile_definitions(llama-common-base PUBLIC _WIN32_WINNT=0x0A00 WINVER=0x0A00)
++  target_compile_definitions(cpp-httplib PUBLIC _WIN32_WINNT=0x0A00 WINVER=0x0A00)
++endif()
+diff --git a/src/llama-context.cpp b/src/llama-context.cpp
+index 81296e3..dc0611f 100644
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -1,3 +1,4 @@
++#include <cstdlib>
+ #include "llama-context.h"
+ 
+ #include "ggml.h"
+diff --git a/src/llama-moe-slot.cpp b/src/llama-moe-slot.cpp
+index 647c0b2..672f664 100644
+--- a/src/llama-moe-slot.cpp
++++ b/src/llama-moe-slot.cpp
+@@ -28,6 +28,7 @@
+ #ifdef _WIN32
+ #include <fcntl.h>
+ #include <io.h>
++struct iovec { void * iov_base; size_t iov_len; };
+ #else
+ #include <fcntl.h>
+ #include <sys/uio.h>
+diff --git a/tools/omni/voxcpm2/voxcpm2_runtime.cpp b/tools/omni/voxcpm2/voxcpm2_runtime.cpp
+index 1360ccd..46cacab 100644
+--- a/tools/omni/voxcpm2/voxcpm2_runtime.cpp
++++ b/tools/omni/voxcpm2/voxcpm2_runtime.cpp
+@@ -625,6 +625,9 @@ bool VoxCPM2Runtime::init(const std::string & base_lm_path,
+                           bool                use_gpu_backend) {
+     free();
+     clear_error();
++    cached_reference_pcm.clear();
++    cached_reference_features.clear();
++    cached_reference_sample_rate = 0;
+ 
+     ggml_backend_load_all();
+ 
+@@ -1470,6 +1473,10 @@ std::vector<float> VoxCPM2Runtime::encode_reference_audio(const std::vector<floa
+     }
+ 
+     const int          actual_sample_rate = sample_rate > 0 ? sample_rate : audio_vae.config.sample_rate;
++    if (actual_sample_rate == cached_reference_sample_rate && reference_wav == cached_reference_pcm && !cached_reference_features.empty()) {
++        LOG_INF("VoxCPM2Runtime: reused identical reference audio features\n");
++        return cached_reference_features;
++    }
+     std::vector<float> audio = resample_mono_linear(reference_wav, actual_sample_rate, audio_vae.config.sample_rate);
+     const int          audio_patch_len = patch_size() * audio_vae.config.hop_length();
+     if (audio_patch_len <= 0) {
+@@ -1534,6 +1541,9 @@ std::vector<float> VoxCPM2Runtime::encode_reference_audio(const std::vector<floa
+ 
+     auto result = tensor_to_vector(patch_major);
+     ggml_gallocr_free(galloc);
++    cached_reference_pcm = reference_wav;
++    cached_reference_sample_rate = actual_sample_rate;
++    cached_reference_features = result;
+     return result;
+ }
+ 
+diff --git a/tools/omni/voxcpm2/voxcpm2_runtime.h b/tools/omni/voxcpm2/voxcpm2_runtime.h
+index bb0cc6f..301d4b5 100644
+--- a/tools/omni/voxcpm2/voxcpm2_runtime.h
++++ b/tools/omni/voxcpm2/voxcpm2_runtime.h
+@@ -198,6 +198,9 @@ struct VoxCPM2Runtime {
+     bool                                              state_ready         = false;
+     bool                                              tokenizer_available = false;
+     float                                             embedding_scale     = 12.0f;
++    std::vector<float> cached_reference_pcm;
++    std::vector<float> cached_reference_features;
++    int cached_reference_sample_rate = 0;
+     std::string                                       last_error_msg;
+     std::mt19937                                      rng;
+     std::unordered_map<int32_t, std::vector<int32_t>> cjk_split_map;

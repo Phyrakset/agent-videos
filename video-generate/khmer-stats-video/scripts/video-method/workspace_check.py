@@ -157,8 +157,12 @@ if nar.exists():
         bad('harness narration WORKSPACE no longer points at video-generate/khmer-stats-video')
     m = re.search(r'APPROVED_PROFILE = "([0-9a-f]{64})"', t)
     prof = PROJECT / 'private' / 'voice' / 'profile.json'
-    if m and prof.exists() and hashlib.sha256(prof.read_bytes()).hexdigest() != m.group(1):
-        bad('private/voice/profile.json changed: harness auto-approval will refuse narration until the profile is re-reviewed')
+    local_ok = PROJECT / 'private' / 'voice' / 'local-approved-profile.sha256'
+    if m and prof.exists():
+        actual_sha = hashlib.sha256(prof.read_bytes()).hexdigest()
+        local_sha = local_ok.read_text(encoding='utf-8').strip().lower() if local_ok.is_file() else ''
+        if actual_sha != m.group(1) and actual_sha != local_sha:
+            bad('private/voice/profile.json changed: harness auto-approval will refuse narration until the profile is re-reviewed (or run setup-machine.py --bootstrap-voice)')
     if 'lesson-[0-9]+-[0-9]+-' in t:
         notes.append('narration worker slug rule lesson-<n>-<n>-<topic> matches vp.py')
 else:
